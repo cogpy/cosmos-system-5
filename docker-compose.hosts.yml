@@ -163,6 +163,7 @@ services:
       - PORT=3000
       - SYSTEM6_HOST=b
       - BRIDGES=25,27,30,33,35,39,42,49,51,57
+      - CLOCK_STAGE_MS=1000
     depends_on:
       - b-bridge-25
       - b-bridge-27
@@ -323,6 +324,7 @@ services:
       - SYSTEM6_TERM=36
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -359,6 +361,7 @@ services:
       - SYSTEM6_TERM=40
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -394,6 +397,7 @@ services:
       - SYSTEM6_TERM=44
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -411,6 +415,7 @@ services:
       - SYSTEM6_TERM=46
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -446,6 +451,7 @@ services:
       - SYSTEM6_TERM=48
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -501,6 +507,7 @@ services:
       - SYSTEM6_TERM=52
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -518,6 +525,7 @@ services:
       - SYSTEM6_TERM=56
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -554,6 +562,7 @@ services:
       - SYSTEM6_TERM=58
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -571,6 +580,7 @@ services:
       - SYSTEM6_TERM=61
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -588,6 +598,7 @@ services:
       - SYSTEM6_TERM=62
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -605,6 +616,7 @@ services:
       - SYSTEM6_TERM=64
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -622,6 +634,7 @@ services:
       - SYSTEM6_TERM=68
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -639,6 +652,7 @@ services:
       - SYSTEM6_TERM=71
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -674,6 +688,7 @@ services:
       - SYSTEM6_TERM=74
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -691,6 +706,7 @@ services:
       - SYSTEM6_TERM=76
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -708,6 +724,7 @@ services:
       - SYSTEM6_TERM=79
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -725,6 +742,7 @@ services:
       - SYSTEM6_TERM=82
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -742,6 +760,7 @@ services:
       - SYSTEM6_TERM=83
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -759,6 +778,7 @@ services:
       - SYSTEM6_TERM=86
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -776,6 +796,7 @@ services:
       - SYSTEM6_TERM=89
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -793,6 +814,7 @@ services:
       - SYSTEM6_TERM=101
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -810,6 +832,7 @@ services:
       - SYSTEM6_TERM=106
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -827,6 +850,7 @@ services:
       - SYSTEM6_TERM=107
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -844,6 +868,7 @@ services:
       - SYSTEM6_TERM=109
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -861,6 +886,7 @@ services:
       - SYSTEM6_TERM=118
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -878,6 +904,7 @@ services:
       - SYSTEM6_TERM=127
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -895,6 +922,7 @@ services:
       - SYSTEM6_TERM=131
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -912,6 +940,7 @@ services:
       - SYSTEM6_TERM=134
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - cognitive-network
 
@@ -929,6 +958,7 @@ services:
       - SYSTEM6_TERM=139
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -946,6 +976,7 @@ services:
       - SYSTEM6_TERM=157
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -963,6 +994,7 @@ services:
       - SYSTEM6_TERM=163
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -980,6 +1012,7 @@ services:
       - SYSTEM6_TERM=179
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -997,6 +1030,7 @@ services:
       - SYSTEM6_TERM=191
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -1014,6 +1048,7 @@ services:
       - SYSTEM6_TERM=241
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -1031,6 +1066,7 @@ services:
       - SYSTEM6_TERM=277
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 
@@ -1048,6 +1084,7 @@ services:
       - SYSTEM6_TERM=331
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
+      - CLOCK_STAGE_MS=1000
     networks:
       - b-closed-network
 

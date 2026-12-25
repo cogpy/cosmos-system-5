@@ -1,5 +1,6 @@
 import { BaseService, ServiceMessage } from '../base-service';
 import { createServiceId } from '../communication';
+import { stageLength, untilTurn } from './clock';
 import { Host, Perspective, UNITS, children, crosses, nameOf, place, unitFor } from './system6';
 
 /**
@@ -99,11 +100,16 @@ interface App {
 /**
  * Connect a service to its bridges. Does nothing unless SYSTEM6_TERM is set, so
  * System 5 alone behaves as before. Only a closed service accepts reflected work.
+ *
+ * With a clock (CLOCK_STAGE_MS), a finished result is held until the service's turn
+ * and then signalled. The work itself, and the reply to whoever asked, never wait.
  */
 export function joinSystem6(
-  app: App, service: BaseService, term = Number(process.env.SYSTEM6_TERM), send: Send = sendHttp, view = perspective()
+  app: App, service: BaseService, term = Number(process.env.SYSTEM6_TERM), send: Send = sendHttp, view = perspective(),
+  stageMs = stageLength()
 ): void {
   if (!term) return;
+  const { label, copy } = unitFor(term);
   const run = service.process.bind(service);
 
   // Not message.id: some services number requests by the millisecond, so two can share one
@@ -111,13 +117,16 @@ export function joinSystem6(
     const task: Task = { id, message: JSON.parse(JSON.stringify(message)) };
     const response = await run(message);
     if (response && !READS.test(message.type) && !failed(response.payload)) {
-      void announce({ from: term, task, result: response.payload }, send, view);
+      const signal: Signal = { from: term, task, result: response.payload };
+      const wait = stageMs && label ? untilTurn(label, Date.now(), stageMs) : 0;
+      if (wait > 0) setTimeout(() => void announce(signal, send, view), wait).unref();
+      else void announce(signal, send, view);
     }
     return response;
   };
   service.process = message => perform(message, createServiceId());
 
-  if (unitFor(term).copy !== 'closed') return;
+  if (copy !== 'closed') return;
   const seen = new Recent<true>();
   app.post('/reflect', (req, res) => {
     const task = req.body.task;
