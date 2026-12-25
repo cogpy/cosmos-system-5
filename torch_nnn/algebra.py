@@ -164,8 +164,8 @@ def address(z: int, u: int) -> Tuple[str, str, str]:
 
     The six particular terms 1 2 4 5 7 8 are the units mod 9, and the triads 3 6 9
     are the zero divisors, so the 18 services are {3, 6, 9} x units. A dimension is
-    a pair {u, -u}. The pole is the character mod 3: squares {1, 4, 7} are closed,
-    the rest {2, 5, 8} are open, and u -> -u always swaps the two.
+    a pair {u, -u}, and u -> -u always swaps its poles, told apart mod 3. Calling
+    {2, 5, 8} open and the squares {1, 4, 7} closed is a convention.
     """
     return TRIADS[z], DIMENSIONS[min(u, 9 - u)], 'open' if u % 3 == 2 else 'closed'
 

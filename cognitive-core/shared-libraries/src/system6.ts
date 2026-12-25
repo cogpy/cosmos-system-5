@@ -90,9 +90,12 @@ const service = (type: string, host: string, port: number, path: string): Servic
  * two poles of a dimension are its open and closed copy: 18 services.
  *
  * The six service numbers are the units mod 9 and the triads [3] [6] [9] are the
- * zero divisors. A dimension is a pair {u, -u}, and its pole is u mod 3: 2, 5, 8
- * are open and 1, 4, 7 (the squares) are closed. Only the order in which terms
- * fill the cells (ascending) is a convention. See torch_nnn/algebra.py.
+ * zero divisors. A dimension is a pair {u, -u}, and u mod 3 tells its two poles
+ * apart: 2, 5, 8 against 1, 4, 7. See torch_nnn/algebra.py.
+ *
+ * Two things are conventions. Terms fill the cells in ascending order, and the
+ * 2, 5, 8 pole is taken as the open copy. This numbers services, not Campbell's
+ * terms: as trees, his terms 1 2 4 5 are open and 7 8 closed (torch_nnn/simplex.py).
  */
 const CELLS: ReadonlyArray<Record<Copy, Service>> = [
   { open: service('PD-2', 'processing-director', 3002, 'cerebral-triad/processing-director'),
