@@ -80,6 +80,13 @@ const SYSTEM4: ReadonlyMap<number, { number: number; name: string }> = new Map([
   [11, { number: 9, name: 'Discretion' }]
 ]);
 
+/** The System 4 term with Campbell's number. */
+const system4Term = (number: number): number => {
+  const found = [...SYSTEM4].find(([, term]) => term.number === number);
+  if (!found) throw new RangeError(`System 4 has no term ${number}`);
+  return found[0];
+};
+
 export interface Label {
   /** 3S is the open copy of System 4 term 3, 3O its closed copy, X1 and X2 the bridges. */
   code: string;
@@ -112,46 +119,56 @@ export interface Unit {
   inputs: number[];
   /**
    * Campbell's label for the System 5 term this unit runs; null for the 8 that
-   * join the two copies. It follows from the term, not from the service type, so
-   * the two numbers can differ.
+   * join the two copies. Its number is the service's own, except in the cerebral
+   * triad, which runs the universal terms 3, 6 and 9.
    */
   label: Label | null;
 }
 
-type Service = Pick<Unit, 'type' | 'host' | 'port' | 'path'>;
-const service = (type: string, host: string, port: number, path: string): Service => ({ type, host, port, path });
+type Triad = 'cerebral' | 'somatic' | 'autonomic';
+type ServiceNumber = 1 | 2 | 4 | 5 | 7 | 8;
+
+const TYPES: Record<ServiceNumber, string> = { 1: 'M-1', 2: 'PD-2', 4: 'O-4', 5: 'P-5', 7: 'T-7', 8: 'S-8' };
+
+/** The universal term of each dimension: potential [2-7], commitment [5-4], performance [8-1]. */
+const UNIVERSAL: Record<ServiceNumber, 3 | 6 | 9> = { 2: 3, 7: 3, 5: 6, 4: 6, 8: 9, 1: 9 };
 
 /**
- * Three triads by three dimensions is nine cells, one per System 4 term, and the
- * two poles of a dimension are its open and closed copy: 18 services.
+ * The System 5 term a service runs. Three triads of six are two enneagrams of nine:
  *
- * The six service numbers are the units mod 9 and the triads [3] [6] [9] are the
- * zero divisors. A dimension is a pair {u, -u}, and u mod 3 tells its two poles
- * apart: 2, 5, 8 against 1, 4, 7. See torch_nnn/algebra.py.
+ *   somatic u    ->  uO   the closed enneagram
+ *   autonomic u  ->  uS   the open enneagram
+ *   cerebral u   ->  the universal terms 3, 6, 9 of both
  *
- * Two things are conventions. Terms fill the cells in ascending order, and the
- * 2, 5, 8 pole is taken as the open copy. This numbers services, not Campbell's
- * terms: as trees, his terms 1 2 4 5 are open and 7 8 closed (torch_nnn/simplex.py).
+ * Each number occurs in all three triads but only twice in System 5, so two triads
+ * can keep their numbers and the third takes what is left. Campbell ties System 5 to
+ * the somatic and autonomic systems; giving the rest to the cerebral triad, and its
+ * 2, 5, 8 the open copy, are this project's choices.
  */
-const CELLS: ReadonlyArray<Record<Copy, Service>> = [
-  { open: service('PD-2', 'processing-director', 3002, 'cerebral-triad/processing-director'),
-    closed: service('T-7', 'thought-service', 3001, 'cerebral-triad/thought-service') },
-  { open: service('P-5', 'cerebral-processing', 3003, 'cerebral-triad/processing-service'),
-    closed: service('O-4', 'cerebral-output', 3004, 'cerebral-triad/output-service') },
-  { open: service('S-8', 'cerebral-sales', 3005, 'cerebral-triad/sales-service'),
-    closed: service('M-1', 'cerebral-market', 3006, 'cerebral-triad/market-service') },
-  { open: service('PD-2', 'somatic-development', 3015, 'somatic-triad/development-service'),
-    closed: service('T-7', 'somatic-treasury', 3016, 'somatic-triad/treasury-service') },
-  { open: service('P-5', 'somatic-processing', 3013, 'somatic-triad/processing-service'),
-    closed: service('O-4', 'somatic-output', 3014, 'somatic-triad/output-service') },
-  { open: service('S-8', 'sensory', 3012, 'somatic-triad/sensory-service'),
-    closed: service('M-1', 'motor-control', 3011, 'somatic-triad/motor-control-service') },
-  { open: service('PD-2', 'autonomic-director', 3023, 'autonomic-triad/process-director'),
-    closed: service('T-7', 'trigger', 3025, 'autonomic-triad/trigger-service') },
-  { open: service('P-5', 'autonomic-processing', 3024, 'autonomic-triad/processing-service'),
-    closed: service('O-4', 'autonomic-organization', 3026, 'autonomic-triad/organization-service') },
-  { open: service('S-8', 'state-management', 3022, 'autonomic-triad/state-management-service'),
-    closed: service('M-1', 'monitoring', 3021, 'autonomic-triad/monitoring-service') },
+function termOf(triad: Triad, number: ServiceNumber): number {
+  const pole: Copy = triad === 'somatic' ? 'closed' : triad === 'autonomic' || number % 3 === 2 ? 'open' : 'closed';
+  return place(pole, system4Term(triad === 'cerebral' ? UNIVERSAL[number] : number));
+}
+
+const SERVICES: ReadonlyArray<[Triad, ServiceNumber, host: string, port: number, path: string]> = [
+  ['cerebral', 2, 'processing-director', 3002, 'cerebral-triad/processing-director'],
+  ['cerebral', 7, 'thought-service', 3001, 'cerebral-triad/thought-service'],
+  ['cerebral', 5, 'cerebral-processing', 3003, 'cerebral-triad/processing-service'],
+  ['cerebral', 4, 'cerebral-output', 3004, 'cerebral-triad/output-service'],
+  ['cerebral', 8, 'cerebral-sales', 3005, 'cerebral-triad/sales-service'],
+  ['cerebral', 1, 'cerebral-market', 3006, 'cerebral-triad/market-service'],
+  ['somatic', 2, 'somatic-development', 3015, 'somatic-triad/development-service'],
+  ['somatic', 7, 'somatic-treasury', 3016, 'somatic-triad/treasury-service'],
+  ['somatic', 5, 'somatic-processing', 3013, 'somatic-triad/processing-service'],
+  ['somatic', 4, 'somatic-output', 3014, 'somatic-triad/output-service'],
+  ['somatic', 8, 'sensory', 3012, 'somatic-triad/sensory-service'],
+  ['somatic', 1, 'motor-control', 3011, 'somatic-triad/motor-control-service'],
+  ['autonomic', 2, 'autonomic-director', 3023, 'autonomic-triad/process-director'],
+  ['autonomic', 7, 'trigger', 3025, 'autonomic-triad/trigger-service'],
+  ['autonomic', 5, 'autonomic-processing', 3024, 'autonomic-triad/processing-service'],
+  ['autonomic', 4, 'autonomic-organization', 3026, 'autonomic-triad/organization-service'],
+  ['autonomic', 8, 'state-management', 3022, 'autonomic-triad/state-management-service'],
+  ['autonomic', 1, 'monitoring', 3021, 'autonomic-triad/monitoring-service'],
 ];
 
 export const BRIDGE_PORT = 3040;
@@ -162,11 +179,13 @@ const bridge = (term: number, copy: Copy | null, inputs: number[], label: Label 
 
 /** One complete System 5: 18 services and 2 bridges. */
 const system5 = (copy: Copy): Unit[] => [
-  ...terms(4).flatMap((cell, i) => (['open', 'closed'] as const).map((pole): Unit => {
-    const s = CELLS[i][pole];
-    const own = place(pole, cell);
-    return { ...s, term: place(copy, own), copy, inputs: [], label: labelOf(own), host: copy === 'open' ? s.host : `closed-${s.host}` };
-  })),
+  ...SERVICES.map(([triad, number, host, port, path]): Unit => {
+    const own = termOf(triad, number);
+    return {
+      term: place(copy, own), copy, host: copy === 'open' ? host : `closed-${host}`, port, path,
+      type: TYPES[number], inputs: [], label: labelOf(own),
+    };
+  }),
   ...terms(5).filter(m => kindOf(m) === 'bridge')
     .map(m => bridge(place(copy, m), copy, inputsOf(m).map(x => place(copy, x)), labelOf(m))),
 ];

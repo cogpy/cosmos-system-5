@@ -24,7 +24,7 @@ services:
   bridge-39:
     environment:
       - SYSTEM6_PEER=b
-  cerebral-processing:
+  autonomic-processing:
     environment:
       - SYSTEM6_PEER=b
   bridge-42:
@@ -39,7 +39,7 @@ services:
   bridge-47:
     environment:
       - SYSTEM6_PEER=b
-  somatic-development:
+  autonomic-director:
     environment:
       - SYSTEM6_PEER=b
   bridge-49:
@@ -48,16 +48,16 @@ services:
   bridge-51:
     environment:
       - SYSTEM6_PEER=b
-  somatic-processing:
+  state-management:
     environment:
       - SYSTEM6_PEER=b
-  sensory:
+  autonomic-organization:
     environment:
       - SYSTEM6_PEER=b
   bridge-57:
     environment:
       - SYSTEM6_PEER=b
-  cerebral-output:
+  somatic-processing:
     environment:
       - SYSTEM6_PEER=b
   closed-processing-director:
@@ -66,70 +66,73 @@ services:
   cerebral-market:
     environment:
       - SYSTEM6_PEER=b
-  autonomic-director:
-    environment:
-      - SYSTEM6_PEER=b
-  autonomic-processing:
-    environment:
-      - SYSTEM6_PEER=b
-  closed-cerebral-processing:
-    environment:
-      - SYSTEM6_PEER=b
-  bridge-73:
-    environment:
-      - SYSTEM6_PEER=b
-  somatic-treasury:
-    environment:
-      - SYSTEM6_PEER=b
-  state-management:
-    environment:
-      - SYSTEM6_PEER=b
-  closed-cerebral-sales:
-    environment:
-      - SYSTEM6_PEER=b
-  somatic-output:
-    environment:
-      - SYSTEM6_PEER=b
-  closed-thought-service:
-    environment:
-      - SYSTEM6_PEER=b
-  motor-control:
-    environment:
-      - SYSTEM6_PEER=b
-  closed-somatic-development:
-    environment:
-      - SYSTEM6_PEER=b
-  closed-somatic-processing:
+  monitoring:
     environment:
       - SYSTEM6_PEER=b
   trigger:
     environment:
       - SYSTEM6_PEER=b
-  closed-sensory:
+  closed-autonomic-processing:
     environment:
       - SYSTEM6_PEER=b
-  closed-cerebral-output:
+  bridge-73:
     environment:
       - SYSTEM6_PEER=b
-  autonomic-organization:
+  somatic-development:
     environment:
       - SYSTEM6_PEER=b
-  closed-cerebral-market:
+  cerebral-processing:
+    environment:
+      - SYSTEM6_PEER=b
+  closed-cerebral-sales:
+    environment:
+      - SYSTEM6_PEER=b
+  sensory:
+    environment:
+      - SYSTEM6_PEER=b
+  closed-thought-service:
+    environment:
+      - SYSTEM6_PEER=b
+  somatic-output:
     environment:
       - SYSTEM6_PEER=b
   closed-autonomic-director:
     environment:
       - SYSTEM6_PEER=b
-  monitoring:
-    environment:
-      - SYSTEM6_PEER=b
-  closed-autonomic-processing:
-    environment:
-      - SYSTEM6_PEER=b
-  closed-somatic-treasury:
-    environment:
-      - SYSTEM6_PEER=b
   closed-state-management:
+    environment:
+      - SYSTEM6_PEER=b
+  motor-control:
+    environment:
+      - SYSTEM6_PEER=b
+  closed-autonomic-organization:
+    environment:
+      - SYSTEM6_PEER=b
+  closed-somatic-processing:
+    environment:
+      - SYSTEM6_PEER=b
+  somatic-treasury:
+    environment:
+      - SYSTEM6_PEER=b
+  closed-cerebral-market:
+    environment:
+      - SYSTEM6_PEER=b
+  closed-monitoring:
+    environment:
+      - SYSTEM6_PEER=b
+  cerebral-output:
+    environment:
+      - SYSTEM6_PEER=b
+  closed-trigger:
+    environment:
+      - SYSTEM6_PEER=b
+  closed-somatic-development:
+    environment:
+      - SYSTEM6_PEER=b
+  closed-cerebral-processing:
+    environment:
+      - SYSTEM6_PEER=b
+  closed-sensory:
     environment:
       - SYSTEM6_PEER=b
   closed-somatic-output:
@@ -138,13 +141,10 @@ services:
   closed-motor-control:
     environment:
       - SYSTEM6_PEER=b
-  closed-trigger:
+  closed-somatic-treasury:
     environment:
       - SYSTEM6_PEER=b
-  closed-autonomic-organization:
-    environment:
-      - SYSTEM6_PEER=b
-  closed-monitoring:
+  closed-cerebral-output:
     environment:
       - SYSTEM6_PEER=b
 
@@ -171,47 +171,47 @@ services:
       - b-bridge-35
       - b-processing-director
       - b-bridge-39
-      - b-cerebral-processing
+      - b-autonomic-processing
       - b-bridge-42
       - b-cerebral-sales
       - b-thought-service
       - b-bridge-47
-      - b-somatic-development
+      - b-autonomic-director
       - b-bridge-49
       - b-bridge-51
-      - b-somatic-processing
-      - b-sensory
+      - b-state-management
+      - b-autonomic-organization
       - b-bridge-57
-      - b-cerebral-output
+      - b-somatic-processing
       - b-closed-processing-director
       - b-cerebral-market
-      - b-autonomic-director
-      - b-autonomic-processing
-      - b-closed-cerebral-processing
-      - b-bridge-73
-      - b-somatic-treasury
-      - b-state-management
-      - b-closed-cerebral-sales
-      - b-somatic-output
-      - b-closed-thought-service
-      - b-motor-control
-      - b-closed-somatic-development
-      - b-closed-somatic-processing
-      - b-trigger
-      - b-closed-sensory
-      - b-closed-cerebral-output
-      - b-autonomic-organization
-      - b-closed-cerebral-market
-      - b-closed-autonomic-director
       - b-monitoring
+      - b-trigger
       - b-closed-autonomic-processing
-      - b-closed-somatic-treasury
+      - b-bridge-73
+      - b-somatic-development
+      - b-cerebral-processing
+      - b-closed-cerebral-sales
+      - b-sensory
+      - b-closed-thought-service
+      - b-somatic-output
+      - b-closed-autonomic-director
       - b-closed-state-management
+      - b-motor-control
+      - b-closed-autonomic-organization
+      - b-closed-somatic-processing
+      - b-somatic-treasury
+      - b-closed-cerebral-market
+      - b-closed-monitoring
+      - b-cerebral-output
+      - b-closed-trigger
+      - b-closed-somatic-development
+      - b-closed-cerebral-processing
+      - b-closed-sensory
       - b-closed-somatic-output
       - b-closed-motor-control
-      - b-closed-trigger
-      - b-closed-autonomic-organization
-      - b-closed-monitoring
+      - b-closed-somatic-treasury
+      - b-closed-cerebral-output
     networks:
       - cognitive-network
 
@@ -346,15 +346,15 @@ services:
       - b-closed-network
 
   # 40
-  b-cerebral-processing:
+  b-autonomic-processing:
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        SERVICE_PATH: cerebral-triad/processing-service
+        SERVICE_PATH: autonomic-triad/processing-service
     environment:
       - NODE_ENV=development
-      - PORT=3003
+      - PORT=3024
       - SERVICE_TYPE=P-5
       - SYSTEM6_TERM=40
       - SYSTEM6_HOST=b
@@ -433,15 +433,15 @@ services:
       - b-closed-network
 
   # 48
-  b-somatic-development:
+  b-autonomic-director:
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        SERVICE_PATH: somatic-triad/development-service
+        SERVICE_PATH: autonomic-triad/process-director
     environment:
       - NODE_ENV=development
-      - PORT=3015
+      - PORT=3023
       - SERVICE_TYPE=PD-2
       - SYSTEM6_TERM=48
       - SYSTEM6_HOST=b
@@ -488,16 +488,16 @@ services:
       - b-closed-network
 
   # 52
-  b-somatic-processing:
+  b-state-management:
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        SERVICE_PATH: somatic-triad/processing-service
+        SERVICE_PATH: autonomic-triad/state-management-service
     environment:
       - NODE_ENV=development
-      - PORT=3013
-      - SERVICE_TYPE=P-5
+      - PORT=3022
+      - SERVICE_TYPE=S-8
       - SYSTEM6_TERM=52
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
@@ -505,16 +505,16 @@ services:
       - cognitive-network
 
   # 56
-  b-sensory:
+  b-autonomic-organization:
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        SERVICE_PATH: somatic-triad/sensory-service
+        SERVICE_PATH: autonomic-triad/organization-service
     environment:
       - NODE_ENV=development
-      - PORT=3012
-      - SERVICE_TYPE=S-8
+      - PORT=3026
+      - SERVICE_TYPE=O-4
       - SYSTEM6_TERM=56
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
@@ -541,16 +541,16 @@ services:
       - b-closed-network
 
   # 58
-  b-cerebral-output:
+  b-somatic-processing:
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        SERVICE_PATH: cerebral-triad/output-service
+        SERVICE_PATH: somatic-triad/processing-service
     environment:
       - NODE_ENV=development
-      - PORT=3004
-      - SERVICE_TYPE=O-4
+      - PORT=3013
+      - SERVICE_TYPE=P-5
       - SYSTEM6_TERM=58
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
@@ -592,16 +592,16 @@ services:
       - cognitive-network
 
   # 64
-  b-autonomic-director:
+  b-monitoring:
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        SERVICE_PATH: autonomic-triad/process-director
+        SERVICE_PATH: autonomic-triad/monitoring-service
     environment:
       - NODE_ENV=development
-      - PORT=3023
-      - SERVICE_TYPE=PD-2
+      - PORT=3021
+      - SERVICE_TYPE=M-1
       - SYSTEM6_TERM=64
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
@@ -609,7 +609,24 @@ services:
       - cognitive-network
 
   # 68
-  b-autonomic-processing:
+  b-trigger:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: autonomic-triad/trigger-service
+    environment:
+      - NODE_ENV=development
+      - PORT=3025
+      - SERVICE_TYPE=T-7
+      - SYSTEM6_TERM=68
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - cognitive-network
+
+  # 71
+  b-closed-autonomic-processing:
     build:
       context: .
       dockerfile: Dockerfile
@@ -618,23 +635,6 @@ services:
     environment:
       - NODE_ENV=development
       - PORT=3024
-      - SERVICE_TYPE=P-5
-      - SYSTEM6_TERM=68
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - cognitive-network
-
-  # 71
-  b-closed-cerebral-processing:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: cerebral-triad/processing-service
-    environment:
-      - NODE_ENV=development
-      - PORT=3003
       - SERVICE_TYPE=P-5
       - SYSTEM6_TERM=71
       - SYSTEM6_HOST=b
@@ -661,16 +661,16 @@ services:
       - b-closed-network
 
   # 74
-  b-somatic-treasury:
+  b-somatic-development:
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        SERVICE_PATH: somatic-triad/treasury-service
+        SERVICE_PATH: somatic-triad/development-service
     environment:
       - NODE_ENV=development
-      - PORT=3016
-      - SERVICE_TYPE=T-7
+      - PORT=3015
+      - SERVICE_TYPE=PD-2
       - SYSTEM6_TERM=74
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
@@ -678,16 +678,16 @@ services:
       - cognitive-network
 
   # 76
-  b-state-management:
+  b-cerebral-processing:
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        SERVICE_PATH: autonomic-triad/state-management-service
+        SERVICE_PATH: cerebral-triad/processing-service
     environment:
       - NODE_ENV=development
-      - PORT=3022
-      - SERVICE_TYPE=S-8
+      - PORT=3003
+      - SERVICE_TYPE=P-5
       - SYSTEM6_TERM=76
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
@@ -712,16 +712,16 @@ services:
       - b-closed-network
 
   # 82
-  b-somatic-output:
+  b-sensory:
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        SERVICE_PATH: somatic-triad/output-service
+        SERVICE_PATH: somatic-triad/sensory-service
     environment:
       - NODE_ENV=development
-      - PORT=3014
-      - SERVICE_TYPE=O-4
+      - PORT=3012
+      - SERVICE_TYPE=S-8
       - SYSTEM6_TERM=82
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
@@ -746,6 +746,57 @@ services:
       - b-closed-network
 
   # 86
+  b-somatic-output:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: somatic-triad/output-service
+    environment:
+      - NODE_ENV=development
+      - PORT=3014
+      - SERVICE_TYPE=O-4
+      - SYSTEM6_TERM=86
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - cognitive-network
+
+  # 89
+  b-closed-autonomic-director:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: autonomic-triad/process-director
+    environment:
+      - NODE_ENV=development
+      - PORT=3023
+      - SERVICE_TYPE=PD-2
+      - SYSTEM6_TERM=89
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - b-closed-network
+
+  # 101
+  b-closed-state-management:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: autonomic-triad/state-management-service
+    environment:
+      - NODE_ENV=development
+      - PORT=3022
+      - SERVICE_TYPE=S-8
+      - SYSTEM6_TERM=101
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - b-closed-network
+
+  # 106
   b-motor-control:
     build:
       context: .
@@ -756,30 +807,30 @@ services:
       - NODE_ENV=development
       - PORT=3011
       - SERVICE_TYPE=M-1
-      - SYSTEM6_TERM=86
+      - SYSTEM6_TERM=106
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
     networks:
       - cognitive-network
 
-  # 89
-  b-closed-somatic-development:
+  # 107
+  b-closed-autonomic-organization:
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        SERVICE_PATH: somatic-triad/development-service
+        SERVICE_PATH: autonomic-triad/organization-service
     environment:
       - NODE_ENV=development
-      - PORT=3015
-      - SERVICE_TYPE=PD-2
-      - SYSTEM6_TERM=89
+      - PORT=3026
+      - SERVICE_TYPE=O-4
+      - SYSTEM6_TERM=107
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
     networks:
       - b-closed-network
 
-  # 101
+  # 109
   b-closed-somatic-processing:
     build:
       context: .
@@ -790,57 +841,6 @@ services:
       - NODE_ENV=development
       - PORT=3013
       - SERVICE_TYPE=P-5
-      - SYSTEM6_TERM=101
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - b-closed-network
-
-  # 106
-  b-trigger:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: autonomic-triad/trigger-service
-    environment:
-      - NODE_ENV=development
-      - PORT=3025
-      - SERVICE_TYPE=T-7
-      - SYSTEM6_TERM=106
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - cognitive-network
-
-  # 107
-  b-closed-sensory:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: somatic-triad/sensory-service
-    environment:
-      - NODE_ENV=development
-      - PORT=3012
-      - SERVICE_TYPE=S-8
-      - SYSTEM6_TERM=107
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - b-closed-network
-
-  # 109
-  b-closed-cerebral-output:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: cerebral-triad/output-service
-    environment:
-      - NODE_ENV=development
-      - PORT=3004
-      - SERVICE_TYPE=O-4
       - SYSTEM6_TERM=109
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
@@ -848,16 +848,16 @@ services:
       - b-closed-network
 
   # 118
-  b-autonomic-organization:
+  b-somatic-treasury:
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        SERVICE_PATH: autonomic-triad/organization-service
+        SERVICE_PATH: somatic-triad/treasury-service
     environment:
       - NODE_ENV=development
-      - PORT=3026
-      - SERVICE_TYPE=O-4
+      - PORT=3016
+      - SERVICE_TYPE=T-7
       - SYSTEM6_TERM=118
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
@@ -882,159 +882,6 @@ services:
       - b-closed-network
 
   # 131
-  b-closed-autonomic-director:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: autonomic-triad/process-director
-    environment:
-      - NODE_ENV=development
-      - PORT=3023
-      - SERVICE_TYPE=PD-2
-      - SYSTEM6_TERM=131
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - b-closed-network
-
-  # 134
-  b-monitoring:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: autonomic-triad/monitoring-service
-    environment:
-      - NODE_ENV=development
-      - PORT=3021
-      - SERVICE_TYPE=M-1
-      - SYSTEM6_TERM=134
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - cognitive-network
-
-  # 139
-  b-closed-autonomic-processing:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: autonomic-triad/processing-service
-    environment:
-      - NODE_ENV=development
-      - PORT=3024
-      - SERVICE_TYPE=P-5
-      - SYSTEM6_TERM=139
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - b-closed-network
-
-  # 157
-  b-closed-somatic-treasury:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: somatic-triad/treasury-service
-    environment:
-      - NODE_ENV=development
-      - PORT=3016
-      - SERVICE_TYPE=T-7
-      - SYSTEM6_TERM=157
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - b-closed-network
-
-  # 163
-  b-closed-state-management:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: autonomic-triad/state-management-service
-    environment:
-      - NODE_ENV=development
-      - PORT=3022
-      - SERVICE_TYPE=S-8
-      - SYSTEM6_TERM=163
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - b-closed-network
-
-  # 179
-  b-closed-somatic-output:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: somatic-triad/output-service
-    environment:
-      - NODE_ENV=development
-      - PORT=3014
-      - SERVICE_TYPE=O-4
-      - SYSTEM6_TERM=179
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - b-closed-network
-
-  # 191
-  b-closed-motor-control:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: somatic-triad/motor-control-service
-    environment:
-      - NODE_ENV=development
-      - PORT=3011
-      - SERVICE_TYPE=M-1
-      - SYSTEM6_TERM=191
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - b-closed-network
-
-  # 241
-  b-closed-trigger:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: autonomic-triad/trigger-service
-    environment:
-      - NODE_ENV=development
-      - PORT=3025
-      - SERVICE_TYPE=T-7
-      - SYSTEM6_TERM=241
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - b-closed-network
-
-  # 277
-  b-closed-autonomic-organization:
-    build:
-      context: .
-      dockerfile: Dockerfile
-      args:
-        SERVICE_PATH: autonomic-triad/organization-service
-    environment:
-      - NODE_ENV=development
-      - PORT=3026
-      - SERVICE_TYPE=O-4
-      - SYSTEM6_TERM=277
-      - SYSTEM6_HOST=b
-      - SYSTEM6_PEER=a
-    networks:
-      - b-closed-network
-
-  # 331
   b-closed-monitoring:
     build:
       context: .
@@ -1045,6 +892,159 @@ services:
       - NODE_ENV=development
       - PORT=3021
       - SERVICE_TYPE=M-1
+      - SYSTEM6_TERM=131
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - b-closed-network
+
+  # 134
+  b-cerebral-output:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: cerebral-triad/output-service
+    environment:
+      - NODE_ENV=development
+      - PORT=3004
+      - SERVICE_TYPE=O-4
+      - SYSTEM6_TERM=134
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - cognitive-network
+
+  # 139
+  b-closed-trigger:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: autonomic-triad/trigger-service
+    environment:
+      - NODE_ENV=development
+      - PORT=3025
+      - SERVICE_TYPE=T-7
+      - SYSTEM6_TERM=139
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - b-closed-network
+
+  # 157
+  b-closed-somatic-development:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: somatic-triad/development-service
+    environment:
+      - NODE_ENV=development
+      - PORT=3015
+      - SERVICE_TYPE=PD-2
+      - SYSTEM6_TERM=157
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - b-closed-network
+
+  # 163
+  b-closed-cerebral-processing:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: cerebral-triad/processing-service
+    environment:
+      - NODE_ENV=development
+      - PORT=3003
+      - SERVICE_TYPE=P-5
+      - SYSTEM6_TERM=163
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - b-closed-network
+
+  # 179
+  b-closed-sensory:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: somatic-triad/sensory-service
+    environment:
+      - NODE_ENV=development
+      - PORT=3012
+      - SERVICE_TYPE=S-8
+      - SYSTEM6_TERM=179
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - b-closed-network
+
+  # 191
+  b-closed-somatic-output:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: somatic-triad/output-service
+    environment:
+      - NODE_ENV=development
+      - PORT=3014
+      - SERVICE_TYPE=O-4
+      - SYSTEM6_TERM=191
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - b-closed-network
+
+  # 241
+  b-closed-motor-control:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: somatic-triad/motor-control-service
+    environment:
+      - NODE_ENV=development
+      - PORT=3011
+      - SERVICE_TYPE=M-1
+      - SYSTEM6_TERM=241
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - b-closed-network
+
+  # 277
+  b-closed-somatic-treasury:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: somatic-triad/treasury-service
+    environment:
+      - NODE_ENV=development
+      - PORT=3016
+      - SERVICE_TYPE=T-7
+      - SYSTEM6_TERM=277
+      - SYSTEM6_HOST=b
+      - SYSTEM6_PEER=a
+    networks:
+      - b-closed-network
+
+  # 331
+  b-closed-cerebral-output:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: cerebral-triad/output-service
+    environment:
+      - NODE_ENV=development
+      - PORT=3004
+      - SERVICE_TYPE=O-4
       - SYSTEM6_TERM=331
       - SYSTEM6_HOST=b
       - SYSTEM6_PEER=a
