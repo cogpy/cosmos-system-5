@@ -1,7 +1,9 @@
+import { RequestListener } from 'http';
 import { BaseService, ServiceMessage } from '../base-service';
 import { createServiceId } from '../communication';
 import { stageLength, untilTurn } from './clock';
-import { Host, Perspective, UNITS, children, crosses, nameOf, place, unitFor } from './system6';
+import { Host, Perspective, UNITS, children, crosses, place, unitFor } from './system6';
+import { ask, serve } from './wire';
 
 /**
  * How work travels through System 6.
@@ -43,20 +45,10 @@ export function perspective(env: NodeJS.ProcessEnv = process.env): Perspective {
 
 const SEND_TIMEOUT_MS = 3000;
 
-export const urlOf = (host: Host, term: number): string => {
-  const unit = unitFor(term);
-  return `http://${nameOf(unit, host)}:${unit.port}`;
-};
-
 export const sendHttp: Send = async (host, term, path, body) => {
   try {
-    const response = await fetch(`${urlOf(host, term)}/${path}`, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify(body),
-      signal: AbortSignal.timeout(SEND_TIMEOUT_MS)
-    });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const status = await ask(host, term, 'POST', `/${path}`, body, SEND_TIMEOUT_MS);
+    if (status < 200 || status > 299) throw new Error(`HTTP ${status}`);
   } catch (error) {
     console.error(JSON.stringify({ level: 'warn', message: `Could not ${path} ${term} on host ${host}`, error: String(error) }));
   }
@@ -93,7 +85,7 @@ const READS = /^GET_|_STATUS$/;
 const failed = (payload: unknown): boolean =>
   typeof payload === 'object' && payload !== null && Boolean((payload as { error?: unknown }).error);
 
-interface App {
+interface App extends RequestListener {
   post(path: string, handler: (req: { body: { task?: Task } }, res: { sendStatus(code: number): unknown }) => void): unknown;
 }
 
@@ -110,6 +102,7 @@ export function joinSystem6(
 ): void {
   if (!term) return;
   const { label, copy } = unitFor(term);
+  serve(app, view.self, term);
   const run = service.process.bind(service);
 
   // Not message.id: some services number requests by the millisecond, so two can share one

@@ -1,6 +1,6 @@
 import {
-  BaseService, Recent, Send, ServiceConfig, ServiceHealth, ServiceMessage, Signal, Task, Unit,
-  announce, createMessage, createServiceId, crosses, originOf, perspective, sendHttp, twinOf, unitFor, urlOf
+  BaseService, Host, Recent, Send, ServiceConfig, ServiceHealth, ServiceMessage, Signal, Task, Unit,
+  announce, ask, createMessage, createServiceId, crosses, originOf, perspective, sendHttp, twinOf, unitFor
 } from '@cosmos/cognitive-core-shared-libraries';
 
 export interface Join {
@@ -11,6 +11,9 @@ export interface Join {
 }
 
 const PROBE_TIMEOUT_MS = 3000;
+const answers = (host: Host, term: number): Promise<boolean> =>
+  ask(host, term, 'GET', '/health', undefined, PROBE_TIMEOUT_MS).then(status => status === 200, () => false);
+
 const key = (term: number, task: Task) => `${term}:${task.id}`;
 
 /**
@@ -45,7 +48,8 @@ export class BridgeService extends BaseService {
     private readonly unit: Unit,
     private readonly probeIntervalMs = 0,
     private readonly send: Send = sendHttp,
-    private readonly view = perspective()
+    private readonly view = perspective(),
+    private readonly isUp = answers
   ) {
     super(config);
   }
@@ -155,8 +159,8 @@ export class BridgeService extends BaseService {
   /** Check that every input is up. Only affects health, never fires the bridge. */
   async probe(): Promise<void> {
     await Promise.all(this.unit.inputs.map(async term => {
-      const ok = await fetch(`${urlOf(crosses(unitFor(term), this.unit) ? this.view.peer : this.view.self, term)}/health`, { signal: AbortSignal.timeout(PROBE_TIMEOUT_MS) })
-        .then(response => response.ok, () => false);
+      const host = crosses(unitFor(term), this.unit) ? this.view.peer : this.view.self;
+      const ok = await this.isUp(host, term);
       if (!ok && this.reachable.get(term) !== false) this.log('warn', 'Input is not answering', { term });
       this.reachable.set(term, ok);
     }));

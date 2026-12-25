@@ -22,6 +22,8 @@
     "docker:up": "docker-compose up -d",
     "docker:down": "docker-compose down",
     "system6:terms": "ts-node --transpile-only tools/system6.ts terms",
+    "system6:build": "ts-node --transpile-only tools/system6-ns.ts build",
+    "system6:ns": "ts-node --transpile-only tools/system6-ns.ts",
     "system6:clock": "ts-node --transpile-only tools/system6.ts clock",
     "system6:compose": "ts-node --transpile-only tools/system6.ts compose",
     "system6:check": "ts-node --transpile-only tools/system6.ts check",

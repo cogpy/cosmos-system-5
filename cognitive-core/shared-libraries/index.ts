@@ -9,3 +9,4 @@ export {
 export * from './src/system6';
 export * from './src/signals';
 export * from './src/clock';
+export * from './src/wire';

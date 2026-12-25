@@ -1,6 +1,6 @@
 import express from 'express';
 import dotenv from 'dotenv';
-import { ServiceConfig, createMessage, crosses, perspective, unitFor } from '@cosmos/cognitive-core-shared-libraries';
+import { ServiceConfig, createMessage, crosses, perspective, serve, unitFor } from '@cosmos/cognitive-core-shared-libraries';
 import { BridgeService } from './bridge-service';
 
 dotenv.config();
@@ -55,6 +55,7 @@ const stop = async () => {
 process.on('SIGTERM', stop);
 process.on('SIGINT', stop);
 
+serve(app, view.self, unit.term);
 bridge.initialize().then(() => app.listen(config.port, () => {
   console.log(`Bridge ${unit.term} running on port ${config.port}, joining ${unit.inputs.join(', ')}`);
 }));
