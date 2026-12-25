@@ -7,3 +7,4 @@ export {
   createMessage 
 } from './communication';
 export * from './src/system6';
+export * from './src/signals';

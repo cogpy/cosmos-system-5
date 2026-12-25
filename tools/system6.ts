@@ -19,8 +19,8 @@ const networksOf = (u: Unit) =>
   u.copy === 'closed' ? ['closed-network'] : u.copy === 'open' ? ['cognitive-network'] : ['cognitive-network', 'closed-network'];
 
 function renderUnit(u: Unit): string {
-  const env = [`NODE_ENV=development`, `PORT=${u.port}`, `SERVICE_TYPE=${u.type}`,
-    ...(isBridge(u) ? [`BRIDGE_TERM=${u.term}`, 'SYNC_INTERVAL_MS=15000'] : [])];
+  const env = [`NODE_ENV=development`, `PORT=${u.port}`, `SERVICE_TYPE=${u.type}`, `SYSTEM6_TERM=${u.term}`,
+    ...(isBridge(u) ? ['PROBE_INTERVAL_MS=15000'] : [])];
   return `
   # ${u.term}${isBridge(u) ? ` joins ${u.inputs.join(', ')}` : ''}
   ${u.host}:
@@ -36,6 +36,9 @@ ${networksOf(u).map(n => `      - ${n}`).join('\n')}
 `;
 }
 
+/** Open services are defined in docker-compose.yml; they only need to know their term. */
+const renderTerm = (u: Unit) => `  ${u.host}:\n    environment:\n      - SYSTEM6_TERM=${u.term}\n`;
+
 function renderOverlay(): string {
   const section = (title: string, units: Unit[]) => `\n  # --- ${title} ---\n${units.map(renderUnit).join('')}`;
   const reachable = UNITS.filter(u => isBridge(u) && u.copy !== 'closed').map(u => u.term);
@@ -49,7 +52,9 @@ services:
     # With the base file's own list, starting api-gateway starts all 48 units.
     depends_on:
 ${UNITS.filter(u => u.copy !== 'open' || isBridge(u)).map(u => `      - ${u.host}`).join('\n')}
-${section('Bridges between the copies', UNITS.filter(u => u.copy === null))}${
+
+  # --- Open copy, defined in docker-compose.yml ---
+${UNITS.filter(u => u.copy === 'open' && !isBridge(u)).map(renderTerm).join('')}${section('Bridges between the copies', UNITS.filter(u => u.copy === null))}${
   section('Bridges inside the open copy', UNITS.filter(u => u.copy === 'open' && isBridge(u)))}${
   section('Closed copy', UNITS.filter(u => u.copy === 'closed'))}
 networks:

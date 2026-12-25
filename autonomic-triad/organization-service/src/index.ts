@@ -1,7 +1,7 @@
 import express from 'express';
 import dotenv from 'dotenv';
 import { OrganizationService } from './organization-service';
-import { ServiceConfig, createMessage } from '@cosmos/cognitive-core-shared-libraries';
+import { ServiceConfig, createMessage, joinSystem6 } from '@cosmos/cognitive-core-shared-libraries';
 
 dotenv.config();
 
@@ -17,6 +17,7 @@ const config: ServiceConfig = {
 };
 
 const organizationService = new OrganizationService(config);
+joinSystem6(app, organizationService);
 
 // Health check endpoint
 app.get('/health', (req, res) => {

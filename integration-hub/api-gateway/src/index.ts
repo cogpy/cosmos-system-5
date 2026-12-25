@@ -115,6 +115,12 @@ app.get('/api/docs', (req, res) => {
   });
 });
 
+// Bridges are read-only from outside: a signal is an instruction to the closed copy
+app.use('/bridges', (req, res, next) => {
+  if (req.method === 'GET') return next();
+  res.status(405).json({ error: 'Bridges accept signals only from their own services' });
+});
+
 // Dynamic proxy setup for services
 for (const [triad, triadServices] of Object.entries(services)) {
   for (const [serviceName, config] of Object.entries(triadServices)) {

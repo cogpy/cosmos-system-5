@@ -25,18 +25,25 @@ The same split holds one level down: System 5 is 9 + 9 + 2. Its 18 services are 
 
 **Inputs.** Remove one leaf from a bridge in every possible way. The shapes that remain are its inputs, and it takes each one from both copies. For example 27 leaves only 18, so it joins 36 (open) and 61 (closed): the two `processing-director` services.
 
-**Firing.** A bridge has one slot per input. When every slot is full it fires: it records the joined payloads, empties the slots and starts the next cycle. If one copy is missing, it waits.
+**Signals.** Work travels like this:
 
-| Endpoint | Purpose |
-|----------|---------|
-| `POST /signal` `{"from": 36, "payload": …}` | Fill one slot |
-| `POST /sync` | Fill the slots with each input's `/health`; runs every 15 s in Docker |
-| `GET /state` | Cycle count, inputs still missing, last join |
-| `GET /health` | `degraded` while an input fails to answer |
+1. An open service finishes some work and signals its bridges with the task and the result.
+2. The bridge **reflects** the task to the closed twin, which repeats it and signals back.
+3. The bridge matches the two results by task id. When every pair is matched it fires: it records the joined results, starts the next cycle, and signals the bridges above it.
 
-Through the gateway these are at `/bridges/<term>/…`.
+| Bridge | Fires when |
+|--------|------------|
+| Between the copies (8) | every open input is matched by its closed twin's result for the same task |
+| Inside the open copy (30, 42) | every input has done some work |
+| Inside the closed copy (47, 73) | every part of the task reflected from its open twin (30 or 42) is done |
 
-**Isolation.** The closed copy sits on a Docker network with no route out. Only the 8 bridges are on both networks, so nothing else can reach it.
+So when inner bridge 30 fires, bridge 25 reflects that join to 47, which hands each part to the closed services and fires in turn; then 25 fires.
+
+Reads (`GET_…`, `…_STATUS`) and work that fails are not signalled. Several bridges may reflect the same task, but a closed service does it once.
+
+**Reading a bridge.** Through the gateway, `GET /bridges/<term>/state` gives the cycle count, the inputs it is waiting for and the last join. `GET /bridges/<term>/health` is `degraded` while an input does not answer, checked every 15 s.
+
+**Isolation.** The closed copy sits on a Docker network with no route out. Only the 8 bridges are on both networks, and the gateway refuses anything but reads on `/bridges`, so the closed copy only ever does work that an open service has already completed.
 
 ## Running it
 
@@ -52,5 +59,7 @@ npm run system6:down
 
 - **Fact:** the counts, the three kinds, the 8 numbers, and the inputs of each bridge. `tests/system6.test.ts` checks them.
 - **Convention:** which System 4 term goes to which triad and dimension, and which end of a dimension is open. The services already form 3 triads × 3 dimensions × 2 ends = 9 × 2; the terms are assigned in ascending order.
-- **Limit:** the services do not send signals to bridges themselves yet. Until they do, bridges run on `/sync`.
+- **Limit:** reflected work really runs twice. If a service gains real side effects, such as sending email, its closed twin will repeat them.
+- **Limit:** the copies do not share state. Work that refers to an id the open copy generated, such as a plan or backup id, fails in the closed copy, and that pair stays unmatched until the next work.
+- **Limit:** signals are sent once. If a unit is down, that task is lost to its bridges.
 - **Limit:** in each copy, 8 of the 18 services are not an input of any bridge. Which 8 follows from the convention above.

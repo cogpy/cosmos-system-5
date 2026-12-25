@@ -5,7 +5,7 @@ import { BridgeService } from './bridge-service';
 
 dotenv.config();
 
-const unit = unitFor(Number(process.env.BRIDGE_TERM));
+const unit = unitFor(Number(process.env.SYSTEM6_TERM));
 if (unit.inputs.length === 0) throw new RangeError(`Term ${unit.term} is a service, not a bridge`);
 
 const config: ServiceConfig = {
@@ -16,11 +16,10 @@ const config: ServiceConfig = {
   environment: (process.env.NODE_ENV as ServiceConfig['environment']) || 'development'
 };
 
-const peers = unit.inputs.map(unitFor).map(u => ({ term: u.term, url: `http://${u.host}:${u.port}` }));
-const bridge = new BridgeService(config, peers, parseInt(process.env.SYNC_INTERVAL_MS || '0'));
+const bridge = new BridgeService(config, unit, parseInt(process.env.PROBE_INTERVAL_MS || '0'));
 
 const app = express();
-app.use(express.json());
+app.use(express.json({ limit: '5mb' })); // a join carries the results of everything below it
 
 const handle = (type: string): express.RequestHandler => async (req, res) => {
   try {
@@ -38,11 +37,11 @@ app.get('/info', (req, res) => res.json({
   serviceType: config.serviceType,
   copy: unit.copy ?? 'joins open and closed',
   inputs: unit.inputs.map(unitFor).map(({ term, copy, host, type }) => ({ term, copy, host, type })),
-  endpoints: ['GET /health', 'GET /info', 'GET /state', 'POST /signal {from, payload}', 'POST /sync']
+  endpoints: ['GET /health', 'GET /info', 'GET /state', 'POST /signal', 'POST /reflect']
 }));
 app.get('/state', handle('GET_STATE'));
 app.post('/signal', handle('SIGNAL'));
-app.post('/sync', handle('SYNC'));
+app.post('/reflect', handle('REFLECT'));
 
 const stop = async () => {
   await bridge.shutdown();

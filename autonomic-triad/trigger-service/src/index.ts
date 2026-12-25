@@ -1,7 +1,7 @@
 import express from 'express';
 import dotenv from 'dotenv';
 import { TriggerService } from './trigger-service';
-import { ServiceConfig, createMessage } from '@cosmos/cognitive-core-shared-libraries';
+import { ServiceConfig, createMessage, joinSystem6 } from '@cosmos/cognitive-core-shared-libraries';
 
 dotenv.config();
 
@@ -17,6 +17,7 @@ const config: ServiceConfig = {
 };
 
 const triggerService = new TriggerService(config);
+joinSystem6(app, triggerService);
 
 triggerService.initialize().catch(console.error);
 

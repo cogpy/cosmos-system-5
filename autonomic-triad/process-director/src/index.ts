@@ -1,7 +1,7 @@
 import express from 'express';
 import dotenv from 'dotenv';
 import { AutonomicProcessDirector } from './process-director';
-import { ServiceConfig, createMessage } from '@cosmos/cognitive-core-shared-libraries';
+import { ServiceConfig, createMessage, joinSystem6 } from '@cosmos/cognitive-core-shared-libraries';
 
 dotenv.config();
 
@@ -17,6 +17,7 @@ const config: ServiceConfig = {
 };
 
 const processDirector = new AutonomicProcessDirector(config);
+joinSystem6(app, processDirector);
 
 processDirector.initialize().catch(console.error);
 
