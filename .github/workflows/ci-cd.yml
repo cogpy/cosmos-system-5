@@ -32,6 +32,9 @@ jobs:
     - name: Build shared libraries
       run: cd cognitive-core/shared-libraries && npm run build
     
+    - name: Check generated System 6 compose file
+      run: npm run system6:check
+    
     - name: Lint code
       run: npm run lint
     

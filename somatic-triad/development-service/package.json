@@ -7,7 +7,7 @@
     "build": "tsc",
     "start": "node dist/index.js",
     "start:dev": "nodemon --exec ts-node src/index.ts",
-    "test": "jest",
+    "test": "jest --preset ts-jest src",
     "lint": "eslint src/**/*.ts"
   },
   "dependencies": {

@@ -673,6 +673,10 @@ The complete System 5 implementation now provides **18 services** following the 
 
 *\*Shared Parasympathetic Polarity between Somatic and Autonomic triads*
 
+### System 6: two System 5s and 8 bridges
+
+`npm run system6:up` runs System 5 twice, once open and once closed, and joins the copies with bridge services: 36 services + 12 bridges = 48 terms. See [SYSTEM6.md](SYSTEM6.md).
+
 ### 🚧 Planned Components
 
 #### Autonomic Triad

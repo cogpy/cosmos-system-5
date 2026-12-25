@@ -284,7 +284,7 @@ export class MonitoringService extends BaseService {
   private startSelfMonitoring(): void {
     setInterval(() => {
       this.collectSystemMetrics();
-    }, 30000); // Every 30 seconds
+    }, 30000).unref(); // Every 30 seconds
   }
 
   private startMonitoring(target: MonitoringTarget): void {

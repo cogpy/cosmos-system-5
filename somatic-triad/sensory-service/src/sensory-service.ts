@@ -84,7 +84,7 @@ export class SensoryService extends BaseService {
     this.log('info', 'Initializing Sensory Service');
     
     // Start sensor data collection simulation
-    setInterval(() => this.simulateSensorData(), 1000);
+    setInterval(() => this.simulateSensorData(), 1000).unref();
     
     this.log('info', 'Sensory Service initialized successfully');
   }

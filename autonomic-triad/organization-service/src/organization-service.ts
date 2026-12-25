@@ -393,7 +393,7 @@ export class OrganizationService extends BaseService {
   private async handleOptimizeOrganization(message: ServiceMessage, startTime: number): Promise<ServiceMessage> {
     const { organizationId, optimizationType } = message.payload;
 
-    const org = organizationId ? this.organizations.get(organizationId) : null;
+    const org = organizationId ? this.organizations.get(organizationId) ?? null : null;
     const optimizations = this.optimizeOrganization(org, optimizationType);
 
     return createMessage(

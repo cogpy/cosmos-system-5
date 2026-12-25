@@ -212,7 +212,7 @@ export class TriggerService extends BaseService {
       if (this.monitoringActive) {
         this.evaluateTriggers();
       }
-    }, 15000); // Check every 15 seconds
+    }, 15000).unref(); // Check every 15 seconds
   }
 
   private evaluateTriggers(): void {

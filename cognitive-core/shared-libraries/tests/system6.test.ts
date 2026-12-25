@@ -1,0 +1,60 @@
+import { UNITS, children, graft, inputsOf, kindOf, place, prime, prune, terms, unitFor } from '../src/system6';
+
+const ofKind = (system: number, kind: string) => terms(system).filter(m => kindOf(m) === kind);
+
+describe('trees as Matula numbers', () => {
+  test('systems count rooted trees (A000081)', () => {
+    expect([0, 1, 2, 3, 4, 5, 6, 7].map(n => terms(n).length)).toEqual([1, 1, 2, 4, 9, 20, 48, 115]);
+  });
+
+  test('children multiply back to the number', () => {
+    for (const m of terms(6)) expect(children(m).reduce((n, c) => n * prime(c), 1)).toBe(m);
+  });
+
+  test('pruning undoes grafting', () => {
+    for (const m of terms(5)) for (const g of graft(m)) expect(prune(g)).toContain(m);
+    for (const m of terms(6)) for (const p of prune(m)) expect(graft(p)).toContain(m);
+  });
+
+  test.each([[5, 9, 2], [6, 20, 8], [7, 48, 19]])('System %i is two copies of %i plus %i bridges', (n, copy, bridges) => {
+    const sorted = (xs: number[]) => xs.sort((a, b) => a - b);
+    expect(ofKind(n, 'open')).toEqual(sorted(terms(n - 1).map(m => place('open', m))));
+    expect(ofKind(n, 'closed')).toEqual(sorted(terms(n - 1).map(m => place('closed', m))));
+    expect(ofKind(n, 'open')).toHaveLength(copy);
+    expect(ofKind(n, 'bridge')).toHaveLength(bridges);
+  });
+
+  test('the bridges are the odd composites', () => {
+    expect(ofKind(5, 'bridge')).toEqual([15, 21]);
+    expect(ofKind(6, 'bridge')).toEqual([25, 27, 33, 35, 39, 49, 51, 57]);
+  });
+});
+
+describe('deployment', () => {
+  test('the units are exactly the 48 terms: 36 services and 12 bridges', () => {
+    expect(UNITS.map(u => u.term)).toEqual(terms(6));
+    expect(UNITS.filter(u => u.inputs.length === 0)).toHaveLength(36);
+    expect(UNITS.filter(u => u.inputs.length > 0)).toHaveLength(12);
+    expect(new Set(UNITS.map(u => u.host)).size).toBe(48);
+  });
+
+  test('each copy holds all 18 services', () => {
+    for (const copy of ['open', 'closed']) {
+      const paths = UNITS.filter(u => u.copy === copy && u.inputs.length === 0).map(u => u.path);
+      expect(new Set(paths).size).toBe(18);
+    }
+  });
+
+  test('the 8 bridges join both copies evenly; inner bridges stay inside theirs', () => {
+    for (const u of UNITS.filter(x => x.inputs.length > 0)) {
+      const copies = u.inputs.map(t => unitFor(t).copy);
+      if (u.copy) expect(new Set(copies)).toEqual(new Set([u.copy]));
+      else expect(copies.filter(c => c === 'open')).toHaveLength(copies.length / 2);
+    }
+    expect(inputsOf(27)).toEqual([36, 61]);
+  });
+
+  test('rejects numbers outside System 6', () => {
+    expect(() => unitFor(9)).toThrow(RangeError);
+  });
+});

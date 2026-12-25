@@ -1,0 +1,56 @@
+import express from 'express';
+import dotenv from 'dotenv';
+import { ServiceConfig, createMessage, unitFor } from '@cosmos/cognitive-core-shared-libraries';
+import { BridgeService } from './bridge-service';
+
+dotenv.config();
+
+const unit = unitFor(Number(process.env.BRIDGE_TERM));
+if (unit.inputs.length === 0) throw new RangeError(`Term ${unit.term} is a service, not a bridge`);
+
+const config: ServiceConfig = {
+  port: parseInt(process.env.PORT || String(unit.port)),
+  serviceName: unit.host,
+  triadType: 'bridge',
+  serviceType: unit.type,
+  environment: (process.env.NODE_ENV as ServiceConfig['environment']) || 'development'
+};
+
+const peers = unit.inputs.map(unitFor).map(u => ({ term: u.term, url: `http://${u.host}:${u.port}` }));
+const bridge = new BridgeService(config, peers, parseInt(process.env.SYNC_INTERVAL_MS || '0'));
+
+const app = express();
+app.use(express.json());
+
+const handle = (type: string): express.RequestHandler => async (req, res) => {
+  try {
+    const response = await bridge.process(createMessage(type, req.body, 'api-gateway', config.serviceName));
+    res.json(response?.payload);
+  } catch (error) {
+    if (error instanceof RangeError) return res.status(400).json({ error: error.message });
+    res.status(500).json({ error: 'Internal server error' });
+  }
+};
+
+app.get('/health', (req, res) => res.json(bridge.getHealth()));
+app.get('/info', (req, res) => res.json({
+  serviceName: config.serviceName,
+  serviceType: config.serviceType,
+  copy: unit.copy ?? 'joins open and closed',
+  inputs: unit.inputs.map(unitFor).map(({ term, copy, host, type }) => ({ term, copy, host, type })),
+  endpoints: ['GET /health', 'GET /info', 'GET /state', 'POST /signal {from, payload}', 'POST /sync']
+}));
+app.get('/state', handle('GET_STATE'));
+app.post('/signal', handle('SIGNAL'));
+app.post('/sync', handle('SYNC'));
+
+const stop = async () => {
+  await bridge.shutdown();
+  process.exit(0);
+};
+process.on('SIGTERM', stop);
+process.on('SIGINT', stop);
+
+bridge.initialize().then(() => app.listen(config.port, () => {
+  console.log(`Bridge ${unit.term} running on port ${config.port}, joining ${unit.inputs.join(', ')}`);
+}));

@@ -120,10 +120,10 @@ export class SomaticOutputService extends BaseService {
     this.log('info', 'Initializing Somatic Output Service');
     
     // Start delivery processor
-    setInterval(() => this.processDeliveryQueue(), 100);
+    setInterval(() => this.processDeliveryQueue(), 100).unref();
     
     // Start coordination monitor
-    setInterval(() => this.monitorCoordination(), 500);
+    setInterval(() => this.monitorCoordination(), 500).unref();
     
     this.log('info', 'Somatic Output Service initialized successfully');
   }

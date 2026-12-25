@@ -1,9 +1,9 @@
 export interface ServiceConfig {
   port: number;
   serviceName: string;
-  triadType: 'cerebral' | 'somatic' | 'autonomic';
+  triadType: 'cerebral' | 'somatic' | 'autonomic' | 'bridge';
   serviceType: string;
-  environment: 'development' | 'staging' | 'production';
+  environment: 'development' | 'staging' | 'production' | 'test';
 }
 
 export interface ServiceMessage {
