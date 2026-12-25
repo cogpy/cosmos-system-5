@@ -27,5 +27,8 @@ RUN cd ${SERVICE_PATH} && npm run build
 # Expose port
 EXPOSE 3000
 
+# ARG exists only during the build; the start command needs it too
+ENV SERVICE_PATH=${SERVICE_PATH}
+
 # Start the service
 CMD cd ${SERVICE_PATH} && npm start
