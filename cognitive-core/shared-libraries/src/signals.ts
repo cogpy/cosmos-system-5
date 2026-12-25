@@ -1,6 +1,6 @@
 import { BaseService, ServiceMessage } from '../base-service';
 import { createServiceId } from '../communication';
-import { UNITS, children, place, unitFor } from './system6';
+import { Host, Perspective, UNITS, children, crosses, nameOf, place, unitFor } from './system6';
 
 /**
  * How work travels through System 6.
@@ -9,6 +9,9 @@ import { UNITS, children, place, unitFor } from './system6';
  * copies reflects that work to the closed twin, which repeats it and signals
  * back. Both signals carry the same task id, so results are joined only with
  * the result of the same work.
+ *
+ * With two hosts the bridge belongs to the observer: it hears what the other
+ * host's open copy did, and has its own closed copy do the same.
  */
 
 /** Something a unit did: one message for a service, one task per input for a bridge. */
@@ -24,19 +27,29 @@ export interface Signal {
   result: unknown;
 }
 
-/** Deliver a body to a unit. Must not reject. */
-export type Send = (term: number, path: 'signal' | 'reflect', body: unknown) => Promise<void>;
+/** Deliver a body to a unit of a host. Must not reject. */
+export type Send = (host: Host, term: number, path: 'signal' | 'reflect', body: unknown) => Promise<void>;
+
+/** Read from SYSTEM6_HOST and SYSTEM6_PEER; a host with no peer mirrors itself. */
+export function perspective(env: NodeJS.ProcessEnv = process.env): Perspective {
+  const self = env.SYSTEM6_HOST || 'a';
+  const peer = env.SYSTEM6_PEER || self;
+  for (const host of [self, peer]) {
+    if (host !== 'a' && host !== 'b') throw new RangeError(`Unknown host "${host}": use a or b`);
+  }
+  return { self, peer } as Perspective;
+}
 
 const SEND_TIMEOUT_MS = 3000;
 
-export const urlOf = (term: number): string => {
-  const { host, port } = unitFor(term);
-  return `http://${host}:${port}`;
+export const urlOf = (host: Host, term: number): string => {
+  const unit = unitFor(term);
+  return `http://${nameOf(unit, host)}:${unit.port}`;
 };
 
-export const sendHttp: Send = async (term, path, body) => {
+export const sendHttp: Send = async (host, term, path, body) => {
   try {
-    const response = await fetch(`${urlOf(term)}/${path}`, {
+    const response = await fetch(`${urlOf(host, term)}/${path}`, {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify(body),
@@ -44,7 +57,7 @@ export const sendHttp: Send = async (term, path, body) => {
     });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
   } catch (error) {
-    console.error(JSON.stringify({ level: 'warn', message: `Could not ${path} ${term}`, error: String(error) }));
+    console.error(JSON.stringify({ level: 'warn', message: `Could not ${path} ${term} on host ${host}`, error: String(error) }));
   }
 };
 
@@ -54,8 +67,10 @@ export const twinOf = (open: number): number => place('closed', open / 2);
 /** The open unit that a closed one mirrors: prime(x) -> 2x. */
 export const originOf = (closed: number): number => place('open', children(closed)[0]);
 
-export const announce = (signal: Signal, send: Send = sendHttp): Promise<void[]> =>
-  Promise.all(UNITS.filter(u => u.inputs.includes(signal.from)).map(u => send(u.term, 'signal', signal)));
+/** Tell every bridge that joins this unit; bridges between the copies are the peer's. */
+export const announce = (signal: Signal, send: Send = sendHttp, view = perspective()): Promise<void[]> =>
+  Promise.all(UNITS.filter(u => u.inputs.includes(signal.from))
+    .map(u => send(crosses(unitFor(signal.from), u) ? view.peer : view.self, u.term, 'signal', signal)));
 
 /** A map that forgets its oldest entries, so work that never completes cannot pile up. */
 export class Recent<V> extends Map<string, V> {
@@ -85,7 +100,9 @@ interface App {
  * Connect a service to its bridges. Does nothing unless SYSTEM6_TERM is set, so
  * System 5 alone behaves as before. Only a closed service accepts reflected work.
  */
-export function joinSystem6(app: App, service: BaseService, term = Number(process.env.SYSTEM6_TERM), send: Send = sendHttp): void {
+export function joinSystem6(
+  app: App, service: BaseService, term = Number(process.env.SYSTEM6_TERM), send: Send = sendHttp, view = perspective()
+): void {
   if (!term) return;
   const run = service.process.bind(service);
 
@@ -94,7 +111,7 @@ export function joinSystem6(app: App, service: BaseService, term = Number(proces
     const task: Task = { id, message: JSON.parse(JSON.stringify(message)) };
     const response = await run(message);
     if (response && !READS.test(message.type) && !failed(response.payload)) {
-      void announce({ from: term, task, result: response.payload }, send);
+      void announce({ from: term, task, result: response.payload }, send, view);
     }
     return response;
   };

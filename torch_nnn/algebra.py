@@ -1,0 +1,136 @@
+"""
+Systems as algebra: every count and symmetry of System n from one equation.
+
+Let T(x) = sum a(n) x^n count rooted trees by nodes; System n is the x^(n+1) term.
+
+  Euler product   T = x * prod_p 1 / (1 - x^nodes(p))         p over the primes
+                  A Matula number is a product of primes, one per branch, so T is
+                  a zeta function whose "size" is the node count.
+
+  Open            x T        the factor at p = 2: the root holds a leaf
+  Closed          x T        the primes: grafting a new root under m gives prime(m)
+  Bridges         B = (1 - 2x) T - x + x^2,   so   T = (x - x^2 + B) / (1 - 2x)
+                  x^2 is the one tree that is both open and closed (Matula 2)
+
+  Otter           free = T - (T(x)^2 - T(x^2)) / 2
+                  The subtracted part counts edges whose two sides differ. At
+                  T(x^2) the two sides are the same tree.
+
+  p-adic          In m, the valuation v_p(m) is how many copies of branch p the root
+                  has, and |Aut(m)| = prod_p v_p(m)! * |Aut(index(p))|^v_p(m)
+
+  Why open and closed are equal
+                  Fix a free tree. Closed rootings are Aut-orbits of leaves, open
+                  ones are orbits of the leaves' neighbors. Leaves sharing a neighbor
+                  can be swapped, so the two sets of orbits correspond one to one.
+
+Service numbers live in Z/9, see `address`.
+"""
+
+from fractions import Fraction
+from math import factorial, gcd
+from typing import Dict, List, Tuple
+
+from .matula import a000081, prime_factorization, prime_index
+
+Series = List[int]
+
+
+def trees(order: int) -> Series:
+    """T(x) up to x^order."""
+    return [a000081(n) for n in range(order + 1)]
+
+
+def _square(s: Series) -> Series:
+    return [sum(s[i] * s[n - i] for i in range(n + 1)) for n in range(len(s))]
+
+
+def bridges(order: int) -> Series:
+    """B(x) = (1 - 2x) T(x) - x + x^2."""
+    t = trees(order)
+    b = [t[n] - 2 * t[n - 1] if n else 0 for n in range(order + 1)]
+    for power, c in ((1, -1), (2, 1)):
+        if power <= order:
+            b[power] += c
+    return b
+
+
+def self_other_pairs(order: int) -> Tuple[Series, Series]:
+    """Ways to join two rooted trees by an edge: (the two differ, the two are the same)."""
+    t = trees(order)
+    same = [t[n // 2] if n % 2 == 0 else 0 for n in range(order + 1)]
+    return [(s - d) // 2 for s, d in zip(_square(t), same)], same
+
+
+def free_trees(order: int) -> Series:
+    """Otter's dissymmetry theorem."""
+    differ, _ = self_other_pairs(order)
+    return [r - d for r, d in zip(trees(order), differ)]
+
+
+def kind(m: int) -> str:
+    """Open, closed or bridge, read from the valuations of a Matula number m > 1."""
+    factors = prime_factorization(m)
+    if factors[0][0] == 2:
+        return 'open'
+    return 'closed' if factors[0][1] == 1 and len(factors) == 1 else 'bridge'
+
+
+def automorphisms(m: int) -> int:
+    """|Aut| of a rooted tree, from the valuations of its Matula number."""
+    out = 1
+    for p, v in prime_factorization(m) if m > 1 else []:
+        out *= factorial(v) * automorphisms(prime_index(p)) ** v
+    return out
+
+
+def j_fraction(moments: List[int], depth: int) -> Tuple[List[Fraction], List[Fraction]]:
+    """
+    Coefficients (b, l) of m(x) = m0 / (1 - b0 x - l1 x^2 / (1 - b1 x - l2 x^2 / ...)).
+
+    They are the diagonal and off-diagonal of a tridiagonal transfer matrix whose
+    closed walks have these moments. Needs 2 * depth moments. For the Motzkin
+    numbers every coefficient is 1, and cutting off at depth N leaves the
+    eigenvalues 1 + 2 cos(k pi / (N + 1)): sums of roots of unity.
+    """
+    prev, cur = [Fraction(0)] * (2 * depth), [Fraction(x) for x in moments[:2 * depth]]
+    b, l = [cur[1] / cur[0]], []
+    for k in range(1, depth):
+        last = l[-1] if l else 0
+        new = [Fraction(0)] * (2 * depth)
+        for j in range(k, 2 * depth - k):
+            new[j] = cur[j + 1] - b[-1] * cur[j] - last * prev[j]
+        l.append(new[k] / cur[k - 1])
+        b.append(new[k + 1] / new[k] - cur[k] / cur[k - 1])
+        prev, cur = cur, new
+    return b, l
+
+
+# --- service numbers in Z/9 ---------------------------------------------------
+
+UNITS = [u for u in range(1, 9) if gcd(u, 9) == 1]
+ZERO_DIVISORS = [3, 6, 9]
+
+TRIADS: Dict[int, str] = {3: 'cerebral', 6: 'somatic', 9: 'autonomic'}
+DIMENSIONS: Dict[int, str] = {1: 'performance', 2: 'potential', 4: 'commitment'}
+
+
+def address(z: int, u: int) -> Tuple[str, str, str]:
+    """
+    (triad, dimension, pole) of a System 5 service.
+
+    The six particular terms 1 2 4 5 7 8 are the units mod 9, and the triads 3 6 9
+    are the zero divisors, so the 18 services are {3, 6, 9} x units. A dimension is
+    a pair {u, -u}. The pole is the character mod 3: squares {1, 4, 7} are closed,
+    the rest {2, 5, 8} are open, and u -> -u always swaps the two.
+    """
+    return TRIADS[z], DIMENSIONS[min(u, 9 - u)], 'open' if u % 3 == 2 else 'closed'
+
+
+if __name__ == '__main__':
+    N = 10
+    t, b, f = trees(N), bridges(N), free_trees(N)
+    differ, same = self_other_pairs(N)
+    print('system  terms = open + closed + bridge   free   edges between unlike / like sides')
+    for n in range(3, N + 1):
+        print(f'{n - 1:>6}  {t[n]:>5} = {t[n-1]:>4} + {t[n-1]:>6} + {b[n]:>6}  {f[n]:>5}   {differ[n]:>6} / {same[n]}')

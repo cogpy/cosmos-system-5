@@ -3,7 +3,7 @@ import cors from 'cors';
 import helmet from 'helmet';
 import { createProxyMiddleware, fixRequestBody } from 'http-proxy-middleware';
 import dotenv from 'dotenv';
-import { BRIDGE_PORT } from '@cosmos/cognitive-core-shared-libraries';
+import { BRIDGE_PORT, perspective } from '@cosmos/cognitive-core-shared-libraries';
 
 dotenv.config();
 
@@ -57,11 +57,19 @@ const services: Record<string, Record<string, { url: string; path: string; servi
 // itself has no route here; it is reachable only through a bridge.
 const bridges = (process.env.BRIDGES || '').split(',').filter(Boolean);
 const systemNumber = bridges.length > 0 ? 6 : 5;
+const { self } = perspective();
 if (bridges.length > 0) {
   services['bridge'] = Object.fromEntries(bridges.map(term => [
     `bridge-${term}`,
     { url: `http://bridge-${term}:${BRIDGE_PORT}`, path: `/bridges/${term}`, serviceType: `B-${term}`, dimension: '[bridge]' }
   ]));
+}
+
+// Host b runs the same units under prefixed names
+if (self !== 'a') {
+  for (const service of Object.values(services).flatMap(group => Object.values(group))) {
+    service.url = service.url.replace('http://', `http://${self}-`);
+  }
 }
 
 // Health check endpoint

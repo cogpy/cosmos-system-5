@@ -1,4 +1,4 @@
-import { UNITS, children, graft, inputsOf, kindOf, place, prime, prune, terms, unitFor } from '../src/system6';
+import { UNITS, children, graft, inputsOf, kindOf, nameOf, place, prime, prune, terms, unitFor } from '../src/system6';
 
 const ofKind = (system: number, kind: string) => terms(system).filter(m => kindOf(m) === kind);
 
@@ -52,6 +52,18 @@ describe('deployment', () => {
       else expect(copies.filter(c => c === 'open')).toHaveLength(copies.length / 2);
     }
     expect(inputsOf(27)).toEqual([36, 61]);
+  });
+
+  test('a pole is the service number mod 3, and the two poles of a cell sum to 9', () => {
+    const number = (term: number) => Number(unitFor(term).type.split('-')[1]);
+    for (const cell of terms(4)) {
+      const [open, closed] = [number(2 * (2 * cell)), number(2 * prime(cell))];
+      expect([open % 3, closed % 3, open + closed]).toEqual([2, 1, 9]);
+    }
+  });
+
+  test('host b has 48 names of its own', () => {
+    expect(new Set(UNITS.flatMap(u => [nameOf(u, 'a'), nameOf(u, 'b')])).size).toBe(96);
   });
 
   test('rejects numbers outside System 6', () => {

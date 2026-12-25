@@ -89,9 +89,10 @@ const service = (type: string, host: string, port: number, path: string): Servic
  * Three triads by three dimensions is nine cells, one per System 4 term, and the
  * two poles of a dimension are its open and closed copy: 18 services.
  *
- * The 3 x 3 x 2 shape is the repository's own. Which term goes to which cell
- * (ascending) and which pole is open (the one the flow starts from) are
- * conventions, not consequences of the arithmetic.
+ * The six service numbers are the units mod 9 and the triads [3] [6] [9] are the
+ * zero divisors. A dimension is a pair {u, -u}, and its pole is u mod 3: 2, 5, 8
+ * are open and 1, 4, 7 (the squares) are closed. Only the order in which terms
+ * fill the cells (ascending) is a convention. See torch_nnn/algebra.py.
  */
 const CELLS: ReadonlyArray<Record<Copy, Service>> = [
   { open: service('PD-2', 'processing-director', 3002, 'cerebral-triad/processing-director'),
@@ -136,6 +137,30 @@ export const UNITS: readonly Unit[] = [
   ...system5('closed'),
   ...terms(6).filter(m => kindOf(m) === 'bridge').map(m => bridge(m, null, inputsOf(m))),
 ].sort((a, b) => a.term - b.term);
+
+// --- hosts --------------------------------------------------------------------
+
+/**
+ * A host is one complete System 6. Its closed copy mirrors the open copy of its
+ * peer: itself when alone, the other host when there are two. The closed copy is
+ * then a private model of someone else, driven by what they were seen to do.
+ */
+export type Host = 'a' | 'b';
+
+export interface Perspective {
+  self: Host;
+  /** Whose open copy this host mirrors. Mirroring is mutual. */
+  peer: Host;
+}
+
+/** Container name of a unit. Host a keeps the plain System 5 names. */
+export const nameOf = (unit: Unit, host: Host): string => (host === 'a' ? unit.host : `${host}-${unit.host}`);
+
+/**
+ * The one link that crosses between hosts: from an open unit to a bridge that
+ * joins the two copies. Every other link stays inside its host.
+ */
+export const crosses = (from: Unit, to: Unit): boolean => from.copy === 'open' && to.copy === null;
 
 export function unitFor(term: number): Unit {
   const unit = UNITS.find(u => u.term === term);

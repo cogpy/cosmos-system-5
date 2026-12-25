@@ -1,6 +1,6 @@
 import express from 'express';
 import dotenv from 'dotenv';
-import { ServiceConfig, createMessage, unitFor } from '@cosmos/cognitive-core-shared-libraries';
+import { ServiceConfig, createMessage, crosses, perspective, unitFor } from '@cosmos/cognitive-core-shared-libraries';
 import { BridgeService } from './bridge-service';
 
 dotenv.config();
@@ -16,6 +16,7 @@ const config: ServiceConfig = {
   environment: (process.env.NODE_ENV as ServiceConfig['environment']) || 'development'
 };
 
+const view = perspective();
 const bridge = new BridgeService(config, unit, parseInt(process.env.PROBE_INTERVAL_MS || '0'));
 
 const app = express();
@@ -35,8 +36,11 @@ app.get('/health', (req, res) => res.json(bridge.getHealth()));
 app.get('/info', (req, res) => res.json({
   serviceName: config.serviceName,
   serviceType: config.serviceType,
-  copy: unit.copy ?? 'joins open and closed',
-  inputs: unit.inputs.map(unitFor).map(({ term, copy, host, type }) => ({ term, copy, host, type })),
+  host: view.self,
+  copy: unit.copy ?? `joins the open copy of ${view.peer} and the closed copy of ${view.self}`,
+  inputs: unit.inputs.map(unitFor).map(u => ({
+    term: u.term, type: u.type, copy: u.copy, host: crosses(u, unit) ? view.peer : view.self
+  })),
   endpoints: ['GET /health', 'GET /info', 'GET /state', 'POST /signal', 'POST /reflect']
 }));
 app.get('/state', handle('GET_STATE'));
