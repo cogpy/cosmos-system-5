@@ -57,7 +57,7 @@ export class MotorControlService extends BaseService {
     this.log('info', 'Initializing Motor Control Service');
     
     // Start coordination processor
-    setInterval(() => this.processCoordinationQueue(), 100);
+    setInterval(() => this.processCoordinationQueue(), 100).unref();
     
     this.log('info', 'Motor Control Service initialized successfully');
   }

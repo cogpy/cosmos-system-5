@@ -3,7 +3,7 @@ export interface ServiceConfig {
   serviceName: string;
   triadType: 'cerebral' | 'somatic' | 'autonomic';
   serviceType: string;
-  environment: 'development' | 'staging' | 'production';
+  environment: 'development' | 'staging' | 'production' | 'test';
 }
 
 export interface ServiceMessage {

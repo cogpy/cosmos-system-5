@@ -185,7 +185,7 @@ export class AutonomicProcessDirector extends BaseService {
   private startProcessManager(): void {
     setInterval(() => {
       this.executeQueuedProcesses();
-    }, 10000); // Check every 10 seconds
+    }, 10000).unref(); // Check every 10 seconds
   }
 
   private addToQueue(process: BackgroundProcess): void {

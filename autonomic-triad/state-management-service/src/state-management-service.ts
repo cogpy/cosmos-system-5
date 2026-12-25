@@ -536,14 +536,14 @@ export class StateManagementService extends BaseService {
   private startStateUpdates(): void {
     setInterval(() => {
       this.updateSystemMetrics();
-    }, 30000); // Every 30 seconds
+    }, 30000).unref(); // Every 30 seconds
   }
 
   private startConfigurationSync(): void {
     setInterval(() => {
       // In a real implementation, this would sync to persistent storage
       this.log('info', 'Configuration sync completed');
-    }, 300000); // Every 5 minutes
+    }, 300000).unref(); // Every 5 minutes
   }
 
   private updateSystemMetrics(): void {

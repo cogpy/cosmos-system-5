@@ -122,7 +122,7 @@ export class AutonomicProcessingService extends BaseService {
   private startBackgroundProcessing(): void {
     setInterval(() => {
       this.performIntuitiveProcessing();
-    }, 30000);
+    }, 30000).unref();
   }
 
   private performIntuitiveProcessing(): void {
