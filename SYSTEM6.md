@@ -73,6 +73,7 @@ This is set by `SYSTEM6_HOST` (`a` or `b`) and `SYSTEM6_PEER` (whose open copy t
 
 - **Why open and closed are equal:** in a free tree, closed rootings are the orbits of its leaves and open rootings are the orbits of the leaves' neighbors. Leaves that share a neighbor can be swapped, so the orbits match one to one.
 - **Self and other:** Otter's T(x)² − T(x²) counts edges whose two sides differ. T(x²) is the case where both sides are the same tree.
+- **Terms are nested partitions:** a System n term is a partition of n whose parts are partitioned again, all the way down. Cut off at depth 1 only the integer n is left; at depth 2, the ordinary partitions of n. The kind of a term shows in its top partition alone: closed is [n], open has a part 1, a bridge has neither.
 - **Where System 5 departs:** the counts 1, 1, 2, 4, 9 are also the Motzkin numbers. The next Motzkin number is 21, but System 5 has 20.
 
 ```bash

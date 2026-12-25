@@ -4,7 +4,8 @@ import math
 import unittest
 
 from .algebra import (
-    TRIADS, UNITS, ZERO_DIVISORS, address, automorphisms, bridges, free_trees, j_fraction, kind, self_other_pairs, trees,
+    TRIADS, UNITS, ZERO_DIVISORS, address, automorphisms, bridges, free_trees, heatmap, j_fraction, kind,
+    nested_partitions, self_other_pairs, trees,
 )
 from .matula import MatulaNode, MatulaTree, enumerate_matula_trees, nth_prime
 
@@ -69,6 +70,26 @@ class AlgebraTest(unittest.TestCase):
         self.assertEqual((set(b), set(l)), ({1}, {1}))
         b, l = j_fraction(trees(10)[1:], 5)
         self.assertEqual((b[:2], l[:2], b[2]), ([1, 1], [1, 1], 0))
+
+    def test_trees_are_partitions_nested_without_limit(self):
+        partitions = [1, 1, 2, 3, 5, 7, 11, 15, 22]
+        self.assertEqual(nested_partitions(9, 1)[1:], [1] * 9)
+        self.assertEqual(nested_partitions(9, 2)[1:], partitions)
+        self.assertEqual(nested_partitions(9, 8), trees(9))
+        for depth in range(1, 9):
+            for n in range(1, 10):
+                shallow = [m for m in SHAPES[n] if MatulaTree.from_matula(m).height <= depth]
+                self.assertEqual(nested_partitions(9, depth)[n], len(shallow))
+
+    def test_the_kind_of_a_term_shows_in_its_partition(self):
+        for n in range(2, 9):
+            over = {}
+            for m in SHAPES[n + 1]:
+                partition = tuple(sorted((c.size for c in MatulaTree.from_matula(m).root.children), reverse=True))
+                over.setdefault(partition, []).append(kind(m))
+            self.assertEqual({p: len(k) for p, k in over.items()}, heatmap(n))
+            for p, kinds in over.items():
+                self.assertEqual(set(kinds), {'open' if 1 in p else 'closed' if len(p) == 1 else 'bridge'})
 
     def test_services_are_zero_divisors_times_units(self):
         self.assertEqual(UNITS, [1, 2, 4, 5, 7, 8])

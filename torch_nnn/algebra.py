@@ -24,11 +24,19 @@ Let T(x) = sum a(n) x^n count rooted trees by nodes; System n is the x^(n+1) ter
                   ones are orbits of the leaves' neighbors. Leaves sharing a neighbor
                   can be swapped, so the two sets of orbits correspond one to one.
 
+  Partitions      A tree with n + 1 nodes is a partition of n whose parts are again
+                  partitioned, all the way down. Limiting the depth gives a ladder:
+                    depth 1   the integer n itself, one tree each
+                    depth 2   partitions of n, a modular rung (1/eta times a power of x)
+                    no limit  all trees
+                  The kind of a term shows in its partition alone: closed is [n],
+                  open has a part 1, a bridge has neither. See `heatmap`.
+
 Service numbers live in Z/9, see `address`.
 """
 
 from fractions import Fraction
-from math import factorial, gcd
+from math import comb, factorial, gcd
 from typing import Dict, List, Tuple
 
 from .matula import a000081, prime_factorization, prime_index
@@ -39,6 +47,41 @@ Series = List[int]
 def trees(order: int) -> Series:
     """T(x) up to x^order."""
     return [a000081(n) for n in range(order + 1)]
+
+
+def nested_partitions(order: int, depth: int) -> Series:
+    """
+    Rooted trees of height at most `depth`, by nodes.
+
+    One step is T -> x * prod_k (1 - x^k)^(-T[k]), a gas of bosons whose modes are
+    the states of the step before. Its fixed point is T(x).
+    """
+    t = [int(n == 1) for n in range(order + 1)]
+    for _ in range(depth):
+        out = [int(n == 1) for n in range(order + 1)]
+        for k in range(1, order + 1):
+            out = [sum(comb(t[k] + j - 1, j) * out[n - j * k] for j in range(n // k + 1)) if t[k] else out[n]
+                   for n in range(order + 1)]
+        t = out
+    return t
+
+
+def heatmap(n: int) -> Dict[Tuple[int, ...], int]:
+    """How many trees with n + 1 nodes lie over each partition of n."""
+    def parts(left: int, most: int):
+        if left == 0:
+            yield ()
+        for p in range(min(left, most), 0, -1):
+            for rest in parts(left - p, p):
+                yield (p,) + rest
+
+    out = {}
+    for partition in parts(n, n):
+        ways = 1
+        for p in set(partition):
+            ways *= comb(a000081(p) + partition.count(p) - 1, partition.count(p))
+        out[partition] = ways
+    return out
 
 
 def _square(s: Series) -> Series:
