@@ -76,9 +76,24 @@ This is set by `SYSTEM6_HOST` (`a` or `b`) and `SYSTEM6_PEER` (whose open copy t
 - **Terms are nested partitions:** a System n term is a partition of n whose parts are partitioned again, all the way down. Cut off at depth 1 only the integer n is left; at depth 2, the ordinary partitions of n. The kind of a term shows in its top partition alone: closed is [n], open has a part 1, a bridge has neither.
 - **Where System 5 departs:** the counts 1, 1, 2, 4, 9 are also the Motzkin numbers. The next Motzkin number is 21, but System 5 has 20.
 
+### The simplex
+
+`torch_nnn/simplex.py` puts the n centres of System n on the n corners of a simplex: a line, a triangle, a tetrahedron, a pentachoron. A term splits the corners into groups. A bridge splits them into opposite faces with no corner left alone: 2+2 in System 4, 3+2 in System 5, and 4+2, 3+3 or 2+2+2 in System 6.
+
+In System 4 the six particular terms are the six edges of the tetrahedron:
+
+| | Condition mod 9 | On the tetrahedron |
+|---|---|---|
+| Di-mension | {u, −u} | two opposite edges (3) |
+| Tri-mension | product +1 | the three edges at a corner (4) |
+| Tri-mension | product −1 | the three edges round a face (4) |
+
+Campbell's Form {1, 2, 5} is a corner and Emptiness {4, 7, 8} is the face opposite. The 142857 cycle turns about that axis, so his three Particular sets, four stages apart, always fill one of the two in turn.
+
 ```bash
 python3 -m torch_nnn.algebra                    # table of Systems 2 to 9
-python3 -m unittest torch_nnn.test_algebra      # checks against direct enumeration
+python3 -m torch_nnn.simplex                    # bridges as splits, and the tetrahedron
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex   # checks against direct enumeration
 ```
 
 ## Running it
@@ -97,8 +112,8 @@ npm run system6:hosts:down
 ## What is fact and what is convention
 
 - **Fact:** the counts, the three kinds, the 8 numbers, and the inputs of each bridge. `tests/system6.test.ts` checks them.
-- **Fact:** which end of a dimension is open. The service numbers 1 2 4 5 7 8 are the units mod 9 and the triads [3] [6] [9] are the zero divisors, so the 18 services are {3, 6, 9} × units. A dimension is a pair {u, −u}; 2, 5, 8 are open and 1, 4, 7 are closed.
-- **Convention:** which System 4 term goes to which triad and dimension (ascending order).
+- **Fact:** the service numbers 1 2 4 5 7 8 are the units mod 9 and the triads [3] [6] [9] are the zero divisors, so the 18 services are {3, 6, 9} × units. A dimension is a pair {u, −u}, and u mod 3 tells its two ends apart: 2, 5, 8 against 1, 4, 7.
+- **Convention:** which System 4 term goes to which triad and dimension (ascending order), and that the 2, 5, 8 end is the open copy. These number the services. They are not Campbell's own terms: as trees, his terms 1 2 4 5 are open and 7 8 are closed.
 - **Limit:** reflected work really runs twice. If a service gains real side effects, such as sending email, its closed twin will repeat them.
 - **Limit:** the copies do not share state. Work that refers to an id the open copy generated, such as a plan or backup id, fails in the closed copy, and that pair stays unmatched until the next work.
 - **Limit:** signals are sent once. If a unit is down, that task is lost to its bridges.
