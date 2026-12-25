@@ -1,53 +1,68 @@
-import { BaseService, ServiceConfig, ServiceHealth, ServiceMessage, createMessage } from '@cosmos/cognitive-core-shared-libraries';
-
-export interface Peer {
-  term: number;
-  url: string;
-}
+import {
+  BaseService, Recent, Send, ServiceConfig, ServiceHealth, ServiceMessage, Signal, Task, Unit,
+  announce, createMessage, createServiceId, originOf, sendHttp, twinOf, unitFor, urlOf
+} from '@cosmos/cognitive-core-shared-libraries';
 
 export interface Join {
   cycle: number;
   timestamp: Date;
-  /** One payload per input term. */
+  /** One result per input term. */
   inputs: Record<number, unknown>;
 }
 
-const SYNC_TIMEOUT_MS = 3000;
+const PROBE_TIMEOUT_MS = 3000;
+const key = (term: number, task: Task) => `${term}:${task.id}`;
 
 /**
  * A root with no leaf of its own: it holds nothing until every branch has
- * arrived. Each input fills one slot, the bridge fires when all slots are full,
- * and then it empties for the next cycle.
+ * arrived, then fires once and starts over. What counts as "arrived" depends on
+ * where the bridge stands:
+ *
+ *   between the copies  every open input is matched by its closed twin's result
+ *                       for the same task; the bridge reflects the task to get it
+ *   inside open         every input has done some work
+ *   inside closed       every part of a task reflected from its open twin is done
  */
 export class BridgeService extends BaseService {
-  private readonly slots = new Map<number, unknown>();
+  /** Results by term and task, kept because a twin's result may arrive first. */
+  private readonly signals = new Recent<Signal>();
+  /** Inputs satisfied so far, by open term (or own term inside the open copy). */
+  private readonly ready = new Map<number, Signal[]>();
+  /** Inside closed: tasks being repeated, and those already finished. */
+  private readonly repeating = new Recent<Task>();
+  private readonly finished = new Recent<true>();
   private readonly reachable = new Map<number, boolean>();
   private cycle = 0;
   private lastJoin: Join | null = null;
   private timer?: NodeJS.Timeout;
 
-  constructor(config: ServiceConfig, private readonly peers: Peer[], private readonly syncIntervalMs = 0) {
+  constructor(
+    config: ServiceConfig,
+    private readonly unit: Unit,
+    private readonly probeIntervalMs = 0,
+    private readonly send: Send = sendHttp
+  ) {
     super(config);
   }
 
   async initialize(): Promise<void> {
-    if (this.syncIntervalMs > 0) {
-      this.timer = setInterval(() => void this.sync(), this.syncIntervalMs).unref();
+    if (this.probeIntervalMs > 0) {
+      void this.probe();
+      this.timer = setInterval(() => void this.probe(), this.probeIntervalMs).unref();
     }
-    this.log('info', 'Bridge ready', { inputs: this.peers.map(p => p.term) });
+    this.log('info', 'Bridge ready', { inputs: this.unit.inputs });
   }
 
   async shutdown(): Promise<void> {
     clearInterval(this.timer);
-    this.slots.clear();
   }
 
   async process(message: ServiceMessage): Promise<ServiceMessage | null> {
     switch (message.type) {
       case 'SIGNAL':
-        return this.reply('SIGNAL_RECEIVED', this.receive(message.payload?.from, message.payload?.payload));
-      case 'SYNC':
-        return this.reply('SYNCED', await this.sync());
+        return this.reply('SIGNAL_RECEIVED', this.receive(message.payload));
+      case 'REFLECT':
+        return this.reply('REFLECTING', this.reflect(message.payload?.task));
       case 'GET_STATE':
         return this.reply('STATE', this.state());
       default:
@@ -56,48 +71,93 @@ export class BridgeService extends BaseService {
     }
   }
 
-  /** Fill one slot. A repeat before the bridge fires replaces the earlier value. */
-  receive(from: number, payload: unknown = null) {
-    if (!this.peers.some(p => p.term === from)) {
-      throw new RangeError(`${this.config.serviceType} does not join term ${from}`);
-    }
-    this.slots.set(from, payload);
-    const fired = this.slots.size === this.peers.length;
-    if (fired) {
-      this.lastJoin = { cycle: ++this.cycle, timestamp: new Date(), inputs: Object.fromEntries(this.slots) };
-      this.slots.clear();
-    }
-    return { fired, ...this.state() };
-  }
-
-  /** Collect every input's health as its signal. Fires only if all of them answer. */
-  async sync() {
+  receive(signal: Signal) {
+    const { from, task } = signal;
+    if (!this.unit.inputs.includes(from)) throw new RangeError(`${this.unit.type} does not join term ${from}`);
+    if (!task?.id) throw new RangeError('A signal needs a task with an id');
+    this.signals.set(key(from, task), signal);
     const before = this.cycle;
-    await Promise.all(this.peers.map(async ({ term, url }) => {
-      try {
-        const response = await fetch(`${url}/health`, { signal: AbortSignal.timeout(SYNC_TIMEOUT_MS) });
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        const health = await response.json();
-        this.reachable.set(term, true);
-        this.receive(term, health);
-      } catch (error) {
-        this.reachable.set(term, false);
-        this.log('warn', 'Input did not answer', { term, url, error: String(error) });
-      }
-    }));
+
+    if (this.unit.copy === 'open') this.collect(from, [signal]);
+    else if (this.unit.copy === 'closed') this.finishRepeats();
+    else this.match(signal);
+
     return { fired: this.cycle > before, ...this.state() };
   }
 
+  /** Inside closed: repeat what the open twin joined, one part per input. */
+  reflect(task?: Task) {
+    if (this.unit.copy !== 'closed') throw new RangeError(`${this.unit.type} is not in the closed copy`);
+    if (!task?.id || !this.unit.inputs.every(t => task.parts?.[originOf(t)])) {
+      throw new RangeError('A reflected task needs one part per input');
+    }
+    if (!this.repeating.has(task.id) && !this.finished.has(task.id)) {
+      this.repeating.set(task.id, task);
+      for (const t of this.unit.inputs) void this.send(t, 'reflect', { task: this.partFor(task, t) });
+      this.finishRepeats(); // the inputs may have done this work already
+    }
+    return this.state();
+  }
+
+  /** Between the copies: pair an open result with its twin's, asking for it if needed. */
+  private match(signal: Signal): void {
+    const isOpen = unitFor(signal.from).copy === 'open';
+    const open = isOpen ? signal.from : originOf(signal.from);
+    if (isOpen) void this.send(twinOf(open), 'reflect', { task: signal.task });
+
+    const pair = [open, twinOf(open)].map(t => this.signals.get(key(t, signal.task)));
+    if (pair.every((s): s is Signal => s !== undefined)) this.collect(open, pair);
+  }
+
+  private collect(term: number, signals: Signal[]): void {
+    this.ready.set(term, signals);
+    if (this.ready.size < this.openInputs().length) return;
+    const all = [...this.ready.values()].flat();
+    this.ready.clear();
+    this.fire(all, { id: createServiceId(), parts: Object.fromEntries(all.map(s => [s.from, s.task])) });
+  }
+
+  private finishRepeats(): void {
+    for (const task of [...this.repeating.values()]) {
+      const parts = this.unit.inputs.map(t => this.signals.get(key(t, this.partFor(task, t))));
+      if (!parts.every((s): s is Signal => s !== undefined)) continue;
+      this.repeating.delete(task.id);
+      this.finished.set(task.id, true);
+      this.fire(parts, task);
+    }
+  }
+
+  private fire(signals: Signal[], task: Task): void {
+    const inputs = Object.fromEntries(signals.map(s => [s.from, s.result]));
+    this.lastJoin = { cycle: ++this.cycle, timestamp: new Date(), inputs };
+    void announce({ from: this.unit.term, task, result: inputs }, this.send);
+  }
+
+  private partFor = (task: Task, closed: number): Task => (task.parts as Record<number, Task>)[originOf(closed)];
+
+  private openInputs = (): number[] => this.unit.inputs.filter(t => unitFor(t).copy === 'open');
+
   state() {
     return {
-      bridge: this.config.serviceType,
+      bridge: this.unit.type,
       cycle: this.cycle,
-      waitingFor: this.peers.map(p => p.term).filter(t => !this.slots.has(t)),
+      /** Open inputs still to complete; inside closed, tasks still being repeated. */
+      waitingFor: this.unit.copy === 'closed' ? [...this.repeating.keys()] : this.openInputs().filter(t => !this.ready.has(t)),
       lastJoin: this.lastJoin
     };
   }
 
-  /** Degraded while any input failed to answer the last sync. */
+  /** Check that every input is up. Only affects health, never fires the bridge. */
+  async probe(): Promise<void> {
+    await Promise.all(this.unit.inputs.map(async term => {
+      const ok = await fetch(`${urlOf(term)}/health`, { signal: AbortSignal.timeout(PROBE_TIMEOUT_MS) })
+        .then(response => response.ok, () => false);
+      if (!ok && this.reachable.get(term) !== false) this.log('warn', 'Input is not answering', { term });
+      this.reachable.set(term, ok);
+    }));
+  }
+
+  /** Degraded while any input failed to answer the last probe. */
   getHealth(): ServiceHealth {
     const dependencies = Object.fromEntries(this.reachable);
     const status = Object.values(dependencies).every(Boolean) ? 'healthy' : 'degraded';

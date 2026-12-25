@@ -1,7 +1,7 @@
 import express from 'express';
 import dotenv from 'dotenv';
 import { SensoryService } from './sensory-service';
-import { ServiceConfig, createMessage } from '@cosmos/cognitive-core-shared-libraries';
+import { ServiceConfig, createMessage, joinSystem6 } from '@cosmos/cognitive-core-shared-libraries';
 
 dotenv.config();
 
@@ -17,6 +17,7 @@ const config: ServiceConfig = {
 };
 
 const sensoryService = new SensoryService(config);
+joinSystem6(app, sensoryService);
 
 // Health check endpoint
 app.get('/health', (req, res) => {

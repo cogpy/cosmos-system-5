@@ -1,7 +1,7 @@
 import express from 'express';
 import dotenv from 'dotenv';
 import { ProcessingService } from './processing-service';
-import { ServiceConfig } from '@cosmos/cognitive-core-shared-libraries';
+import { ServiceConfig, joinSystem6 } from '@cosmos/cognitive-core-shared-libraries';
 
 // Load environment variables
 dotenv.config();
@@ -19,6 +19,7 @@ app.use(express.json());
 
 // Initialize the Processing Service
 const processingService = new ProcessingService(config);
+joinSystem6(app, processingService);
 
 // Health check endpoint
 app.get('/health', (req, res) => {
