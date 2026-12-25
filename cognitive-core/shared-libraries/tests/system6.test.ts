@@ -1,4 +1,4 @@
-import { UNITS, children, graft, inputsOf, kindOf, nameOf, place, prime, prune, terms, unitFor } from '../src/system6';
+import { UNITS, children, graft, inputsOf, kindOf, labelOf, nameOf, place, prime, prune, terms, unitFor } from '../src/system6';
 
 const ofKind = (system: number, kind: string) => terms(system).filter(m => kindOf(m) === kind);
 
@@ -64,6 +64,24 @@ describe('deployment', () => {
 
   test('host b has 48 names of its own', () => {
     expect(new Set(UNITS.flatMap(u => [nameOf(u, 'a'), nameOf(u, 'b')])).size).toBe(96);
+  });
+
+  test("each copy carries Campbell's 20 System 5 labels, and the two copies agree", () => {
+    const codes = (copy: string) => UNITS.filter(u => u.copy === copy).map(u => u.label!.code).sort();
+    const expected = [1, 2, 3, 4, 5, 6, 7, 8, 9].flatMap(n => [`${n}O`, `${n}S`]).concat('X1', 'X2').sort();
+    expect(codes('open')).toEqual(expected);
+    expect(codes('closed')).toEqual(expected);
+    for (const m of terms(5)) {
+      expect(unitFor(place('open', m)).label).toEqual(unitFor(place('closed', m)).label);
+    }
+  });
+
+  test('labels match his figures', () => {
+    // Discretion is the chain, Marketing the star, Transference the only bridge of System 4
+    expect(labelOf(prime(11))).toEqual({ code: '9O', name: 'Discretion' });
+    expect(labelOf(2 * 16)).toEqual({ code: '1S', name: 'Marketing' });
+    expect(terms(4).filter(m => kindOf(m) === 'bridge').map(m => labelOf(2 * m).code)).toEqual(['3S']);
+    expect(() => labelOf(12)).toThrow(RangeError);
   });
 
   test('rejects numbers outside System 6', () => {

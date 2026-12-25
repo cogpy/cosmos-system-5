@@ -109,6 +109,12 @@ npm run system6:hosts:down
 
 `docker-compose.yml` is unchanged and is the open copy. `docker-compose.system6.yml` and `docker-compose.hosts.yml` are generated: change `cognitive-core/shared-libraries/src/system6.ts` or `tools/system6.ts`, then run `npm run system6:compose`.
 
+## Campbell's labels
+
+Each unit in a copy carries Campbell's label for the System 5 term it runs, shown by `npm run system6:terms` and in a bridge's `/info`. `3S` is the open copy of his System 4 term 3 (Transference of Idea), `3O` is the closed copy, and `X1` and `X2` are the two bridges. The 8 bridges between the copies are System 6 terms, which he did not number.
+
+The label comes from the term, not from the service's own number. Today they agree for only 2 of the 18 services (`cerebral-processing` P-5 runs 5S, `somatic-development` PD-2 runs 2S), because terms are assigned in ascending order.
+
 ## What is fact and what is convention
 
 - **Fact:** the counts, the three kinds, the 8 numbers, and the inputs of each bridge. `tests/system6.test.ts` checks them.
