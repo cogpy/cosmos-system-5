@@ -45,21 +45,62 @@ Reads (`GET_…`, `…_STATUS`) and work that fails are not signalled. Several b
 
 **Isolation.** The closed copy sits on a Docker network with no route out. Only the 8 bridges are on both networks, and the gateway refuses anything but reads on `/bridges`, so the closed copy only ever does work that an open service has already completed.
 
+## Two hosts
+
+Alone, a host mirrors itself. With two, each host's closed copy mirrors the **other** host's open copy, so it becomes a private model of someone else:
+
+```
+host a:  open(a)  --\ /--  open(b)  :host b
+                    X
+         closed(a) / \  closed(b)      closed(b) repeats what a did, and the reverse
+```
+
+A bridge between the copies then belongs to the observer. In host b, bridge 27 joins what a's `processing-director` did with what b's own closed one made of it.
+
+Only one kind of link crosses between hosts: an open unit signalling a bridge between the copies. Both open copies share a network, because what they do is visible. Each closed copy has a sealed network of its own, so no host can see the other's model of it.
+
+This is set by `SYSTEM6_HOST` (`a` or `b`) and `SYSTEM6_PEER` (whose open copy to mirror).
+
+## The algebra
+
+`torch_nnn/algebra.py` derives the structure from one equation. With T(x) counting rooted trees by nodes:
+
+| What | Formula |
+|------|---------|
+| Bridges | B = (1 − 2x)·T − x + x² |
+| Free trees (Otter) | T − ½[T(x)² − T(x²)] |
+| Symmetries of term m | \|Aut(m)\| = ∏ v_p(m)! · \|Aut(branch p)\|^v_p(m), over the primes p of m |
+
+- **Why open and closed are equal:** in a free tree, closed rootings are the orbits of its leaves and open rootings are the orbits of the leaves' neighbors. Leaves that share a neighbor can be swapped, so the orbits match one to one.
+- **Self and other:** Otter's T(x)² − T(x²) counts edges whose two sides differ. T(x²) is the case where both sides are the same tree.
+- **Terms are nested partitions:** a System n term is a partition of n whose parts are partitioned again, all the way down. Cut off at depth 1 only the integer n is left; at depth 2, the ordinary partitions of n. The kind of a term shows in its top partition alone: closed is [n], open has a part 1, a bridge has neither.
+- **Where System 5 departs:** the counts 1, 1, 2, 4, 9 are also the Motzkin numbers. The next Motzkin number is 21, but System 5 has 20.
+
+```bash
+python3 -m torch_nnn.algebra                    # table of Systems 2 to 9
+python3 -m unittest torch_nnn.test_algebra      # checks against direct enumeration
+```
+
 ## Running it
 
 ```bash
 npm run system6:terms    # list all 48 terms, what runs each, and what each bridge joins
 npm run system6:up       # start the 48 units and the gateway
 npm run system6:down
+
+npm run system6:hosts:up    # two hosts: 96 units, gateways on ports 3000 and 3100
+npm run system6:hosts:down
 ```
 
-`docker-compose.yml` is unchanged and is the open copy. `docker-compose.system6.yml` is generated: change `cognitive-core/shared-libraries/src/system6.ts` or `tools/system6.ts`, then run `npm run system6:compose`.
+`docker-compose.yml` is unchanged and is the open copy. `docker-compose.system6.yml` and `docker-compose.hosts.yml` are generated: change `cognitive-core/shared-libraries/src/system6.ts` or `tools/system6.ts`, then run `npm run system6:compose`.
 
 ## What is fact and what is convention
 
 - **Fact:** the counts, the three kinds, the 8 numbers, and the inputs of each bridge. `tests/system6.test.ts` checks them.
-- **Convention:** which System 4 term goes to which triad and dimension, and which end of a dimension is open. The services already form 3 triads × 3 dimensions × 2 ends = 9 × 2; the terms are assigned in ascending order.
+- **Fact:** which end of a dimension is open. The service numbers 1 2 4 5 7 8 are the units mod 9 and the triads [3] [6] [9] are the zero divisors, so the 18 services are {3, 6, 9} × units. A dimension is a pair {u, −u}; 2, 5, 8 are open and 1, 4, 7 are closed.
+- **Convention:** which System 4 term goes to which triad and dimension (ascending order).
 - **Limit:** reflected work really runs twice. If a service gains real side effects, such as sending email, its closed twin will repeat them.
 - **Limit:** the copies do not share state. Work that refers to an id the open copy generated, such as a plan or backup id, fails in the closed copy, and that pair stays unmatched until the next work.
 - **Limit:** signals are sent once. If a unit is down, that task is lost to its bridges.
+- **Limit:** a model of another host repeats what that host was seen to do. It does not predict or compare.
 - **Limit:** in each copy, 8 of the 18 services are not an input of any bridge. Which 8 follows from the convention above.

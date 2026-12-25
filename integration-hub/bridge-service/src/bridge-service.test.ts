@@ -1,5 +1,5 @@
 import {
-  BaseService, Send, ServiceConfig, ServiceMessage, Signal, Task, UNITS, createMessage, joinSystem6, unitFor
+  BaseService, Perspective, Send, ServiceConfig, ServiceMessage, Signal, Task, UNITS, createMessage, joinSystem6, perspective, unitFor
 } from '@cosmos/cognitive-core-shared-libraries';
 import { BridgeService } from './bridge-service';
 
@@ -24,40 +24,51 @@ class Worker extends BaseService {
   }
 }
 
-/** All 48 units, joined by function calls instead of HTTP. */
-function system() {
-  const bridges = new Map<number, BridgeService>();
-  const workers = new Map<number, Worker>();
-  const reflectors = new Map<number, (task: Task) => void>();
-  const send: Send = async (term, path, body) => {
+type Handler = (req: { body: { task?: Task } }, res: { sendStatus(code: number): unknown }) => void;
+
+/** One or two complete hosts, joined by function calls instead of HTTP. */
+function hosts(...views: Perspective[]) {
+  const all = Object.fromEntries(views.map(view => [view.self, {
+    bridges: new Map<number, BridgeService>(),
+    workers: new Map<number, Worker>(),
+    reflectors: new Map<number, (task: Task) => void>(),
+    work: async (term: number, n: string, type = 'WORK', extra = {}): Promise<ServiceMessage | null> =>
+      all[view.self].workers.get(term)!.process(createMessage(type, { n, ...extra }, 'test'))
+  }]));
+  const send: Send = async (host, term, path, body) => {
     await Promise.resolve();
+    const { bridges, reflectors } = all[host];
     const copy = JSON.parse(JSON.stringify(body));
     if (path === 'signal') bridges.get(term)!.receive(copy as Signal);
     else if (bridges.has(term)) bridges.get(term)!.reflect(copy.task);
     else reflectors.get(term)!(copy.task);
   };
-  for (const unit of UNITS) {
-    if (unit.inputs.length > 0) {
-      bridges.set(unit.term, new BridgeService(config(unit.host), unit, 0, send));
-    } else {
-      const worker = new Worker(unit.term);
-      const app = {
-        post: (_: string, handler: (req: { body: { task?: Task } }, res: { sendStatus(code: number): unknown }) => void) =>
-          reflectors.set(unit.term, task => handler({ body: { task } }, { sendStatus: () => undefined }))
-      };
-      joinSystem6(app, worker, unit.term, send);
-      workers.set(unit.term, worker);
+  for (const view of views) {
+    const { bridges, workers, reflectors } = all[view.self];
+    for (const unit of UNITS) {
+      if (unit.inputs.length > 0) {
+        bridges.set(unit.term, new BridgeService(config(unit.host), unit, 0, send, view));
+      } else {
+        const worker = new Worker(unit.term);
+        const app = {
+          post: (_: string, handler: Handler) =>
+            reflectors.set(unit.term, task => handler({ body: { task } }, { sendStatus: () => undefined }))
+        };
+        joinSystem6(app, worker, unit.term, send, view);
+        workers.set(unit.term, worker);
+      }
     }
   }
-  const work = (term: number, n: string, type = 'WORK', extra = {}) =>
-    workers.get(term)!.process(createMessage(type, { n, ...extra }, 'test'));
-  return { bridges, workers, reflectors, work };
+  return all;
 }
 
-describe('System 6 signals', () => {
-  beforeAll(() => void ['log', 'error'].forEach(m => jest.spyOn(console, m as 'log').mockImplementation(() => undefined)));
-  afterAll(() => void jest.restoreAllMocks());
+const system = () => hosts({ self: 'a', peer: 'a' }).a;
+const WATCHED = UNITS.filter(u => u.copy === 'open' && u.inputs.length === 0 && UNITS.some(b => b.inputs.includes(u.term)));
 
+beforeEach(() => void ['log', 'error'].forEach(m => jest.spyOn(console, m as 'log').mockImplementation(() => undefined)));
+afterEach(() => void jest.restoreAllMocks());
+
+describe('System 6 signals', () => {
   it('repeats open work in the closed copy and joins the two results', async () => {
     const { bridges, workers, work } = system();
     await work(36, 'a');
@@ -80,8 +91,7 @@ describe('System 6 signals', () => {
 
   it('carries work through both levels: every one of the 12 bridges fires', async () => {
     const { bridges, workers, work } = system();
-    const watched = UNITS.filter(u => u.copy === 'open' && u.inputs.length === 0 && UNITS.some(b => b.inputs.includes(u.term)));
-    for (const u of watched) await work(u.term, `job-${u.term}`);
+    for (const u of WATCHED) await work(u.term, `job-${u.term}`);
     await settle();
     expect([...bridges].filter(([, b]) => b.state().cycle === 0).map(([term]) => term)).toEqual([]);
     expect(bridges.get(25)!.state().lastJoin!.inputs).toMatchObject({
@@ -143,5 +153,44 @@ describe('System 6 signals', () => {
     up.add('http://closed-processing-director:3002/health');
     await bridge.probe();
     expect(bridge.getHealth().status).toBe('healthy');
+  });
+});
+
+describe('two hosts mirroring each other', () => {
+  const pair = () => hosts({ self: 'a', peer: 'b' }, { self: 'b', peer: 'a' });
+
+  it("puts what one host did beside the other host's model of it", async () => {
+    const { a, b } = pair();
+    await a.work(36, 'by-a');
+    await settle();
+    // b saw it, and its closed copy did the same
+    expect(b.workers.get(61)!.ran).toEqual(['by-a']);
+    expect(b.bridges.get(27)!.state().lastJoin!.inputs).toEqual({ 36: { by: 36, n: 'by-a' }, 61: { by: 61, n: 'by-a' } });
+    // nothing reached b's own open copy, or a's model of b
+    expect(b.workers.get(36)!.ran).toEqual([]);
+    expect(a.workers.get(61)!.ran).toEqual([]);
+    expect(a.bridges.get(27)!.state().cycle).toBe(0);
+  });
+
+  it('keeps the two perspectives apart when both act', async () => {
+    const { a, b } = pair();
+    for (const u of WATCHED) await Promise.all([a.work(u.term, `a${u.term}`), b.work(u.term, `b${u.term}`)]);
+    await settle();
+    for (const [self, other] of [['a', 'b'], ['b', 'a']]) {
+      const host = { a, b }[self]!;
+      expect([...host.bridges].filter(([, x]) => x.state().cycle === 0).map(([term]) => term)).toEqual([]);
+      for (const u of UNITS.filter(x => x.inputs.length === 0)) {
+        const from = u.copy === 'open' ? self : other;
+        expect(host.workers.get(u.term)!.ran.every(n => n.startsWith(from))).toBe(true);
+      }
+    }
+  });
+});
+
+describe('perspective', () => {
+  it('mirrors itself unless given a peer', () => {
+    expect(perspective({})).toEqual({ self: 'a', peer: 'a' });
+    expect(perspective({ SYSTEM6_HOST: 'b', SYSTEM6_PEER: 'a' })).toEqual({ self: 'b', peer: 'a' });
+    expect(() => perspective({ SYSTEM6_HOST: 'c' })).toThrow(RangeError);
   });
 });

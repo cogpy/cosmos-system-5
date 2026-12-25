@@ -25,7 +25,9 @@
     "system6:compose": "ts-node --transpile-only tools/system6.ts compose",
     "system6:check": "ts-node --transpile-only tools/system6.ts check",
     "system6:up": "docker-compose -f docker-compose.yml -f docker-compose.system6.yml up -d api-gateway",
-    "system6:down": "docker-compose -f docker-compose.yml -f docker-compose.system6.yml down"
+    "system6:down": "docker-compose -f docker-compose.yml -f docker-compose.system6.yml down",
+    "system6:hosts:up": "docker-compose -f docker-compose.yml -f docker-compose.system6.yml -f docker-compose.hosts.yml up -d api-gateway b-api-gateway",
+    "system6:hosts:down": "docker-compose -f docker-compose.yml -f docker-compose.system6.yml -f docker-compose.hosts.yml down"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",

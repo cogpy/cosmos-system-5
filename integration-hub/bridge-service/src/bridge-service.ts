@@ -1,6 +1,6 @@
 import {
   BaseService, Recent, Send, ServiceConfig, ServiceHealth, ServiceMessage, Signal, Task, Unit,
-  announce, createMessage, createServiceId, originOf, sendHttp, twinOf, unitFor, urlOf
+  announce, createMessage, createServiceId, crosses, originOf, perspective, sendHttp, twinOf, unitFor, urlOf
 } from '@cosmos/cognitive-core-shared-libraries';
 
 export interface Join {
@@ -22,6 +22,10 @@ const key = (term: number, task: Task) => `${term}:${task.id}`;
  *                       for the same task; the bridge reflects the task to get it
  *   inside open         every input has done some work
  *   inside closed       every part of a task reflected from its open twin is done
+ *
+ * Between the copies, "open" is the peer's open copy and "closed" is this host's
+ * own, so with two hosts a join holds what the other did beside this host's model
+ * of it.
  */
 export class BridgeService extends BaseService {
   /** Results by term and task, kept because a twin's result may arrive first. */
@@ -40,7 +44,8 @@ export class BridgeService extends BaseService {
     config: ServiceConfig,
     private readonly unit: Unit,
     private readonly probeIntervalMs = 0,
-    private readonly send: Send = sendHttp
+    private readonly send: Send = sendHttp,
+    private readonly view = perspective()
   ) {
     super(config);
   }
@@ -93,7 +98,7 @@ export class BridgeService extends BaseService {
     }
     if (!this.repeating.has(task.id) && !this.finished.has(task.id)) {
       this.repeating.set(task.id, task);
-      for (const t of this.unit.inputs) void this.send(t, 'reflect', { task: this.partFor(task, t) });
+      for (const t of this.unit.inputs) void this.send(this.view.self, t, 'reflect', { task: this.partFor(task, t) });
       this.finishRepeats(); // the inputs may have done this work already
     }
     return this.state();
@@ -103,7 +108,7 @@ export class BridgeService extends BaseService {
   private match(signal: Signal): void {
     const isOpen = unitFor(signal.from).copy === 'open';
     const open = isOpen ? signal.from : originOf(signal.from);
-    if (isOpen) void this.send(twinOf(open), 'reflect', { task: signal.task });
+    if (isOpen) void this.send(this.view.self, twinOf(open), 'reflect', { task: signal.task });
 
     const pair = [open, twinOf(open)].map(t => this.signals.get(key(t, signal.task)));
     if (pair.every((s): s is Signal => s !== undefined)) this.collect(open, pair);
@@ -130,7 +135,7 @@ export class BridgeService extends BaseService {
   private fire(signals: Signal[], task: Task): void {
     const inputs = Object.fromEntries(signals.map(s => [s.from, s.result]));
     this.lastJoin = { cycle: ++this.cycle, timestamp: new Date(), inputs };
-    void announce({ from: this.unit.term, task, result: inputs }, this.send);
+    void announce({ from: this.unit.term, task, result: inputs }, this.send, this.view);
   }
 
   private partFor = (task: Task, closed: number): Task => (task.parts as Record<number, Task>)[originOf(closed)];
@@ -150,7 +155,7 @@ export class BridgeService extends BaseService {
   /** Check that every input is up. Only affects health, never fires the bridge. */
   async probe(): Promise<void> {
     await Promise.all(this.unit.inputs.map(async term => {
-      const ok = await fetch(`${urlOf(term)}/health`, { signal: AbortSignal.timeout(PROBE_TIMEOUT_MS) })
+      const ok = await fetch(`${urlOf(crosses(unitFor(term), this.unit) ? this.view.peer : this.view.self, term)}/health`, { signal: AbortSignal.timeout(PROBE_TIMEOUT_MS) })
         .then(response => response.ok, () => false);
       if (!ok && this.reachable.get(term) !== false) this.log('warn', 'Input is not answering', { term });
       this.reachable.set(term, ok);
