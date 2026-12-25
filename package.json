@@ -20,7 +20,12 @@
     "start:dev": "npm run start:dev --workspaces",
     "docker:build": "docker-compose build",
     "docker:up": "docker-compose up -d",
-    "docker:down": "docker-compose down"
+    "docker:down": "docker-compose down",
+    "system6:terms": "ts-node --transpile-only tools/system6.ts terms",
+    "system6:compose": "ts-node --transpile-only tools/system6.ts compose",
+    "system6:check": "ts-node --transpile-only tools/system6.ts check",
+    "system6:up": "docker-compose -f docker-compose.yml -f docker-compose.system6.yml up -d api-gateway",
+    "system6:down": "docker-compose -f docker-compose.yml -f docker-compose.system6.yml down"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",

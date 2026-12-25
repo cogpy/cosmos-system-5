@@ -1,8 +1,9 @@
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
-import { createProxyMiddleware } from 'http-proxy-middleware';
+import { createProxyMiddleware, fixRequestBody } from 'http-proxy-middleware';
 import dotenv from 'dotenv';
+import { BRIDGE_PORT } from '@cosmos/cognitive-core-shared-libraries';
 
 dotenv.config();
 
@@ -52,6 +53,17 @@ const services: Record<string, Record<string, { url: string; path: string; servi
   }
 };
 
+// System 6: bridges between the open and closed copies of System 5. The closed copy
+// itself has no route here; it is reachable only through a bridge.
+const bridges = (process.env.BRIDGES || '').split(',').filter(Boolean);
+const systemNumber = bridges.length > 0 ? 6 : 5;
+if (bridges.length > 0) {
+  services['bridge'] = Object.fromEntries(bridges.map(term => [
+    `bridge-${term}`,
+    { url: `http://bridge-${term}:${BRIDGE_PORT}`, path: `/bridges/${term}`, serviceType: `B-${term}`, dimension: '[bridge]' }
+  ]));
+}
+
 // Health check endpoint
 app.get('/health', (req, res) => {
   res.json({
@@ -86,7 +98,7 @@ app.get('/api/docs', (req, res) => {
   routes.forEach(r => dimensionCounts[r.dimension as keyof typeof dimensionCounts]++);
 
   res.json({
-    title: 'Cognitive Cities API Gateway - System 5',
+    title: `Cognitive Cities API Gateway - System ${systemNumber}`,
     version: '2.0.0',
     description: 'Complete 18-Service [[D-T]-[P-O]-[S-M]] Neurological Architecture',
     architecture: {
@@ -122,6 +134,8 @@ for (const [triad, triadServices] of Object.entries(services)) {
       },
       onProxyReq: (proxyReq, req, res) => {
         console.log(`Routing ${req.method} ${req.path} to ${serviceName}`);
+        // express.json() has already read the body; without this, every POST hangs
+        fixRequestBody(proxyReq, req);
       }
     }));
   }
