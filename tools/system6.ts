@@ -2,7 +2,7 @@
 /**
  * Deploys System 6 on top of the unchanged System 5 compose file.
  *
- *   ts-node tools/system6.ts terms     # list the 48 terms and what runs each
+ *   ts-node tools/system6.ts terms     # list the 48 terms, Campbell's label, and what runs each
  *   ts-node tools/system6.ts compose   # write the two overlay files below
  *   ts-node tools/system6.ts check     # fail if either is out of date
  *
@@ -115,7 +115,8 @@ const pathOf = (file: string) => path.join(__dirname, '..', file);
 switch (process.argv[2]) {
   case 'terms':
     for (const u of UNITS) {
-      console.log(`${String(u.term).padStart(3)}  ${kindOf(u.term).padEnd(6)}  ${u.host.padEnd(30)} ${u.inputs.join(' ')}`.trimEnd());
+      const label = u.label ? `${u.label.code.padEnd(2)} ${u.label.name}` : '-';
+      console.log(`${String(u.term).padStart(3)}  ${kindOf(u.term).padEnd(6)}  ${label.padEnd(23)}  ${u.type.padEnd(4)}  ${u.host.padEnd(30)} ${u.inputs.join(' ')}`.trimEnd());
     }
     break;
   case 'compose':

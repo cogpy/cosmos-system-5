@@ -65,6 +65,36 @@ export const place = (copy: Copy, m: number): number => (copy === 'open' ? 2 * m
 export const inputsOf = (bridge: number): number[] =>
   unique(prune(bridge).flatMap(m => [place('open', m), place('closed', m)]));
 
+// --- Campbell's numbering -----------------------------------------------------
+
+/** Campbell's number and name for each System 4 term (Fisherman's Guide, Figs. 34 to 46). */
+const SYSTEM4: ReadonlyMap<number, { number: number; name: string }> = new Map([
+  [16, { number: 1, name: 'Marketing' }],
+  [12, { number: 2, name: 'Creation of Idea' }],
+  [9, { number: 3, name: 'Transference of Idea' }],
+  [14, { number: 4, name: 'Mental Work' }],
+  [10, { number: 5, name: 'Physical Work' }],
+  [19, { number: 6, name: 'Independent Creation' }],
+  [17, { number: 7, name: 'Treasury' }],
+  [13, { number: 8, name: 'Sales' }],
+  [11, { number: 9, name: 'Discretion' }]
+]);
+
+export interface Label {
+  /** 3S is the open copy of System 4 term 3, 3O its closed copy, X1 and X2 the bridges. */
+  code: string;
+  name: string;
+}
+
+/** Campbell's label for a System 5 term. */
+export function labelOf(term: number): Label {
+  if (kindOf(term) === 'bridge') return { code: term === 21 ? 'X1' : 'X2', name: 'Bridge' };
+  const open = kindOf(term) === 'open';
+  const source = SYSTEM4.get(open ? term / 2 : children(term)[0]);
+  if (!source) throw new RangeError(`${term} is not a System 5 term`);
+  return { code: `${source.number}${open ? 'S' : 'O'}`, name: source.name };
+}
+
 // --- terms as running services -----------------------------------------------
 
 export interface Unit {
@@ -80,6 +110,12 @@ export interface Unit {
   type: string;
   /** For bridges, the terms it joins. Empty for services. */
   inputs: number[];
+  /**
+   * Campbell's label for the System 5 term this unit runs; null for the 8 that
+   * join the two copies. It follows from the term, not from the service type, so
+   * the two numbers can differ.
+   */
+  label: Label | null;
 }
 
 type Service = Pick<Unit, 'type' | 'host' | 'port' | 'path'>;
@@ -120,18 +156,19 @@ const CELLS: ReadonlyArray<Record<Copy, Service>> = [
 
 export const BRIDGE_PORT = 3040;
 
-const bridge = (term: number, copy: Copy | null, inputs: number[]): Unit => ({
-  term, copy, inputs, type: `B-${term}`, host: `bridge-${term}`, port: BRIDGE_PORT, path: 'integration-hub/bridge-service',
+const bridge = (term: number, copy: Copy | null, inputs: number[], label: Label | null = null): Unit => ({
+  term, copy, inputs, label, type: `B-${term}`, host: `bridge-${term}`, port: BRIDGE_PORT, path: 'integration-hub/bridge-service',
 });
 
 /** One complete System 5: 18 services and 2 bridges. */
 const system5 = (copy: Copy): Unit[] => [
   ...terms(4).flatMap((cell, i) => (['open', 'closed'] as const).map((pole): Unit => {
     const s = CELLS[i][pole];
-    return { ...s, term: place(copy, place(pole, cell)), copy, inputs: [], host: copy === 'open' ? s.host : `closed-${s.host}` };
+    const own = place(pole, cell);
+    return { ...s, term: place(copy, own), copy, inputs: [], label: labelOf(own), host: copy === 'open' ? s.host : `closed-${s.host}` };
   })),
   ...terms(5).filter(m => kindOf(m) === 'bridge')
-    .map(m => bridge(place(copy, m), copy, inputsOf(m).map(x => place(copy, x)))),
+    .map(m => bridge(place(copy, m), copy, inputsOf(m).map(x => place(copy, x)), labelOf(m))),
 ];
 
 /** All 48 running units of System 6, in term order. */
