@@ -5,6 +5,7 @@ services:
   api-gateway:
     environment:
       - BRIDGES=25,27,30,33,35,39,42,49,51,57
+      - CLOCK_STAGE_MS=1000
     # With the base file's own list, starting api-gateway starts all 48 units.
     depends_on:
       - bridge-25
@@ -42,57 +43,75 @@ services:
   processing-director:
     environment:
       - SYSTEM6_TERM=36
+      - CLOCK_STAGE_MS=1000
   autonomic-processing:
     environment:
       - SYSTEM6_TERM=40
+      - CLOCK_STAGE_MS=1000
   cerebral-sales:
     environment:
       - SYSTEM6_TERM=44
+      - CLOCK_STAGE_MS=1000
   thought-service:
     environment:
       - SYSTEM6_TERM=46
+      - CLOCK_STAGE_MS=1000
   autonomic-director:
     environment:
       - SYSTEM6_TERM=48
+      - CLOCK_STAGE_MS=1000
   state-management:
     environment:
       - SYSTEM6_TERM=52
+      - CLOCK_STAGE_MS=1000
   autonomic-organization:
     environment:
       - SYSTEM6_TERM=56
+      - CLOCK_STAGE_MS=1000
   somatic-processing:
     environment:
       - SYSTEM6_TERM=58
+      - CLOCK_STAGE_MS=1000
   cerebral-market:
     environment:
       - SYSTEM6_TERM=62
+      - CLOCK_STAGE_MS=1000
   monitoring:
     environment:
       - SYSTEM6_TERM=64
+      - CLOCK_STAGE_MS=1000
   trigger:
     environment:
       - SYSTEM6_TERM=68
+      - CLOCK_STAGE_MS=1000
   somatic-development:
     environment:
       - SYSTEM6_TERM=74
+      - CLOCK_STAGE_MS=1000
   cerebral-processing:
     environment:
       - SYSTEM6_TERM=76
+      - CLOCK_STAGE_MS=1000
   sensory:
     environment:
       - SYSTEM6_TERM=82
+      - CLOCK_STAGE_MS=1000
   somatic-output:
     environment:
       - SYSTEM6_TERM=86
+      - CLOCK_STAGE_MS=1000
   motor-control:
     environment:
       - SYSTEM6_TERM=106
+      - CLOCK_STAGE_MS=1000
   somatic-treasury:
     environment:
       - SYSTEM6_TERM=118
+      - CLOCK_STAGE_MS=1000
   cerebral-output:
     environment:
       - SYSTEM6_TERM=134
+      - CLOCK_STAGE_MS=1000
 
   # --- Bridges between the copies ---
 
@@ -296,6 +315,7 @@ services:
       - PORT=3002
       - SERVICE_TYPE=PD-2
       - SYSTEM6_TERM=61
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -311,6 +331,7 @@ services:
       - PORT=3024
       - SERVICE_TYPE=P-5
       - SYSTEM6_TERM=71
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -342,6 +363,7 @@ services:
       - PORT=3005
       - SERVICE_TYPE=S-8
       - SYSTEM6_TERM=79
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -357,6 +379,7 @@ services:
       - PORT=3001
       - SERVICE_TYPE=T-7
       - SYSTEM6_TERM=83
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -372,6 +395,7 @@ services:
       - PORT=3023
       - SERVICE_TYPE=PD-2
       - SYSTEM6_TERM=89
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -387,6 +411,7 @@ services:
       - PORT=3022
       - SERVICE_TYPE=S-8
       - SYSTEM6_TERM=101
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -402,6 +427,7 @@ services:
       - PORT=3026
       - SERVICE_TYPE=O-4
       - SYSTEM6_TERM=107
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -417,6 +443,7 @@ services:
       - PORT=3013
       - SERVICE_TYPE=P-5
       - SYSTEM6_TERM=109
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -432,6 +459,7 @@ services:
       - PORT=3006
       - SERVICE_TYPE=M-1
       - SYSTEM6_TERM=127
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -447,6 +475,7 @@ services:
       - PORT=3021
       - SERVICE_TYPE=M-1
       - SYSTEM6_TERM=131
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -462,6 +491,7 @@ services:
       - PORT=3025
       - SERVICE_TYPE=T-7
       - SYSTEM6_TERM=139
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -477,6 +507,7 @@ services:
       - PORT=3015
       - SERVICE_TYPE=PD-2
       - SYSTEM6_TERM=157
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -492,6 +523,7 @@ services:
       - PORT=3003
       - SERVICE_TYPE=P-5
       - SYSTEM6_TERM=163
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -507,6 +539,7 @@ services:
       - PORT=3012
       - SERVICE_TYPE=S-8
       - SYSTEM6_TERM=179
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -522,6 +555,7 @@ services:
       - PORT=3014
       - SERVICE_TYPE=O-4
       - SYSTEM6_TERM=191
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -537,6 +571,7 @@ services:
       - PORT=3011
       - SERVICE_TYPE=M-1
       - SYSTEM6_TERM=241
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -552,6 +587,7 @@ services:
       - PORT=3016
       - SERVICE_TYPE=T-7
       - SYSTEM6_TERM=277
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 
@@ -567,6 +603,7 @@ services:
       - PORT=3004
       - SERVICE_TYPE=O-4
       - SYSTEM6_TERM=331
+      - CLOCK_STAGE_MS=1000
     networks:
       - closed-network
 

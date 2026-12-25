@@ -3,7 +3,7 @@ import cors from 'cors';
 import helmet from 'helmet';
 import { createProxyMiddleware, fixRequestBody } from 'http-proxy-middleware';
 import dotenv from 'dotenv';
-import { BRIDGE_PORT, perspective } from '@cosmos/cognitive-core-shared-libraries';
+import { BRIDGE_PORT, clockFace, perspective, stageLength } from '@cosmos/cognitive-core-shared-libraries';
 
 dotenv.config();
 
@@ -121,6 +121,13 @@ app.get('/api/docs', (req, res) => {
     },
     routes
   });
+});
+
+// Campbell's twelve stages, and the services whose turn it is
+app.get('/clock', (req, res) => {
+  const stageMs = stageLength();
+  if (!stageMs) return res.status(404).json({ error: 'The clock is off: set CLOCK_STAGE_MS' });
+  res.json(clockFace(Date.now(), stageMs));
 });
 
 // Bridges are read-only from outside: a signal is an instruction to the closed copy

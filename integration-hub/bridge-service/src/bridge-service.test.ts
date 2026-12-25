@@ -194,3 +194,22 @@ describe('perspective', () => {
     expect(() => perspective({ SYSTEM6_HOST: 'c' })).toThrow(RangeError);
   });
 });
+
+describe('with the clock on', () => {
+  afterEach(() => void jest.useRealTimers());
+
+  it('answers at once but signals only when the turn comes', async () => {
+    jest.useFakeTimers({ now: 0 }); // stage 1; autonomic-processing runs 5S, whose turn is stage 2
+    const term = UNITS.find(u => u.host === 'autonomic-processing')!.term;
+    const sent: number[] = [];
+    const send: Send = async () => void sent.push(Date.now());
+    const worker = new Worker(term);
+    joinSystem6({ post: () => undefined }, worker, term, send, { self: 'a', peer: 'a' }, 1000);
+    expect((await worker.process(createMessage('WORK', { n: 'a' }, 'test')))?.payload).toMatchObject({ n: 'a' });
+    expect(sent).toEqual([]);
+    await jest.advanceTimersByTimeAsync(999);
+    expect(sent).toEqual([]);
+    await jest.advanceTimersByTimeAsync(1);
+    expect(sent).toEqual([1000]);
+  });
+});

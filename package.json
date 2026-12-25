@@ -22,6 +22,7 @@
     "docker:up": "docker-compose up -d",
     "docker:down": "docker-compose down",
     "system6:terms": "ts-node --transpile-only tools/system6.ts terms",
+    "system6:clock": "ts-node --transpile-only tools/system6.ts clock",
     "system6:compose": "ts-node --transpile-only tools/system6.ts compose",
     "system6:check": "ts-node --transpile-only tools/system6.ts check",
     "system6:up": "docker-compose -f docker-compose.yml -f docker-compose.system6.yml up -d api-gateway",

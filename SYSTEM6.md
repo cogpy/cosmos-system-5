@@ -45,6 +45,30 @@ Reads (`GET_…`, `…_STATUS`) and work that fails are not signalled. Several b
 
 **Isolation.** The closed copy sits on a Docker network with no route out. Only the 8 bridges are on both networks, and the gateway refuses anything but reads on `/bridges`, so the closed copy only ever does work that an open service has already completed.
 
+## The clock
+
+The running system follows Campbell's System 4 cycle: 12 stages of one second. Five sets of centres move at once. Three *particular* sets walk 8 5 7 1 4 2, four stages apart, and two *universal* sets repeat every four stages:
+
+| Stage | O | X | I | II | III |
+|---|---|---|---|---|---|
+| 1 | 9E | 3 | 8E | 7R | 4E |
+| 2 | 9E | 6 | 5E | 1R | 2E |
+| 3 | 8R | 6 | 7E | 4R | 8E |
+| 4 | 8R | 2E | 1E | 2R | 5R |
+
+E is the expressive mode and R the regenerative. The sets rotate places every four stages, so stages 5 and 9 repeat stage 1 with I, II and III exchanged.
+
+**Whose turn it is.** He calls the open enneagram expressive and the closed one regenerative. So 5E is the turn of 5S (autonomic) and 5R the turn of 5O (somatic): the two triads take turns. He gives 3 and 6 no mode, so both cerebral copies of 3, 6 and 9 move together. Every service has a turn at least once in four stages.
+
+**What the clock does.** A service still works and replies at once. Only its *signal* waits for its turn, at most four stages, so the bridges fire on the beat. Bridges have no turn of their own.
+
+There is no clock service. Each unit reads the stage from the time of day, so all units and both hosts agree as long as their system clocks do. `CLOCK_STAGE_MS` sets the length of a stage; unset, signals go out at once.
+
+- `GET /clock` on the gateway: the stage, the five sets, and whose turn it is
+- `npm run system6:clock`: all 12 stages
+
+The particular sets are as printed in *Fisherman's Guide*, Fig. 33, and the universal ones follow pp. 215 to 225, where X is always expressive at stage 4.
+
 ## Two hosts
 
 Alone, a host mirrors itself. With two, each host's closed copy mirrors the **other** host's open copy, so it becomes a private model of someone else:

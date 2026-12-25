@@ -3,6 +3,7 @@
  * Deploys System 6 on top of the unchanged System 5 compose file.
  *
  *   ts-node tools/system6.ts terms     # list the 48 terms, Campbell's label, and what runs each
+ *   ts-node tools/system6.ts clock     # list the 12 stages and whose turn each is
  *   ts-node tools/system6.ts compose   # write the two overlay files below
  *   ts-node tools/system6.ts check     # fail if either is out of date
  *
@@ -16,8 +17,11 @@
  */
 import * as fs from 'fs';
 import * as path from 'path';
+import { STAGES, clockFace } from '../cognitive-core/shared-libraries/src/clock';
 import { Host, UNITS, Unit, kindOf, nameOf } from '../cognitive-core/shared-libraries/src/system6';
 
+/** Length of a stage in the generated deployments: a full cycle takes 12 s. */
+const CLOCK = 'CLOCK_STAGE_MS=1000';
 const isBridge = (u: Unit) => u.inputs.length > 0;
 const GATEWAY_BRIDGES = UNITS.filter(u => isBridge(u) && u.copy !== 'closed').map(u => u.term).join(',');
 const closedNetwork = (host: Host) => (host === 'a' ? 'closed-network' : `${host}-closed-network`);
@@ -29,7 +33,7 @@ const networksOf = (u: Unit, host: Host) => [
 function renderUnit(u: Unit, host: Host = 'a'): string {
   const env = [`NODE_ENV=development`, `PORT=${u.port}`, `SERVICE_TYPE=${u.type}`, `SYSTEM6_TERM=${u.term}`,
     ...(host === 'b' ? ['SYSTEM6_HOST=b', 'SYSTEM6_PEER=a'] : []),
-    ...(isBridge(u) ? ['PROBE_INTERVAL_MS=15000'] : [])];
+    ...(isBridge(u) ? ['PROBE_INTERVAL_MS=15000'] : [CLOCK])];
   return `
   # ${u.term}${isBridge(u) ? ` joins ${u.inputs.join(', ')}` : ''}
   ${nameOf(u, host)}:
@@ -46,7 +50,7 @@ ${networksOf(u, host).map(n => `      - ${n}`).join('\n')}
 }
 
 /** Open services are defined in docker-compose.yml; they only need to know their term. */
-const renderTerm = (u: Unit) => `  ${u.host}:\n    environment:\n      - SYSTEM6_TERM=${u.term}\n`;
+const renderTerm = (u: Unit) => `  ${u.host}:\n    environment:\n      - SYSTEM6_TERM=${u.term}\n      - ${CLOCK}\n`;
 
 function renderOverlay(): string {
   const section = (title: string, units: Unit[]) => `\n  # --- ${title} ---\n${units.map(u => renderUnit(u)).join('')}`;
@@ -57,6 +61,7 @@ services:
   api-gateway:
     environment:
       - BRIDGES=${GATEWAY_BRIDGES}
+      - ${CLOCK}
     # With the base file's own list, starting api-gateway starts all 48 units.
     depends_on:
 ${UNITS.filter(u => u.copy !== 'open' || isBridge(u)).map(u => `      - ${u.host}`).join('\n')}
@@ -94,6 +99,7 @@ ${UNITS.map(u => `  ${u.host}:\n    environment:\n      - SYSTEM6_PEER=b\n`).joi
       - PORT=3000
       - SYSTEM6_HOST=b
       - BRIDGES=${GATEWAY_BRIDGES}
+      - ${CLOCK}
     depends_on:
 ${UNITS.map(u => `      - ${nameOf(u, 'b')}`).join('\n')}
     networks:
@@ -119,6 +125,13 @@ switch (process.argv[2]) {
       console.log(`${String(u.term).padStart(3)}  ${kindOf(u.term).padEnd(6)}  ${label.padEnd(23)}  ${u.type.padEnd(4)}  ${u.host.padEnd(30)} ${u.inputs.join(' ')}`.trimEnd());
     }
     break;
+  case 'clock':
+    for (let stage = 1; stage <= STAGES; stage++) {
+      const { sets, turn } = clockFace(stage - 1, 1);
+      const shown = sets.map(p => `${p.set}:${p.term}${p.mode ?? ' '}`).join('  ');
+      console.log(`${String(stage).padStart(2)}  ${shown}  ${turn.join(', ')}`);
+    }
+    break;
   case 'compose':
     for (const [file, render] of Object.entries(FILES)) fs.writeFileSync(pathOf(file), render());
     break;
@@ -130,6 +143,6 @@ switch (process.argv[2]) {
     }
     break;
   default:
-    console.error('usage: system6.ts terms | compose | check');
+    console.error('usage: system6.ts terms | clock | compose | check');
     process.exit(2);
 }
