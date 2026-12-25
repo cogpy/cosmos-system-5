@@ -50,10 +50,10 @@ function hosts(...views: Perspective[]) {
         bridges.set(unit.term, new BridgeService(config(unit.host), unit, 0, send, view));
       } else {
         const worker = new Worker(unit.term);
-        const app = {
+        const app = Object.assign(() => undefined, {
           post: (_: string, handler: Handler) =>
             reflectors.set(unit.term, task => handler({ body: { task } }, { sendStatus: () => undefined }))
-        };
+        });
         joinSystem6(app, worker, unit.term, send, view);
         workers.set(unit.term, worker);
       }
@@ -142,15 +142,12 @@ describe('System 6 signals', () => {
   });
 
   it('is degraded while an input does not answer the probe', async () => {
-    const up = new Set(['http://processing-director:3002/health']);
-    jest.spyOn(global, 'fetch').mockImplementation(async url => {
-      if (!up.has(String(url))) throw new Error('down');
-      return new Response('{}');
-    });
-    const bridge = new BridgeService(config('bridge-27'), unitFor(27));
+    const up = new Set(['b36']);
+    const bridge = new BridgeService(config('bridge-27'), unitFor(27), 0, undefined, { self: 'a', peer: 'b' },
+      async (host, term) => up.has(`${host}${term}`));
     await bridge.probe();
     expect(bridge.getHealth()).toMatchObject({ status: 'degraded', dependencies: { 36: true, 61: false } });
-    up.add('http://closed-processing-director:3002/health');
+    up.add('a61');
     await bridge.probe();
     expect(bridge.getHealth().status).toBe('healthy');
   });
@@ -204,7 +201,7 @@ describe('with the clock on', () => {
     const sent: number[] = [];
     const send: Send = async () => void sent.push(Date.now());
     const worker = new Worker(term);
-    joinSystem6({ post: () => undefined }, worker, term, send, { self: 'a', peer: 'a' }, 1000);
+    joinSystem6(Object.assign(() => undefined, { post: () => undefined }), worker, term, send, { self: 'a', peer: 'a' }, 1000);
     expect((await worker.process(createMessage('WORK', { n: 'a' }, 'test')))?.payload).toMatchObject({ n: 'a' });
     expect(sent).toEqual([]);
     await jest.advanceTimersByTimeAsync(999);

@@ -3,7 +3,7 @@ import cors from 'cors';
 import helmet from 'helmet';
 import { createProxyMiddleware, fixRequestBody } from 'http-proxy-middleware';
 import dotenv from 'dotenv';
-import { BRIDGE_PORT, clockFace, perspective, stageLength } from '@cosmos/cognitive-core-shared-libraries';
+import { BRIDGE_PORT, UNITS, addressOf, clockFace, nameOf, perspective, stageLength } from '@cosmos/cognitive-core-shared-libraries';
 
 dotenv.config();
 
@@ -136,11 +136,18 @@ app.use('/bridges', (req, res, next) => {
   res.status(405).json({ error: 'Bridges accept signals only from their own services' });
 });
 
+// Run by name, a service is a socket in the gateway's view rather than a host and port
+const targetOf = (url: string) => {
+  const unit = UNITS.find(u => nameOf(u, self) === new URL(url).hostname);
+  const address = unit && process.env.SYSTEM6_ROOT ? addressOf(self, unit.term) : undefined;
+  return address && 'socketPath' in address ? { socketPath: address.socketPath, protocol: 'http:', host: 'localhost', port: 80 } : url;
+};
+
 // Dynamic proxy setup for services
 for (const [triad, triadServices] of Object.entries(services)) {
   for (const [serviceName, config] of Object.entries(triadServices)) {
     app.use(config.path, createProxyMiddleware({
-      target: config.url,
+      target: targetOf(config.url),
       changeOrigin: true,
       pathRewrite: {
         [`^${config.path}`]: ''

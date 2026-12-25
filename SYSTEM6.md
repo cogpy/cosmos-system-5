@@ -131,6 +131,24 @@ npm run system6:hosts:up    # two hosts: 96 units, gateways on ports 3000 and 31
 npm run system6:hosts:down
 ```
 
+### Without containers
+
+```bash
+npm run system6:build            # once, and after changing code
+npm run system6:ns               # 48 units, gateway on port 3000
+npm run system6:ns -- --hosts 2  # two hosts, gateways on ports 3000 and 3100
+```
+
+This follows Plan 9: a unit is a directory, `<root>/<host>/<term>`, holding one socket, and each unit has its own namespace containing only the directories it needs. Those are its neighbours in the tree of terms: itself, the bridges that join it and, for a bridge, its inputs. Bridge 27 sees `27`, `36` and `61` and nothing else. Its network is empty too, so there is no address to try. For everything but the closed units and the 8 bridges between the copies, the closed copy has no name.
+
+This is stricter than the Docker networks, where every unit of the open copy can reach every other.
+
+It needs Linux; WSL2 is fine, and root is not needed where user namespaces are allowed. The sockets are created under the system's temporary directory, which must be on a Linux file system (in WSL, not `/mnt/c`). Units still speak HTTP over their sockets. They are not yet files you can read, and hosts on different machines are not yet joined.
+
+Namespaces keep well-behaved units apart. They do not limit memory or contain hostile code.
+
+### Generated files
+
 `docker-compose.yml` is unchanged and is the open copy. `docker-compose.system6.yml` and `docker-compose.hosts.yml` are generated: change `cognitive-core/shared-libraries/src/system6.ts` or `tools/system6.ts`, then run `npm run system6:compose`.
 
 ## Campbell's labels
