@@ -54,12 +54,14 @@ describe('deployment', () => {
     expect(inputsOf(27)).toEqual([36, 61]);
   });
 
-  test('a pole is the service number mod 3, and the two poles of a cell sum to 9', () => {
-    const number = (term: number) => Number(unitFor(term).type.split('-')[1]);
-    for (const cell of terms(4)) {
-      const [open, closed] = [number(2 * (2 * cell)), number(2 * prime(cell))];
-      expect([open % 3, closed % 3, open + closed]).toEqual([2, 1, 9]);
-    }
+  test('three triads of six are two enneagrams of nine', () => {
+    const codes = (triad: string) => UNITS
+      .filter(u => u.copy === 'open' && u.path.startsWith(triad))
+      .map(u => [Number(u.type.split('-')[1]), u.label!.code] as const)
+      .sort(([a], [b]) => a - b);
+    expect(codes('somatic').map(([n, code]) => code === `${n}O`)).toEqual(Array(6).fill(true));
+    expect(codes('autonomic').map(([n, code]) => code === `${n}S`)).toEqual(Array(6).fill(true));
+    expect(codes('cerebral')).toEqual([[1, '9O'], [2, '3S'], [4, '6O'], [5, '6S'], [7, '3O'], [8, '9S']]);
   });
 
   test('host b has 48 names of its own', () => {

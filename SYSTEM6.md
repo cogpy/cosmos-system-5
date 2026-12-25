@@ -113,15 +113,25 @@ npm run system6:hosts:down
 
 Each unit in a copy carries Campbell's label for the System 5 term it runs, shown by `npm run system6:terms` and in a bridge's `/info`. `3S` is the open copy of his System 4 term 3 (Transference of Idea), `3O` is the closed copy, and `X1` and `X2` are the two bridges. The 8 bridges between the copies are System 6 terms, which he did not number.
 
-The label comes from the term, not from the service's own number. Today they agree for only 2 of the 18 services (`cerebral-processing` P-5 runs 5S, `somatic-development` PD-2 runs 2S), because terms are assigned in ascending order.
+Three triads of six services are two enneagrams of nine terms:
+
+| Triad | Runs | Labels |
+|---|---|---|
+| Somatic | the closed enneagram | 1O 2O 4O 5O 7O 8O |
+| Autonomic | the open enneagram | 1S 2S 4S 5S 7S 8S |
+| Cerebral | the universal terms of both | potential 3S 3O, commitment 6S 6O, performance 9S 9O |
+
+Somatic and autonomic services run the term with their own number. Each number occurs in three triads but only twice in System 5, so no assignment can match more than these 12 of 18.
 
 ## What is fact and what is convention
 
 - **Fact:** the counts, the three kinds, the 8 numbers, and the inputs of each bridge. `tests/system6.test.ts` checks them.
 - **Fact:** the service numbers 1 2 4 5 7 8 are the units mod 9 and the triads [3] [6] [9] are the zero divisors, so the 18 services are {3, 6, 9} × units. A dimension is a pair {u, −u}, and u mod 3 tells its two ends apart: 2, 5, 8 against 1, 4, 7.
-- **Convention:** which System 4 term goes to which triad and dimension (ascending order), and that the 2, 5, 8 end is the open copy. These number the services. They are not Campbell's own terms: as trees, his terms 1 2 4 5 are open and 7 8 are closed.
+- **Fact:** which tree each of Campbell's nine System 4 terms is. Checked against Figs. 34 to 46 of *Fisherman's Guide*.
+- **From Campbell:** System 5 is "two enneagrams, one open in an expressive mode, one closed in a regenerative mode", and integrates the somatic and autonomic systems.
+- **This project's choice:** that the cerebral triad runs the universal terms 3, 6 and 9, and that its 2, 5, 8 services take the open copies. Campbell gives his conscious mental triad the six particular numbers too, so this follows from fitting 18 services to 18 terms, not from him.
 - **Limit:** reflected work really runs twice. If a service gains real side effects, such as sending email, its closed twin will repeat them.
 - **Limit:** the copies do not share state. Work that refers to an id the open copy generated, such as a plan or backup id, fails in the closed copy, and that pair stays unmatched until the next work.
 - **Limit:** signals are sent once. If a unit is down, that task is lost to its bridges.
 - **Limit:** a model of another host repeats what that host was seen to do. It does not predict or compare.
-- **Limit:** in each copy, 8 of the 18 services are not an input of any bridge. Which 8 follows from the convention above.
+- **Limit:** in each copy, 8 of the 18 services are not an input of any bridge. Which 8 follows from the assignment above.

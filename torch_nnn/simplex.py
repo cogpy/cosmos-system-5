@@ -99,8 +99,8 @@ def tri_mensions() -> Dict[Face, int]:
 CORNERS: List[Face] = sorted((t for t, sign in tri_mensions().items() if sign == 1), key=sorted)
 
 
-# Matula number of each System 4 term, read from the nesting in Fisherman's Guide,
-# Figs. 34 to 46. Closed: 9 8 7 6. Open: 5 4 2 1. Bridge: 3.
+# Matula number of each System 4 term, checked against the nesting diagrams in
+# Fisherman's Guide, Figs. 34 to 46. Closed: 9 8 7 6. Open: 5 4 2 1. Bridge: 3.
 TERMS: Dict[int, int] = {9: 11, 8: 13, 7: 17, 6: 19, 5: 10, 4: 14, 3: 9, 2: 12, 1: 16}
 
 CYCLE: Dict[int, int] = {1: 4, 4: 2, 2: 8, 8: 5, 5: 7, 7: 1}  # 1/7 = 0.142857...
