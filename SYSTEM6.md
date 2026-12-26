@@ -141,6 +141,24 @@ Campbell's Form {1, 2, 5} is a corner and Emptiness {4, 7, 8} is the face opposi
 
 The 49 and the 253 are matches of counts. Which pattern stands on which point is not settled, and the star's own division (127 + 126) is not Alexander's (94 + 110 + 49).
 
+### Why it repeats every third System
+
+Campbell's Figure 43 calls System 4 an enneagram, System 5 two enneagrams, System 6 a primary activity of enneagrams and System 7 an "enneagram of enneagrams". `torch_nnn/proliferation.py` builds these and counts them.
+
+There are three moves: **O** puts a term inside one more circle, **S** sets a lone centre beside it, and **X** puts it inside a circle with `(())` beside that. Three letters of O and S, or one X, add three centres. That makes 2³ + 1 = 9 moves. On a single centre they give exactly the nine terms of System 4. On those nine terms they give 81 terms of System 7, and so on, one turn every three Systems.
+
+| System | Enneagrams | Terms reached | All terms | Left over |
+|---|---|---|---|---|
+| 4 | 1 | 9 | 9 | 0 |
+| 5 | 2 | 18 | 20 | 2 |
+| 6 | 4 | 36 | 48 | 12 |
+| 7 | 9 | 81 | 115 | 34 |
+| 8 | 2 × 9 | 162 | 286 | 124 |
+| 9 | 4 × 9 | 324 | 719 | 395 |
+| 10 | 9 × 9 | 729 | 1842 | 1113 |
+
+The enneagrams never overlap, but only System 4 is all enneagram. The two terms left over in System 5 are bridges, `((()()) (()))` and `(((())) (()))`. After that, a term left over is O or S of one left over in the System before, or a new bridge.
+
 ### As atoms
 
 `atomspace/system6_terms.scm` holds the 48 terms as OpenCog Atomese, 363 atoms in all. Each term is a `ConceptNode "matula:<M>"` with its Matula number, bracket form, prime exponents, the partition its branches make, and the free tree it belongs to.
@@ -153,8 +171,9 @@ The file has been read with Guile, but not yet loaded into an AtomSpace.
 python3 -m torch_nnn.algebra                    # table of Systems 2 to 9
 python3 -m torch_nnn.simplex                    # bridges as splits, and the tetrahedron
 python3 -m torch_nnn.ngram                      # the enneagram for n = 2 to 8
+python3 -m torch_nnn.proliferation              # enneagrams of enneagrams, Systems 4 to 10
 python3 tools/ngram_figures.py                  # redraw the two figures above
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_atomese   # checks against direct enumeration
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_atomese torch_nnn.test_proliferation   # checks against direct enumeration
 ```
 
 ## Running it
