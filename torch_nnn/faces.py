@@ -2,7 +2,7 @@
 The terms on the simplex: which face each centre holds.
 
     python3 -m torch_nnn.faces            # the nine terms of System 4
-    python3 -m torch_nnn.faces 6T4-2-2    # one term of System 4, 5 or 6
+    python3 -m torch_nnn.faces 6T4-2-2    # one term of System 4, 5, 6 or 7
     python3 -m torch_nnn.faces --page     # docs/FACES.md
 
 System n has n centres, the corners of a simplex. Any set of corners is a face of it, from the
@@ -35,11 +35,12 @@ from .matula import nth_prime, prime_factorization, prime_index
 from .system5_terms import FUNCTION, SYSTEM_4
 from .system5_terms import ENTRIES as SYSTEM_5_ENTRIES
 from .system6_terms import ENTRIES as SYSTEM_6_ENTRIES
+from .system7_terms import ENTRIES as SYSTEM_7_ENTRIES
 
 Face = FrozenSet[int]
 
 LETTERS = 'vefchtm'       # by number of corners: vertex, edge, face, cell, hypercell and two more
-WORDS = ('vertex', 'edge', 'face', 'cell', 'hypercell')
+WORDS = ('vertex', 'edge', 'face', 'cell', 'hypercell', 'hexatheron')
 
 # Campbell's four terms of System 3, with 1 the idea, 2 the routine and 3 the form
 SYSTEM_3 = {1: '(((1)2)3)', 2: '((1)2)(3)', 3: '((2)(3)1)', 4: '(1)(2)(3)'}
@@ -155,7 +156,7 @@ def _listed(names: Sequence[str]) -> str:
 
 
 def define(term: Term) -> str:
-    """A term said as faces, the largest first. For Systems 4, 5 and 6, whose centres have names."""
+    """A term said as faces, the largest first. For Systems 4 to 7, whose centres have names."""
     faces = held(term)
     names = NAMES[len(faces)]
     said = []
@@ -174,7 +175,7 @@ def define(term: Term) -> str:
 
 TERMS: Dict[str, Tuple[Term, str]] = {
     **{f'T{k}': (parse(SYSTEM_4[k]), FUNCTION[k]) for k in range(9, 0, -1)},
-    **{e.code: (e.term, e.name) for e in (*SYSTEM_5_ENTRIES, *SYSTEM_6_ENTRIES)}}
+    **{e.code: (e.term, e.name) for e in (*SYSTEM_5_ENTRIES, *SYSTEM_6_ENTRIES, *SYSTEM_7_ENTRIES)}}
 CODES: Dict[int, str] = {**{matula(parse(text)): f'S3-{k}' for k, text in SYSTEM_3.items()},
                          **{matula(t): code for code, (t, _) in TERMS.items()}}
 
