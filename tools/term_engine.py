@@ -937,6 +937,20 @@ class Scene:
             best = max(places, key=lambda p: (round(clear(p)), -places.index(p)))
             self.spots.append(best)
             self.d.level(*best, '0')
+        # The levels between one interface and the next, L1, L2 and so on, wherever there is room for them.
+        for r in runs:
+            for j in range(0 if r.space else 1, len(r.ks)):
+                deep = max(c.height for c in r.chain[j].inside)
+                if r.ring and j == len(r.ks) - 1 and not r.space:
+                    places = [r.frame.at(-2 * RING - 8, side * (H / 2 + 24)) for side in (1, -1)]
+                else:
+                    places = [r.frame.at(r.near(j) - out, side * (H / 2 + up)) for side in (1, -1) for out, up in ((30, 22), (12, 26), (40, 6))]
+                for p in places:
+                    if (all(abs(p[0] - q[0]) > 24 or abs(p[1] - q[1]) > 24 for q in self.tracks) and all(math.dist(p, q) > 50 for q in self.spots)
+                            and not any(within(p, shape, 17) for shape in self.solid + self.zones)):
+                        self.spots.append(p)
+                        self.d.level(*p, str(deep))
+                        break
         if not self.closed and self.top:
             for g in self.top.groups:
                 if g.kind == 'triad':
