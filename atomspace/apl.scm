@@ -38,7 +38,7 @@
 (define (tops-of n) (numbers (matching "top-of" x (sequence n))))
 
 (define (term-of-sequence n)
-  "Its code and name if it has 4, 5 or 6 patterns, and its Matula number if not."
+  "Its code and name if it has 4 to 7 patterns, and its Matula number if not. With 7 the name is that of a family."
   (let ((code (matching "has-term-code" (matula-of n) x)))
     (if (null? code)
         (cog-name (matula-of n))

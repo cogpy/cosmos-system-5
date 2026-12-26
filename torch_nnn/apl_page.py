@@ -42,7 +42,7 @@ No random cut reached either number. The sequences are real units of the languag
 
 ## Terms with names in Campbell's Systems
 
-Twelve sequences have 4, 5 or 6 patterns, so their terms are among those of Systems 4, 5 and 6. The first column is the nearest-pattern term and the last is every term the links allow.
+<<COUNT>> sequences have 4 to 7 patterns, so their terms are among those of Systems 4 to 7. The Term column has the nearest-pattern term and the last has every term the links allow. Terms of [System 7](SYSTEM7_TERMS.md) have a family and no name of their own.
 
 <<NAMED>>
 
@@ -104,7 +104,7 @@ def page() -> str:
         tables += [row(g) for g in GROUPS if g.category == category] + ['']
     named = ['| | Sequence | Term | Name | All the links allow |', '|---:|---|---|---|---|']
     for g in GROUPS:
-        if 4 <= len(g.patterns) <= 6:
+        if 4 <= len(g.patterns) <= 7:
             code, name = CODES[matula(term(g.patterns))]
             named.append(f'| {g.number} | {g.heading} | {code} | {name} | {codes(g.patterns)} |')
     lines = []
@@ -119,7 +119,7 @@ def page() -> str:
         'LINKS': f'{sum(map(len, LARGER.values())):,}', 'FIXED': sum(len(shapes(g.patterns)) == 1 for g in GROUPS),
         'CLOSED': real.closed, 'LOOSE': {4: 'four'}[len(loose)],
         'UNSETTLED': ', '.join(map(str, loose[:-1])) + f' and {loose[-1]}', 'TRIALS': f'{TRIALS:,}',
-        'CHANCE': '\n'.join(lines), 'TABLE': '\n'.join(tables).strip(), 'NAMED': '\n'.join(named),
+        'COUNT': {21: 'Nineteen'}[len(named)], 'CHANCE': '\n'.join(lines), 'TABLE': '\n'.join(tables).strip(), 'NAMED': '\n'.join(named),
         'LEAVES': len(TITLES) - len(holding)}
     text = INTRO
     for key, value in parts.items():
