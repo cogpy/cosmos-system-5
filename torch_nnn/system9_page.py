@@ -10,6 +10,7 @@ from .interfaces import NAMES, matula, write
 from .system5_terms import FUNCTION
 from .system7_page import definitions, fill, kinds, places, table
 from .system9_terms import ENTRIES, PLACE
+from .world_axis import label
 
 INTRO = '''# The 719 terms of System 9
 
@@ -52,6 +53,10 @@ In the two that split 4+5, Form is with Host Idea, Creative and Civic. Role is n
 
 Rub out any one centre and a System 8 term is left on the opposite face. No two of the 719 have the same System 8 terms on their nine faces, even without counting how often each appears. Counting vertices, edges and faces alone leaves <<TIES>> of them sharing their counts with another.
 
+## As a world tree
+
+A term is a rooted tree, so it can be read as a column that joins the earth and the sky. [`WORLD_AXIS.md`](WORLD_AXIS.md) does that with numbered motifs from creation myths, and the family pages give the motifs of every term.
+
 ## Writing it again
 
 ```bash
@@ -66,7 +71,7 @@ FAMILY = '''# System 9: the <<NAME>> family
 
 ## The table
 
-The Matula number is the number of the tree. The columns v to z count the centres that hold a vertex, an edge, a face and so on, up to the whole.
+The Matula number is the number of the tree. The columns v to z count the centres that hold a vertex, an edge, a face and so on, up to the whole. The last column has the numbers of the [world-axis motifs](../WORLD_AXIS.md) the term shows.
 
 <<TABLE>>
 
@@ -109,6 +114,6 @@ def pages() -> Dict[str, str]:
     for k in range(9, 0, -1):
         found = [e for e in ENTRIES if e.function == k]
         out[f'system9/T{k}.md'] = fill(FAMILY, {
-            'NAME': FUNCTION[k], 'COUNT': len(found), 'NUMBER': k, 'KINDS': kinds(found), 'TABLE': table(found, 9),
+            'NAME': FUNCTION[k], 'COUNT': len(found), 'NUMBER': k, 'KINDS': kinds(found), 'TABLE': table(found, 9, 'World axis', label),
             'DEFINITIONS': definitions(found)})
     return out

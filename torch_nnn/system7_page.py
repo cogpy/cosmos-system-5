@@ -1,7 +1,7 @@
 """Writes docs/SYSTEM7_TERMS.md. Use python3 -m torch_nnn.system7_terms --page."""
 
 from collections import Counter
-from typing import Dict, Sequence
+from typing import Callable, Dict, Sequence
 
 from .algebra import kind
 from .faces import CODES, LETTERS, SYSTEM_3, Face, define, held, signature, smaller, ties, without
@@ -116,15 +116,16 @@ def places(entries: Sequence[Entry], where: Dict[int, str], form: int) -> str:
     return '\n'.join([f'| Last number | Form({form}) is | Terms |', '|---|---|---:|'] + [f'| {k} | {text} | {count[k]} |' for k, text in where.items()])
 
 
-def table(entries: Sequence[Entry], system: int) -> str:
+def table(entries: Sequence[Entry], system: int, extra: str = '', say: Callable[[int], str] = str) -> str:
+    """One row a term. With extra, a last column of that name, filled by say from the Matula number."""
     letters = ' | '.join(LETTERS[:system])
-    out = [f'| Code | Family | Nesting | Kind | Matula | {letters} | System {system - 1} terms on its faces | One flip away |',
-           '|---|---|---|---|---:|' + '---:|' * system + '---|---|']
+    out = [f'| Code | Family | Nesting | Kind | Matula | {letters} | System {system - 1} terms on its faces | One flip away |' + (f' {extra} |' if extra else ''),
+           '|---|---|---|---|---:|' + '---:|' * system + '---|---|' + ('---|' if extra else '')]
     for e in entries:
         m = matula(e.term)
         near = [CODES[x] for x in dict.fromkeys(flips(m).values()) if x != m]
         counts = ' | '.join(map(str, signature(e.term)))
-        out.append(f"| **{e.code}** | {e.name} | `{write(e.term)}` | {kind(m)} | {m} | {counts} | {smaller(e.term)} | {', '.join(near)} |")
+        out.append(f"| **{e.code}** | {e.name} | `{write(e.term)}` | {kind(m)} | {m} | {counts} | {smaller(e.term)} | {', '.join(near)} |" + (f' {say(m)} |' if extra else ''))
     return '\n'.join(out)
 
 
