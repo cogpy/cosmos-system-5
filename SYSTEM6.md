@@ -217,6 +217,8 @@ The atoms count the root as a node, which Campbell does not count as a centre. S
 
 Both files have been loaded into an AtomSpace built from the source of December 2026. That version no longer has truth values, so the terms are written without them. The answers for all 48 terms, and for every pair of terms, agree with `torch_nnn/flips.py`.
 
+`atomspace/apl_terms.scm` joins Alexander's 36 sequences to their terms, and `atomspace/apl.scm` asks about them. See [`docs/APL_TERMS.md`](docs/APL_TERMS.md).
+
 ```bash
 python3 -m torch_nnn.algebra                    # table of Systems 2 to 9
 python3 -m torch_nnn.flips                      # turning circles inside out, and the groups it makes
