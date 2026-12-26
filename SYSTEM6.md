@@ -139,6 +139,14 @@ Campbell's Form {1, 2, 5} is a corner and Emptiness {4, 7, 8} is the face opposi
 
 ![The enneagram for 9 and for 49 points](docs/figures/enneagram-49.svg)
 
+**The dotted polygon decides the order.** The still points are the corners of a triangle for n = 3, a square for n = 4, and so on. Number its sides from 0. A point on side g, s places along, goes next to side s, place s − g. If s is not bigger than g, its mirror image n² − p does so instead. So the place on one side names the side to go to next, and side and place are the point's two digits in base n.
+
+![The dotted triangle, square and pentagon, and the rings they become when laid flat](docs/figures/dotted-polygon.svg)
+
+The sides also put the cycles in order. Andersen's first, second and third series are the cycles first met on sides 0, 1 and 2. Side k has n − 2 − 3k of them, for any k, which carries his formulas past the three he gives. Laid flat, each side is one ring of the triangle, from the outside in.
+
+A polygon with n sides is also the outline of a simplex with n corners seen flat: the square is a tetrahedron seen edge-on. The rule uses only the polygon, so for the simplex this is a match of shape.
+
 The 49 and the 253 are matches of counts. Which pattern stands on which point is not settled, and the star's own division (127 + 126) is not Alexander's (94 + 110 + 49).
 
 ### Why it repeats every third System
@@ -201,7 +209,7 @@ python3 -m torch_nnn.proliferation              # enneagrams of enneagrams, Syst
 python3 -m torch_nnn.system5_terms 5T1-2        # what a System 5 term does; no code gives all 20
 python3 -m torch_nnn.system6_terms 6T4-2-2      # the same for System 6
 python3 tools/term_diagrams.py                  # redraw the System 5 and 6 terms
-python3 tools/ngram_figures.py                  # redraw the two figures above
+python3 tools/ngram_figures.py                  # redraw the three enneagram figures
 python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_term_diagrams   # checks against direct enumeration
 ```
 

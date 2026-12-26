@@ -3,10 +3,34 @@
 import unittest
 
 from .ngram import (
-    cycles, di_mensions, divisor, hands, informing, place, point, remainder_cycles, side, star, tri_mensions, turn,
+    cycles, di_mensions, divisor, hands, informing, next_point, place, point, remainder_cycles, series, side, star,
+    tri_mensions, turn,
 )
 from .simplex import CORNERS, CYCLE, DIMENSIONS, edge, stages
 from .simplex import tri_mensions as products
+
+# Andersen's own table for n = 2 to 11 (2023), cycle by cycle in his order.
+ANDERSEN = {
+    2: '1 3',
+    3: '1 4 2 8 5 7',
+    4: '1 5 3 15 11 13, 2 10 7 14 6 9',
+    5: '1 6 4 24 19 21, 2 12 9 23 13 16, 3 18 14 22 7 11, 8 17',
+    6: '1 7 5 35 29 31, 2 14 11 34 22 25, 3 21 17 33 15 19, 4 28 23 32 8 13, 9 20 10 27 16 26',
+    7: '1 8 6 48 41 43, 2 16 13 47 33 36, 3 24 20 46 25 29, 4 32 27 45 17 22, 5 40 34 44 9 15, 10 23 12 39 26 '
+       '37, 11 31 19 38 18 30',
+    8: '1 9 7 63 55 57, 2 18 15 62 46 49, 3 27 23 61 37 41, 4 36 31 60 28 33, 5 45 39 59 19 25, 6 54 47 58 10 '
+       '17, 11 26 14 53 38 50, 12 35 22 52 29 42, 13 44 30 51 20 34, 21 43',
+    9: '1 10 8 80 71 73, 2 20 17 79 61 64, 3 30 26 78 51 55, 4 40 35 77 41 46, 5 50 44 76 31 37, 6 60 53 75 21 '
+       '28, 7 70 62 74 11 19, 12 29 16 69 52 65, 13 39 25 68 42 56, 14 49 34 67 32 47, 15 59 43 66 22 38, 23 48 '
+       '24 58 33 57',
+    10: '1 11 9 99 89 91, 2 22 19 98 78 81, 3 33 29 97 67 71, 4 44 39 96 56 61, 5 55 49 95 45 51, 6 66 59 94 34 '
+       '41, 7 77 69 93 23 31, 8 88 79 92 12 21, 13 32 18 87 68 82, 14 43 28 86 57 72, 15 54 38 85 46 62, 16 65 '
+       '48 84 35 52, 17 76 58 83 24 42, 25 53 27 75 47 73, 26 64 37 74 36 63',
+    11: '1 12 10 120 109 111, 2 24 21 119 97 100, 3 36 32 118 85 89, 4 48 43 117 73 78, 5 60 54 116 61 67, 6 72 '
+       '65 115 49 56, 7 84 76 114 37 45, 8 96 87 113 25 34, 9 108 98 112 13 23, 14 35 20 107 86 101, 15 47 31 '
+       '106 74 90, 16 59 42 105 62 79, 17 71 53 104 50 68, 18 83 64 103 38 57, 19 95 75 102 26 46, 27 58 30 94 '
+       '63 91, 28 70 41 93 51 80, 29 82 52 92 39 69, 40 81',
+}
 
 FORM, EMPTINESS = frozenset((1, 2, 5)), frozenset((4, 7, 8))
 
@@ -50,18 +74,61 @@ class AnyN(unittest.TestCase):
                     self.assertEqual({sum(t) % (n * n) for t in tri_mensions(points)}, {1, n * n - 1})
 
     def test_andersens_table(self):
-        table = {
-            4: [(1, 5, 3, 15, 11, 13), (2, 10, 7, 14, 6, 9)],
-            5: [(1, 6, 4, 24, 19, 21), (2, 12, 9, 23, 13, 16), (3, 18, 14, 22, 7, 11), (8, 17)],
-            7: [(1, 8, 6, 48, 41, 43), (2, 16, 13, 47, 33, 36), (3, 24, 20, 46, 25, 29), (4, 32, 27, 45, 17, 22),
-                (5, 40, 34, 44, 9, 15), (10, 23, 12, 39, 26, 37), (11, 31, 19, 38, 18, 30)],
-        }
-        for n, rows in table.items():
-            self.assertEqual(cycles(n), rows)
+        self.assertEqual(sum(len(rows.split(', ')) for rows in ANDERSEN.values()), 76)
+        for n, rows in ANDERSEN.items():
+            self.assertEqual(cycles(n), [tuple(map(int, row.split())) for row in rows.split(', ')])
 
     def test_a_short_cycle_has_no_tri_mensions(self):
         with self.assertRaises(ValueError):
             tri_mensions((8, 17))
+
+
+class DottedPolygon(unittest.TestCase):
+    def test_the_side_and_place_give_the_next_point(self):
+        for n in range(2, 81):
+            for c in cycles(n):
+                self.assertEqual([next_point(n, p) for p in c], list(c[1:] + c[:1]))
+
+    def test_the_place_names_the_side_to_go_to(self):
+        for n in range(2, 40):
+            for c in cycles(n):
+                for p in c:
+                    gap, step = divmod(p, n)
+                    if step > gap:
+                        self.assertEqual(divmod(next_point(n, p), n), (step, step - gap))
+
+    def test_the_place_among_moving_points_is_the_remainder(self):
+        for n in range(2, 40):
+            for rs, c in zip(remainder_cycles(n), cycles(n)):
+                self.assertEqual([p - p // n for p in c], list(rs))
+
+    def test_a_series_is_the_cycles_first_met_on_one_side(self):
+        for n in range(2, 81):
+            found = series(n)
+            self.assertEqual(sorted(c for s in found for c in s), sorted(cycles(n)))
+            for k, s in enumerate(found):
+                self.assertEqual({min(c) // n for c in s}, {k})
+                self.assertEqual(len(s), max(n - 2 - 3 * k, 1))
+
+    def test_the_series_are_the_rings_of_the_flat_triangle(self):
+        for n in range(2, 40):
+            for k, s in enumerate(series(n)):
+                for c in s:
+                    self.assertEqual({min(place(n, p)) for p in c if side(n, p) == 0}, {3 * k - (n - 2)})
+
+    def test_andersens_three_series(self):
+        # As he wrote them, with i for n: his first three digits of pattern j
+        his = [lambda i, j: (j, (i + 1) * j, i * j - 1),
+               lambda i, j: (i + j + 2, (i + 1) * (j + 2) - 1, i * (j + 1) - 2),
+               lambda i, j: (2 * i + j + 4, (i + 1) * (j + 4) - 2, i * (j + 2) - 3)]
+        for n in range(3, 40):
+            for k, digits in enumerate(his[:len(series(n))]):
+                full = [c[:3] for c in series(n)[k] if len(c) == 6]
+                self.assertEqual(full, [digits(n, j) for j in range(1, n - 1 - 3 * k)])
+
+    def test_still_points_do_not_move(self):
+        with self.assertRaises(ValueError):
+            next_point(4, 8)
 
 
 class System4(unittest.TestCase):
