@@ -86,11 +86,12 @@ const failed = (payload: unknown): boolean =>
   typeof payload === 'object' && payload !== null && Boolean((payload as { error?: unknown }).error);
 
 interface App extends RequestListener {
+  get(path: string, handler: (req: unknown, res: { json(body: unknown): unknown }) => void): unknown;
   post(path: string, handler: (req: { body: { task?: Task } }, res: { sendStatus(code: number): unknown }) => void): unknown;
 }
 
 /**
- * Connect a service to its bridges. Does nothing unless SYSTEM6_TERM is set, so
+ * Connect a service to its bridges, and let it say which term it is. Does nothing unless SYSTEM6_TERM is set, so
  * System 5 alone behaves as before. Only a closed service accepts reflected work.
  *
  * With a clock (CLOCK_STAGE_MS), a finished result is held until the service's turn
@@ -101,8 +102,9 @@ export function joinSystem6(
   stageMs = stageLength()
 ): void {
   if (!term) return;
-  const { label, copy } = unitFor(term);
+  const { label, title, copy } = unitFor(term);
   serve(app, view.self, term);
+  app.get('/term', (req, res) => res.json({ term, ...title, label: label?.code ?? null, copy }));
   const run = service.process.bind(service);
 
   // Not message.id: some services number requests by the millisecond, so two can share one

@@ -10,7 +10,10 @@ free tree it is a rooting of.
 The atoms count nodes, and Campbell counts centres. The root is a node but not a
 centre, so System n is "system-order-<n+1>": System 6 is order 7, with 48 terms.
 
-The format is that of nestor_matula_atomspace.py. For orders 1 to 6 this writes the
+For Systems 5 and 6 the file ends with the code and name of each term, from
+docs/SYSTEM5_TERMS.md and docs/SYSTEM6_TERMS.md.
+
+The rest is in the format of nestor_matula_atomspace.py. For orders 1 to 6 this writes the
 same atoms in the same order as its output, less that file's closing block of
 R_CS / R_SA / R_AC balances and drift, which does not come from the trees.
 """
@@ -19,6 +22,8 @@ import sys
 from collections import defaultdict
 from typing import Dict, Iterator, List, Tuple
 
+from . import system5_terms, system6_terms
+from .interfaces import matula
 from .matula import MatulaNode, enumerate_matula_trees, nth_prime, prime_factorization, prime_index
 
 Partition = Tuple[int, ...]
@@ -127,8 +132,15 @@ def order_atoms(nodes: int) -> List[str]:
     return out
 
 
+def title_atoms(n: int) -> List[str]:
+    """The code and name of each term, for the two Systems that have them."""
+    entries = {5: system5_terms.ENTRIES, 6: system6_terms.ENTRIES}.get(n, [])
+    return [evaluation(predicate, f'matula:{matula(e.term)}', text)
+            for e in sorted(entries, key=lambda e: matula(e.term)) for predicate, text in (('has-term-code', e.code), ('has-term-name', e.name))]
+
+
 def system_file(n: int) -> str:
-    atoms = order_atoms(n + 1)
+    atoms = order_atoms(n + 1) + title_atoms(n)
     return (f';;; The terms of Campbell\'s System {n}: rooted trees with {n + 1} nodes, so "system-order-{n + 1}".\n'
             f';;; Written by python3 -m torch_nnn.atomese {n}. {len(atoms)} atoms.\n'
             '(use-modules (opencog))\n\n' + '\n'.join(atoms) + '\n')

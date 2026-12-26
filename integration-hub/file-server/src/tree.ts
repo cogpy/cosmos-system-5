@@ -45,13 +45,15 @@ const describe = (unit: Unit, host: Host) => lines(
   `term ${unit.term}`,
   `kind ${kindOf(unit.term)}`,
   `copy ${unit.copy ?? 'none, joins open and closed'}`,
-  `label ${unit.label ? `${unit.label.code} ${unit.label.name}` : 'none, a System 6 term'}`,
+  `code ${unit.title.code}`,
+  `name ${unit.title.name}`,
+  `label ${unit.label ? `${unit.label.code} ${unit.label.name}` : 'none, joins the two copies'}`,
   `runs ${nameOf(unit, host)} ${unit.type}`
 );
 
 const listing = (places: Place[]) => lines(...places.map(p => {
   const unit = unitFor(p.term);
-  return [`${p.host}/${p.term}`, unit.label?.code ?? '-', nameOf(unit, p.host)].join(' ');
+  return [`${p.host}/${p.term}`, unit.title.code, unit.label?.code ?? '-', nameOf(unit, p.host)].join(' ');
 }));
 
 function unitDir(unit: Unit, host: Host, peer: Host, ask: Ask): Dir {

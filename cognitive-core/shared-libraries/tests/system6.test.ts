@@ -1,4 +1,4 @@
-import { UNITS, children, graft, inputsOf, kindOf, labelOf, nameOf, place, prime, prune, terms, unitFor } from '../src/system6';
+import { UNITS, children, graft, inputsOf, kindOf, labelOf, nameOf, place, prime, prune, terms, titleOf, unitFor } from '../src/system6';
 
 const ofKind = (system: number, kind: string) => terms(system).filter(m => kindOf(m) === kind);
 
@@ -86,7 +86,19 @@ describe('deployment', () => {
     expect(() => labelOf(12)).toThrow(RangeError);
   });
 
+  test('every unit has a System 6 code of its own, which agrees with its kind and label', () => {
+    expect(new Set(UNITS.map(u => u.title.code)).size).toBe(48);
+    expect(unitFor(35).title.code).toBe('6T4-2-2');
+    for (const { term, title, label, inputs } of UNITS) {
+      const [, first, , last] = title.code.match(/^6T(\d)-(\d)-(\d)$/)!.map(Number);
+      expect(last === 1).toBe(kindOf(term) === 'closed'); // Form(6) round everything
+      // 2S is the exception: Campbell drew that nesting as T1-2
+      if (label && inputs.length === 0) expect(first).toBe(label.code === '2S' ? 1 : Number(label.code[0]));
+    }
+  });
+
   test('rejects numbers outside System 6', () => {
     expect(() => unitFor(9)).toThrow(RangeError);
+    expect(() => titleOf(9)).toThrow(RangeError);
   });
 });

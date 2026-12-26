@@ -4,6 +4,7 @@ The 48 terms of System 6, by the rule that gives System 5.
     python3 -m torch_nnn.system6_terms              # every term, as Markdown
     python3 -m torch_nnn.system6_terms 6T1-2-3      # one term
     python3 -m torch_nnn.system6_terms --page       # docs/SYSTEM6_TERMS.md
+    python3 -m torch_nnn.system6_terms --ts         # cognitive-core/shared-libraries/src/system6-terms.ts
 
 Campbell drew no System 6 term. The nestings are certain: they are the 48 rooted trees
 with seven nodes. The numbers on them, the codes and the words are carried on from
@@ -99,6 +100,14 @@ def describe(e: Entry, lead: int = 1, picture: bool = False) -> str:
     return '\n'.join(lines + ([end, ''] if end else []))
 
 
+def typescript() -> str:
+    """The codes and names for the running services, by Matula number."""
+    rows = ''.join(f"  {matula(e.term)}: {{ code: '{e.code}', name: '{e.name}' }},\n" for e in sorted(ENTRIES, key=lambda e: matula(e.term)))
+    return ('/**\n * The code and name of each System 6 term, by Matula number. See docs/SYSTEM6_TERMS.md.\n'
+            ' * Written by python3 -m torch_nnn.system6_terms --ts. Do not edit.\n */\n'
+            f'export const TITLES: Readonly<Record<number, {{ code: string; name: string }}>> = {{\n{rows}}};\n')
+
+
 def page() -> str:
     rows = ['| Code | Name | Nesting | Kind | Matula number | R | P |', '|---|---|---|---|---|---|---|']
     for e in ENTRIES:
@@ -180,6 +189,9 @@ python3 -m torch_nnn.system6_terms --page > docs/SYSTEM6_TERMS.md
 def main() -> None:
     if sys.argv[1:] == ['--page']:
         sys.stdout.write(page())
+        return
+    if sys.argv[1:] == ['--ts']:
+        sys.stdout.write(typescript())
         return
     for code in sys.argv[1:] or list(TERMS_6):
         print(describe(TERMS_6[code]))

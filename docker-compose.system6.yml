@@ -115,7 +115,7 @@ services:
 
   # --- Bridges between the copies ---
 
-  # 25 joins 30, 47
+  # 25 6T5-2-2 joins 30, 47
   bridge-25:
     build:
       context: .
@@ -132,7 +132,7 @@ services:
       - cognitive-network
       - closed-network
 
-  # 27 joins 36, 61
+  # 27 6T3-3-2 joins 36, 61
   bridge-27:
     build:
       context: .
@@ -149,7 +149,7 @@ services:
       - cognitive-network
       - closed-network
 
-  # 33 joins 30, 44, 47, 79
+  # 33 6T9-3-2 joins 30, 44, 47, 79
   bridge-33:
     build:
       context: .
@@ -166,7 +166,7 @@ services:
       - cognitive-network
       - closed-network
 
-  # 35 joins 30, 42, 47, 73
+  # 35 6T4-2-2 joins 30, 42, 47, 73
   bridge-35:
     build:
       context: .
@@ -183,7 +183,7 @@ services:
       - cognitive-network
       - closed-network
 
-  # 39 joins 30, 42, 47, 52, 73, 101
+  # 39 6T8-3-2 joins 30, 42, 47, 52, 73, 101
   bridge-39:
     build:
       context: .
@@ -200,7 +200,7 @@ services:
       - cognitive-network
       - closed-network
 
-  # 49 joins 42, 73
+  # 49 6T4-2-4 joins 42, 73
   bridge-49:
     build:
       context: .
@@ -217,7 +217,7 @@ services:
       - cognitive-network
       - closed-network
 
-  # 51 joins 30, 47, 68, 139
+  # 51 6T7-3-2 joins 30, 47, 68, 139
   bridge-51:
     build:
       context: .
@@ -234,7 +234,7 @@ services:
       - cognitive-network
       - closed-network
 
-  # 57 joins 42, 73, 76, 163
+  # 57 6T6-3-2 joins 42, 73, 76, 163
   bridge-57:
     build:
       context: .
@@ -253,7 +253,7 @@ services:
 
   # --- Bridges inside the open copy ---
 
-  # 30 joins 36, 40, 46, 58
+  # 30 6T5-3-2 joins 36, 40, 46, 58
   bridge-30:
     build:
       context: .
@@ -269,7 +269,7 @@ services:
     networks:
       - cognitive-network
 
-  # 42 joins 36, 46, 56, 86
+  # 42 6T4-3-2 joins 36, 46, 56, 86
   bridge-42:
     build:
       context: .
@@ -287,7 +287,7 @@ services:
 
   # --- Closed copy ---
 
-  # 47 joins 61, 71, 83, 109
+  # 47 6T5-2-1 joins 61, 71, 83, 109
   bridge-47:
     build:
       context: .
@@ -303,7 +303,7 @@ services:
     networks:
       - closed-network
 
-  # 61
+  # 61 6T3-3-1
   closed-processing-director:
     build:
       context: .
@@ -319,7 +319,7 @@ services:
     networks:
       - closed-network
 
-  # 71
+  # 71 6T5-3-1
   closed-autonomic-processing:
     build:
       context: .
@@ -335,7 +335,7 @@ services:
     networks:
       - closed-network
 
-  # 73 joins 61, 83, 107, 191
+  # 73 6T4-2-1 joins 61, 83, 107, 191
   bridge-73:
     build:
       context: .
@@ -351,7 +351,7 @@ services:
     networks:
       - closed-network
 
-  # 79
+  # 79 6T9-3-1
   closed-cerebral-sales:
     build:
       context: .
@@ -367,7 +367,7 @@ services:
     networks:
       - closed-network
 
-  # 83
+  # 83 6T3-1-1
   closed-thought-service:
     build:
       context: .
@@ -383,7 +383,7 @@ services:
     networks:
       - closed-network
 
-  # 89
+  # 89 6T1-2-1
   closed-autonomic-director:
     build:
       context: .
@@ -399,7 +399,7 @@ services:
     networks:
       - closed-network
 
-  # 101
+  # 101 6T8-3-1
   closed-state-management:
     build:
       context: .
@@ -415,7 +415,7 @@ services:
     networks:
       - closed-network
 
-  # 107
+  # 107 6T4-3-1
   closed-autonomic-organization:
     build:
       context: .
@@ -431,7 +431,7 @@ services:
     networks:
       - closed-network
 
-  # 109
+  # 109 6T5-1-1
   closed-somatic-processing:
     build:
       context: .
@@ -447,7 +447,7 @@ services:
     networks:
       - closed-network
 
-  # 127
+  # 127 6T9-1-1
   closed-cerebral-market:
     build:
       context: .
@@ -463,7 +463,7 @@ services:
     networks:
       - closed-network
 
-  # 131
+  # 131 6T1-3-1
   closed-monitoring:
     build:
       context: .
@@ -479,7 +479,7 @@ services:
     networks:
       - closed-network
 
-  # 139
+  # 139 6T7-3-1
   closed-trigger:
     build:
       context: .
@@ -495,7 +495,7 @@ services:
     networks:
       - closed-network
 
-  # 157
+  # 157 6T2-1-1
   closed-somatic-development:
     build:
       context: .
@@ -511,7 +511,7 @@ services:
     networks:
       - closed-network
 
-  # 163
+  # 163 6T6-3-1
   closed-cerebral-processing:
     build:
       context: .
@@ -527,7 +527,7 @@ services:
     networks:
       - closed-network
 
-  # 179
+  # 179 6T8-1-1
   closed-sensory:
     build:
       context: .
@@ -543,7 +543,7 @@ services:
     networks:
       - closed-network
 
-  # 191
+  # 191 6T4-1-1
   closed-somatic-output:
     build:
       context: .
@@ -559,7 +559,7 @@ services:
     networks:
       - closed-network
 
-  # 241
+  # 241 6T1-1-1
   closed-motor-control:
     build:
       context: .
@@ -575,7 +575,7 @@ services:
     networks:
       - closed-network
 
-  # 277
+  # 277 6T7-1-1
   closed-somatic-treasury:
     build:
       context: .
@@ -591,7 +591,7 @@ services:
     networks:
       - closed-network
 
-  # 331
+  # 331 6T6-1-1
   closed-cerebral-output:
     build:
       context: .
