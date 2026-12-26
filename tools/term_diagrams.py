@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Draws any System 2 to 5 term in Campbell's style, from its nesting alone.
+Draws any System 2 to 6 term in Campbell's style, from its nesting alone.
 
-    python3 tools/term_diagrams.py                     # all of System 5, into docs/figures/system5/
+    python3 tools/term_diagrams.py                     # all of Systems 5 and 6, into docs/figures/
     python3 tools/term_diagrams.py '((5)4)(1)(2)(3)'   # one term, as SVG on standard output
 
 The passive view is the nested circles. The active view is laid out by what faces what:
@@ -14,6 +14,7 @@ The passive view is the nested circles. The active view is laid out by what face
     around     a centre holding all of the above is a plate they project through to D
 
 torch_nnn/interfaces.py says which relations there are. This file only places them.
+What only System 6 needs is in term_diagrams6.py.
 Sizes and shading are measured from Figures 29 to 41 of Fisherman's Guide and from
 Campbell's System 5 drawings.
 """
@@ -21,10 +22,13 @@ Campbell's System 5 drawings.
 import math
 import os
 import sys
-from typing import Dict, List, Optional, Sequence, Tuple
+from typing import TYPE_CHECKING, Dict, List, Optional, Sequence, Tuple
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-from torch_nnn.interfaces import Analysis, Centre, Term, analyse, parse, write  # noqa: E402
+from torch_nnn.interfaces import Analysis, Centre, Term, analyse, centres, parse, write  # noqa: E402
+
+if TYPE_CHECKING:
+    from term_diagrams6 import Answer
 
 Point = Tuple[float, float]
 
@@ -304,15 +308,30 @@ def spots(members: Sequence[Centre], open_space: bool = False) -> Tuple[List[Tup
     if len(members) == 3 and not held:
         return [(free[2], (-.46, 0, .25, .31)), (free[0], (.12, -.44, .25, .31)), (free[1], (.12, .44, .25, .31))], (.66, 0)
     if len(members) == 3 and len(held) == 1:
+        if held[0].height > 3 or len(chain_of(held[0])[-1].inside) > 1 and held[0].height > 2 or len(held[0].inside) > 2:
+            return [(held[0], (-.30, 0, .62, .72)), (free[0], (.62, -.46, .20, .27)), (free[1], (.62, .46, .20, .27))], (.84, 0)
         return [(held[0], (-.38, 0, .50, .62)), (free[0], (.44, -.46, .22, .29)), (free[1], (.44, .46, .22, .29))], (.80, 0)
+    if len(members) == 3 and len(held) == 3:
+        a, b, c = sorted(held, key=lambda c: -max(k.n for k in walk(c)))
+        return [(a, (-.44, -.34, .42, .52)), (b, (.44, -.34, .42, .52)), (c, (0, .52, .42, .40))], (0, -.8)
     if len(members) == 3:
         a, b = sorted(held, key=lambda c: -max(k.n for k in walk(c)))
         return [(a, (-.46, -.12, .40, .60)), (b, (.46, -.12, .40, .60)), (free[0], (0, .70, .17, .22))], (0, -.8)
     if len(members) == 4 and not held:
         return [(c, (x, y, .20, .28)) for c, (x, y) in zip(free, ((-.37, -.42), (.37, -.42), (-.37, .42), (.37, .42)))], (0, 0)
+    if len(members) == 4 and len(held) == 1 and (held[0].height > 2 or len(held[0].inside) > 1):
+        return [(held[0], (-.34, -.10, .52, .62)), (free[0], (.58, -.42, .20, .28)), (free[1], (.40, .62, .18, .25)), (free[2], (.76, .30, .17, .25))], (0, .84)
     if len(members) == 4 and len(held) == 1:
         return [(held[0], (0, 0, .34, .40)), (free[0], (-.62, -.27, .16, .28)), (free[1], (-.62, .31, .16, .28)),
                 (free[2], (.68, .02, .16, .28))], (0, .8)
+    if len(members) == 4 and len(held) == 2:
+        a, b = sorted(held, key=lambda c: -max(k.n for k in walk(c)))
+        return [(a, (-.44, -.30, .40, .54)), (b, (.44, -.30, .40, .54)), (free[0], (-.26, .58, .19, .25)), (free[1], (.26, .58, .19, .25))], (0, .86)
+    if len(members) == 5 and len(held) == 1:
+        return [(held[0], (.42, .48, .34, .40)), (free[0], (-.18, -.26, .26, .17)), (free[1], (-.18, .22, .26, .17)),
+                (free[2], (-.74, 0, .16, .28)), (free[3], (.44, -.46, .18, .29))], (.82, -.06)
+    if len(members) == 6 and not held:
+        return [(c, (x, y, .20, .25)) for c, (x, y) in zip(free, ((-.44, -.56), (-.72, .12), (-.22, .20), (.44, -.56), (.22, .20), (.72, .12)))], (0, .76)
     if len(members) == 5 and not held:
         at = {0: (-.18, -.20, .28, .17), 1: (-.15, .27, .28, .17), 2: (-.72, 0, .17, .29), 3: (.42, -.46, .17, .29), 4: (.39, .53, .17, .29)}
         return [(c, at[i]) for i, c in enumerate(free)], (.8, 0)
@@ -443,8 +462,12 @@ class Row:
             d.level(self.end + (56 if above else 44), 22 if above else H - 28, '0')
 
 
-def projections(d: Drawing, row: Row, floors: Sequence[int], ways: Sequence[Tuple[Sequence[int], float, str]], name: Dict, named: bool = False) -> None:
+def projections(d: Drawing, row: Row, floors: Sequence[int], ways: Sequence[Tuple[Sequence[int], float, str]], name: Dict, named: bool = False,
+                answer: Optional['Answer'] = None) -> None:
     """Lines that turn down in the gap and go out through the plates below. ways: (path in the row, y, side)."""
+    if answer:
+        answer.draw(d, row, floors, ways, name)
+        return
     mid = (row.gap0 + row.gap1) / 2
     y = H + 46
     lefts = [w for w in ways if w[2] == 'l']
@@ -493,13 +516,13 @@ def draw_chain(d: Drawing, ks: Sequence[int]) -> None:
     d.level(row.end + 40, H - 40, 'D')
 
 
-def draw_row(d: Drawing, a: Analysis, left: List[int], right: List[int], floors: List[int]) -> None:
+def draw_row(d: Drawing, a: Analysis, left: List[int], right: List[int], floors: List[int], answer: Optional['Answer'] = None) -> None:
     """Two chains facing: Terms 5 and 8, and 3 when the walls coalesce."""
     name = paths(a)
     joined = any(r.kind == 'coalescence' for r in a.relations)
-    row = Row(d, left, right, gap=0 if joined else 96 if floors else 0 if len(left + right) == 3 else GAP, joined=joined)
+    row = Row(d, left, right, gap=0 if joined else 150 if answer else 96 if floors else 0 if len(left + right) == 3 else GAP, joined=joined)
     there, back = tuple(left + right[::-1]), tuple(right + left[::-1])
-    step = 46 if joined else 34
+    step = 46 if joined else 42 if answer else 34
     row.through(there, YC - step)
     row.through(back, YC + step)
     row.over(YC - step, name[there], up=True, rise=70 if joined else 0, tag=.68 if joined else .36, color=INK if joined else '')
@@ -518,8 +541,11 @@ def draw_row(d: Drawing, a: Analysis, left: List[int], right: List[int], floors:
         row.over(YC + step, name[back], up=False, head=.46, head_x=(row.gap0 + row.gap1) / 2 - 172 if floors else None)
     row.levels(enclosed=bool(floors) and not joined, above=joined)
     if floors:
-        ways = [(left, YC if not joined else YC - 18, 'l'), (right, YC if not joined else YC + 18, 'r')]
-        projections(d, row, floors, ways, name)
+        apart = 18 if joined else 14 if answer else 0
+        ways = [(left, YC - apart, 'l'), (right, YC + (apart if joined else -apart), 'r')]
+        projections(d, row, floors, ways, name, answer=answer)
+        if answer:
+            return
         for seq, x, y, s in ((left, 0, ways[0][1], -1), (right, row.end, ways[1][1], 1)):
             stub = 88 if joined else 46                  # past the loops that start beside it
             d.line((x + s * stub, y), (x, y), heads=())
@@ -553,11 +579,12 @@ def draw_stack_chain(d: Drawing, a: Analysis, pair: List[int], ks: List[int]) ->
     d.level(row.end + 40, H - 34, 'D')
 
 
-def draw_stack_row(d: Drawing, a: Analysis, pair: List[int], left: List[int], right: List[int], floors: List[int]) -> None:
+def draw_stack_row(d: Drawing, a: Analysis, pair: List[int], left: List[int], right: List[int], floors: List[int],
+                   answer: Optional['Answer'] = None) -> None:
     """A coalesced pair behind a wall that faces something: Term 4."""
     name = paths(a)
     joined = any(r.kind == 'coalescence' for r in a.relations)
-    row = Row(d, left, right, gap=0 if joined else 132 if floors else GAP, joined=joined)
+    row = Row(d, left, right, gap=0 if joined else 160 if answer else 132 if floors else GAP, joined=joined)
     x = -226.0 if joined or floors else -186.0
     d.stack(x, YC, *pair)
     top, low = pair
@@ -608,16 +635,19 @@ def draw_stack_row(d: Drawing, a: Analysis, pair: List[int], left: List[int], ri
             d.tag(x + 112, YC + s * 184, name[(wall, inner, k)])
     if floors:
         ways = [((top, *left), YC - 25, 'l'), ((low, *left), YC + 25, 'l'), (tuple(right), YC + 25, 'r')]
-        projections(d, row, floors, ways, name, named=True)
+        if answer:
+            answer.stack = x
+        projections(d, row, floors, ways, name, named=True, answer=answer)
         for s in (-1, 1):
             y = YC + s * 25
             d.line((x + 40, YC + s * 57), (x + 110, YC + s * 40), (0, y), heads=())
-        d.line((end + 46, YC + 25), (end, YC + 25), heads=())
+        if not answer:
+            d.line((end + 46, YC + 25), (end, YC + 25), heads=())
     d.level(x - 100, YC - 146, '0')
     d.level(x - 100, YC + 148, '0')
     d.level(x - 158, YC, '1')
     for i in range(1, len(left) + (1 if floors else 0)):
-        d.level(i * W - 34, H + 20, f'{i}\u2032')
+        d.level(*((-26, H - 6) if joined and floors else (i * W - 34, H + 20)), f'{i}\u2032')
     for i in range(1, len(right)):
         d.level(end - i * W + (62 if joined else 40), H + (6 if joined else 20), str(i))
     d.level(end + 40, YC - 92, '0')
@@ -800,13 +830,13 @@ def ring_levels(d: Drawing, t: Triad) -> None:
     for k, deg in t.where.items():
         x, y = t.back[k]
         far = math.hypot(x, y)
-        turn = {180.0: -1, -150.0: -1, -30.0: 1}.get(deg, 0)
+        turn = {180.0: -1, -150.0: -1, -30.0: 1, -60.0: 1, 90.0: 1}.get(deg, 0)
         if t.members[k].inside:
             deep = len(chain_of(t.members[k])) - 1
             d.level(*polar(t.R + 72, deg + turn * 28), str(deep))
             for i in range(1, deep):
                 d.level(*polar(t.R + 72 + 122 * (deep - i), deg - turn * 24), str(i))
-            d.level(*polar(far + 48, deg + turn * (16 if deg != 180.0 else 13)), '0')
+            d.level(*polar(far + 48, deg + turn * {180.0: 13, 90.0: 27}.get(deg, 16)), '0')
         elif deg in (-60.0, 60.0):
             d.level(206, 216 * (1 if deg > 0 else -1), '0')
         elif deg == 180.0:
@@ -819,7 +849,7 @@ def ring_levels(d: Drawing, t: Triad) -> None:
 
 # the rest ----------------------------------------------------------------------
 
-def draw_pairs(d: Drawing, a: Analysis, rows: List[Tuple[int, int]], floors: List[int]) -> None:
+def draw_pairs(d: Drawing, a: Analysis, rows: List[Tuple[int, int]], floors: List[int], answer: Optional['Answer'] = None) -> None:
     """Two pairs across the Perceptual Axis: Term 1. With one row, System 2's subjective mode."""
     two = len(rows) > 1
     d.pair(0, 0, 0, 0, rows)
@@ -858,6 +888,9 @@ def draw_pairs(d: Drawing, a: Analysis, rows: List[Tuple[int, int]], floors: Lis
         for x in (-54, -22, 22, 54):
             d.line((x, top + i * 132 + 48), (x, top + (i + 1) * 132), heads=())
     end = top + 132 * len(floors)
+    if answer:
+        answer.under_pairs(d, a, rows, end)
+        return
     name = {r.path[0]: r.label for r in a.relations if r.kind == 'projection'}
     for x, k, long in ((-54, rows[0][0], 0), (-22, rows[1][0], 40), (22, rows[1][1], 40), (54, rows[0][1], 0)):
         d.line((x, end), (x, end + 54 + long), size=.85)
@@ -1059,6 +1092,9 @@ def draw_row_facing(d: Drawing, a: Analysis, left: List[int], right: List[int], 
 
 def active(term: Term, lead: int = 1) -> Drawing:
     """Chooses the layout from what shares each space."""
+    if sum(1 for _ in centres(term)) == 6:
+        import term_diagrams6
+        return term_diagrams6.active(term, lead)
     d, a = Drawing(), analyse(term, lead)
     around: List[int] = []
     core = term
@@ -1139,12 +1175,13 @@ def main() -> None:
         for text in sys.argv[1:]:
             sys.stdout.write(figure(parse(text)))
         return
-    from torch_nnn.system5_terms import ENTRIES
-    folder = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs', 'figures', 'system5')
-    os.makedirs(folder, exist_ok=True)
-    for e in ENTRIES:
-        with open(os.path.join(folder, f'{e.code}.svg'), 'w') as f:
-            f.write(figure(e.term, f'{e.code} {e.name}'))
+    from torch_nnn import system5_terms, system6_terms
+    for system, terms in ((5, system5_terms), (6, system6_terms)):
+        folder = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs', 'figures', f'system{system}')
+        os.makedirs(folder, exist_ok=True)
+        for e in terms.ENTRIES:
+            with open(os.path.join(folder, f'{e.code}.svg'), 'w') as f:
+                f.write(figure(e.term, f'{e.code} {e.name}'))
 
 
 if __name__ == '__main__':

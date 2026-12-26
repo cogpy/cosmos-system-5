@@ -163,9 +163,15 @@ The enneagrams never overlap, but only System 4 is all enneagram. The two terms 
 
 [`docs/SYSTEM5_TERMS.md`](docs/SYSTEM5_TERMS.md) gives every System 5 term a code, a name, its two drawings and its relations. Campbell drew four of them. The others are worked out from those four and from his System 4.
 
-`torch_nnn/interfaces.py` works out which centres face each other in a nesting, and so which relational wholes (R) and projections (P) it has. `tools/term_diagrams.py` draws any System 2 to 5 term in his style.
+`torch_nnn/interfaces.py` works out which centres face each other in a nesting, and so which relational wholes (R) and projections (P) it has. `tools/term_diagrams.py` draws any System 2 to 6 term in his style.
 
 The labels used elsewhere on this page translate like this: `4O` is 5T4-1, with (5) round Term 4, and `4S` is 5T4-3, with (5) apart. The exception is `2S`. Its nesting is the one Campbell drew as T1-2. The two bridges `X1` and `X2` are 5T4-2 and 5T5-2.
+
+### The 48 terms of System 6
+
+[`docs/SYSTEM6_TERMS.md`](docs/SYSTEM6_TERMS.md) does the same for System 6. Campbell drew none of these, so nothing on that page could be checked against him. The 48 nestings are certain. The numbers, names, relations and drawings are carried on from System 5.
+
+A code is a System 5 code with one more number for where Form(6) is. 6T4-2-2 is 5T4-2 with (6) inside Routines(5), and runs as `bridge-35`.
 
 ### As atoms
 
@@ -181,9 +187,10 @@ python3 -m torch_nnn.simplex                    # bridges as splits, and the tet
 python3 -m torch_nnn.ngram                      # the enneagram for n = 2 to 8
 python3 -m torch_nnn.proliferation              # enneagrams of enneagrams, Systems 4 to 10
 python3 -m torch_nnn.system5_terms 5T1-2        # what a System 5 term does; no code gives all 20
-python3 tools/term_diagrams.py                  # redraw the System 5 terms
+python3 -m torch_nnn.system6_terms 6T4-2-2      # the same for System 6
+python3 tools/term_diagrams.py                  # redraw the System 5 and 6 terms
 python3 tools/ngram_figures.py                  # redraw the two figures above
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_term_diagrams   # checks against direct enumeration
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_term_diagrams   # checks against direct enumeration
 ```
 
 ## Running it
