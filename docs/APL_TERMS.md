@@ -82,7 +82,7 @@ No random cut reached either number. The sequences are real units of the languag
 
 ## Terms with names in Campbell's Systems
 
-Nineteen sequences have 4 to 7 patterns, so their terms are among those of Systems 4 to 7. The Term column has the nearest-pattern term and the last has every term the links allow. Terms of [System 7](SYSTEM7_TERMS.md) have a family and no name of their own.
+Twenty-six sequences have 4 to 8 patterns, so their terms are among those of Systems 4 to 8. The Term column has the nearest-pattern term and the last has every term the links allow. Terms of [System 7](SYSTEM7_TERMS.md) and [System 8](SYSTEM8_TERMS.md) have a family and no name of their own.
 
 | | Sequence | Term | Name | All the links allow |
 |---:|---|---|---|---|
@@ -93,17 +93,24 @@ Nineteen sequences have 4 to 7 patterns, so their terms are among those of Syste
 | 6 | Character of local environments | 7T3-3-3-3 | Idea Transference family | 7T3-3-3-3 |
 | 7 | Local centers | 7T7-1-1-3 | Quantized Memory family | 7T1-2-1-3, 7T3-1-1-3, 7T3-3-1-3, 7T4-1-1-3, 7T4-2-1-3, 7T4-3-1-3, 7T5-2-1-3, 7T5-3-1-3, 7T7-1-1-3, 7T7-3-1-3, 7T8-1-1-3, 7T8-3-1-3, 7T9-3-1-3 |
 | 8 | Housing | 6T7-3-2 | Quantized Memory, Facing Routines, Routines Filled by Form | 6T4-1-3, 6T4-2-4, 6T6-3-2, 6T7-3-2, 6T8-3-2 |
+| 9 | Work | 8T3-3-3-3-2 | Idea Transference family | 8T3-3-3-3-2, 8T4-3-3-3-2 |
+| 12 | Local common land | 8T6-3-3-3-1 | Corporeal Body family | 8T1-3-3-2-1, 8T1-3-3-3-1, 8T4-3-3-3-1, 8T6-3-3-3-1 |
 | 13 | Transformation of the family | 5T5-1 | Physical Action, Host Intention Fueled by Emotion | 5T1-1, 5T2-1, 5T3-1, 5T4-1, 5T5-1 |
 | 14 | Transformation of work and learning | 7T3-1-3-3 | Idea Transference family | 7T2-1-3-3, 7T3-1-3-3 |
+| 15 | Transformation of local shops and gathering places | 8T3-3-3-3-3 | Idea Transference family | 8T3-3-3-3-3 |
 | 17 | The position of individual buildings | 6T7-1-1 | Quantized Memory, Held in Routines, Within the Body | 6T1-2-1, 6T3-1-1, 6T3-3-1, 6T4-1-1, 6T4-2-1, 6T4-3-1, 6T5-2-1, 6T5-3-1, 6T7-1-1, 6T7-3-1, 6T8-1-1, 6T8-3-1, 6T9-3-1 |
+| 19 | Paths and squares | 8T8-3-1-1-1 | Balanced Response family | 8T1-1-1-3-1, 8T1-1-3-1-1, 8T1-2-1-1-1, 8T1-3-1-1-1, 8T2-1-1-3-1, 8T2-1-3-1-1, 8T3-1-1-3-1, 8T3-1-3-1-1, 8T3-3-1-1-1, 8T4-1-1-3-1, 8T4-1-3-1-1, 8T4-1-3-2-1, 8T4-3-1-1-1, 8T5-1-1-3-1, 8T5-1-3-2-1, 8T5-2-1-1-1, 8T5-2-2-2-1, 8T5-2-2-4-1, 8T5-3-1-1-1, 8T6-1-3-2-1, 8T6-3-1-3-1, 8T7-3-1-3-1, 8T8-1-1-3-1, 8T8-1-3-2-1, 8T8-3-1-1-1, 8T8-3-1-3-1, 8T9-1-3-2-1 |
 | 22 | The most important areas and rooms (in offices, workshops and public buildings) | 7T7-3-2-1 | Quantized Memory family | 7T1-3-2-1, 7T3-3-2-1, 7T3-3-3-1, 7T4-3-2-1, 7T5-3-2-1, 7T7-3-2-1, 7T8-3-2-1 |
 | 23 | Outbuildings and access to the street and gardens | 6T9-1-1 | Universal Hierarchy, Held in Routines, Within the Body | 6T1-2-1, 6T2-1-1, 6T3-1-1, 6T3-3-1, 6T4-2-1, 6T5-1-1, 6T5-2-1, 6T5-3-1, 6T7-1-1, 6T7-3-1, 6T8-3-1, 6T9-1-1, 6T9-3-1 |
 | 27 | Fine tune the shape and size of rooms and alcoves | 7T8-1-3-3 | Balanced Response family | 7T5-1-3-3, 7T8-1-3-3 |
+| 28 | Give the walls some depth | 8T5-3-3-3-1 | Physical Action family | 8T1-3-3-2-1, 8T1-3-3-3-1, 8T5-3-3-3-1 |
 | 29 | Let the structure grow directly from your plans and your conception of the buildings | T9 | Universal Hierarchy | T6, T7, T8, T9 |
 | 30 | Work out the complete structural layout | 5T9-1 | Primary Universal Term, Universal Hierarchy | 5T2-1, 5T3-1, 5T4-1, 5T5-1, 5T6-1, 5T8-1, 5T9-1 |
 | 31 | Mark the column locations and erect the main frame | 7T5-1-3-1 | Physical Action family | 7T2-1-3-1, 7T4-2-2-1, 7T5-1-3-1 |
 | 32 | Fix the exact positions for openings and frame them | 5T2-1 | Idea Creation from an Emotional Routine | 5T1-1, 5T2-1 |
 | 33 | Put in the following subsidiary patterns | 7T3-3-3-3 | Idea Transference family | 7T3-3-3-3 |
+| 34 | Put in the surfaces and indoor details | 8T5-3-3-3-3 | Physical Action family | 8T3-3-3-3-3, 8T5-3-3-3-3 |
+| 35 | Build outdoor details | 8T9-3-3-3-2 | Universal Hierarchy family | 8T3-1-3-3-3, 8T4-1-3-3-3, 8T7-1-3-3-3, 8T7-3-3-3-2, 8T8-1-3-3-3, 8T8-3-3-3-2, 8T9-3-3-3-2 |
 | 36 | Complete the building | 5T4-2 | Goal Transfer, Organized Input Drawing on Physical Resources | 5T4-2, 5T8-3 |
 
 The match is one of shape. Patterns 205 to 208 can be read as Term 9 because each of them helps to complete the one before. That does not make them about what Campbell's Term 9 is about.

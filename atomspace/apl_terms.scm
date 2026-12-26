@@ -1,5 +1,5 @@
 ;;; The 36 sequences of A Pattern Language joined to Campbell's terms. See docs/APL_TERMS.md.
-;;; Written by python3 -m torch_nnn.apl --atoms. 772 atoms.
+;;; Written by python3 -m torch_nnn.apl --atoms. 786 atoms.
 (use-modules (opencog))
 
 (EvaluationLink
@@ -2124,6 +2124,12 @@
 (EvaluationLink
   (PredicateNode "has-kind")
   (ListLink (ConceptNode "matula:108") (ConceptNode "open")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:108") (ConceptNode "8T3-3-3-3-2")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:108") (ConceptNode "Idea Transference family")))
 (InheritanceLink (ConceptNode "matula:127") (ConceptNode "A000081-order-7"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2138,10 +2144,22 @@
 (EvaluationLink
   (PredicateNode "has-kind")
   (ListLink (ConceptNode "matula:132") (ConceptNode "open")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:132") (ConceptNode "8T9-3-3-3-2")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:132") (ConceptNode "Universal Hierarchy family")))
 (InheritanceLink (ConceptNode "matula:144") (ConceptNode "A000081-order-9"))
 (EvaluationLink
   (PredicateNode "has-kind")
   (ListLink (ConceptNode "matula:144") (ConceptNode "open")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:144") (ConceptNode "8T3-3-3-3-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:144") (ConceptNode "Idea Transference family")))
 (InheritanceLink (ConceptNode "matula:150") (ConceptNode "A000081-order-10"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2150,6 +2168,12 @@
 (EvaluationLink
   (PredicateNode "has-kind")
   (ListLink (ConceptNode "matula:160") (ConceptNode "open")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:160") (ConceptNode "8T5-3-3-3-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:160") (ConceptNode "Physical Action family")))
 (EvaluationLink
   (PredicateNode "flips-to")
   (ListLink (ConceptNode "matula:160") (ConceptNode "matula:409") (NumberNode 2)))
@@ -2198,6 +2222,12 @@
   (PredicateNode "has-kind")
   (ListLink (ConceptNode "matula:409") (ConceptNode "closed")))
 (EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:409") (ConceptNode "8T5-3-3-3-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:409") (ConceptNode "Physical Action family")))
+(EvaluationLink
   (PredicateNode "flips-to")
   (ListLink (ConceptNode "matula:409") (ConceptNode "matula:160") (NumberNode 409)))
 (InheritanceLink (ConceptNode "matula:442") (ConceptNode "A000081-order-10"))
@@ -2218,6 +2248,12 @@
 (EvaluationLink
   (PredicateNode "has-kind")
   (ListLink (ConceptNode "matula:881") (ConceptNode "closed")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:881") (ConceptNode "8T6-3-3-3-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:881") (ConceptNode "Corporeal Body family")))
 (InheritanceLink (ConceptNode "matula:1144") (ConceptNode "A000081-order-12"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2230,6 +2266,12 @@
 (EvaluationLink
   (PredicateNode "has-kind")
   (ListLink (ConceptNode "matula:3943") (ConceptNode "closed")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:3943") (ConceptNode "8T8-3-1-1-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:3943") (ConceptNode "Balanced Response family")))
 (InheritanceLink (ConceptNode "matula:4153") (ConceptNode "A000081-order-11"))
 (EvaluationLink
   (PredicateNode "has-kind")
