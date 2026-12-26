@@ -96,6 +96,7 @@ This is set by `SYSTEM6_HOST` (`a` or `b`) and `SYSTEM6_PEER` (whose open copy t
 | Symmetries of term m | \|Aut(m)\| = ∏ v_p(m)! · \|Aut(branch p)\|^v_p(m), over the primes p of m |
 
 - **Why open and closed are equal:** in a free tree, closed rootings are the orbits of its leaves and open rootings are the orbits of the leaves' neighbors. Leaves that share a neighbor can be swapped, so the orbits match one to one.
+- **Why the terms fall into free trees:** turn a circle inside out, p(a) · b → a · p(b), and a term becomes another rooting of the same free tree. Flips join the 48 terms of System 6 into 11 groups. This is the move Campbell calls a perceptual transposition: see [`docs/FLIPS.md`](docs/FLIPS.md).
 - **Self and other:** Otter's T(x)² − T(x²) counts edges whose two sides differ. T(x²) is the case where both sides are the same tree.
 - **Terms are nested partitions:** a System n term is a partition of n whose parts are partitioned again, all the way down. Cut off at depth 1 only the integer n is left; at depth 2, the ordinary partitions of n. The kind of a term shows in its top partition alone: closed is [n], open has a part 1, a bridge has neither.
 - **Where System 5 departs:** the counts 1, 1, 2, 4, 9 are also the Motzkin numbers. The next Motzkin number is 21, but System 5 has 20.
@@ -209,6 +210,7 @@ The file has been read with Guile, but not yet loaded into an AtomSpace.
 
 ```bash
 python3 -m torch_nnn.algebra                    # table of Systems 2 to 9
+python3 -m torch_nnn.flips                      # turning circles inside out, and the groups it makes
 python3 -m torch_nnn.simplex                    # bridges as splits, and the tetrahedron
 python3 -m torch_nnn.ngram                      # the enneagram for n = 2 to 8
 python3 -m torch_nnn.operations                 # the seven operations that make the terms, and their 49 laws
@@ -221,7 +223,8 @@ python3 tools/term_diagrams.py                  # redraw the System 5 and 6 term
 python3 tools/operations_figure.py              # redraw the two charts of Pattern Dynamics
 python3 tools/ngram_figures.py                  # redraw the three enneagram figures
 python3 tools/apl_figure.py                     # redraw the 36 sequences
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_term_diagrams   # checks against direct enumeration
+python3 tools/flips_figure.py                   # redraw the flips and their groups
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_term_diagrams   # checks against direct enumeration
 ```
 
 ## Running it
