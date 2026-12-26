@@ -128,11 +128,17 @@ Every System 6 term with a code, a name, a passive and an active drawing, and it
 | | System 4 | System 5 | System 6 |
 |---|---|---|---|
 | Idea | 1 | 1 Host Idea | 1 Host Idea |
-| Knowledge | 2 | 2 Conscious, 3 Emotional | 2 Conceptual, 3 Emotional, 4 Somatic |
+| Knowledge | 2 | 2 Conscious, 3 Emotional | 2 Conceptual, 3 Somatic, 4 Emotional |
 | Routine | 3 | 4 Routines | 5 Routines |
 | Form | 4 | 5 Behavioral Form | 6 Behavioral Form |
 
-From System 4 to 5 Campbell divides Knowledge in two. The guess here is that System 6 divides it in three: knowledge of ideas, knowledge of routines and knowledge of form. The three names are not his.
+From System 4 to 5 Campbell divides Knowledge in two. The guess here is that System 6 divides it in three. The new centre breaks out at 2 and pushes the others down, [as at every step](SYSTEM7_TERMS.md#the-centres).
+
+- **Conceptual (2)** is the new one. Campbell expects System 6 to show how the cerebral cortex reflects the world from each person's own perspective.
+- **Somatic (3)** is what is left of Conscious once concepts stand apart: what the body senses, of itself and of what is around it. Campbell says System 5 shows how the autonomic and somatic nervous systems work together, and he ties Emotional to the autonomic one. That leaves Conscious with the somatic, which is a reading, not his words. "Conscious" would no longer tell it from Conceptual, which is conscious too.
+- **Emotional (4)** is his, and it moves from 3 to 4 without changing. On his page for T9-1 emotional patterns fuel Routines, so it stays next to them.
+
+Conceptual and Somatic are this project's names.
 
 ## The codes
 

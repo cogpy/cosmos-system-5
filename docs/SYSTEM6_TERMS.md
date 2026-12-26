@@ -9,11 +9,17 @@ Every System 6 term with a code, a name, a passive and an active drawing, and it
 | | System 4 | System 5 | System 6 |
 |---|---|---|---|
 | Idea | 1 | 1 Host Idea | 1 Host Idea |
-| Knowledge | 2 | 2 Conscious, 3 Emotional | 2 Conceptual, 3 Emotional, 4 Somatic |
+| Knowledge | 2 | 2 Conscious, 3 Emotional | 2 Conceptual, 3 Somatic, 4 Emotional |
 | Routine | 3 | 4 Routines | 5 Routines |
 | Form | 4 | 5 Behavioral Form | 6 Behavioral Form |
 
-From System 4 to 5 Campbell divides Knowledge in two. The guess here is that System 6 divides it in three: knowledge of ideas, knowledge of routines and knowledge of form. The three names are not his.
+From System 4 to 5 Campbell divides Knowledge in two. The guess here is that System 6 divides it in three. The new centre breaks out at 2 and pushes the others down, [as at every step](SYSTEM7_TERMS.md#the-centres).
+
+- **Conceptual (2)** is the new one. Campbell expects System 6 to show how the cerebral cortex reflects the world from each person's own perspective.
+- **Somatic (3)** is what is left of Conscious once concepts stand apart: what the body senses, of itself and of what is around it. Campbell says System 5 shows how the autonomic and somatic nervous systems work together, and he ties Emotional to the autonomic one. That leaves Conscious with the somatic, which is a reading, not his words. "Conscious" would no longer tell it from Conceptual, which is conscious too.
+- **Emotional (4)** is his, and it moves from 3 to 4 without changing. On his page for T9-1 emotional patterns fuel Routines, so it stays next to them.
+
+Conceptual and Somatic are this project's names.
 
 ## The codes
 
@@ -120,7 +126,7 @@ python3 -m torch_nnn.system6_terms --page > docs/SYSTEM6_TERMS.md
 
 `((((((1)2)3)4)5)6)`: 5T9-1 with Form(6) round everything.
 
-Host Idea(1) directs Conceptual Knowledge(2), which directs Emotional Knowledge(3), which directs Somatic Knowledge(4), which directs Routines(5), which directs Behavioral Form(6).
+Host Idea(1) directs Conceptual Knowledge(2), which directs Somatic Knowledge(3), which directs Emotional Knowledge(4), which directs Routines(5), which directs Behavioral Form(6).
 
 ### 6T8-1-1 Balanced Response, Held in Routines, Within the Body
 
@@ -128,11 +134,11 @@ Host Idea(1) directs Conceptual Knowledge(2), which directs Emotional Knowledge(
 
 `(((((4)3)(1)2)5)6)`: 5T8-1 with Form(6) round everything.
 
-Within Conceptual Knowledge(2), Host Idea(1) faces Emotional Knowledge(3) (holding Somatic Knowledge(4)). All of this is within Routines(5), within Behavioral Form(6).
+Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)). All of this is within Routines(5), within Behavioral Form(6).
 
-- **R1** 4 -> 3 -> 1: what the body senses, through emotion, becomes the Host's idea.
-- **R2** 1 -> 3 -> 4: the Host person, through emotion, is bodily sensed.
-- **P1** 4 -> 3 -> 2 -> 5 -> 6 -> D: what the body senses, through emotion, then concepts, then routines, then the body's form, projects outward on its own.
+- **R1** 4 -> 3 -> 1: felt need, through the sense of the body, becomes the Host's idea.
+- **R2** 1 -> 3 -> 4: the Host person, through the sense of the body, is emotionally known.
+- **P1** 4 -> 3 -> 2 -> 5 -> 6 -> D: felt need, through the sense of the body, then concepts, then routines, then the body's form, projects outward on its own.
 - **P2** 1 -> 2 -> 5 -> 6 -> D: the Host person, through concepts, then routines, then the body's form, projects outward on its own.
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
@@ -143,10 +149,10 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conceptua
 
 `(((((3)(4)2)1)5)6)`: 5T7-1 with Form(6) round everything.
 
-Within Conceptual Knowledge(2), Emotional Knowledge(3) is coalesced with Somatic Knowledge(4), so the two share one inside and one outside. All of this is within Host Idea(1), within Routines(5), within Behavioral Form(6).
+Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. All of this is within Host Idea(1), within Routines(5), within Behavioral Form(6).
 
-- **P1** 3 -> 2 -> 1 -> 5 -> 6 -> D: felt need, through concepts, then the Host's idea, then routines, then the body's form, projects outward on its own.
-- **P2** 4 -> 2 -> 1 -> 5 -> 6 -> D: what the body senses, through concepts, then the Host's idea, then routines, then the body's form, projects outward on its own.
+- **P1** 3 -> 2 -> 1 -> 5 -> 6 -> D: what the body senses, through concepts, then the Host's idea, then routines, then the body's form, projects outward on its own.
+- **P2** 4 -> 2 -> 1 -> 5 -> 6 -> D: felt need, through concepts, then the Host's idea, then routines, then the body's form, projects outward on its own.
 
 In the regenerative mode (1) and (2) change places.
 
@@ -156,11 +162,11 @@ In the regenerative mode (1) and (2) change places.
 
 `((((1)(2)(3)4)5)6)`: 5T6-1 with Form(6) round everything.
 
-Within Somatic Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Emotional Knowledge(3) are mutually closed, and linked in pairs both ways. All of this is within Routines(5), within Behavioral Form(6).
+Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) are mutually closed, and linked in pairs both ways. All of this is within Routines(5), within Behavioral Form(6).
 
-- **P1** 1 -> 4 -> 5 -> 6 -> D: the Host person, through the sense of the body, then routines, then the body's form, projects outward on its own.
-- **P2** 2 -> 4 -> 5 -> 6 -> D: what is conceived, through the sense of the body, then routines, then the body's form, projects outward on its own.
-- **P3** 3 -> 4 -> 5 -> 6 -> D: felt need, through the sense of the body, then routines, then the body's form, projects outward on its own.
+- **P1** 1 -> 4 -> 5 -> 6 -> D: the Host person, through emotion, then routines, then the body's form, projects outward on its own.
+- **P2** 2 -> 4 -> 5 -> 6 -> D: what is conceived, through emotion, then routines, then the body's form, projects outward on its own.
+- **P3** 3 -> 4 -> 5 -> 6 -> D: what the body senses, through emotion, then routines, then the body's form, projects outward on its own.
 
 ### 6T5-1-1 Physical Action, Held in Routines, Within the Body
 
@@ -168,12 +174,12 @@ Within Somatic Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Emotional
 
 `(((((1)2)3)(4)5)6)`: 5T5-1 with Form(6) round everything.
 
-Within Routines(5), Emotional Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Somatic Knowledge(4). All of this is within Behavioral Form(6).
+Within Routines(5), Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Emotional Knowledge(4). All of this is within Behavioral Form(6).
 
-- **R1** 4 -> 3 -> 2 -> 1: what the body senses, through emotion, then concepts, becomes the Host's idea.
-- **R2** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then emotion, is bodily sensed.
-- **P1** 4 -> 5 -> 6 -> D: what the body senses, through routines, then the body's form, projects outward on its own.
-- **P2** 1 -> 2 -> 3 -> 5 -> 6 -> D: the Host person, through concepts, then emotion, then routines, then the body's form, projects outward on its own.
+- **R1** 4 -> 3 -> 2 -> 1: felt need, through the sense of the body, then concepts, becomes the Host's idea.
+- **R2** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then the sense of the body, is emotionally known.
+- **P1** 4 -> 5 -> 6 -> D: felt need, through routines, then the body's form, projects outward on its own.
+- **P2** 1 -> 2 -> 3 -> 5 -> 6 -> D: the Host person, through concepts, then the sense of the body, then routines, then the body's form, projects outward on its own.
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
@@ -183,14 +189,14 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conceptua
 
 `((((1)(2)3)(4)5)6)`: 5T4-1 with Form(6) round everything.
 
-Within Emotional Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Routines(5), Emotional Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Somatic Knowledge(4). All of this is within Behavioral Form(6).
+Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Routines(5), Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4). All of this is within Behavioral Form(6).
 
-- **R1** 4 -> 3 -> 1: what the body senses, through emotion, becomes the Host's idea.
-- **R2** 1 -> 3 -> 4: the Host person, through emotion, is bodily sensed.
-- **R3** 2 -> 3 -> 4: what is conceived, through emotion, is bodily sensed.
-- **P1** 4 -> 5 -> 6 -> D: what the body senses, through routines, then the body's form, projects outward on its own.
-- **P2** 1 -> 3 -> 5 -> 6 -> D: the Host person, through emotion, then routines, then the body's form, projects outward on its own.
-- **P3** 2 -> 3 -> 5 -> 6 -> D: what is conceived, through emotion, then routines, then the body's form, projects outward on its own.
+- **R1** 4 -> 3 -> 1: felt need, through the sense of the body, becomes the Host's idea.
+- **R2** 1 -> 3 -> 4: the Host person, through the sense of the body, is emotionally known.
+- **R3** 2 -> 3 -> 4: what is conceived, through the sense of the body, is emotionally known.
+- **P1** 4 -> 5 -> 6 -> D: felt need, through routines, then the body's form, projects outward on its own.
+- **P2** 1 -> 3 -> 5 -> 6 -> D: the Host person, through the sense of the body, then routines, then the body's form, projects outward on its own.
+- **P3** 2 -> 3 -> 5 -> 6 -> D: what is conceived, through the sense of the body, then routines, then the body's form, projects outward on its own.
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
@@ -200,14 +206,14 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conceptua
 
 `((((1)2)((4)3)5)6)`: 5T3-1 with Form(6) round everything.
 
-Within Routines(5), Conceptual Knowledge(2) (holding Host Idea(1)) faces Emotional Knowledge(3) (holding Somatic Knowledge(4)), and the two are partly coalesced. All of this is within Behavioral Form(6).
+Within Routines(5), Conceptual Knowledge(2) (holding Host Idea(1)) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)), and the two are partly coalesced. All of this is within Behavioral Form(6).
 
-- **R1, R2** 3 <-> 2: Emotional Knowledge(3) and Conceptual Knowledge(2) balance each other where they join. No direction is drawn.
-- **R3** 2 -> 3 -> 4: Conceptual Knowledge(2) assimilates Somatic Knowledge(4) by way of Emotional Knowledge(3).
-- **R4** 3 -> 2 -> 1: Emotional Knowledge(3) assimilates Host Idea(1) by way of Conceptual Knowledge(2).
-- **R5** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then emotion, is bodily sensed.
-- **R6** 4 -> 3 -> 2 -> 1: what the body senses, through emotion, then concepts, becomes the Host's idea.
-- **P1** 4 -> 3 -> 5 -> 6 -> D: what the body senses, through emotion, then routines, then the body's form, projects outward on its own.
+- **R1, R2** 3 <-> 2: Somatic Knowledge(3) and Conceptual Knowledge(2) balance each other where they join. No direction is drawn.
+- **R3** 2 -> 3 -> 4: Conceptual Knowledge(2) assimilates Emotional Knowledge(4) by way of Somatic Knowledge(3).
+- **R4** 3 -> 2 -> 1: Somatic Knowledge(3) assimilates Host Idea(1) by way of Conceptual Knowledge(2).
+- **R5** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then the sense of the body, is emotionally known.
+- **R6** 4 -> 3 -> 2 -> 1: felt need, through the sense of the body, then concepts, becomes the Host's idea.
+- **P1** 4 -> 3 -> 5 -> 6 -> D: felt need, through the sense of the body, then routines, then the body's form, projects outward on its own.
 - **P2** 1 -> 2 -> 5 -> 6 -> D: the Host person, through concepts, then routines, then the body's form, projects outward on its own.
 
 ### 6T2-1-1 Idea Creation, Held in Routines, Within the Body
@@ -216,10 +222,10 @@ Within Routines(5), Conceptual Knowledge(2) (holding Host Idea(1)) faces Emotion
 
 `((((4)3)(1)(2)5)6)`: 5T2-1 with Form(6) round everything.
 
-Within Routines(5), Host Idea(1), Conceptual Knowledge(2) and Emotional Knowledge(3) (holding Somatic Knowledge(4)) are mutually closed, and linked in pairs both ways. All of this is within Behavioral Form(6).
+Within Routines(5), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) (holding Emotional Knowledge(4)) are mutually closed, and linked in pairs both ways. All of this is within Behavioral Form(6).
 
-- **R1** 4 -> 3 -> 1: what the body senses, through emotion, becomes the Host's idea.
-- **P1** 4 -> 3 -> 5 -> 6 -> D: what the body senses, through emotion, then routines, then the body's form, projects outward on its own.
+- **R1** 4 -> 3 -> 1: felt need, through the sense of the body, becomes the Host's idea.
+- **P1** 4 -> 3 -> 5 -> 6 -> D: felt need, through the sense of the body, then routines, then the body's form, projects outward on its own.
 - **P2** 1 -> 5 -> 6 -> D: the Host person, through routines, then the body's form, projects outward on its own.
 - **P3** 2 -> 5 -> 6 -> D: what is conceived, through routines, then the body's form, projects outward on its own.
 
@@ -231,12 +237,12 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conceptua
 
 `(((1)(2)(3)(4)5)6)`: 5T1-1 with Form(6) round everything.
 
-Within Routines(5), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Routines(5), Emotional Knowledge(3) is coalesced with Somatic Knowledge(4), so the two share one inside and one outside. Conceptual Knowledge(2) lines up with Emotional Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Somatic Knowledge(4) on the objective side. All of this is within Behavioral Form(6).
+Within Routines(5), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Routines(5), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Conceptual Knowledge(2) lines up with Somatic Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Emotional Knowledge(4) on the objective side. All of this is within Behavioral Form(6).
 
 - **P1** 1 -> 5 -> 6 -> D: the Host person, through routines, then the body's form, projects outward on its own.
 - **P2** 2 -> 5 -> 6 -> D: what is conceived, through routines, then the body's form, projects outward on its own.
-- **P3** 3 -> 5 -> 6 -> D: felt need, through routines, then the body's form, projects outward on its own.
-- **P4** 4 -> 5 -> 6 -> D: what the body senses, through routines, then the body's form, projects outward on its own.
+- **P3** 3 -> 5 -> 6 -> D: what the body senses, through routines, then the body's form, projects outward on its own.
+- **P4** 4 -> 5 -> 6 -> D: felt need, through routines, then the body's form, projects outward on its own.
 
 In the regenerative mode (1) and (2) change places.
 
@@ -246,17 +252,17 @@ In the regenerative mode (1) and (2) change places.
 
 `(((5)4)(1)(2)(3)6)`: 5T1-2 with Form(6) round everything.
 
-Within Behavioral Form(6), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(6), Emotional Knowledge(3) faces Somatic Knowledge(4) (holding Routines(5)).
+Within Behavioral Form(6), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(6), Somatic Knowledge(3) faces Emotional Knowledge(4) (holding Routines(5)).
 
-- **R1** 5 -> 4 -> 3: the patterned routine, through the sense of the body, is emotionally known.
-- **R2** 3 -> 4 -> 5: felt need, through the sense of the body, is directed to a routine.
-- **R3** 5 <-> 4 <-> 3 <-> 2 <-> 1: Host Idea(1) and Conceptual Knowledge(2), coalesced as one, share the inside and outside of Routines(5) and Emotional Knowledge(3), and so join those two across Somatic Knowledge(4).
-- **P1** 5 -> 4 -> 6 -> D: the patterned routine, through the sense of the body, then the body's form, projects outward on its own.
+- **R1** 5 -> 4 -> 3: the patterned routine, through emotion, is bodily sensed.
+- **R2** 3 -> 4 -> 5: what the body senses, through emotion, is directed to a routine.
+- **R3** 5 <-> 4 <-> 3 <-> 2 <-> 1: Host Idea(1) and Conceptual Knowledge(2), coalesced as one, share the inside and outside of Routines(5) and Somatic Knowledge(3), and so join those two across Emotional Knowledge(4).
+- **P1** 5 -> 4 -> 6 -> D: the patterned routine, through emotion, then the body's form, projects outward on its own.
 - **P2** 1 -> 6 -> D: the Host person, through the body's form, projects outward on its own.
 - **P3** 2 -> 6 -> D: what is conceived, through the body's form, projects outward on its own.
-- **P4** 3 -> 6 -> D: felt need, through the body's form, projects outward on its own.
+- **P4** 3 -> 6 -> D: what the body senses, through the body's form, projects outward on its own.
 
-A virtual image stands between Emotional Knowledge(3) and Routines(5), beside Somatic Knowledge(4). In the regenerative mode (1) and (2) change places.
+A virtual image stands between Somatic Knowledge(3) and Routines(5), beside Emotional Knowledge(4). In the regenerative mode (1) and (2) change places.
 
 ### 6T4-2-1 Organized Input, Drawing on Routines, Within the Body
 
@@ -264,18 +270,18 @@ A virtual image stands between Emotional Knowledge(3) and Routines(5), beside So
 
 `(((1)(2)3)((5)4)6)`: 5T4-2 with Form(6) round everything.
 
-Within Emotional Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(6), Emotional Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Somatic Knowledge(4) (holding Routines(5)), and the two are partly coalesced.
+Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(6), Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4) (holding Routines(5)), and the two are partly coalesced.
 
-- **R1, R2** 4 <-> 3: Somatic Knowledge(4) and Emotional Knowledge(3) balance each other where they join. No direction is drawn.
-- **R3** 3 -> 4 -> 5: Emotional Knowledge(3) assimilates Routines(5) by way of Somatic Knowledge(4).
-- **R4** 4 -> 3 -> 1: Somatic Knowledge(4) assimilates Host Idea(1) by way of Emotional Knowledge(3).
-- **R5** 4 -> 3 -> 2: Somatic Knowledge(4) assimilates Conceptual Knowledge(2) by way of Emotional Knowledge(3).
-- **R6** 2 -> 3 -> 4 -> 5: what is conceived, through emotion, then the sense of the body, is directed to a routine.
-- **R7** 1 -> 3 -> 4 -> 5: the Host person, through emotion, then the sense of the body, is directed to a routine.
-- **R8** 5 -> 4 -> 3 -> 1: the patterned routine, through the sense of the body, then emotion, becomes the Host's idea.
-- **P1** 5 -> 4 -> 6 -> D: the patterned routine, through the sense of the body, then the body's form, projects outward on its own.
-- **P2** 1 -> 3 -> 6 -> D: the Host person, through emotion, then the body's form, projects outward on its own.
-- **P3** 2 -> 3 -> 6 -> D: what is conceived, through emotion, then the body's form, projects outward on its own.
+- **R1, R2** 4 <-> 3: Emotional Knowledge(4) and Somatic Knowledge(3) balance each other where they join. No direction is drawn.
+- **R3** 3 -> 4 -> 5: Somatic Knowledge(3) assimilates Routines(5) by way of Emotional Knowledge(4).
+- **R4** 4 -> 3 -> 1: Emotional Knowledge(4) assimilates Host Idea(1) by way of Somatic Knowledge(3).
+- **R5** 4 -> 3 -> 2: Emotional Knowledge(4) assimilates Conceptual Knowledge(2) by way of Somatic Knowledge(3).
+- **R6** 2 -> 3 -> 4 -> 5: what is conceived, through the sense of the body, then emotion, is directed to a routine.
+- **R7** 1 -> 3 -> 4 -> 5: the Host person, through the sense of the body, then emotion, is directed to a routine.
+- **R8** 5 -> 4 -> 3 -> 1: the patterned routine, through emotion, then the sense of the body, becomes the Host's idea.
+- **P1** 5 -> 4 -> 6 -> D: the patterned routine, through emotion, then the body's form, projects outward on its own.
+- **P2** 1 -> 3 -> 6 -> D: the Host person, through the sense of the body, then the body's form, projects outward on its own.
+- **P3** 2 -> 3 -> 6 -> D: what is conceived, through the sense of the body, then the body's form, projects outward on its own.
 
 In the regenerative mode (1) and (2) change places, so R8 completes in Conceptual Knowledge(2) instead.
 
@@ -285,12 +291,12 @@ In the regenerative mode (1) and (2) change places, so R8 completes in Conceptua
 
 `((((1)2)3)((5)4)6)`: 5T5-2 with Form(6) round everything.
 
-Within Behavioral Form(6), Emotional Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Somatic Knowledge(4) (holding Routines(5)).
+Within Behavioral Form(6), Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Emotional Knowledge(4) (holding Routines(5)).
 
-- **R1** 5 -> 4 -> 3 -> 2 -> 1: the patterned routine, through the sense of the body, then emotion, then concepts, becomes the Host's idea.
-- **R2** 1 -> 2 -> 3 -> 4 -> 5: the Host person, through concepts, then emotion, then the sense of the body, is directed to a routine.
-- **P1** 5 -> 4 -> 6 -> D: the patterned routine, through the sense of the body, then the body's form, projects outward on its own.
-- **P2** 1 -> 2 -> 3 -> 6 -> D: the Host person, through concepts, then emotion, then the body's form, projects outward on its own.
+- **R1** 5 -> 4 -> 3 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, becomes the Host's idea.
+- **R2** 1 -> 2 -> 3 -> 4 -> 5: the Host person, through concepts, then the sense of the body, then emotion, is directed to a routine.
+- **P1** 5 -> 4 -> 6 -> D: the patterned routine, through emotion, then the body's form, projects outward on its own.
+- **P2** 1 -> 2 -> 3 -> 6 -> D: the Host person, through concepts, then the sense of the body, then the body's form, projects outward on its own.
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
@@ -300,21 +306,21 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conceptua
 
 `((1)(2)(3)(4)(5)6)`: 5T1-3 with Form(6) round everything.
 
-Within Behavioral Form(6), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(6), Emotional Knowledge(3), Somatic Knowledge(4) and Routines(5) are mutually closed, and linked in pairs both ways.
+Within Behavioral Form(6), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(6), Somatic Knowledge(3), Emotional Knowledge(4) and Routines(5) are mutually closed, and linked in pairs both ways.
 
-- **R3,4** 3 -> 4: felt need is bodily sensed.
-- **R3,5** 3 -> 5: felt need is directed to a routine.
-- **R4,3** 4 -> 3: what the body senses is emotionally known.
-- **R4,5** 4 -> 5: what the body senses is directed to a routine.
-- **R5,3** 5 -> 3: the patterned routine is emotionally known.
-- **R5,4** 5 -> 4: the patterned routine is bodily sensed.
+- **R3,4** 3 -> 4: what the body senses is emotionally known.
+- **R3,5** 3 -> 5: what the body senses is directed to a routine.
+- **R4,3** 4 -> 3: felt need is bodily sensed.
+- **R4,5** 4 -> 5: felt need is directed to a routine.
+- **R5,3** 5 -> 3: the patterned routine is bodily sensed.
+- **R5,4** 5 -> 4: the patterned routine is emotionally known.
 - **P1** 1 -> 6 -> D: the Host person, through the body's form, projects outward on its own.
 - **P2** 2 -> 6 -> D: what is conceived, through the body's form, projects outward on its own.
-- **P3** 3 -> 6 -> D: felt need, through the body's form, projects outward on its own.
-- **P4** 4 -> 6 -> D: what the body senses, through the body's form, projects outward on its own.
+- **P3** 3 -> 6 -> D: what the body senses, through the body's form, projects outward on its own.
+- **P4** 4 -> 6 -> D: felt need, through the body's form, projects outward on its own.
 - **P5** 5 -> 6 -> D: the patterned routine, through the body's form, projects outward on its own.
 
-Host Idea(1) and Conceptual Knowledge(2), as one, relate from within each of the three closed centres. A virtual image stands between each two of them: Emotional Knowledge(3) and Somatic Knowledge(4); Emotional Knowledge(3) and Routines(5); Somatic Knowledge(4) and Routines(5). In the regenerative mode (1) and (2) change places.
+Host Idea(1) and Conceptual Knowledge(2), as one, relate from within each of the three closed centres. A virtual image stands between each two of them: Somatic Knowledge(3) and Emotional Knowledge(4); Somatic Knowledge(3) and Routines(5); Emotional Knowledge(4) and Routines(5). In the regenerative mode (1) and (2) change places.
 
 ### 6T3-3-1 Idea Transference, Facing Routines, Within the Body
 
@@ -322,13 +328,13 @@ Host Idea(1) and Conceptual Knowledge(2), as one, relate from within each of the
 
 `(((1)2)((4)3)(5)6)`: 5T3-3 with Form(6) round everything.
 
-Within Behavioral Form(6), Conceptual Knowledge(2) (holding Host Idea(1)), Emotional Knowledge(3) (holding Somatic Knowledge(4)) and Routines(5) are mutually closed, and linked in pairs both ways.
+Within Behavioral Form(6), Conceptual Knowledge(2) (holding Host Idea(1)), Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Routines(5) are mutually closed, and linked in pairs both ways.
 
-- **R1** 4 -> 3 -> 2 -> 1: what the body senses, through emotion, then concepts, becomes the Host's idea.
-- **R2** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then emotion, is bodily sensed.
+- **R1** 4 -> 3 -> 2 -> 1: felt need, through the sense of the body, then concepts, becomes the Host's idea.
+- **R2** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then the sense of the body, is emotionally known.
 - **P1** 5 -> 6 -> D: the patterned routine, through the body's form, projects outward on its own.
 - **P2** 1 -> 2 -> 6 -> D: the Host person, through concepts, then the body's form, projects outward on its own.
-- **P3** 4 -> 3 -> 6 -> D: what the body senses, through emotion, then the body's form, projects outward on its own.
+- **P3** 4 -> 3 -> 6 -> D: felt need, through the sense of the body, then the body's form, projects outward on its own.
 
 ### 6T4-3-1 Organized Input, Facing Routines, Within the Body
 
@@ -336,16 +342,16 @@ Within Behavioral Form(6), Conceptual Knowledge(2) (holding Host Idea(1)), Emoti
 
 `(((1)(2)3)(4)(5)6)`: 5T4-3 with Form(6) round everything.
 
-Within Emotional Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(6), Emotional Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)), Somatic Knowledge(4) and Routines(5) are mutually closed, and linked in pairs both ways.
+Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(6), Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)), Emotional Knowledge(4) and Routines(5) are mutually closed, and linked in pairs both ways.
 
-- **R1** 2 -> 3 -> 5: what is conceived, through emotion, is directed to a routine.
-- **R2** 1 -> 3 -> 4: the Host person, through emotion, is bodily sensed.
+- **R1** 2 -> 3 -> 5: what is conceived, through the sense of the body, is directed to a routine.
+- **R2** 1 -> 3 -> 4: the Host person, through the sense of the body, is emotionally known.
 - **P1** 5 -> 6 -> D: the patterned routine, through the body's form, projects outward on its own.
-- **P2** 1 -> 3 -> 6 -> D: the Host person, through emotion, then the body's form, projects outward on its own.
-- **P3** 2 -> 3 -> 6 -> D: what is conceived, through emotion, then the body's form, projects outward on its own.
-- **P4** 4 -> 6 -> D: what the body senses, through the body's form, projects outward on its own.
+- **P2** 1 -> 3 -> 6 -> D: the Host person, through the sense of the body, then the body's form, projects outward on its own.
+- **P3** 2 -> 3 -> 6 -> D: what is conceived, through the sense of the body, then the body's form, projects outward on its own.
+- **P4** 4 -> 6 -> D: felt need, through the body's form, projects outward on its own.
 
-A virtual image may stand between Emotional Knowledge(3), which holds the pair, and Somatic Knowledge(4) with Routines(5). In the regenerative mode (1) and (2) change places.
+A virtual image may stand between Somatic Knowledge(3), which holds the pair, and Emotional Knowledge(4) with Routines(5). In the regenerative mode (1) and (2) change places.
 
 ### 6T5-3-1 Physical Action, Facing Routines, Within the Body
 
@@ -353,12 +359,12 @@ A virtual image may stand between Emotional Knowledge(3), which holds the pair, 
 
 `((((1)2)3)(4)(5)6)`: 5T5-3 with Form(6) round everything.
 
-Within Behavioral Form(6), Emotional Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))), Somatic Knowledge(4) and Routines(5) are mutually closed, and linked in pairs both ways.
+Within Behavioral Form(6), Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))), Emotional Knowledge(4) and Routines(5) are mutually closed, and linked in pairs both ways.
 
-- **R1** 1 -> 2 -> 3 -> 5: the Host person, through concepts, then emotion, is directed to a routine.
+- **R1** 1 -> 2 -> 3 -> 5: the Host person, through concepts, then the sense of the body, is directed to a routine.
 - **P1** 5 -> 6 -> D: the patterned routine, through the body's form, projects outward on its own.
-- **P2** 1 -> 2 -> 3 -> 6 -> D: the Host person, through concepts, then emotion, then the body's form, projects outward on its own.
-- **P3** 4 -> 6 -> D: what the body senses, through the body's form, projects outward on its own.
+- **P2** 1 -> 2 -> 3 -> 6 -> D: the Host person, through concepts, then the sense of the body, then the body's form, projects outward on its own.
+- **P3** 4 -> 6 -> D: felt need, through the body's form, projects outward on its own.
 
 In the regenerative mode (1) and (2) change places.
 
@@ -368,16 +374,16 @@ In the regenerative mode (1) and (2) change places.
 
 `(((1)(2)(3)4)(5)6)`: 5T6-3 with Form(6) round everything.
 
-Within Somatic Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Emotional Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(6), Somatic Knowledge(4) (holding Host Idea(1), Conceptual Knowledge(2) and Emotional Knowledge(3)) faces Routines(5).
+Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(6), Emotional Knowledge(4) (holding Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3)) faces Routines(5).
 
-- **R1** 5 -> 4 -> 1: the patterned routine, through the sense of the body, becomes the Host's idea.
-- **R2** 1 -> 4 -> 5: the Host person, through the sense of the body, is directed to a routine.
-- **R3** 2 -> 4 -> 5: what is conceived, through the sense of the body, is directed to a routine.
-- **R4** 3 -> 4 -> 5: felt need, through the sense of the body, is directed to a routine.
+- **R1** 5 -> 4 -> 1: the patterned routine, through emotion, becomes the Host's idea.
+- **R2** 1 -> 4 -> 5: the Host person, through emotion, is directed to a routine.
+- **R3** 2 -> 4 -> 5: what is conceived, through emotion, is directed to a routine.
+- **R4** 3 -> 4 -> 5: what the body senses, through emotion, is directed to a routine.
 - **P1** 5 -> 6 -> D: the patterned routine, through the body's form, projects outward on its own.
-- **P2** 1 -> 4 -> 6 -> D: the Host person, through the sense of the body, then the body's form, projects outward on its own.
-- **P3** 2 -> 4 -> 6 -> D: what is conceived, through the sense of the body, then the body's form, projects outward on its own.
-- **P4** 3 -> 4 -> 6 -> D: felt need, through the sense of the body, then the body's form, projects outward on its own.
+- **P2** 1 -> 4 -> 6 -> D: the Host person, through emotion, then the body's form, projects outward on its own.
+- **P3** 2 -> 4 -> 6 -> D: what is conceived, through emotion, then the body's form, projects outward on its own.
+- **P4** 3 -> 4 -> 6 -> D: what the body senses, through emotion, then the body's form, projects outward on its own.
 
 ### 6T7-3-1 Quantized Memory, Facing Routines, Within the Body
 
@@ -385,14 +391,14 @@ Within Somatic Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Emotional
 
 `((((3)(4)2)1)(5)6)`: 5T7-3 with Form(6) round everything.
 
-Within Conceptual Knowledge(2), Emotional Knowledge(3) is coalesced with Somatic Knowledge(4), so the two share one inside and one outside. Within Behavioral Form(6), Host Idea(1) (holding Conceptual Knowledge(2) (holding Emotional Knowledge(3) and Somatic Knowledge(4))) faces Routines(5).
+Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Within Behavioral Form(6), Host Idea(1) (holding Conceptual Knowledge(2) (holding Somatic Knowledge(3) and Emotional Knowledge(4))) faces Routines(5).
 
-- **R1** 5 -> 1 -> 2 -> 3: the patterned routine, through the Host's idea, then concepts, is emotionally known.
-- **R2** 3 -> 2 -> 1 -> 5: felt need, through concepts, then the Host's idea, is directed to a routine.
-- **R3** 4 -> 2 -> 1 -> 5: what the body senses, through concepts, then the Host's idea, is directed to a routine.
+- **R1** 5 -> 1 -> 2 -> 3: the patterned routine, through the Host's idea, then concepts, is bodily sensed.
+- **R2** 3 -> 2 -> 1 -> 5: what the body senses, through concepts, then the Host's idea, is directed to a routine.
+- **R3** 4 -> 2 -> 1 -> 5: felt need, through concepts, then the Host's idea, is directed to a routine.
 - **P1** 5 -> 6 -> D: the patterned routine, through the body's form, projects outward on its own.
-- **P2** 3 -> 2 -> 1 -> 6 -> D: felt need, through concepts, then the Host's idea, then the body's form, projects outward on its own.
-- **P3** 4 -> 2 -> 1 -> 6 -> D: what the body senses, through concepts, then the Host's idea, then the body's form, projects outward on its own.
+- **P2** 3 -> 2 -> 1 -> 6 -> D: what the body senses, through concepts, then the Host's idea, then the body's form, projects outward on its own.
+- **P3** 4 -> 2 -> 1 -> 6 -> D: felt need, through concepts, then the Host's idea, then the body's form, projects outward on its own.
 
 In the regenerative mode (1) and (2) change places.
 
@@ -402,16 +408,16 @@ In the regenerative mode (1) and (2) change places.
 
 `((((4)3)(1)2)(5)6)`: 5T8-3 with Form(6) round everything.
 
-Within Conceptual Knowledge(2), Host Idea(1) faces Emotional Knowledge(3) (holding Somatic Knowledge(4)). Within Behavioral Form(6), Conceptual Knowledge(2) (holding Emotional Knowledge(3) (holding Somatic Knowledge(4)) and Host Idea(1)) faces Routines(5).
+Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)). Within Behavioral Form(6), Conceptual Knowledge(2) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Host Idea(1)) faces Routines(5).
 
-- **R1** 4 -> 3 -> 1: what the body senses, through emotion, becomes the Host's idea.
-- **R2** 1 -> 3 -> 4: the Host person, through emotion, is bodily sensed.
+- **R1** 4 -> 3 -> 1: felt need, through the sense of the body, becomes the Host's idea.
+- **R2** 1 -> 3 -> 4: the Host person, through the sense of the body, is emotionally known.
 - **R3** 5 -> 2 -> 1: the patterned routine, through concepts, becomes the Host's idea.
 - **R4** 1 -> 2 -> 5: the Host person, through concepts, is directed to a routine.
-- **R5** 4 -> 3 -> 2 -> 5: what the body senses, through emotion, then concepts, is directed to a routine.
+- **R5** 4 -> 3 -> 2 -> 5: felt need, through the sense of the body, then concepts, is directed to a routine.
 - **P1** 5 -> 6 -> D: the patterned routine, through the body's form, projects outward on its own.
 - **P2** 1 -> 2 -> 6 -> D: the Host person, through concepts, then the body's form, projects outward on its own.
-- **P3** 4 -> 3 -> 2 -> 6 -> D: what the body senses, through emotion, then concepts, then the body's form, projects outward on its own.
+- **P3** 4 -> 3 -> 2 -> 6 -> D: felt need, through the sense of the body, then concepts, then the body's form, projects outward on its own.
 
 In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Conceptual Knowledge(2) instead.
 
@@ -421,12 +427,12 @@ In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Con
 
 `(((((1)2)3)4)(5)6)`: 5T9-3 with Form(6) round everything.
 
-Within Behavioral Form(6), Somatic Knowledge(4) (holding Emotional Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1)))) faces Routines(5).
+Within Behavioral Form(6), Emotional Knowledge(4) (holding Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1)))) faces Routines(5).
 
-- **R1** 5 -> 4 -> 3 -> 2 -> 1: the patterned routine, through the sense of the body, then emotion, then concepts, becomes the Host's idea.
-- **R2** 1 -> 2 -> 3 -> 4 -> 5: the Host person, through concepts, then emotion, then the sense of the body, is directed to a routine.
+- **R1** 5 -> 4 -> 3 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, becomes the Host's idea.
+- **R2** 1 -> 2 -> 3 -> 4 -> 5: the Host person, through concepts, then the sense of the body, then emotion, is directed to a routine.
 - **P1** 5 -> 6 -> D: the patterned routine, through the body's form, projects outward on its own.
-- **P2** 1 -> 2 -> 3 -> 4 -> 6 -> D: the Host person, through concepts, then emotion, then the sense of the body, then the body's form, projects outward on its own.
+- **P2** 1 -> 2 -> 3 -> 4 -> 6 -> D: the Host person, through concepts, then the sense of the body, then emotion, then the body's form, projects outward on its own.
 
 ### 6T4-2-2 Organized Input, Drawing on Routines, Routines Filled by Form
 
@@ -434,11 +440,11 @@ Within Behavioral Form(6), Somatic Knowledge(4) (holding Emotional Knowledge(3) 
 
 `(((6)5)4)((1)(2)3)`: 5T4-2 with Form(6) inside Routines(5).
 
-Within Emotional Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Emotional Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Somatic Knowledge(4) (holding Routines(5) (holding Behavioral Form(6))).
+Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4) (holding Routines(5) (holding Behavioral Form(6))).
 
-- **R1** 6 -> 5 -> 4 -> 3 -> 1: the body's physical capacity, through routines, then the sense of the body, then emotion, becomes the Host's idea.
-- **R2** 1 -> 3 -> 4 -> 5 -> 6: the Host person, through emotion, then the sense of the body, then routines, is directed toward behaviour.
-- **R3** 2 -> 3 -> 4 -> 5 -> 6: what is conceived, through emotion, then the sense of the body, then routines, is directed toward behaviour.
+- **R1** 6 -> 5 -> 4 -> 3 -> 1: the body's physical capacity, through routines, then emotion, then the sense of the body, becomes the Host's idea.
+- **R2** 1 -> 3 -> 4 -> 5 -> 6: the Host person, through the sense of the body, then emotion, then routines, is directed toward behaviour.
+- **R3** 2 -> 3 -> 4 -> 5 -> 6: what is conceived, through the sense of the body, then emotion, then routines, is directed toward behaviour.
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
@@ -448,13 +454,13 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conceptua
 
 `(((1)2)3)(((6)5)4)`: 5T5-2 with Form(6) inside Routines(5).
 
-Emotional Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Somatic Knowledge(4) (holding Routines(5) (holding Behavioral Form(6))), and the two are partly coalesced.
+Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Emotional Knowledge(4) (holding Routines(5) (holding Behavioral Form(6))), and the two are partly coalesced.
 
-- **R1, R2** 4 <-> 3: Somatic Knowledge(4) and Emotional Knowledge(3) balance each other where they join. No direction is drawn.
-- **R3** 3 -> 4 -> 5 -> 6: Emotional Knowledge(3) assimilates Behavioral Form(6) by way of Somatic Knowledge(4).
-- **R4** 4 -> 3 -> 2 -> 1: Somatic Knowledge(4) assimilates Host Idea(1) by way of Emotional Knowledge(3).
-- **R5** 1 -> 2 -> 3 -> 4 -> 5 -> 6: the Host person, through concepts, then emotion, then the sense of the body, then routines, takes form in behaviour.
-- **R6** 6 -> 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then the sense of the body, then emotion, then concepts, becomes the Host's idea.
+- **R1, R2** 4 <-> 3: Emotional Knowledge(4) and Somatic Knowledge(3) balance each other where they join. No direction is drawn.
+- **R3** 3 -> 4 -> 5 -> 6: Somatic Knowledge(3) assimilates Behavioral Form(6) by way of Emotional Knowledge(4).
+- **R4** 4 -> 3 -> 2 -> 1: Emotional Knowledge(4) assimilates Host Idea(1) by way of Somatic Knowledge(3).
+- **R5** 1 -> 2 -> 3 -> 4 -> 5 -> 6: the Host person, through concepts, then the sense of the body, then emotion, then routines, takes form in behaviour.
+- **R6** 6 -> 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then the sense of the body, then concepts, becomes the Host's idea.
 
 In the regenerative mode (1) and (2) change places, so R6 completes in Conceptual Knowledge(2) instead.
 
@@ -464,17 +470,17 @@ In the regenerative mode (1) and (2) change places, so R6 completes in Conceptua
 
 `((6)5)(1)(2)(3)(4)`: 5T1-3 with Form(6) inside Routines(5).
 
-Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Emotional Knowledge(3), Somatic Knowledge(4) and Routines(5) (holding Behavioral Form(6)) are mutually closed, and linked in pairs both ways.
+Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Somatic Knowledge(3), Emotional Knowledge(4) and Routines(5) (holding Behavioral Form(6)) are mutually closed, and linked in pairs both ways.
 
-- **R3,4** 3 -> 4: felt need is bodily sensed.
-- **R3,5** 3 -> 5: felt need is directed to a routine.
-- **R4,3** 4 -> 3: what the body senses is emotionally known.
-- **R4,5** 4 -> 5: what the body senses is directed to a routine.
-- **R5,3** 5 -> 3: the patterned routine is emotionally known.
-- **R5,4** 5 -> 4: the patterned routine is bodily sensed.
-- **R1** 6 -> 5 -> 3: the body's physical capacity, through routines, is emotionally known.
+- **R3,4** 3 -> 4: what the body senses is emotionally known.
+- **R3,5** 3 -> 5: what the body senses is directed to a routine.
+- **R4,3** 4 -> 3: felt need is bodily sensed.
+- **R4,5** 4 -> 5: felt need is directed to a routine.
+- **R5,3** 5 -> 3: the patterned routine is bodily sensed.
+- **R5,4** 5 -> 4: the patterned routine is emotionally known.
+- **R1** 6 -> 5 -> 3: the body's physical capacity, through routines, is bodily sensed.
 
-Host Idea(1) and Conceptual Knowledge(2), as one, relate from within each of the three closed centres. A virtual image stands between each two of them: Emotional Knowledge(3) and Somatic Knowledge(4); Emotional Knowledge(3) and Routines(5); Somatic Knowledge(4) and Routines(5). In the regenerative mode (1) and (2) change places.
+Host Idea(1) and Conceptual Knowledge(2), as one, relate from within each of the three closed centres. A virtual image stands between each two of them: Somatic Knowledge(3) and Emotional Knowledge(4); Somatic Knowledge(3) and Routines(5); Emotional Knowledge(4) and Routines(5). In the regenerative mode (1) and (2) change places.
 
 ### 6T3-3-2 Idea Transference, Facing Routines, Routines Filled by Form
 
@@ -482,14 +488,14 @@ Host Idea(1) and Conceptual Knowledge(2), as one, relate from within each of the
 
 `((1)2)((4)3)((6)5)`: 5T3-3 with Form(6) inside Routines(5).
 
-Conceptual Knowledge(2) (holding Host Idea(1)), Emotional Knowledge(3) (holding Somatic Knowledge(4)) and Routines(5) (holding Behavioral Form(6)) are mutually closed, and linked in pairs both ways.
+Conceptual Knowledge(2) (holding Host Idea(1)), Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Routines(5) (holding Behavioral Form(6)) are mutually closed, and linked in pairs both ways.
 
 - **R1** 6 -> 5 -> 2 -> 1: the body's physical capacity, through routines, then concepts, becomes the Host's idea.
-- **R2** 6 -> 5 -> 3 -> 4: the body's physical capacity, through routines, then emotion, is bodily sensed.
-- **R3** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then emotion, is bodily sensed.
+- **R2** 6 -> 5 -> 3 -> 4: the body's physical capacity, through routines, then the sense of the body, is emotionally known.
+- **R3** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then the sense of the body, is emotionally known.
 - **R4** 1 -> 2 -> 5 -> 6: the Host person, through concepts, then routines, is directed toward behaviour.
-- **R5** 4 -> 3 -> 2 -> 1: what the body senses, through emotion, then concepts, becomes the Host's idea.
-- **R6** 4 -> 3 -> 5 -> 6: what the body senses, through emotion, then routines, is directed toward behaviour.
+- **R5** 4 -> 3 -> 2 -> 1: felt need, through the sense of the body, then concepts, becomes the Host's idea.
+- **R6** 4 -> 3 -> 5 -> 6: felt need, through the sense of the body, then routines, is directed toward behaviour.
 
 ### 6T4-3-2 Organized Input, Facing Routines, Routines Filled by Form
 
@@ -497,13 +503,13 @@ Conceptual Knowledge(2) (holding Host Idea(1)), Emotional Knowledge(3) (holding 
 
 `((1)(2)3)((6)5)(4)`: 5T4-3 with Form(6) inside Routines(5).
 
-Within Emotional Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Emotional Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)), Somatic Knowledge(4) and Routines(5) (holding Behavioral Form(6)) are mutually closed, and linked in pairs both ways.
+Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)), Emotional Knowledge(4) and Routines(5) (holding Behavioral Form(6)) are mutually closed, and linked in pairs both ways.
 
-- **R1** 6 -> 5 -> 3 -> 1: the body's physical capacity, through routines, then emotion, becomes the Host's idea.
-- **R2** 1 -> 3 -> 5 -> 6: the Host person, through emotion, then routines, is directed toward behaviour.
-- **R3** 2 -> 3 -> 5 -> 6: what is conceived, through emotion, then routines, is directed toward behaviour.
+- **R1** 6 -> 5 -> 3 -> 1: the body's physical capacity, through routines, then the sense of the body, becomes the Host's idea.
+- **R2** 1 -> 3 -> 5 -> 6: the Host person, through the sense of the body, then routines, is directed toward behaviour.
+- **R3** 2 -> 3 -> 5 -> 6: what is conceived, through the sense of the body, then routines, is directed toward behaviour.
 
-A virtual image may stand between Emotional Knowledge(3), which holds the pair, and Somatic Knowledge(4) with Routines(5). In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
+A virtual image may stand between Somatic Knowledge(3), which holds the pair, and Emotional Knowledge(4) with Routines(5). In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
 ### 6T5-3-2 Physical Action, Facing Routines, Routines Filled by Form
 
@@ -511,10 +517,10 @@ A virtual image may stand between Emotional Knowledge(3), which holds the pair, 
 
 `(((1)2)3)((6)5)(4)`: 5T5-3 with Form(6) inside Routines(5).
 
-Emotional Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))), Somatic Knowledge(4) and Routines(5) (holding Behavioral Form(6)) are mutually closed, and linked in pairs both ways.
+Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))), Emotional Knowledge(4) and Routines(5) (holding Behavioral Form(6)) are mutually closed, and linked in pairs both ways.
 
-- **R1** 6 -> 5 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then concepts, becomes the Host's idea.
-- **R2** 1 -> 2 -> 3 -> 5 -> 6: the Host person, through concepts, then emotion, then routines, takes form in behaviour.
+- **R1** 6 -> 5 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then the sense of the body, then concepts, becomes the Host's idea.
+- **R2** 1 -> 2 -> 3 -> 5 -> 6: the Host person, through concepts, then the sense of the body, then routines, takes form in behaviour.
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
@@ -524,17 +530,17 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conceptua
 
 `((1)(2)(3)4)((6)5)`: 5T6-3 with Form(6) inside Routines(5).
 
-Within Somatic Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Emotional Knowledge(3) are mutually closed, and linked in pairs both ways. Somatic Knowledge(4) (holding Host Idea(1), Conceptual Knowledge(2) and Emotional Knowledge(3)) faces Routines(5) (holding Behavioral Form(6)), and the two are partly coalesced.
+Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) are mutually closed, and linked in pairs both ways. Emotional Knowledge(4) (holding Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3)) faces Routines(5) (holding Behavioral Form(6)), and the two are partly coalesced.
 
-- **R1, R2** 5 <-> 4: Routines(5) and Somatic Knowledge(4) balance each other where they join. No direction is drawn.
-- **R3** 4 -> 5 -> 6: Somatic Knowledge(4) assimilates Behavioral Form(6) by way of Routines(5).
-- **R4** 5 -> 4 -> 1: Routines(5) assimilates Host Idea(1) by way of Somatic Knowledge(4).
-- **R5** 5 -> 4 -> 2: Routines(5) assimilates Conceptual Knowledge(2) by way of Somatic Knowledge(4).
-- **R6** 5 -> 4 -> 3: Routines(5) assimilates Emotional Knowledge(3) by way of Somatic Knowledge(4).
-- **R7** 3 -> 4 -> 5 -> 6: felt need, through the sense of the body, then routines, is directed toward behaviour.
-- **R8** 2 -> 4 -> 5 -> 6: what is conceived, through the sense of the body, then routines, is directed toward behaviour.
-- **R9** 1 -> 4 -> 5 -> 6: the Host person, through the sense of the body, then routines, is directed toward behaviour.
-- **R10** 6 -> 5 -> 4 -> 1: the body's physical capacity, through routines, then the sense of the body, becomes the Host's idea.
+- **R1, R2** 5 <-> 4: Routines(5) and Emotional Knowledge(4) balance each other where they join. No direction is drawn.
+- **R3** 4 -> 5 -> 6: Emotional Knowledge(4) assimilates Behavioral Form(6) by way of Routines(5).
+- **R4** 5 -> 4 -> 1: Routines(5) assimilates Host Idea(1) by way of Emotional Knowledge(4).
+- **R5** 5 -> 4 -> 2: Routines(5) assimilates Conceptual Knowledge(2) by way of Emotional Knowledge(4).
+- **R6** 5 -> 4 -> 3: Routines(5) assimilates Somatic Knowledge(3) by way of Emotional Knowledge(4).
+- **R7** 3 -> 4 -> 5 -> 6: what the body senses, through emotion, then routines, is directed toward behaviour.
+- **R8** 2 -> 4 -> 5 -> 6: what is conceived, through emotion, then routines, is directed toward behaviour.
+- **R9** 1 -> 4 -> 5 -> 6: the Host person, through emotion, then routines, is directed toward behaviour.
+- **R10** 6 -> 5 -> 4 -> 1: the body's physical capacity, through routines, then emotion, becomes the Host's idea.
 
 ### 6T7-3-2 Quantized Memory, Facing Routines, Routines Filled by Form
 
@@ -542,11 +548,11 @@ Within Somatic Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Emotional
 
 `(((3)(4)2)1)((6)5)`: 5T7-3 with Form(6) inside Routines(5).
 
-Within Conceptual Knowledge(2), Emotional Knowledge(3) is coalesced with Somatic Knowledge(4), so the two share one inside and one outside. Host Idea(1) (holding Conceptual Knowledge(2) (holding Emotional Knowledge(3) and Somatic Knowledge(4))) faces Routines(5) (holding Behavioral Form(6)).
+Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Host Idea(1) (holding Conceptual Knowledge(2) (holding Somatic Knowledge(3) and Emotional Knowledge(4))) faces Routines(5) (holding Behavioral Form(6)).
 
-- **R1** 6 -> 5 -> 1 -> 2 -> 3: the body's physical capacity, through routines, then the Host's idea, then concepts, is emotionally known.
-- **R2** 3 -> 2 -> 1 -> 5 -> 6: felt need, through concepts, then the Host's idea, then routines, is directed toward behaviour.
-- **R3** 4 -> 2 -> 1 -> 5 -> 6: what the body senses, through concepts, then the Host's idea, then routines, is directed toward behaviour.
+- **R1** 6 -> 5 -> 1 -> 2 -> 3: the body's physical capacity, through routines, then the Host's idea, then concepts, is bodily sensed.
+- **R2** 3 -> 2 -> 1 -> 5 -> 6: what the body senses, through concepts, then the Host's idea, then routines, is directed toward behaviour.
+- **R3** 4 -> 2 -> 1 -> 5 -> 6: felt need, through concepts, then the Host's idea, then routines, is directed toward behaviour.
 
 In the regenerative mode (1) and (2) change places.
 
@@ -556,13 +562,13 @@ In the regenerative mode (1) and (2) change places.
 
 `(((4)3)(1)2)((6)5)`: 5T8-3 with Form(6) inside Routines(5).
 
-Within Conceptual Knowledge(2), Host Idea(1) faces Emotional Knowledge(3) (holding Somatic Knowledge(4)). Conceptual Knowledge(2) (holding Emotional Knowledge(3) (holding Somatic Knowledge(4)) and Host Idea(1)) faces Routines(5) (holding Behavioral Form(6)).
+Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)). Conceptual Knowledge(2) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Host Idea(1)) faces Routines(5) (holding Behavioral Form(6)).
 
-- **R1** 4 -> 3 -> 1: what the body senses, through emotion, becomes the Host's idea.
-- **R2** 1 -> 3 -> 4: the Host person, through emotion, is bodily sensed.
+- **R1** 4 -> 3 -> 1: felt need, through the sense of the body, becomes the Host's idea.
+- **R2** 1 -> 3 -> 4: the Host person, through the sense of the body, is emotionally known.
 - **R3** 6 -> 5 -> 2 -> 1: the body's physical capacity, through routines, then concepts, becomes the Host's idea.
 - **R4** 1 -> 2 -> 5 -> 6: the Host person, through concepts, then routines, is directed toward behaviour.
-- **R5** 4 -> 3 -> 2 -> 5 -> 6: what the body senses, through emotion, then concepts, then routines, is directed toward behaviour.
+- **R5** 4 -> 3 -> 2 -> 5 -> 6: felt need, through the sense of the body, then concepts, then routines, is directed toward behaviour.
 
 In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Conceptual Knowledge(2) instead.
 
@@ -572,10 +578,10 @@ In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Con
 
 `((((1)2)3)4)((6)5)`: 5T9-3 with Form(6) inside Routines(5).
 
-Somatic Knowledge(4) (holding Emotional Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1)))) faces Routines(5) (holding Behavioral Form(6)).
+Emotional Knowledge(4) (holding Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1)))) faces Routines(5) (holding Behavioral Form(6)).
 
-- **R1** 6 -> 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then the sense of the body, then emotion, then concepts, becomes the Host's idea.
-- **R2** 1 -> 2 -> 3 -> 4 -> 5 -> 6: the Host person, through concepts, then emotion, then the sense of the body, then routines, is directed toward behaviour.
+- **R1** 6 -> 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then the sense of the body, then concepts, becomes the Host's idea.
+- **R2** 1 -> 2 -> 3 -> 4 -> 5 -> 6: the Host person, through concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
 ### 6T9-1-3 Universal Hierarchy, Held in Routines, Answered by Form
 
@@ -583,10 +589,10 @@ Somatic Knowledge(4) (holding Emotional Knowledge(3) (holding Conceptual Knowled
 
 `(((((1)2)3)4)5)(6)`: 5T9-1 with Form(6) apart.
 
-Routines(5) (holding Somatic Knowledge(4) (holding Emotional Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))))) faces Behavioral Form(6).
+Routines(5) (holding Emotional Knowledge(4) (holding Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))))) faces Behavioral Form(6).
 
-- **R1** 6 -> 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then the sense of the body, then emotion, then concepts, becomes the Host's idea.
-- **R2** 1 -> 2 -> 3 -> 4 -> 5 -> 6: the Host person, through concepts, then emotion, then the sense of the body, then routines, is directed toward behaviour.
+- **R1** 6 -> 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then the sense of the body, then concepts, becomes the Host's idea.
+- **R2** 1 -> 2 -> 3 -> 4 -> 5 -> 6: the Host person, through concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
 ### 6T8-1-3 Balanced Response, Held in Routines, Answered by Form
 
@@ -594,13 +600,13 @@ Routines(5) (holding Somatic Knowledge(4) (holding Emotional Knowledge(3) (holdi
 
 `((((4)3)(1)2)5)(6)`: 5T8-1 with Form(6) apart.
 
-Within Conceptual Knowledge(2), Host Idea(1) faces Emotional Knowledge(3) (holding Somatic Knowledge(4)). Routines(5) (holding Conceptual Knowledge(2) (holding Emotional Knowledge(3) (holding Somatic Knowledge(4)) and Host Idea(1))) faces Behavioral Form(6).
+Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)). Routines(5) (holding Conceptual Knowledge(2) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Host Idea(1))) faces Behavioral Form(6).
 
-- **R1** 4 -> 3 -> 1: what the body senses, through emotion, becomes the Host's idea.
-- **R2** 1 -> 3 -> 4: the Host person, through emotion, is bodily sensed.
+- **R1** 4 -> 3 -> 1: felt need, through the sense of the body, becomes the Host's idea.
+- **R2** 1 -> 3 -> 4: the Host person, through the sense of the body, is emotionally known.
 - **R3** 6 -> 5 -> 2 -> 1: the body's physical capacity, through routines, then concepts, becomes the Host's idea.
 - **R4** 1 -> 2 -> 5 -> 6: the Host person, through concepts, then routines, is directed toward behaviour.
-- **R5** 4 -> 3 -> 2 -> 5 -> 6: what the body senses, through emotion, then concepts, then routines, is directed toward behaviour.
+- **R5** 4 -> 3 -> 2 -> 5 -> 6: felt need, through the sense of the body, then concepts, then routines, is directed toward behaviour.
 
 In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Conceptual Knowledge(2) instead.
 
@@ -610,11 +616,11 @@ In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Con
 
 `((((3)(4)2)1)5)(6)`: 5T7-1 with Form(6) apart.
 
-Within Conceptual Knowledge(2), Emotional Knowledge(3) is coalesced with Somatic Knowledge(4), so the two share one inside and one outside. Routines(5) (holding Host Idea(1) (holding Conceptual Knowledge(2) (holding Emotional Knowledge(3) and Somatic Knowledge(4)))) faces Behavioral Form(6).
+Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Routines(5) (holding Host Idea(1) (holding Conceptual Knowledge(2) (holding Somatic Knowledge(3) and Emotional Knowledge(4)))) faces Behavioral Form(6).
 
-- **R1** 6 -> 5 -> 1 -> 2 -> 3: the body's physical capacity, through routines, then the Host's idea, then concepts, is emotionally known.
-- **R2** 3 -> 2 -> 1 -> 5 -> 6: felt need, through concepts, then the Host's idea, then routines, is directed toward behaviour.
-- **R3** 4 -> 2 -> 1 -> 5 -> 6: what the body senses, through concepts, then the Host's idea, then routines, is directed toward behaviour.
+- **R1** 6 -> 5 -> 1 -> 2 -> 3: the body's physical capacity, through routines, then the Host's idea, then concepts, is bodily sensed.
+- **R2** 3 -> 2 -> 1 -> 5 -> 6: what the body senses, through concepts, then the Host's idea, then routines, is directed toward behaviour.
+- **R3** 4 -> 2 -> 1 -> 5 -> 6: felt need, through concepts, then the Host's idea, then routines, is directed toward behaviour.
 
 In the regenerative mode (1) and (2) change places.
 
@@ -624,12 +630,12 @@ In the regenerative mode (1) and (2) change places.
 
 `(((1)(2)(3)4)5)(6)`: 5T6-1 with Form(6) apart.
 
-Within Somatic Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Emotional Knowledge(3) are mutually closed, and linked in pairs both ways. Routines(5) (holding Somatic Knowledge(4) (holding Host Idea(1), Conceptual Knowledge(2) and Emotional Knowledge(3))) faces Behavioral Form(6).
+Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) are mutually closed, and linked in pairs both ways. Routines(5) (holding Emotional Knowledge(4) (holding Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3))) faces Behavioral Form(6).
 
-- **R1** 6 -> 5 -> 4 -> 1: the body's physical capacity, through routines, then the sense of the body, becomes the Host's idea.
-- **R2** 1 -> 4 -> 5 -> 6: the Host person, through the sense of the body, then routines, is directed toward behaviour.
-- **R3** 2 -> 4 -> 5 -> 6: what is conceived, through the sense of the body, then routines, is directed toward behaviour.
-- **R4** 3 -> 4 -> 5 -> 6: felt need, through the sense of the body, then routines, is directed toward behaviour.
+- **R1** 6 -> 5 -> 4 -> 1: the body's physical capacity, through routines, then emotion, becomes the Host's idea.
+- **R2** 1 -> 4 -> 5 -> 6: the Host person, through emotion, then routines, is directed toward behaviour.
+- **R3** 2 -> 4 -> 5 -> 6: what is conceived, through emotion, then routines, is directed toward behaviour.
+- **R4** 3 -> 4 -> 5 -> 6: what the body senses, through emotion, then routines, is directed toward behaviour.
 
 ### 6T5-1-3 Physical Action, Held in Routines, Answered by Form
 
@@ -637,13 +643,13 @@ Within Somatic Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Emotional
 
 `((((1)2)3)(4)5)(6)`: 5T5-1 with Form(6) apart.
 
-Within Routines(5), Emotional Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Somatic Knowledge(4). Routines(5) (holding Emotional Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) and Somatic Knowledge(4)) faces Behavioral Form(6).
+Within Routines(5), Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Emotional Knowledge(4). Routines(5) (holding Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) and Emotional Knowledge(4)) faces Behavioral Form(6).
 
-- **R1** 4 -> 3 -> 2 -> 1: what the body senses, through emotion, then concepts, becomes the Host's idea.
-- **R2** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then emotion, is bodily sensed.
-- **R3** 6 -> 5 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then concepts, becomes the Host's idea.
-- **R4** 1 -> 2 -> 3 -> 5 -> 6: the Host person, through concepts, then emotion, then routines, takes form in behaviour.
-- **R5** 4 -> 5 -> 6: what the body senses, through routines, takes form in behaviour.
+- **R1** 4 -> 3 -> 2 -> 1: felt need, through the sense of the body, then concepts, becomes the Host's idea.
+- **R2** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then the sense of the body, is emotionally known.
+- **R3** 6 -> 5 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then the sense of the body, then concepts, becomes the Host's idea.
+- **R4** 1 -> 2 -> 3 -> 5 -> 6: the Host person, through concepts, then the sense of the body, then routines, takes form in behaviour.
+- **R5** 4 -> 5 -> 6: felt need, through routines, takes form in behaviour.
 
 In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Conceptual Knowledge(2) instead.
 
@@ -653,15 +659,15 @@ In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Con
 
 `(((1)(2)3)(4)5)(6)`: 5T4-1 with Form(6) apart.
 
-Within Emotional Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Routines(5), Emotional Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Somatic Knowledge(4). Routines(5) (holding Emotional Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) and Somatic Knowledge(4)) faces Behavioral Form(6).
+Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Routines(5), Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4). Routines(5) (holding Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) and Emotional Knowledge(4)) faces Behavioral Form(6).
 
-- **R1** 4 -> 3 -> 1: what the body senses, through emotion, becomes the Host's idea.
-- **R2** 1 -> 3 -> 4: the Host person, through emotion, is bodily sensed.
-- **R3** 2 -> 3 -> 4: what is conceived, through emotion, is bodily sensed.
-- **R4** 6 -> 5 -> 3 -> 1: the body's physical capacity, through routines, then emotion, becomes the Host's idea.
-- **R5** 1 -> 3 -> 5 -> 6: the Host person, through emotion, then routines, is directed toward behaviour.
-- **R6** 2 -> 3 -> 5 -> 6: what is conceived, through emotion, then routines, is directed toward behaviour.
-- **R7** 4 -> 5 -> 6: what the body senses, through routines, is directed toward behaviour.
+- **R1** 4 -> 3 -> 1: felt need, through the sense of the body, becomes the Host's idea.
+- **R2** 1 -> 3 -> 4: the Host person, through the sense of the body, is emotionally known.
+- **R3** 2 -> 3 -> 4: what is conceived, through the sense of the body, is emotionally known.
+- **R4** 6 -> 5 -> 3 -> 1: the body's physical capacity, through routines, then the sense of the body, becomes the Host's idea.
+- **R5** 1 -> 3 -> 5 -> 6: the Host person, through the sense of the body, then routines, is directed toward behaviour.
+- **R6** 2 -> 3 -> 5 -> 6: what is conceived, through the sense of the body, then routines, is directed toward behaviour.
+- **R7** 4 -> 5 -> 6: felt need, through routines, is directed toward behaviour.
 
 In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Conceptual Knowledge(2) instead.
 
@@ -671,16 +677,16 @@ In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Con
 
 `(((1)2)((4)3)5)(6)`: 5T3-1 with Form(6) apart.
 
-Within Routines(5), Conceptual Knowledge(2) (holding Host Idea(1)) faces Emotional Knowledge(3) (holding Somatic Knowledge(4)), and the two are partly coalesced. Routines(5) (holding Emotional Knowledge(3) (holding Somatic Knowledge(4)) and Conceptual Knowledge(2) (holding Host Idea(1))) faces Behavioral Form(6).
+Within Routines(5), Conceptual Knowledge(2) (holding Host Idea(1)) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)), and the two are partly coalesced. Routines(5) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Conceptual Knowledge(2) (holding Host Idea(1))) faces Behavioral Form(6).
 
-- **R1, R2** 3 <-> 2: Emotional Knowledge(3) and Conceptual Knowledge(2) balance each other where they join. No direction is drawn.
-- **R3** 2 -> 3 -> 4: Conceptual Knowledge(2) assimilates Somatic Knowledge(4) by way of Emotional Knowledge(3).
-- **R4** 3 -> 2 -> 1: Emotional Knowledge(3) assimilates Host Idea(1) by way of Conceptual Knowledge(2).
-- **R5** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then emotion, is bodily sensed.
-- **R6** 4 -> 3 -> 2 -> 1: what the body senses, through emotion, then concepts, becomes the Host's idea.
+- **R1, R2** 3 <-> 2: Somatic Knowledge(3) and Conceptual Knowledge(2) balance each other where they join. No direction is drawn.
+- **R3** 2 -> 3 -> 4: Conceptual Knowledge(2) assimilates Emotional Knowledge(4) by way of Somatic Knowledge(3).
+- **R4** 3 -> 2 -> 1: Somatic Knowledge(3) assimilates Host Idea(1) by way of Conceptual Knowledge(2).
+- **R5** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then the sense of the body, is emotionally known.
+- **R6** 4 -> 3 -> 2 -> 1: felt need, through the sense of the body, then concepts, becomes the Host's idea.
 - **R7** 6 -> 5 -> 2 -> 1: the body's physical capacity, through routines, then concepts, becomes the Host's idea.
 - **R8** 1 -> 2 -> 5 -> 6: the Host person, through concepts, then routines, is directed toward behaviour.
-- **R9** 4 -> 3 -> 5 -> 6: what the body senses, through emotion, then routines, is directed toward behaviour.
+- **R9** 4 -> 3 -> 5 -> 6: felt need, through the sense of the body, then routines, is directed toward behaviour.
 
 ### 6T2-1-3 Idea Creation, Held in Routines, Answered by Form
 
@@ -688,13 +694,13 @@ Within Routines(5), Conceptual Knowledge(2) (holding Host Idea(1)) faces Emotion
 
 `(((4)3)(1)(2)5)(6)`: 5T2-1 with Form(6) apart.
 
-Within Routines(5), Host Idea(1), Conceptual Knowledge(2) and Emotional Knowledge(3) (holding Somatic Knowledge(4)) are mutually closed, and linked in pairs both ways. Routines(5) (holding Emotional Knowledge(3) (holding Somatic Knowledge(4)), Host Idea(1) and Conceptual Knowledge(2)) faces Behavioral Form(6).
+Within Routines(5), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) (holding Emotional Knowledge(4)) are mutually closed, and linked in pairs both ways. Routines(5) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)), Host Idea(1) and Conceptual Knowledge(2)) faces Behavioral Form(6).
 
-- **R1** 4 -> 3 -> 1: what the body senses, through emotion, becomes the Host's idea.
+- **R1** 4 -> 3 -> 1: felt need, through the sense of the body, becomes the Host's idea.
 - **R2** 6 -> 5 -> 1: the body's physical capacity, through routines, becomes the Host's idea.
 - **R3** 1 -> 5 -> 6: the Host person, through routines, is directed toward behaviour.
 - **R4** 2 -> 5 -> 6: what is conceived, through routines, is directed toward behaviour.
-- **R5** 4 -> 3 -> 5 -> 6: what the body senses, through emotion, then routines, is directed toward behaviour.
+- **R5** 4 -> 3 -> 5 -> 6: felt need, through the sense of the body, then routines, is directed toward behaviour.
 
 In the regenerative mode (1) and (2) change places, so R1 and R2 complete in Conceptual Knowledge(2) instead.
 
@@ -704,13 +710,13 @@ In the regenerative mode (1) and (2) change places, so R1 and R2 complete in Con
 
 `((1)(2)(3)(4)5)(6)`: 5T1-1 with Form(6) apart.
 
-Within Routines(5), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Routines(5), Emotional Knowledge(3) is coalesced with Somatic Knowledge(4), so the two share one inside and one outside. Routines(5) (holding Host Idea(1), Conceptual Knowledge(2), Emotional Knowledge(3) and Somatic Knowledge(4)) faces Behavioral Form(6). Conceptual Knowledge(2) lines up with Emotional Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Somatic Knowledge(4) on the objective side.
+Within Routines(5), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Routines(5), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Routines(5) (holding Host Idea(1), Conceptual Knowledge(2), Somatic Knowledge(3) and Emotional Knowledge(4)) faces Behavioral Form(6). Conceptual Knowledge(2) lines up with Somatic Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Emotional Knowledge(4) on the objective side.
 
 - **R1** 6 -> 5 -> 1: the body's physical capacity, through routines, becomes the Host's idea.
 - **R2** 1 -> 5 -> 6: the Host person, through routines, is directed toward behaviour.
 - **R3** 2 -> 5 -> 6: what is conceived, through routines, is directed toward behaviour.
-- **R4** 3 -> 5 -> 6: felt need, through routines, is directed toward behaviour.
-- **R5** 4 -> 5 -> 6: what the body senses, through routines, is directed toward behaviour.
+- **R4** 3 -> 5 -> 6: what the body senses, through routines, is directed toward behaviour.
+- **R5** 4 -> 5 -> 6: felt need, through routines, is directed toward behaviour.
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
@@ -720,7 +726,7 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conceptua
 
 `(1)(2)(3)(4)(5)(6)`: 5T1-3 with Form(6) apart.
 
-Host Idea(1), Conceptual Knowledge(2) and Emotional Knowledge(3) are mutually closed, and linked in pairs both ways. Somatic Knowledge(4), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
+Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) are mutually closed, and linked in pairs both ways. Emotional Knowledge(4), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
 
 In the regenerative mode (1) and (2) change places.
 
@@ -730,16 +736,16 @@ In the regenerative mode (1) and (2) change places.
 
 `((1)2)((4)3)(5)(6)`: 5T3-3 with Form(6) apart.
 
-Conceptual Knowledge(2) (holding Host Idea(1)) faces Emotional Knowledge(3) (holding Somatic Knowledge(4)), and the two are partly coalesced. Routines(5) is coalesced with Behavioral Form(6), so the two share one inside and one outside.
+Conceptual Knowledge(2) (holding Host Idea(1)) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)), and the two are partly coalesced. Routines(5) is coalesced with Behavioral Form(6), so the two share one inside and one outside.
 
-- **R1, R2** 3 <-> 2: Emotional Knowledge(3) and Conceptual Knowledge(2) balance each other where they join. No direction is drawn.
-- **R3** 2 -> 3 -> 4: Conceptual Knowledge(2) assimilates Somatic Knowledge(4) by way of Emotional Knowledge(3).
-- **R4** 3 -> 2 -> 1: Emotional Knowledge(3) assimilates Host Idea(1) by way of Conceptual Knowledge(2).
-- **R5** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then emotion, is bodily sensed.
-- **R6** 4 -> 3 -> 2 -> 1: what the body senses, through emotion, then concepts, becomes the Host's idea.
-- **R7** 1 <-> 2 <-> 3 <-> 4 <-> 6 <-> 5: Routines(5) and Behavioral Form(6), coalesced as one, share the inside and outside of Host Idea(1) and Somatic Knowledge(4), and so join those two across Conceptual Knowledge(2) and Emotional Knowledge(3).
+- **R1, R2** 3 <-> 2: Somatic Knowledge(3) and Conceptual Knowledge(2) balance each other where they join. No direction is drawn.
+- **R3** 2 -> 3 -> 4: Conceptual Knowledge(2) assimilates Emotional Knowledge(4) by way of Somatic Knowledge(3).
+- **R4** 3 -> 2 -> 1: Somatic Knowledge(3) assimilates Host Idea(1) by way of Conceptual Knowledge(2).
+- **R5** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then the sense of the body, is emotionally known.
+- **R6** 4 -> 3 -> 2 -> 1: felt need, through the sense of the body, then concepts, becomes the Host's idea.
+- **R7** 1 <-> 2 <-> 3 <-> 4 <-> 6 <-> 5: Routines(5) and Behavioral Form(6), coalesced as one, share the inside and outside of Host Idea(1) and Emotional Knowledge(4), and so join those two across Conceptual Knowledge(2) and Somatic Knowledge(3).
 
-A virtual image stands between Host Idea(1) and Somatic Knowledge(4).
+A virtual image stands between Host Idea(1) and Emotional Knowledge(4).
 
 ### 6T4-3-3 Organized Input, Facing Routines, Answered by Form
 
@@ -747,14 +753,14 @@ A virtual image stands between Host Idea(1) and Somatic Knowledge(4).
 
 `((1)(2)3)(4)(5)(6)`: 5T4-3 with Form(6) apart.
 
-Within Emotional Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Emotional Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Somatic Knowledge(4). Routines(5) is coalesced with Behavioral Form(6), so the two share one inside and one outside.
+Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4). Routines(5) is coalesced with Behavioral Form(6), so the two share one inside and one outside.
 
-- **R1** 4 -> 3 -> 1: what the body senses, through emotion, becomes the Host's idea.
-- **R2** 1 -> 3 -> 4: the Host person, through emotion, is bodily sensed.
-- **R3** 2 -> 3 -> 4: what is conceived, through emotion, is bodily sensed.
-- **R4** 4 <-> 3 <-> 1 <-> 6 <-> 5: Routines(5) and Behavioral Form(6), coalesced as one, share the inside and outside of Somatic Knowledge(4) and Host Idea(1), and so join those two across Emotional Knowledge(3).
+- **R1** 4 -> 3 -> 1: felt need, through the sense of the body, becomes the Host's idea.
+- **R2** 1 -> 3 -> 4: the Host person, through the sense of the body, is emotionally known.
+- **R3** 2 -> 3 -> 4: what is conceived, through the sense of the body, is emotionally known.
+- **R4** 4 <-> 3 <-> 1 <-> 6 <-> 5: Routines(5) and Behavioral Form(6), coalesced as one, share the inside and outside of Emotional Knowledge(4) and Host Idea(1), and so join those two across Somatic Knowledge(3).
 
-A virtual image stands between Somatic Knowledge(4) and Host Idea(1), beside Emotional Knowledge(3). In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
+A virtual image stands between Emotional Knowledge(4) and Host Idea(1), beside Somatic Knowledge(3). In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
 ### 6T5-3-3 Physical Action, Facing Routines, Answered by Form
 
@@ -762,13 +768,13 @@ A virtual image stands between Somatic Knowledge(4) and Host Idea(1), beside Emo
 
 `(((1)2)3)(4)(5)(6)`: 5T5-3 with Form(6) apart.
 
-Emotional Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Somatic Knowledge(4). Routines(5) is coalesced with Behavioral Form(6), so the two share one inside and one outside.
+Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Emotional Knowledge(4). Routines(5) is coalesced with Behavioral Form(6), so the two share one inside and one outside.
 
-- **R1** 4 -> 3 -> 2 -> 1: what the body senses, through emotion, then concepts, becomes the Host's idea.
-- **R2** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then emotion, is bodily sensed.
-- **R3** 4 <-> 3 <-> 2 <-> 1 <-> 6 <-> 5: Routines(5) and Behavioral Form(6), coalesced as one, share the inside and outside of Somatic Knowledge(4) and Host Idea(1), and so join those two across Emotional Knowledge(3) and Conceptual Knowledge(2).
+- **R1** 4 -> 3 -> 2 -> 1: felt need, through the sense of the body, then concepts, becomes the Host's idea.
+- **R2** 1 -> 2 -> 3 -> 4: the Host person, through concepts, then the sense of the body, is emotionally known.
+- **R3** 4 <-> 3 <-> 2 <-> 1 <-> 6 <-> 5: Routines(5) and Behavioral Form(6), coalesced as one, share the inside and outside of Emotional Knowledge(4) and Host Idea(1), and so join those two across Somatic Knowledge(3) and Conceptual Knowledge(2).
 
-A virtual image stands between Somatic Knowledge(4) and Host Idea(1), beside Emotional Knowledge(3). In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
+A virtual image stands between Emotional Knowledge(4) and Host Idea(1), beside Somatic Knowledge(3). In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
 ### 6T6-3-3 Corporeal Body, Facing Routines, Answered by Form
 
@@ -776,11 +782,11 @@ A virtual image stands between Somatic Knowledge(4) and Host Idea(1), beside Emo
 
 `((1)(2)(3)4)(5)(6)`: 5T6-3 with Form(6) apart.
 
-Within Somatic Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Emotional Knowledge(3) are mutually closed, and linked in pairs both ways. Somatic Knowledge(4) (holding Host Idea(1), Conceptual Knowledge(2) and Emotional Knowledge(3)), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
+Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) are mutually closed, and linked in pairs both ways. Emotional Knowledge(4) (holding Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3)), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
 
-- **R1** 3 -> 4 -> 5: felt need, through the sense of the body, is directed to a routine.
-- **R2** 1 -> 4 -> 6: the Host person, through the sense of the body, is directed toward behaviour.
-- **R3** 2 -> 4 -> 5: what is conceived, through the sense of the body, is directed to a routine.
+- **R1** 3 -> 4 -> 5: what the body senses, through emotion, is directed to a routine.
+- **R2** 1 -> 4 -> 6: the Host person, through emotion, is directed toward behaviour.
+- **R3** 2 -> 4 -> 5: what is conceived, through emotion, is directed to a routine.
 
 ### 6T7-3-3 Quantized Memory, Facing Routines, Answered by Form
 
@@ -788,10 +794,10 @@ Within Somatic Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Emotional
 
 `(((3)(4)2)1)(5)(6)`: 5T7-3 with Form(6) apart.
 
-Within Conceptual Knowledge(2), Emotional Knowledge(3) is coalesced with Somatic Knowledge(4), so the two share one inside and one outside. Host Idea(1) (holding Conceptual Knowledge(2) (holding Emotional Knowledge(3) and Somatic Knowledge(4))), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
+Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Host Idea(1) (holding Conceptual Knowledge(2) (holding Somatic Knowledge(3) and Emotional Knowledge(4))), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
 
-- **R1** 4 -> 2 -> 1 -> 6: what the body senses, through concepts, then the Host's idea, is directed toward behaviour.
-- **R2** 3 -> 2 -> 1 -> 5: felt need, through concepts, then the Host's idea, is directed to a routine.
+- **R1** 4 -> 2 -> 1 -> 6: felt need, through concepts, then the Host's idea, is directed toward behaviour.
+- **R2** 3 -> 2 -> 1 -> 5: what the body senses, through concepts, then the Host's idea, is directed to a routine.
 
 In the regenerative mode (1) and (2) change places.
 
@@ -801,11 +807,11 @@ In the regenerative mode (1) and (2) change places.
 
 `(((4)3)(1)2)(5)(6)`: 5T8-3 with Form(6) apart.
 
-Within Conceptual Knowledge(2), Host Idea(1) faces Emotional Knowledge(3) (holding Somatic Knowledge(4)). Conceptual Knowledge(2) (holding Emotional Knowledge(3) (holding Somatic Knowledge(4)) and Host Idea(1)), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
+Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)). Conceptual Knowledge(2) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Host Idea(1)), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
 
-- **R1** 4 -> 3 -> 1: what the body senses, through emotion, becomes the Host's idea.
-- **R2** 1 -> 3 -> 4: the Host person, through emotion, is bodily sensed.
-- **R3** 4 -> 3 -> 2 -> 5: what the body senses, through emotion, then concepts, is directed to a routine.
+- **R1** 4 -> 3 -> 1: felt need, through the sense of the body, becomes the Host's idea.
+- **R2** 1 -> 3 -> 4: the Host person, through the sense of the body, is emotionally known.
+- **R3** 4 -> 3 -> 2 -> 5: felt need, through the sense of the body, then concepts, is directed to a routine.
 - **R4** 1 -> 2 -> 6: the Host person, through concepts, is directed toward behaviour.
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
@@ -816,9 +822,9 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conceptua
 
 `((((1)2)3)4)(5)(6)`: 5T9-3 with Form(6) apart.
 
-Somatic Knowledge(4) (holding Emotional Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1)))), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
+Emotional Knowledge(4) (holding Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1)))), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
 
-- **R1** 1 -> 2 -> 3 -> 4 -> 6: the Host person, through concepts, then emotion, then the sense of the body, is directed toward behaviour.
+- **R1** 1 -> 2 -> 3 -> 4 -> 6: the Host person, through concepts, then the sense of the body, then emotion, is directed toward behaviour.
 
 ### 6T4-2-4 Organized Input, Drawing on Routines, Routines and Form Side by Side
 
@@ -826,16 +832,16 @@ Somatic Knowledge(4) (holding Emotional Knowledge(3) (holding Conceptual Knowled
 
 `((1)(2)3)((5)(6)4)`: 5T4-2 with Form(6) beside Routines(5).
 
-Within Emotional Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(4), Routines(5) is coalesced with Behavioral Form(6), so the two share one inside and one outside. Emotional Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Somatic Knowledge(4) (holding Routines(5) and Behavioral Form(6)), and the two are partly coalesced.
+Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Emotional Knowledge(4), Routines(5) is coalesced with Behavioral Form(6), so the two share one inside and one outside. Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4) (holding Routines(5) and Behavioral Form(6)), and the two are partly coalesced.
 
-- **R1, R2** 4 <-> 3: Somatic Knowledge(4) and Emotional Knowledge(3) balance each other where they join. No direction is drawn.
-- **R3** 3 -> 4 -> 5: Emotional Knowledge(3) assimilates Routines(5) by way of Somatic Knowledge(4).
-- **R4** 3 -> 4 -> 6: Emotional Knowledge(3) assimilates Behavioral Form(6) by way of Somatic Knowledge(4).
-- **R5** 4 -> 3 -> 1: Somatic Knowledge(4) assimilates Host Idea(1) by way of Emotional Knowledge(3).
-- **R6** 4 -> 3 -> 2: Somatic Knowledge(4) assimilates Conceptual Knowledge(2) by way of Emotional Knowledge(3).
-- **R7** 5 -> 4 -> 3 -> 1: the patterned routine, through the sense of the body, then emotion, becomes the Host's idea.
-- **R8** 2 -> 3 -> 4 -> 5: what is conceived, through emotion, then the sense of the body, is directed to a routine.
-- **R9** 1 -> 3 -> 4 -> 6: the Host person, through emotion, then the sense of the body, is directed toward behaviour.
-- **R10** 6 -> 4 -> 3 -> 1: the body's physical capacity, through the sense of the body, then emotion, becomes the Host's idea.
+- **R1, R2** 4 <-> 3: Emotional Knowledge(4) and Somatic Knowledge(3) balance each other where they join. No direction is drawn.
+- **R3** 3 -> 4 -> 5: Somatic Knowledge(3) assimilates Routines(5) by way of Emotional Knowledge(4).
+- **R4** 3 -> 4 -> 6: Somatic Knowledge(3) assimilates Behavioral Form(6) by way of Emotional Knowledge(4).
+- **R5** 4 -> 3 -> 1: Emotional Knowledge(4) assimilates Host Idea(1) by way of Somatic Knowledge(3).
+- **R6** 4 -> 3 -> 2: Emotional Knowledge(4) assimilates Conceptual Knowledge(2) by way of Somatic Knowledge(3).
+- **R7** 5 -> 4 -> 3 -> 1: the patterned routine, through emotion, then the sense of the body, becomes the Host's idea.
+- **R8** 2 -> 3 -> 4 -> 5: what is conceived, through the sense of the body, then emotion, is directed to a routine.
+- **R9** 1 -> 3 -> 4 -> 6: the Host person, through the sense of the body, then emotion, is directed toward behaviour.
+- **R10** 6 -> 4 -> 3 -> 1: the body's physical capacity, through emotion, then the sense of the body, becomes the Host's idea.
 
 In the regenerative mode (1) and (2) change places, so R7 and R10 complete in Conceptual Knowledge(2) instead.

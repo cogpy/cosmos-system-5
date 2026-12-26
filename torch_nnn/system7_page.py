@@ -28,12 +28,12 @@ Every way of nesting seven centres, each with a code, a definition by [the faces
 
 | | A new type | Divided in two | Divided in three |
 |---|---|---|---|
-| Knowledge | System 4 | System 5: Conscious, Emotional | System 6: Conceptual, Emotional, Somatic |
+| Knowledge | System 4 | System 5: Conscious, Emotional | System 6: Conceptual, Somatic, Emotional |
 | Virtual Knowledge | System 7 | System 8? | System 9? |
 
 The recurrence is his. The names from System 6 on, and reading the recurrence as types of knowledge, are this project's. The question marks are what the table would predict.
 
-One thing does not quite fit. Pushed down without change, Campbell's Conscious and Emotional would stand at 3 and 4 in System 6. There the names used are Emotional and Somatic.
+Emotional keeps its name and its place just before Routines, from 3 to 4 to 5. The one name that changes on the way down is Conscious. In System 6, with Conceptual apart from it, what is left is called Somatic. [The System 6 page](SYSTEM6_TERMS.md#the-centres) gives the reasons.
 
 ## The codes
 

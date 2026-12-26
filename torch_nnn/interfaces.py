@@ -279,11 +279,11 @@ NAMES: Dict[int, Dict[int, str]] = {
     3: {1: 'Idea', 2: 'Routine', 3: 'Form'},
     4: {1: 'Idea', 2: 'Knowledge', 3: 'Routine', 4: 'Form'},
     5: {1: 'Host Idea', 2: 'Conscious Knowledge', 3: 'Emotional Knowledge', 4: 'Routines', 5: 'Behavioral Form'},
-    # Not Campbell's: knowledge of ideas, of routines and of form, told apart.
-    6: {1: 'Host Idea', 2: 'Conceptual Knowledge', 3: 'Emotional Knowledge', 4: 'Somatic Knowledge', 5: 'Routines',
+    # Conceptual and Somatic are not Campbell's. Emotional is, and keeps its place next to Routines, which it fuels.
+    6: {1: 'Host Idea', 2: 'Conceptual Knowledge', 3: 'Somatic Knowledge', 4: 'Emotional Knowledge', 5: 'Routines',
         6: 'Behavioral Form'},
     # Nor are these. The new centre breaks out at 2 and pushes the others down. See docs/SYSTEM7_TERMS.md.
-    7: {1: 'Host Idea', 2: 'Virtual Knowledge', 3: 'Conceptual Knowledge', 4: 'Emotional Knowledge', 5: 'Somatic Knowledge',
+    7: {1: 'Host Idea', 2: 'Virtual Knowledge', 3: 'Conceptual Knowledge', 4: 'Somatic Knowledge', 5: 'Emotional Knowledge',
         6: 'Routines', 7: 'Behavioral Form'},
 }
 
