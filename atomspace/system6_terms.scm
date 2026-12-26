@@ -1,5 +1,5 @@
 ;;; The terms of Campbell's System 6: rooted trees with 7 nodes, so "system-order-7".
-;;; Written by python3 -m torch_nnn.atomese 6. 459 atoms.
+;;; Written by python3 -m torch_nnn.atomese 6. 533 atoms.
 (use-modules (opencog))
 
 (InheritanceLink (ConceptNode "system-order-7") (ConceptNode "A000081-system-strata"))
@@ -900,7 +900,7 @@
 (EvaluationLink
   (PredicateNode "matula-incidence-vector")
   (ListLink (ConceptNode "matula:331") (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 0) (NumberNode 1)))
-(EvaluationLink (stv 1.000000 1.000000)
+(EvaluationLink
   (PredicateNode "otter-order-summary")
   (ListLink (ConceptNode "system-order-7") (NumberNode 48) (NumberNode 11) (NumberNode 11)))
 (EvaluationLink
@@ -1191,3 +1191,225 @@
 (EvaluationLink
   (PredicateNode "has-term-name")
   (ListLink (ConceptNode "matula:331") (ConceptNode "Corporeal Body, Held in Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:25") (ConceptNode "matula:33") (NumberNode 5)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:27") (ConceptNode "matula:46") (NumberNode 3)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:30") (ConceptNode "matula:47") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:30") (ConceptNode "matula:58") (NumberNode 3)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:30") (ConceptNode "matula:39") (NumberNode 5)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:33") (ConceptNode "matula:62") (NumberNode 3)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:33") (ConceptNode "matula:25") (NumberNode 11)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:35") (ConceptNode "matula:51") (NumberNode 5)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:35") (ConceptNode "matula:44") (NumberNode 7)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:36") (ConceptNode "matula:61") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:36") (ConceptNode "matula:74") (NumberNode 3)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:39") (ConceptNode "matula:82") (NumberNode 3)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:39") (ConceptNode "matula:30") (NumberNode 13)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:40") (ConceptNode "matula:71") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:40") (ConceptNode "matula:57") (NumberNode 5)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:42") (ConceptNode "matula:73") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:42") (ConceptNode "matula:86") (NumberNode 3)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:42") (ConceptNode "matula:52") (NumberNode 7)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:44") (ConceptNode "matula:79") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:44") (ConceptNode "matula:35") (NumberNode 11)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:46") (ConceptNode "matula:83") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:46") (ConceptNode "matula:27") (NumberNode 23)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:47") (ConceptNode "matula:30") (NumberNode 47)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:48") (ConceptNode "matula:89") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:48") (ConceptNode "matula:106") (NumberNode 3)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:49") (ConceptNode "matula:68") (NumberNode 7)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:51") (ConceptNode "matula:118") (NumberNode 3)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:51") (ConceptNode "matula:35") (NumberNode 17)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:52") (ConceptNode "matula:101") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:52") (ConceptNode "matula:42") (NumberNode 13)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:56") (ConceptNode "matula:107") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:56") (ConceptNode "matula:76") (NumberNode 7)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:57") (ConceptNode "matula:134") (NumberNode 3)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:57") (ConceptNode "matula:40") (NumberNode 19)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:58") (ConceptNode "matula:109") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:58") (ConceptNode "matula:30") (NumberNode 29)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:61") (ConceptNode "matula:36") (NumberNode 61)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:62") (ConceptNode "matula:127") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:62") (ConceptNode "matula:33") (NumberNode 31)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:64") (ConceptNode "matula:131") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:68") (ConceptNode "matula:139") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:68") (ConceptNode "matula:49") (NumberNode 17)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:71") (ConceptNode "matula:40") (NumberNode 71)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:73") (ConceptNode "matula:42") (NumberNode 73)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:74") (ConceptNode "matula:157") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:74") (ConceptNode "matula:36") (NumberNode 37)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:76") (ConceptNode "matula:163") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:76") (ConceptNode "matula:56") (NumberNode 19)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:79") (ConceptNode "matula:44") (NumberNode 79)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:82") (ConceptNode "matula:179") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:82") (ConceptNode "matula:39") (NumberNode 41)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:83") (ConceptNode "matula:46") (NumberNode 83)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:86") (ConceptNode "matula:191") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:86") (ConceptNode "matula:42") (NumberNode 43)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:89") (ConceptNode "matula:48") (NumberNode 89)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:101") (ConceptNode "matula:52") (NumberNode 101)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:106") (ConceptNode "matula:241") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:106") (ConceptNode "matula:48") (NumberNode 53)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:107") (ConceptNode "matula:56") (NumberNode 107)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:109") (ConceptNode "matula:58") (NumberNode 109)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:118") (ConceptNode "matula:277") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:118") (ConceptNode "matula:51") (NumberNode 59)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:127") (ConceptNode "matula:62") (NumberNode 127)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:131") (ConceptNode "matula:64") (NumberNode 131)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:134") (ConceptNode "matula:331") (NumberNode 2)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:134") (ConceptNode "matula:57") (NumberNode 67)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:139") (ConceptNode "matula:68") (NumberNode 139)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:157") (ConceptNode "matula:74") (NumberNode 157)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:163") (ConceptNode "matula:76") (NumberNode 163)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:179") (ConceptNode "matula:82") (NumberNode 179)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:191") (ConceptNode "matula:86") (NumberNode 191)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:241") (ConceptNode "matula:106") (NumberNode 241)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:277") (ConceptNode "matula:118") (NumberNode 277)))
+(EvaluationLink
+  (PredicateNode "flips-to")
+  (ListLink (ConceptNode "matula:331") (ConceptNode "matula:134") (NumberNode 331)))

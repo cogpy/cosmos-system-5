@@ -202,11 +202,20 @@ The same code finds a term everywhere:
 
 ### As atoms
 
-`atomspace/system6_terms.scm` holds the 48 terms as OpenCog Atomese, 459 atoms in all. Each term is a `ConceptNode "matula:<M>"` with its Matula number, bracket form, prime exponents, the partition its branches make, the free tree it belongs to, and its code and name.
+`atomspace/system6_terms.scm` holds the 48 terms as OpenCog Atomese, 533 links in all. Each term is a `ConceptNode "matula:<M>"` with its Matula number, bracket form, prime exponents, the partition its branches make, the free tree it belongs to, and its code and name.
 
 The atoms count the root as a node, which Campbell does not count as a centre. So System 6 is `system-order-7`, and `system-order-6` is System 5. `python3 -m torch_nnn.atomese <n>` writes any System.
 
-The file has been read with Guile, but not yet loaded into an AtomSpace.
+`flips-to` links say what each term becomes when one of its circles is turned inside out. There are 37 flips, each written both ways. `atomspace/flips.scm` loads the terms and answers questions about them:
+
+```scheme
+(load "atomspace/flips.scm")
+(flips-from "6T4-2-2")             ; ("6T7-3-2" "6T9-3-3")
+(flip-path "6T9-3-1" "6T4-2-2")    ; ("6T9-3-1" "6T9-3-3" "6T4-2-2")
+(flip-path "6T4-2-2" "6T1-3-1")    ; #f, since they are in different free trees
+```
+
+Both files have been loaded into an AtomSpace built from the source of December 2026. That version no longer has truth values, so the terms are written without them. The answers for all 48 terms, and for every pair of terms, agree with `torch_nnn/flips.py`.
 
 ```bash
 python3 -m torch_nnn.algebra                    # table of Systems 2 to 9
