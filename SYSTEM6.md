@@ -114,10 +114,26 @@ In System 4 the six particular terms are the six edges of the tetrahedron:
 
 Campbell's Form {1, 2, 5} is a corner and Emptiness {4, 7, 8} is the face opposite. The 142857 cycle turns about that axis, so his three Particular sets, four stages apart, always fill one of the two in turn.
 
+### The enneagram for any n
+
+`torch_nnn/ngram.py` follows Sigurd Andersen's "second-power N-Grams": n² points on a circle, of which n stay still and n² − n move. The still ones are the multiples of n. The moving ones are the repeating digits of division by m = n² − n + 1 in base n² + 1.
+
+| n | Points | Still + moving | m |
+|---|---|---|---|
+| 3 | 9, System 4 | 3 + 6 | 7 |
+| 7 | 49, the count of Pattern Dynamics | 7 + 42 | 43 |
+
+- **Sixes:** one step multiplies the remainder by n, and n³ = −1 mod m, so points move in cycles of six. There is one extra cycle of two when n is 2, 5, 8, and so on.
+- **In each cycle of six:** three di-mensions, and two tri-mensions whose remainders add to zero mod m.
+- **In System 4** those two are Form and Emptiness. Hands an even number of steps apart always share a tri-mension, which is why the three Particular sets always fill one of the two.
+
+The 7 + 42 is a match of counts. Which pattern stands on which point is not settled.
+
 ```bash
 python3 -m torch_nnn.algebra                    # table of Systems 2 to 9
 python3 -m torch_nnn.simplex                    # bridges as splits, and the tetrahedron
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex   # checks against direct enumeration
+python3 -m torch_nnn.ngram                      # the enneagram for n = 2 to 8
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram   # checks against direct enumeration
 ```
 
 ## Running it
