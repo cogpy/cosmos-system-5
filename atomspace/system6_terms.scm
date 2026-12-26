@@ -1,5 +1,5 @@
 ;;; The terms of Campbell's System 6: rooted trees with 7 nodes, so "system-order-7".
-;;; Written by python3 -m torch_nnn.atomese 6. 363 atoms.
+;;; Written by python3 -m torch_nnn.atomese 6. 459 atoms.
 (use-modules (opencog))
 
 (InheritanceLink (ConceptNode "system-order-7") (ConceptNode "A000081-system-strata"))
@@ -903,3 +903,291 @@
 (EvaluationLink (stv 1.000000 1.000000)
   (PredicateNode "otter-order-summary")
   (ListLink (ConceptNode "system-order-7") (NumberNode 48) (NumberNode 11) (NumberNode 11)))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:25") (ConceptNode "6T5-2-2")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:25") (ConceptNode "Physical Action, Drawing on Routines, Routines Filled by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:27") (ConceptNode "6T3-3-2")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:27") (ConceptNode "Idea Transference, Facing Routines, Routines Filled by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:30") (ConceptNode "6T5-3-2")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:30") (ConceptNode "Physical Action, Facing Routines, Routines Filled by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:33") (ConceptNode "6T9-3-2")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:33") (ConceptNode "Universal Hierarchy, Facing Routines, Routines Filled by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:35") (ConceptNode "6T4-2-2")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:35") (ConceptNode "Organized Input, Drawing on Routines, Routines Filled by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:36") (ConceptNode "6T3-3-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:36") (ConceptNode "Idea Transference, Facing Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:39") (ConceptNode "6T8-3-2")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:39") (ConceptNode "Balanced Response, Facing Routines, Routines Filled by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:40") (ConceptNode "6T5-3-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:40") (ConceptNode "Physical Action, Facing Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:42") (ConceptNode "6T4-3-2")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:42") (ConceptNode "Organized Input, Facing Routines, Routines Filled by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:44") (ConceptNode "6T9-3-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:44") (ConceptNode "Universal Hierarchy, Facing Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:46") (ConceptNode "6T3-1-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:46") (ConceptNode "Idea Transference, Held in Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:47") (ConceptNode "6T5-2-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:47") (ConceptNode "Physical Action, Drawing on Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:48") (ConceptNode "6T1-3-2")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:48") (ConceptNode "Perception of Need, Facing Routines, Routines Filled by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:49") (ConceptNode "6T4-2-4")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:49") (ConceptNode "Organized Input, Drawing on Routines, Routines and Form Side by Side")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:51") (ConceptNode "6T7-3-2")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:51") (ConceptNode "Quantized Memory, Facing Routines, Routines Filled by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:52") (ConceptNode "6T8-3-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:52") (ConceptNode "Balanced Response, Facing Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:56") (ConceptNode "6T4-3-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:56") (ConceptNode "Organized Input, Facing Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:57") (ConceptNode "6T6-3-2")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:57") (ConceptNode "Corporeal Body, Facing Routines, Routines Filled by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:58") (ConceptNode "6T5-1-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:58") (ConceptNode "Physical Action, Held in Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:61") (ConceptNode "6T3-3-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:61") (ConceptNode "Idea Transference, Facing Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:62") (ConceptNode "6T9-1-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:62") (ConceptNode "Universal Hierarchy, Held in Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:64") (ConceptNode "6T1-3-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:64") (ConceptNode "Perception of Need, Facing Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:68") (ConceptNode "6T7-3-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:68") (ConceptNode "Quantized Memory, Facing Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:71") (ConceptNode "6T5-3-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:71") (ConceptNode "Physical Action, Facing Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:73") (ConceptNode "6T4-2-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:73") (ConceptNode "Organized Input, Drawing on Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:74") (ConceptNode "6T2-1-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:74") (ConceptNode "Idea Creation, Held in Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:76") (ConceptNode "6T6-3-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:76") (ConceptNode "Corporeal Body, Facing Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:79") (ConceptNode "6T9-3-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:79") (ConceptNode "Universal Hierarchy, Facing Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:82") (ConceptNode "6T8-1-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:82") (ConceptNode "Balanced Response, Held in Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:83") (ConceptNode "6T3-1-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:83") (ConceptNode "Idea Transference, Held in Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:86") (ConceptNode "6T4-1-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:86") (ConceptNode "Organized Input, Held in Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:89") (ConceptNode "6T1-2-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:89") (ConceptNode "Perception of Need, Drawing on Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:101") (ConceptNode "6T8-3-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:101") (ConceptNode "Balanced Response, Facing Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:106") (ConceptNode "6T1-1-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:106") (ConceptNode "Perception of Need, Held in Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:107") (ConceptNode "6T4-3-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:107") (ConceptNode "Organized Input, Facing Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:109") (ConceptNode "6T5-1-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:109") (ConceptNode "Physical Action, Held in Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:118") (ConceptNode "6T7-1-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:118") (ConceptNode "Quantized Memory, Held in Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:127") (ConceptNode "6T9-1-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:127") (ConceptNode "Universal Hierarchy, Held in Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:131") (ConceptNode "6T1-3-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:131") (ConceptNode "Perception of Need, Facing Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:134") (ConceptNode "6T6-1-3")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:134") (ConceptNode "Corporeal Body, Held in Routines, Answered by Form")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:139") (ConceptNode "6T7-3-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:139") (ConceptNode "Quantized Memory, Facing Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:157") (ConceptNode "6T2-1-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:157") (ConceptNode "Idea Creation, Held in Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:163") (ConceptNode "6T6-3-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:163") (ConceptNode "Corporeal Body, Facing Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:179") (ConceptNode "6T8-1-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:179") (ConceptNode "Balanced Response, Held in Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:191") (ConceptNode "6T4-1-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:191") (ConceptNode "Organized Input, Held in Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:241") (ConceptNode "6T1-1-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:241") (ConceptNode "Perception of Need, Held in Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:277") (ConceptNode "6T7-1-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:277") (ConceptNode "Quantized Memory, Held in Routines, Within the Body")))
+(EvaluationLink
+  (PredicateNode "has-term-code")
+  (ListLink (ConceptNode "matula:331") (ConceptNode "6T6-1-1")))
+(EvaluationLink
+  (PredicateNode "has-term-name")
+  (ListLink (ConceptNode "matula:331") (ConceptNode "Corporeal Body, Held in Routines, Within the Body")))

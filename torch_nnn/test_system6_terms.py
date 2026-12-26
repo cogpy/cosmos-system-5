@@ -5,7 +5,7 @@ from .algebra import kind
 from .interfaces import analyse, centres, matula, parse
 from .matula import enumerate_matula_trees
 from .system5_terms import TERMS_5, without
-from .system6_terms import ENTRIES, TERMS_6, page
+from .system6_terms import ENTRIES, TERMS_6, page, typescript
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -82,6 +82,10 @@ class TestSystem6(unittest.TestCase):
     def test_page_is_current(self):
         with open(os.path.join(HERE, '..', 'docs', 'SYSTEM6_TERMS.md')) as f:
             self.assertEqual(f.read(), page())
+
+    def test_the_services_use_these_names(self):
+        with open(os.path.join(HERE, '..', 'cognitive-core', 'shared-libraries', 'src', 'system6-terms.ts')) as f:
+            self.assertEqual(f.read(), typescript())
 
 
 if __name__ == '__main__':

@@ -173,9 +173,21 @@ The labels used elsewhere on this page translate like this: `4O` is 5T4-1, with 
 
 A code is a System 5 code with one more number for where Form(6) is. 6T4-2-2 is 5T4-2 with (6) inside Routines(5), and runs as `bridge-35`.
 
+The same code finds a term everywhere:
+
+| Where | What to look for |
+|---|---|
+| `docs/figures/system6/6T4-2-2.svg` | its two drawings |
+| `npm run system6:terms` | the unit that runs it |
+| `GET /term` on a service, `GET /info` on a bridge | which term the running unit is |
+| `a/35/about` in the [file tree](#as-files) | the same, as a file |
+| `atomspace/system6_terms.scm` | `has-term-code` and `has-term-name` on `matula:35` |
+
+`python3 -m torch_nnn.system6_terms --ts` writes the table the services read. The Matula numbers and unit names are as before.
+
 ### As atoms
 
-`atomspace/system6_terms.scm` holds the 48 terms as OpenCog Atomese, 363 atoms in all. Each term is a `ConceptNode "matula:<M>"` with its Matula number, bracket form, prime exponents, the partition its branches make, and the free tree it belongs to.
+`atomspace/system6_terms.scm` holds the 48 terms as OpenCog Atomese, 459 atoms in all. Each term is a `ConceptNode "matula:<M>"` with its Matula number, bracket form, prime exponents, the partition its branches make, the free tree it belongs to, and its code and name.
 
 The atoms count the root as a node, which Campbell does not count as a centre. So System 6 is `system-order-7`, and `system-order-6` is System 5. `python3 -m torch_nnn.atomese <n>` writes any System.
 
@@ -252,7 +264,7 @@ There are no passwords, so it listens only on this machine. A QEMU guest with us
 
 ## Campbell's labels
 
-Each unit in a copy carries Campbell's label for the System 5 term it runs, shown by `npm run system6:terms` and in a bridge's `/info`. `3S` is the open copy of his System 4 term 3 (Transference of Idea), `3O` is the closed copy, and `X1` and `X2` are the two bridges. The 8 bridges between the copies are System 6 terms, which he did not number.
+Each unit in a copy carries Campbell's label for the System 5 term it runs, shown by `npm run system6:terms` and in a bridge's `/info`. `3S` is the open copy of his System 4 term 3 (Transference of Idea), `3O` is the closed copy, and `X1` and `X2` are the two bridges. The 8 bridges between the copies are System 6 terms, which he did not number, so they have no label. Every unit also has a System 6 code and name, which are this project's.
 
 Three triads of six services are two enneagrams of nine terms:
 

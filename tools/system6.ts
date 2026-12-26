@@ -2,7 +2,7 @@
 /**
  * Deploys System 6 on top of the unchanged System 5 compose file.
  *
- *   ts-node tools/system6.ts terms     # list the 48 terms, Campbell's label, and what runs each
+ *   ts-node tools/system6.ts terms     # list the 48 terms, their codes and labels, and what runs each
  *   ts-node tools/system6.ts clock     # list the 12 stages and whose turn each is
  *   ts-node tools/system6.ts compose   # write the two overlay files below
  *   ts-node tools/system6.ts check     # fail if either is out of date
@@ -35,7 +35,7 @@ function renderUnit(u: Unit, host: Host = 'a'): string {
     ...(host === 'b' ? ['SYSTEM6_HOST=b', 'SYSTEM6_PEER=a'] : []),
     ...(isBridge(u) ? ['PROBE_INTERVAL_MS=15000'] : [CLOCK])];
   return `
-  # ${u.term}${isBridge(u) ? ` joins ${u.inputs.join(', ')}` : ''}
+  # ${u.term} ${u.title.code}${isBridge(u) ? ` joins ${u.inputs.join(', ')}` : ''}
   ${nameOf(u, host)}:
     build:
       context: .
@@ -122,7 +122,7 @@ switch (process.argv[2]) {
   case 'terms':
     for (const u of UNITS) {
       const label = u.label ? `${u.label.code.padEnd(2)} ${u.label.name}` : '-';
-      console.log(`${String(u.term).padStart(3)}  ${kindOf(u.term).padEnd(6)}  ${label.padEnd(23)}  ${u.type.padEnd(4)}  ${u.host.padEnd(30)} ${u.inputs.join(' ')}`.trimEnd());
+      console.log(`${String(u.term).padStart(3)}  ${u.title.code}  ${kindOf(u.term).padEnd(6)}  ${label.padEnd(23)}  ${u.type.padEnd(4)}  ${u.host.padEnd(30)} ${u.inputs.join(' ')}`.trimEnd());
     }
     break;
   case 'clock':

@@ -5,6 +5,7 @@ import unittest
 from hashlib import sha256
 from pathlib import Path
 
+from . import interfaces, system5_terms, system6_terms
 from .algebra import free_trees, kind
 from .atomese import brackets, branches, exponents, order_atoms, partitions, refinements, rootings, system_file
 from .matula import enumerate_matula_trees, nth_prime
@@ -40,6 +41,16 @@ class Atomese(unittest.TestCase):
         for m, form in forms.items():
             self.assertEqual((matula(form), form.count('(')), (int(m), 7))
         self.assertIn('(ConceptNode "system-order-7") (NumberNode 48) (NumberNode 11) (NumberNode 11)', text)
+
+    def test_every_named_term_carries_its_code_and_name(self):
+        for n, entries in ((5, system5_terms.ENTRIES), (6, system6_terms.ENTRIES)):
+            text = system_file(n)
+            self.assertEqual(text.count('has-term-code'), len(entries))
+            for e in entries:
+                own = f'(ListLink (ConceptNode "matula:{interfaces.matula(e.term)}") (ConceptNode "%s"))'
+                self.assertIn('"has-term-code")\n  ' + own % e.code, text)
+                self.assertIn('"has-term-name")\n  ' + own % e.name, text)
+        self.assertNotIn('has-term', system_file(4))
 
     def test_exponents_rebuild_the_number(self):
         for t in enumerate_matula_trees(7):

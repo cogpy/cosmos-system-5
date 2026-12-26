@@ -17,6 +17,8 @@
  * bridges (15 and 21) that System 5 had no service for.
  */
 
+import { TITLES } from './system6-terms';
+
 export type Kind = 'open' | 'closed' | 'bridge';
 export type Copy = 'open' | 'closed';
 
@@ -88,7 +90,7 @@ const system4Term = (number: number): number => {
 };
 
 export interface Label {
-  /** 3S is the open copy of System 4 term 3, 3O its closed copy, X1 and X2 the bridges. */
+  /** A label such as 3S: the open copy of System 4 term 3. 3O is its closed copy, X1 and X2 the bridges. */
   code: string;
   name: string;
 }
@@ -123,6 +125,8 @@ export interface Unit {
    * triad, which runs the universal terms 3, 6 and 9.
    */
   label: Label | null;
+  /** The code and name of the System 6 term itself, such as 6T4-2-2. */
+  title: Label;
 }
 
 type Triad = 'cerebral' | 'somatic' | 'autonomic';
@@ -173,17 +177,25 @@ const SERVICES: ReadonlyArray<[Triad, ServiceNumber, host: string, port: number,
 
 export const BRIDGE_PORT = 3040;
 
+/** The code and name of a System 6 term. */
+export function titleOf(term: number): Label {
+  const title = TITLES[term];
+  if (!title) throw new RangeError(`${term} is not a System 6 term`);
+  return title;
+}
+
 const bridge = (term: number, copy: Copy | null, inputs: number[], label: Label | null = null): Unit => ({
-  term, copy, inputs, label, type: `B-${term}`, host: `bridge-${term}`, port: BRIDGE_PORT, path: 'integration-hub/bridge-service',
+  term, copy, inputs, label, title: titleOf(term), type: `B-${term}`, host: `bridge-${term}`, port: BRIDGE_PORT, path: 'integration-hub/bridge-service',
 });
 
 /** One complete System 5: 18 services and 2 bridges. */
 const system5 = (copy: Copy): Unit[] => [
   ...SERVICES.map(([triad, number, host, port, path]): Unit => {
     const own = termOf(triad, number);
+    const term = place(copy, own);
     return {
-      term: place(copy, own), copy, host: copy === 'open' ? host : `closed-${host}`, port, path,
-      type: TYPES[number], inputs: [], label: labelOf(own),
+      term, copy, host: copy === 'open' ? host : `closed-${host}`, port, path,
+      type: TYPES[number], inputs: [], label: labelOf(own), title: titleOf(term),
     };
   }),
   ...terms(5).filter(m => kindOf(m) === 'bridge')

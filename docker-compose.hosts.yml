@@ -216,7 +216,7 @@ services:
     networks:
       - cognitive-network
 
-  # 25 joins 30, 47
+  # 25 6T5-2-2 joins 30, 47
   b-bridge-25:
     build:
       context: .
@@ -235,7 +235,7 @@ services:
       - cognitive-network
       - b-closed-network
 
-  # 27 joins 36, 61
+  # 27 6T3-3-2 joins 36, 61
   b-bridge-27:
     build:
       context: .
@@ -254,7 +254,7 @@ services:
       - cognitive-network
       - b-closed-network
 
-  # 30 joins 36, 40, 46, 58
+  # 30 6T5-3-2 joins 36, 40, 46, 58
   b-bridge-30:
     build:
       context: .
@@ -272,7 +272,7 @@ services:
     networks:
       - cognitive-network
 
-  # 33 joins 30, 44, 47, 79
+  # 33 6T9-3-2 joins 30, 44, 47, 79
   b-bridge-33:
     build:
       context: .
@@ -291,7 +291,7 @@ services:
       - cognitive-network
       - b-closed-network
 
-  # 35 joins 30, 42, 47, 73
+  # 35 6T4-2-2 joins 30, 42, 47, 73
   b-bridge-35:
     build:
       context: .
@@ -310,7 +310,7 @@ services:
       - cognitive-network
       - b-closed-network
 
-  # 36
+  # 36 6T3-3-3
   b-processing-director:
     build:
       context: .
@@ -328,7 +328,7 @@ services:
     networks:
       - cognitive-network
 
-  # 39 joins 30, 42, 47, 52, 73, 101
+  # 39 6T8-3-2 joins 30, 42, 47, 52, 73, 101
   b-bridge-39:
     build:
       context: .
@@ -347,7 +347,7 @@ services:
       - cognitive-network
       - b-closed-network
 
-  # 40
+  # 40 6T5-3-3
   b-autonomic-processing:
     build:
       context: .
@@ -365,7 +365,7 @@ services:
     networks:
       - cognitive-network
 
-  # 42 joins 36, 46, 56, 86
+  # 42 6T4-3-2 joins 36, 46, 56, 86
   b-bridge-42:
     build:
       context: .
@@ -383,7 +383,7 @@ services:
     networks:
       - cognitive-network
 
-  # 44
+  # 44 6T9-3-3
   b-cerebral-sales:
     build:
       context: .
@@ -401,7 +401,7 @@ services:
     networks:
       - cognitive-network
 
-  # 46
+  # 46 6T3-1-3
   b-thought-service:
     build:
       context: .
@@ -419,7 +419,7 @@ services:
     networks:
       - cognitive-network
 
-  # 47 joins 61, 71, 83, 109
+  # 47 6T5-2-1 joins 61, 71, 83, 109
   b-bridge-47:
     build:
       context: .
@@ -437,7 +437,7 @@ services:
     networks:
       - b-closed-network
 
-  # 48
+  # 48 6T1-3-2
   b-autonomic-director:
     build:
       context: .
@@ -455,7 +455,7 @@ services:
     networks:
       - cognitive-network
 
-  # 49 joins 42, 73
+  # 49 6T4-2-4 joins 42, 73
   b-bridge-49:
     build:
       context: .
@@ -474,7 +474,7 @@ services:
       - cognitive-network
       - b-closed-network
 
-  # 51 joins 30, 47, 68, 139
+  # 51 6T7-3-2 joins 30, 47, 68, 139
   b-bridge-51:
     build:
       context: .
@@ -493,7 +493,7 @@ services:
       - cognitive-network
       - b-closed-network
 
-  # 52
+  # 52 6T8-3-3
   b-state-management:
     build:
       context: .
@@ -511,7 +511,7 @@ services:
     networks:
       - cognitive-network
 
-  # 56
+  # 56 6T4-3-3
   b-autonomic-organization:
     build:
       context: .
@@ -529,7 +529,7 @@ services:
     networks:
       - cognitive-network
 
-  # 57 joins 42, 73, 76, 163
+  # 57 6T6-3-2 joins 42, 73, 76, 163
   b-bridge-57:
     build:
       context: .
@@ -548,7 +548,7 @@ services:
       - cognitive-network
       - b-closed-network
 
-  # 58
+  # 58 6T5-1-3
   b-somatic-processing:
     build:
       context: .
@@ -566,7 +566,7 @@ services:
     networks:
       - cognitive-network
 
-  # 61
+  # 61 6T3-3-1
   b-closed-processing-director:
     build:
       context: .
@@ -584,7 +584,7 @@ services:
     networks:
       - b-closed-network
 
-  # 62
+  # 62 6T9-1-3
   b-cerebral-market:
     build:
       context: .
@@ -602,7 +602,7 @@ services:
     networks:
       - cognitive-network
 
-  # 64
+  # 64 6T1-3-3
   b-monitoring:
     build:
       context: .
@@ -620,7 +620,7 @@ services:
     networks:
       - cognitive-network
 
-  # 68
+  # 68 6T7-3-3
   b-trigger:
     build:
       context: .
@@ -638,7 +638,7 @@ services:
     networks:
       - cognitive-network
 
-  # 71
+  # 71 6T5-3-1
   b-closed-autonomic-processing:
     build:
       context: .
@@ -656,7 +656,7 @@ services:
     networks:
       - b-closed-network
 
-  # 73 joins 61, 83, 107, 191
+  # 73 6T4-2-1 joins 61, 83, 107, 191
   b-bridge-73:
     build:
       context: .
@@ -674,7 +674,7 @@ services:
     networks:
       - b-closed-network
 
-  # 74
+  # 74 6T2-1-3
   b-somatic-development:
     build:
       context: .
@@ -692,7 +692,7 @@ services:
     networks:
       - cognitive-network
 
-  # 76
+  # 76 6T6-3-3
   b-cerebral-processing:
     build:
       context: .
@@ -710,7 +710,7 @@ services:
     networks:
       - cognitive-network
 
-  # 79
+  # 79 6T9-3-1
   b-closed-cerebral-sales:
     build:
       context: .
@@ -728,7 +728,7 @@ services:
     networks:
       - b-closed-network
 
-  # 82
+  # 82 6T8-1-3
   b-sensory:
     build:
       context: .
@@ -746,7 +746,7 @@ services:
     networks:
       - cognitive-network
 
-  # 83
+  # 83 6T3-1-1
   b-closed-thought-service:
     build:
       context: .
@@ -764,7 +764,7 @@ services:
     networks:
       - b-closed-network
 
-  # 86
+  # 86 6T4-1-3
   b-somatic-output:
     build:
       context: .
@@ -782,7 +782,7 @@ services:
     networks:
       - cognitive-network
 
-  # 89
+  # 89 6T1-2-1
   b-closed-autonomic-director:
     build:
       context: .
@@ -800,7 +800,7 @@ services:
     networks:
       - b-closed-network
 
-  # 101
+  # 101 6T8-3-1
   b-closed-state-management:
     build:
       context: .
@@ -818,7 +818,7 @@ services:
     networks:
       - b-closed-network
 
-  # 106
+  # 106 6T1-1-3
   b-motor-control:
     build:
       context: .
@@ -836,7 +836,7 @@ services:
     networks:
       - cognitive-network
 
-  # 107
+  # 107 6T4-3-1
   b-closed-autonomic-organization:
     build:
       context: .
@@ -854,7 +854,7 @@ services:
     networks:
       - b-closed-network
 
-  # 109
+  # 109 6T5-1-1
   b-closed-somatic-processing:
     build:
       context: .
@@ -872,7 +872,7 @@ services:
     networks:
       - b-closed-network
 
-  # 118
+  # 118 6T7-1-3
   b-somatic-treasury:
     build:
       context: .
@@ -890,7 +890,7 @@ services:
     networks:
       - cognitive-network
 
-  # 127
+  # 127 6T9-1-1
   b-closed-cerebral-market:
     build:
       context: .
@@ -908,7 +908,7 @@ services:
     networks:
       - b-closed-network
 
-  # 131
+  # 131 6T1-3-1
   b-closed-monitoring:
     build:
       context: .
@@ -926,7 +926,7 @@ services:
     networks:
       - b-closed-network
 
-  # 134
+  # 134 6T6-1-3
   b-cerebral-output:
     build:
       context: .
@@ -944,7 +944,7 @@ services:
     networks:
       - cognitive-network
 
-  # 139
+  # 139 6T7-3-1
   b-closed-trigger:
     build:
       context: .
@@ -962,7 +962,7 @@ services:
     networks:
       - b-closed-network
 
-  # 157
+  # 157 6T2-1-1
   b-closed-somatic-development:
     build:
       context: .
@@ -980,7 +980,7 @@ services:
     networks:
       - b-closed-network
 
-  # 163
+  # 163 6T6-3-1
   b-closed-cerebral-processing:
     build:
       context: .
@@ -998,7 +998,7 @@ services:
     networks:
       - b-closed-network
 
-  # 179
+  # 179 6T8-1-1
   b-closed-sensory:
     build:
       context: .
@@ -1016,7 +1016,7 @@ services:
     networks:
       - b-closed-network
 
-  # 191
+  # 191 6T4-1-1
   b-closed-somatic-output:
     build:
       context: .
@@ -1034,7 +1034,7 @@ services:
     networks:
       - b-closed-network
 
-  # 241
+  # 241 6T1-1-1
   b-closed-motor-control:
     build:
       context: .
@@ -1052,7 +1052,7 @@ services:
     networks:
       - b-closed-network
 
-  # 277
+  # 277 6T7-1-1
   b-closed-somatic-treasury:
     build:
       context: .
@@ -1070,7 +1070,7 @@ services:
     networks:
       - b-closed-network
 
-  # 331
+  # 331 6T6-1-1
   b-closed-cerebral-output:
     build:
       context: .

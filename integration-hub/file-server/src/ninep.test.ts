@@ -138,7 +138,7 @@ describe('the file server', () => {
     const c = await connect(tree);
     await c.start();
     expect(JSON.parse(await c.cat('/b/27/state', 7))).toEqual({ host: 'b', term: 27, route: '/state' });
-    expect(await c.cat('/a/27/neighbours')).toBe('b/36 3S b-processing-director\na/61 3S closed-processing-director\n');
+    expect(await c.cat('/a/27/neighbours')).toBe('b/36 6T3-3-3 3S b-processing-director\na/61 6T3-3-1 3S closed-processing-director\n');
     expect(JSON.parse(await c.cat('/clock')).stageMs).toBe(1000);
   });
 
@@ -146,7 +146,7 @@ describe('the file server', () => {
     const c = await connect(tree);
     await c.start();
     await expect(c.cat('/a/36/health')).rejects.toThrow('the unit does not answer');
-    expect(await c.cat('/a/36/about')).toContain('term 36');
+    expect(await c.cat('/a/36/about')).toContain('term 36\nkind open\ncopy open\ncode 6T3-3-3\nname Idea Transference, Facing Routines, Answered by Form\n');
   });
 
   it('refuses the closed copy by having no such name', async () => {

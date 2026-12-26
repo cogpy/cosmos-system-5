@@ -36,11 +36,13 @@ app.get('/health', (req, res) => res.json(bridge.getHealth()));
 app.get('/info', (req, res) => res.json({
   serviceName: config.serviceName,
   serviceType: config.serviceType,
+  term: unit.term,
+  ...unit.title,
   label: unit.label?.code ?? null,
   host: view.self,
   copy: unit.copy ?? `joins the open copy of ${view.peer} and the closed copy of ${view.self}`,
   inputs: unit.inputs.map(unitFor).map(u => ({
-    term: u.term, type: u.type, label: u.label?.code ?? null, copy: u.copy, host: crosses(u, unit) ? view.peer : view.self
+    term: u.term, code: u.title.code, type: u.type, label: u.label?.code ?? null, copy: u.copy, host: crosses(u, unit) ? view.peer : view.self
   })),
   endpoints: ['GET /health', 'GET /info', 'GET /state', 'POST /signal', 'POST /reflect']
 }));

@@ -27,6 +27,9 @@ class Worker extends BaseService {
 type Handler = (req: { body: { task?: Task } }, res: { sendStatus(code: number): unknown }) => void;
 
 /** One or two complete hosts, joined by function calls instead of HTTP. */
+/** What each service answers when asked which term it is. */
+const said = new Map<number, { path: string; body: unknown }>();
+
 function hosts(...views: Perspective[]) {
   const all = Object.fromEntries(views.map(view => [view.self, {
     bridges: new Map<number, BridgeService>(),
@@ -51,6 +54,8 @@ function hosts(...views: Perspective[]) {
       } else {
         const worker = new Worker(unit.term);
         const app = Object.assign(() => undefined, {
+          get: (path: string, answer: (req: unknown, res: { json(body: unknown): void }) => void) =>
+            answer({}, { json: body => void said.set(unit.term, { path, body }) }),
           post: (_: string, handler: Handler) =>
             reflectors.set(unit.term, task => handler({ body: { task } }, { sendStatus: () => undefined }))
         });
@@ -69,6 +74,16 @@ beforeEach(() => void ['log', 'error'].forEach(m => jest.spyOn(console, m as 'lo
 afterEach(() => void jest.restoreAllMocks());
 
 describe('System 6 signals', () => {
+  it('lets every service say which term it is', () => {
+    said.clear();
+    system();
+    expect(said.size).toBe(36);
+    expect(said.get(36)).toEqual({
+      path: '/term',
+      body: { term: 36, code: '6T3-3-3', name: 'Idea Transference, Facing Routines, Answered by Form', label: '3S', copy: 'open' }
+    });
+  });
+
   it('repeats open work in the closed copy and joins the two results', async () => {
     const { bridges, workers, work } = system();
     await work(36, 'a');
@@ -201,7 +216,7 @@ describe('with the clock on', () => {
     const sent: number[] = [];
     const send: Send = async () => void sent.push(Date.now());
     const worker = new Worker(term);
-    joinSystem6(Object.assign(() => undefined, { post: () => undefined }), worker, term, send, { self: 'a', peer: 'a' }, 1000);
+    joinSystem6(Object.assign(() => undefined, { get: () => undefined, post: () => undefined }), worker, term, send, { self: 'a', peer: 'a' }, 1000);
     expect((await worker.process(createMessage('WORK', { n: 'a' }, 'test')))?.payload).toMatchObject({ n: 'a' });
     expect(sent).toEqual([]);
     await jest.advanceTimersByTimeAsync(999);
