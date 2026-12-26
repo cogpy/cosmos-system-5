@@ -204,7 +204,7 @@ The same code finds a term everywhere:
 
 ### The 115 terms of System 7
 
-[`docs/SYSTEM7_TERMS.md`](docs/SYSTEM7_TERMS.md) carries the same rule one System further, and it reaches all 115 nestings with nothing added. Each has a code, a definition by the faces of the simplex, the System 6 terms on those faces, and the terms one flip away. There are no relations or drawings, and the services do not use these terms. The new centre, Virtual Knowledge, breaks out at 2 and pushes the others down.
+[`docs/SYSTEM7_TERMS.md`](docs/SYSTEM7_TERMS.md) carries the same rule one System further, and it reaches all 115 nestings with nothing added. Each has a code, a definition by the faces of the simplex, the System 6 terms on those faces, and the terms one flip away. Nine more pages, one for each family, have the drawings and relations of every term. The services do not use these terms. The new centre, Virtual Knowledge, breaks out at 2 and pushes the others down.
 
 ### The 286 terms of System 8
 
@@ -251,7 +251,8 @@ python3 -m torch_nnn.system7_terms 7T4-2-2-1    # a System 7 term, with its face
 python3 -m torch_nnn.system8_terms 8T3-3-3-2-5  # the same for System 8
 python3 -m torch_nnn.system9_terms 9T9-1-1-1-1-1  # and for System 9
 python3 -m torch_nnn.world_axis 9T6-1-1-1-1-1   # a term as a form of the world axis
-python3 tools/term_diagrams.py                  # redraw the System 5 and 6 terms
+python3 tools/term_diagrams.py                  # redraw the System 5, 6 and 7 terms
+python3 tools/term_diagrams.py '((1)2)(3)(4)'   # draw any term up to System 9
 python3 tools/operations_figure.py              # redraw the two charts of Pattern Dynamics
 python3 tools/ngram_figures.py                  # redraw the three enneagram figures
 python3 tools/apl_figure.py                     # redraw the 36 sequences

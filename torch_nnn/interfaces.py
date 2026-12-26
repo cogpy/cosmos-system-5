@@ -15,14 +15,18 @@ or more centers completes a circuit back to L0 within another center"):
     that centre's L0: a relational whole, R. A closed term also lets it out to D on
     its own: a projection, P. One term can do both.
 
-How interfaces face each other depends on how many share a space:
+How interfaces face each other depends on how many share a space. Only pairs and triads face, as
+many triads as there can be without leaving a centre alone:
 
     1   nothing to face; energy passes through, and one centre directs the next
     2   both innermost: coalesced as one. Otherwise: countercurrent R
     3   a triad, the only arrangement of mutually closed surfaces
     4   two pairs
     5   a triad and a coalesced pair
-    6   two triads (not his: the same rule carried on, for System 6)
+    6   two triads (from here on not his: the same rule carried on)
+    7   two pairs and a triad
+    8   a pair and two triads
+    9   three triads
 
 These are his own: "Only triadic relationships of this general kind are mutually closed",
 the "coalesced pairs of centers in Term 1", and, for five, his drawing of all five apart.
@@ -248,20 +252,23 @@ def analyse(term: Term, lead: int = 1) -> Analysis:
     # terms: five apart, where the pair relates from within each ring of a triad, and 5T1-2, where
     # it stands beside two centres with a wall between. He says there are three. The third here is
     # the one other term with both a triad and a pair, the pair being within one of the rings.
-    for owner in {f.owner for f in found}:
+    for owner in dict.fromkeys(f.owner for f in found):
         here = {f.kind: f for f in found if f.owner == owner}
-        if 'coalesced' in here and 'triad' in here:
-            a, b, c = (m.n for m in here['triad'].members)
-            images = [(a, b), (a, c), (b, c)]
+        triads = [f for f in found if f.owner == owner and f.kind == 'triad']
+        if 'coalesced' in here and triads:
+            for f in triads:
+                a, b, c = (m.n for m in f.members)
+                images += [(a, b), (a, c), (b, c)]
         elif 'coalesced' in here and 'facing' in here:
             near, far = sorted(here['facing'].members, key=lambda c: c.height)
             image_at = None if near.inside else far.n
-            images = [(exits(near)[0][0], exits(far)[0][0])]
+            images.append((exits(near)[0][0], exits(far)[0][0]))
             pair = here['coalesced'].members
             add(across[here['facing']] + tuple(c.n for c in reversed(pair)), 'bipolar')     # round through both pairs
-        elif 'triad' in here and any(len(c.inside) == 2 and c.height == 2 for c in here['triad'].members):
-            ring = next(c for c in here['triad'].members if len(c.inside) == 2 and c.height == 2)
-            images = [(ring.n, c.n) for c in here['triad'].members if c is not ring]
+        for f in triads if 'coalesced' not in here else ():
+            ring = next((c for c in f.members if len(c.inside) == 2 and c.height == 2), None)
+            if ring:
+                images += [(ring.n, c.n) for c in f.members if c is not ring]
 
     if len(term) == 1:
         ways_out = [w for c in term for w in exits(c)]
@@ -298,6 +305,10 @@ ROLES: Dict[str, Tuple[str, str, str]] = {
     'Idea': ('the idea', 'the idea', 'becomes an idea'),
     'Host Idea': ('the Host person', "the Host's idea", "becomes the Host's idea"),
     'Knowledge': ('what is known', 'what is known', 'registers in what is known'),
+    'Creative Knowledge': ('what is being made', 'the making', 'enters into the making'),
+    'Civic Knowledge': ('the shared world', 'the shared world', 'becomes part of the shared world'),
+    'Role Knowledge': ('the part one would play', "one's part", "becomes one's part"),
+    'Virtual Knowledge': ('what is willed', 'the will', 'becomes what is willed'),
     'Conscious Knowledge': ('what is consciously known', 'conscious knowledge', 'registers in conscious knowledge'),
     'Conceptual Knowledge': ('what is conceived', 'concepts', 'registers in conceptual knowledge'),
     'Emotional Knowledge': ('felt need', 'emotion', 'is emotionally known'),
@@ -410,8 +421,9 @@ class Words:
         lines = []
         inner = [f for f in self.a.facings if f.kind == 'coalesced']
         if len(self.a.images) == 3:
-            pair = ' and '.join(self.name(c.n) for c in inner[0].members)
-            lines.append(f'{pair}, as one, relate from within each of the three closed centres.')
+            space = next(f.owner for f in self.a.facings if f.kind == 'triad' and {self.a.images[0][0]} <= {c.n for c in f.members})
+            pairs = [' and '.join(self.name(c.n) for c in f.members) + ', as one,' for f in inner if f.owner == space]
+            lines.append(f"{' and '.join(pairs)} relate from within each of the three closed centres.")
         if len(self.a.images) == 1:
             (a, b), = self.a.images
             at = f', beside {self.name(self.a.image_at)}' if self.a.image_at else ''

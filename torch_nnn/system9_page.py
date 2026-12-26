@@ -20,7 +20,7 @@ Every way of nesting nine centres, carried on from [the 286 terms of System 8](S
 
 A family has the name of the System 4 term its codes begin with.
 
-**What is certain and what is not.** The list is certain: <<TOTAL>> nestings, of which <<KINDS>>. So are the faces and the flips. The numbers on the centres are carried on from System 8, and with them the codes and the words. As for Systems 7 and 8, there are no relations, projections or drawings.
+**What is certain and what is not.** The list is certain: <<TOTAL>> nestings, of which <<KINDS>>. So are the faces and the flips. The numbers on the centres are carried on from System 8, and with them the codes and the words. The drawings and relations are not written out here, but can be made for any term, see below.
 
 ## The centres
 
@@ -61,7 +61,9 @@ A term is a rooted tree, so it can be read as a column that joins the earth and 
 
 ```bash
 python3 -m torch_nnn.system9_terms --page
-python3 -m torch_nnn.system9_terms 9T3-1-3-3-2-5    # one term
+python3 -m torch_nnn.system9_terms 9T3-1-3-3-2-5              # one term
+python3 -m torch_nnn.interfaces '(((1)2)((4)3)5)((9)6)((8)7)'    # what it relates
+python3 tools/term_diagrams.py '(((1)2)((4)3)5)((9)6)((8)7)'     # its drawing, as SVG
 ```
 '''
 

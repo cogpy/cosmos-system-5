@@ -79,6 +79,10 @@ Each sentence is put together from the path: what the first centre is as a sourc
 - **The third virtual image.** Campbell says three of the 20 terms have one, and drew two. See 5T4-3.
 - **The regenerative mode.** For System 4 he describes the exchange of (1) and (2) for Terms 1, 2, 4, 5, 7 and 8, and gives Terms 3, 6 and 9 no regenerative mode. This page carries that over. It may be wrong for System 5. He describes the exchange there only for T1-1 and T1-2, but has said elsewhere that all the terms have expressive and regenerative modes.
 
+## The drawings
+
+Campbell drew interfaces at different sizes on different pages, and an interface below others larger than those above it. Here there is one block, 130 deep and 260 long, that is only ever turned. An opening has one size too, and so has an innermost circle in the passive view. All figures are at the same scale, so the drawings can be compared.
+
 ## Drawing them again
 
 ```bash
