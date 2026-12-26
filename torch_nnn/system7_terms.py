@@ -3,7 +3,7 @@ The 115 terms of System 7, by the rule that gives System 6.
 
     python3 -m torch_nnn.system7_terms              # every term, one to a line
     python3 -m torch_nnn.system7_terms 7T4-2-2-1    # one term, with its faces and flips
-    python3 -m torch_nnn.system7_terms --page       # docs/SYSTEM7_TERMS.md
+    python3 -m torch_nnn.system7_terms --page       # docs/SYSTEM7_TERMS.md and docs/system7/
 
 A code is the System 6 term that is left when Form(7) is taken away, with one more number for
 where (7) is:
@@ -29,8 +29,10 @@ from typing import Dict, List, NamedTuple, Sequence, Tuple
 from .interfaces import Centre, Term, centres, matula, write
 from .system5_terms import FUNCTION
 from .system6_terms import ENTRIES as SYSTEM_6
+from .system6_terms import FORM, ROUTINE
 
 PLACE = {1: 'round everything', 2: 'inside Routines(6)', 3: 'apart', 4: 'beside Routines(6), inside (5)'}
+EMOTION = {1: 'Held in Emotion', 2: 'Drawing on Emotion', 3: 'Facing Emotion'}
 
 
 class Entry(NamedTuple):
@@ -104,12 +106,21 @@ ENTRIES: List[Entry] = entries(7, carry_on([(e.code, e.term) for e in SYSTEM_6])
 TERMS_7: Dict[str, Entry] = {e.code: e for e in ENTRIES}
 
 
+def title(e: Entry) -> str:
+    """A name in the way of System 6: the System 4 term, then where (5), (6) and (7) are."""
+    a, b, c = map(int, e.code.split('-')[1:])
+    routine = {**ROUTINE, 4: 'Emotion and Routines Side by Side'}[b]
+    return f'{e.name}, {EMOTION[a]}, {routine}, {FORM[c]}'
+
+
 def main() -> None:
     if '--page' in sys.argv:
-        from .system7_page import page
-        path = Path(__file__).resolve().parent.parent / 'docs' / 'SYSTEM7_TERMS.md'
-        path.write_text(page(), encoding='utf-8')
-        print(path.name)
+        from .system7_page import pages
+        docs = Path(__file__).resolve().parent.parent / 'docs'
+        for name, text in pages().items():
+            (docs / name).parent.mkdir(exist_ok=True)
+            (docs / name).write_text(text, encoding='utf-8')
+            print(name)
         return
     if not sys.argv[1:]:
         for e in ENTRIES:
