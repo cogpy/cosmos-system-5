@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="816" viewBox="0 0 1200 816" font-family="Inter,Helvetica,Arial,sans-serif">
+<rect width="1200" height="816" fill="#fff"/>
+<text x="40.0" y="44.0" font-size="24" fill="#191919" font-weight="600" text-anchor="start">Seven operations, 49 laws, and the patterns that land on them</text>
+<text x="40.0" y="72.0" font-size="15" fill="#666666" font-weight="400" text-anchor="start">Each cell is the column’s operation applied to what the row’s operation makes.</text>
+<text x="40.0" y="104.0" font-size="14" fill="#666666" font-weight="400" text-anchor="start">Readers who found the law for the pattern</text>
+<rect x="344" y="92" width="22" height="16" fill="#ffffff" stroke="#8a8a8a"/>
+<text x="372.0" y="105.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start">0</text>
+<rect x="402" y="92" width="22" height="16" fill="#dcebf5" stroke="#8a8a8a"/>
+<text x="430.0" y="105.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start">1</text>
+<rect x="460" y="92" width="22" height="16" fill="#b3d3e8" stroke="#8a8a8a"/>
+<text x="488.0" y="105.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start">2</text>
+<rect x="518" y="92" width="22" height="16" fill="#7fb5d6" stroke="#8a8a8a"/>
+<text x="546.0" y="105.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start">3</text>
+<rect x="576" y="92" width="22" height="16" fill="#3f8fbf" stroke="#8a8a8a"/>
+<text x="604.0" y="105.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start">4</text>
+<text x="640.0" y="105.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start">of 4</text>
+<text x="203.0" y="144.0" font-size="15" fill="#191919" font-weight="600" text-anchor="middle">1   existence</text>
+<text x="203.0" y="164.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">Source</text>
+<text x="116.0" y="216.0" font-size="14" fill="#191919" font-weight="600" text-anchor="end">1   existence</text>
+<text x="116.0" y="235.0" font-size="13" fill="#666666" font-weight="400" text-anchor="end">Source</text>
+<text x="353.0" y="144.0" font-size="15" fill="#191919" font-weight="600" text-anchor="middle">X   distinction</text>
+<text x="353.0" y="164.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">Polarity</text>
+<text x="116.0" y="296.0" font-size="14" fill="#191919" font-weight="600" text-anchor="end">X   distinction</text>
+<text x="116.0" y="315.0" font-size="13" fill="#666666" font-weight="400" text-anchor="end">Polarity</text>
+<text x="503.0" y="144.0" font-size="15" fill="#191919" font-weight="600" text-anchor="middle">·   conjunction</text>
+<text x="503.0" y="164.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">Structure</text>
+<text x="116.0" y="376.0" font-size="14" fill="#191919" font-weight="600" text-anchor="end">·   conjunction</text>
+<text x="116.0" y="395.0" font-size="13" fill="#666666" font-weight="400" text-anchor="end">Structure</text>
+<text x="653.0" y="144.0" font-size="15" fill="#191919" font-weight="600" text-anchor="middle">+   disjunction</text>
+<text x="653.0" y="164.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">Exchange</text>
+<text x="116.0" y="456.0" font-size="14" fill="#191919" font-weight="600" text-anchor="end">+   disjunction</text>
+<text x="116.0" y="475.0" font-size="13" fill="#666666" font-weight="400" text-anchor="end">Exchange</text>
+<text x="803.0" y="144.0" font-size="15" fill="#191919" font-weight="600" text-anchor="middle">′   transition</text>
+<text x="803.0" y="164.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">Creativity</text>
+<text x="116.0" y="536.0" font-size="14" fill="#191919" font-weight="600" text-anchor="end">′   transition</text>
+<text x="116.0" y="555.0" font-size="13" fill="#666666" font-weight="400" text-anchor="end">Creativity</text>
+<text x="953.0" y="144.0" font-size="15" fill="#191919" font-weight="600" text-anchor="middle">∘   closure</text>
+<text x="953.0" y="164.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">Dynamics</text>
+<text x="116.0" y="616.0" font-size="14" fill="#191919" font-weight="600" text-anchor="end">∘   closure</text>
+<text x="116.0" y="635.0" font-size="13" fill="#666666" font-weight="400" text-anchor="end">Dynamics</text>
+<text x="1103.0" y="144.0" font-size="15" fill="#191919" font-weight="600" text-anchor="middle">μ   recursion</text>
+<text x="1103.0" y="164.0" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">Rhythm</text>
+<text x="116.0" y="696.0" font-size="14" fill="#191919" font-weight="600" text-anchor="end">μ   recursion</text>
+<text x="116.0" y="715.0" font-size="13" fill="#666666" font-weight="400" text-anchor="end">Rhythm</text>
+<rect x="128" y="178" width="150" height="80" fill="#3f8fbf" stroke="#b9b9b9" stroke-width="1"/>
+<text x="203.0" y="210.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Void</text>
+<text x="203.0" y="235.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">1(∅) = 1</text>
+<rect x="128" y="258" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="203.0" y="290.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Resource</text>
+<text x="203.0" y="315.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">X(∅) = 0</text>
+<rect x="128" y="338" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="203.0" y="370.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Transformity</text>
+<text x="203.0" y="395.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">(F·G)(∅) = F(∅)·G(∅)</text>
+<rect x="128" y="418" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="203.0" y="450.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Power</text>
+<text x="203.0" y="475.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">(F+G)(∅) = F(∅)+G(∅)</text>
+<rect x="128" y="498" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="203.0" y="530.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Autopoiesis</text>
+<text x="203.0" y="555.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">F′(∅) = F on one point</text>
+<rect x="128" y="578" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="203.0" y="610.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Pattern</text>
+<text x="203.0" y="635.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">F(G)(∅) = F(∅)</text>
+<rect x="128" y="658" width="150" height="80" fill="#dcebf5" stroke="#b9b9b9" stroke-width="1"/>
+<text x="203.0" y="690.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Energy</text>
+<text x="203.0" y="715.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">A(∅) = 0</text>
+<rect x="278" y="178" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="353.0" y="210.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Masculine/Feminine</text>
+<text x="353.0" y="235.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">X·1 = X</text>
+<rect x="278" y="258" width="150" height="80" fill="#dcebf5" stroke="#b9b9b9" stroke-width="1"/>
+<text x="353.0" y="290.0" font-size="12" fill="#191919" font-weight="600" text-anchor="middle">Concentration/Diffusion</text>
+<text x="353.0" y="315.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">X·X = X²</text>
+<rect x="278" y="338" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="353.0" y="370.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Input/Output</text>
+<text x="353.0" y="395.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">X·(F·G) = (X·F)·G</text>
+<rect x="278" y="418" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="353.0" y="450.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Flows/Stores</text>
+<text x="353.0" y="475.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">X·(F+G) = X·F + X·G</text>
+<rect x="278" y="498" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="353.0" y="524.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Order/Chaos</text>
+<text x="353.0" y="546.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">X·F′</text>
+<text x="353.0" y="563.0" font-size="10" fill="#191919" font-weight="400" text-anchor="middle">= F with one point picked out</text>
+<rect x="278" y="578" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="353.0" y="610.0" font-size="12" fill="#191919" font-weight="600" text-anchor="middle">Competition/Cooperation</text>
+<text x="353.0" y="635.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">X·F(G) = one more level</text>
+<rect x="278" y="658" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="353.0" y="684.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Expand/Contract</text>
+<text x="353.0" y="706.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">X·A</text>
+<text x="353.0" y="723.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle">= what holds exactly one A</text>
+<rect x="428" y="178" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="503.0" y="210.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Field</text>
+<text x="503.0" y="235.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">1·H = H</text>
+<rect x="428" y="258" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="503.0" y="284.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Holon</text>
+<text x="503.0" y="306.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">X·H</text>
+<text x="503.0" y="323.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle">= H with a point set by it</text>
+<rect x="428" y="338" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="503.0" y="370.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Hierarchy</text>
+<text x="503.0" y="395.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">(F·G)·H = F·(G·H)</text>
+<rect x="428" y="418" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="503.0" y="450.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Network</text>
+<text x="503.0" y="475.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">(F+G)·H = F·H + G·H</text>
+<rect x="428" y="498" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="503.0" y="530.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Complexity</text>
+<text x="503.0" y="555.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">F′·H + F·H′ = (F·H)′</text>
+<rect x="428" y="578" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="503.0" y="610.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Holarchy</text>
+<text x="503.0" y="635.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">F(G)·K(G) = (F·K)(G)</text>
+<rect x="428" y="658" width="150" height="80" fill="#7fb5d6" stroke="#b9b9b9" stroke-width="1"/>
+<text x="503.0" y="690.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Boundary</text>
+<text x="503.0" y="715.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">A·H = X·F(A)·H</text>
+<rect x="578" y="178" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="653.0" y="210.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Flow</text>
+<text x="653.0" y="235.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">1 + H</text>
+<rect x="578" y="258" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="653.0" y="290.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Balance</text>
+<text x="653.0" y="315.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">X + H</text>
+<rect x="578" y="338" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="653.0" y="370.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Capture</text>
+<text x="653.0" y="395.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">F·G + F·K = F·(G+K)</text>
+<rect x="578" y="418" width="150" height="80" fill="#dcebf5" stroke="#b9b9b9" stroke-width="1"/>
+<text x="653.0" y="450.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Trade</text>
+<text x="653.0" y="475.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">(F+G)+H = H+(G+F)</text>
+<rect x="578" y="498" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="653.0" y="530.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Uniqueness</text>
+<text x="653.0" y="555.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">F′ + K′ = (F+K)′</text>
+<rect x="578" y="578" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="653.0" y="610.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Process</text>
+<text x="653.0" y="635.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">F(G) + K(G) = (F+K)(G)</text>
+<rect x="578" y="658" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="653.0" y="690.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Cycle</text>
+<text x="653.0" y="715.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">A + H = X·F(A) + H</text>
+<rect x="728" y="178" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="803.0" y="210.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Elegance</text>
+<text x="803.0" y="235.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">1′ = 0</text>
+<rect x="728" y="258" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="803.0" y="290.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Bifurcation</text>
+<text x="803.0" y="315.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">X′ = 1</text>
+<rect x="728" y="338" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="803.0" y="370.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Adaptation</text>
+<text x="803.0" y="395.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">(F·G)′ = F′·G + F·G′</text>
+<rect x="728" y="418" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="803.0" y="450.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Growth</text>
+<text x="803.0" y="475.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">(F+G)′ = F′ + G′</text>
+<rect x="728" y="498" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="803.0" y="524.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Emergence</text>
+<text x="803.0" y="546.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">F″</text>
+<text x="803.0" y="563.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle">= F with two open places</text>
+<rect x="728" y="578" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="803.0" y="610.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Evolution</text>
+<text x="803.0" y="635.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">F(G)′ = F′(G)·G′</text>
+<rect x="728" y="658" width="150" height="80" fill="#dcebf5" stroke="#b9b9b9" stroke-width="1"/>
+<text x="803.0" y="684.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Seed</text>
+<text x="803.0" y="706.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle">A′ = F(A)·(1 + P + P² + …),</text>
+<text x="803.0" y="723.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">P = X·F′(A)</text>
+<rect x="878" y="178" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="953.0" y="210.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Harmony</text>
+<text x="953.0" y="235.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">1(H) = 1</text>
+<rect x="878" y="258" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="953.0" y="290.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Agency/Communion</text>
+<text x="953.0" y="315.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">X(H) = H</text>
+<rect x="878" y="338" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="953.0" y="370.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Synergy</text>
+<text x="953.0" y="395.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">(F·G)(H) = F(H)·G(H)</text>
+<rect x="878" y="418" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="953.0" y="450.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Feedback</text>
+<text x="953.0" y="475.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">(F+G)(H) = F(H) + G(H)</text>
+<rect x="878" y="498" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="953.0" y="530.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Spontaneity</text>
+<text x="953.0" y="555.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">F′(H)·H′ = F(H)′</text>
+<rect x="878" y="578" width="150" height="80" fill="#b3d3e8" stroke="#b9b9b9" stroke-width="1"/>
+<text x="953.0" y="610.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">System</text>
+<text x="953.0" y="635.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">F(G)(H) = F(G(H))</text>
+<rect x="878" y="658" width="150" height="80" fill="#dcebf5" stroke="#b9b9b9" stroke-width="1"/>
+<text x="953.0" y="690.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Iterate</text>
+<text x="953.0" y="715.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle">A(H) = B, where B = H·F(B)</text>
+<rect x="1028" y="178" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="1103.0" y="210.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Resonance</text>
+<text x="1103.0" y="235.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">B = X·1 = X</text>
+<rect x="1028" y="258" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="1103.0" y="290.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Swing</text>
+<text x="1103.0" y="315.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">B = X·B, so B = 0</text>
+<rect x="1028" y="338" width="150" height="80" fill="#dcebf5" stroke="#b9b9b9" stroke-width="1"/>
+<text x="1103.0" y="370.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Cadence</text>
+<text x="1103.0" y="395.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">B = X·F(B)·G(B)</text>
+<rect x="1028" y="418" width="150" height="80" fill="#3f8fbf" stroke="#b9b9b9" stroke-width="1"/>
+<text x="1103.0" y="450.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Pulse</text>
+<text x="1103.0" y="475.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">B = X·F(B) + X·G(B)</text>
+<rect x="1028" y="498" width="150" height="80" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="1103.0" y="530.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Synchronisation</text>
+<text x="1103.0" y="555.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">B = X·F′(B)</text>
+<rect x="1028" y="578" width="150" height="80" fill="#3f8fbf" stroke="#b9b9b9" stroke-width="1"/>
+<text x="1103.0" y="610.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Enantiodromia</text>
+<text x="1103.0" y="635.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">B = X·F(C), C = G(B)</text>
+<rect x="1028" y="658" width="150" height="80" fill="#3f8fbf" stroke="#b9b9b9" stroke-width="1"/>
+<text x="1103.0" y="690.0" font-size="14" fill="#191919" font-weight="600" text-anchor="middle">Repetition</text>
+<text x="1103.0" y="715.0" font-size="13" fill="#191919" font-weight="400" text-anchor="middle">B = X·A(B), so B = 0</text>
+<text x="40.0" y="768.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start">Laws: standard for combinatorial species. Pattern names: Pattern Dynamics, Tim Winton. The pairing of aspects with operations is this project’s, and is partly unsettled.</text>
+<text x="40.0" y="790.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start">A = X·F(A) is what the rule F grows. B is grown by what the row makes.</text>
+</svg>

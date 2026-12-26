@@ -147,6 +147,10 @@ The sides also put the cycles in order. Andersen's first, second and third serie
 
 A polygon with n sides is also the outline of a simplex with n corners seen flat: the square is a tetrahedron seen edge-on. The rule uses only the polygon, so for the simplex this is a match of shape.
 
+**The points are a matrix.** Number the sides from 1 instead. Every moving point is a move from the side it stands on to a different one, and all n² − n moves occur once. So the n² points fill an n by n matrix: the still points are the diagonal, a side with itself, and the moving ones are everything else. For n = 3 the diagonal is Campbell's universal Terms 3, 6 and 9, and the rest are his particular Terms 1 4 2 8 5 7. The next side is always this side less the last one, on a clock of n + 1 hours, and that is why every cycle closes in six.
+
+For n = 7 the matrix is the chart of Pattern Dynamics. [`docs/SEVEN_OPERATIONS.md`](docs/SEVEN_OPERATIONS.md) has its 7 universal and 42 particular patterns, their cycles, and how far its seven aspects fit the seven operations that make rooted trees.
+
 The 49 and the 253 are matches of counts. Which pattern stands on which point is not settled, and the star's own division (127 + 126) is not Alexander's (94 + 110 + 49).
 
 ### Why it repeats every third System
@@ -205,12 +209,15 @@ The file has been read with Guile, but not yet loaded into an AtomSpace.
 python3 -m torch_nnn.algebra                    # table of Systems 2 to 9
 python3 -m torch_nnn.simplex                    # bridges as splits, and the tetrahedron
 python3 -m torch_nnn.ngram                      # the enneagram for n = 2 to 8
+python3 -m torch_nnn.operations                 # the seven operations that make the terms, and their 49 laws
+python3 -m torch_nnn.pattern_fit                # how well Pattern Dynamics fits them
 python3 -m torch_nnn.proliferation              # enneagrams of enneagrams, Systems 4 to 10
 python3 -m torch_nnn.system5_terms 5T1-2        # what a System 5 term does; no code gives all 20
 python3 -m torch_nnn.system6_terms 6T4-2-2      # the same for System 6
 python3 tools/term_diagrams.py                  # redraw the System 5 and 6 terms
+python3 tools/operations_figure.py              # redraw the two charts of Pattern Dynamics
 python3 tools/ngram_figures.py                  # redraw the three enneagram figures
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_term_diagrams   # checks against direct enumeration
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_term_diagrams   # checks against direct enumeration
 ```
 
 ## Running it
