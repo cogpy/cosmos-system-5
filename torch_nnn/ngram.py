@@ -43,11 +43,34 @@ length has 6(n*n - n) + 1 dots:
     n = 3     7 = 1 + 6        star   37
     n = 7    43 = 1 + 6 * 7    star  253 = 1 + 6 * 42
 
+The dotted polygon decides the order
+------------------------------------
+The still points are the corners of a dotted triangle, square, ... of n sides. Number
+the sides from 0. A moving point p = n*gap + step stands behind side `gap`, `step`
+places along: its two digits in base n. Then
+
+    a point with step > gap goes to side `step`, place `step - gap`
+
+and mirroring p to n*n - p gives the rest. So the place on one side names the side to
+go to next. For n = 3: 1 is side 0 place 1, so next is side 1 place 1, which is 4.
+
+Why: skip the still points and p is number r = (n - 1)*gap + step of the moving ones,
+which is its remainder. A step makes that n*r = gap*(n*n - n) + n*step, and as
+n*n - n = -1 modulo m, this is n*step - gap. Counted off in sides of n - 1, that is
+side `step`, place `step - gap`.
+
+The sides also put the cycles in order. Andersen's first series is the cycles first
+met on side 0, his second those first met on side 1, and so on: side k has
+n - 2 - 3k of them (see `series`; he gives the first three). In the flat figure they
+are rings of the triangle, side 0 the outermost, and the short cycle is the centre.
+
 "Adds to zero" is about remainders. The points themselves add to -1 or +1 modulo
 n*n, the two tri-mensions of a cycle taking one sign each.
 
-Source: S. L. Andersen, Foundations of Number, Structure, and Pattern (1998),
-"Second-Power N-Grams" and the cover. The flat layout and the stars are ours. So is
+Sources: S. L. Andersen, Foundations of Number, Structure, and Pattern (1998),
+"Second-Power N-Grams" and the cover, and his table "Resolving and Informing patterns
+for S-Grams 2 through 11" (2023). The flat layout, the stars and the rule for the
+sides are ours. So is
 reading 49 as Pattern Dynamics and 253 as A Pattern Language, and those are matches
 of counts: nothing here says which pattern stands on which point.
 """
@@ -88,6 +111,31 @@ def remainder_cycles(n: int) -> List[Cycle]:
 def cycles(n: int) -> List[Cycle]:
     """The same cycles as points on the circle."""
     return [tuple(point(n, r) for r in cycle) for cycle in remainder_cycles(n)]
+
+
+def next_point(n: int, p: int) -> int:
+    """The next point of the cycle, from the side of the dotted polygon and the place on it."""
+    gap, step = divmod(p, n)
+    if step == 0:
+        raise ValueError(f'{p} is a still point')
+    if step > gap:
+        return n * step + step - gap
+    return n * n - next_point(n, n * n - p)
+
+
+def series(n: int) -> List[List[Cycle]]:
+    """
+    The cycles by the side of the dotted polygon where they are first met.
+
+    These are Andersen's formulas for his first three series, with the side k made a
+    variable: the steps on side k start at 2k + 1.
+    """
+    out = []
+    for k in range((n + 1) // 3):
+        steps = range(2 * k + 1, n - 1 - k)
+        half = [(n * k + s, (n + 1) * s - k, n * (s - k) - k - 1) for s in steps] or [(n * k + 2 * k + 1,)]
+        out.append([h + tuple(n * n - p for p in h) for h in half])
+    return out
 
 
 def di_mensions(cycle: Cycle) -> List[FrozenSet[int]]:
@@ -159,3 +207,6 @@ if __name__ == '__main__':
         print(f'\nn = {n}: informing', *informing(n))
         for cycle in cycles(n):
             print('  cycle', *cycle, '  tri-mensions', *(sorted(t) for t in tri_mensions(cycle)))
+    print()
+    for n in range(3, 12):
+        print(f'n = {n:2}: cycles first met on each side', *(len(s) for s in series(n)))

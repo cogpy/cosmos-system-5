@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Draws docs/figures/enneagram-49.svg and docs/figures/turning-stars.svg from
-torch_nnn/ngram.py.
+Draws docs/figures/enneagram-49.svg, turning-stars.svg and dotted-polygon.svg
+from torch_nnn/ngram.py.
 
     python3 tools/ngram_figures.py
 """
@@ -14,11 +14,12 @@ from typing import List, Tuple
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from torch_nnn.ngram import Cycle, cycles, informing, place, side, star  # noqa: E402
+from torch_nnn.ngram import Cycle, cycles, informing, next_point, place, series, side, star  # noqa: E402
 
 XY = Tuple[float, float]
 BLUE, ORANGE, INK, GREY, RING = '#257de0', '#f47230', '#191919', '#666666', '#c9c9c9'
 SIDES = (BLUE, ORANGE)
+RINGS = (('#0b4f6c', '#fff'), ('#1b98b8', INK), ('#a9dcea', INK))  # side 0, 1, 2: dark to light, and the ink on them
 WIDTH = 1200
 
 
@@ -171,6 +172,84 @@ def turning_stars() -> None:
     d.save('turning-stars.svg')
 
 
+def dotted_polygon() -> None:
+    d = Drawing(950)
+    d.text(40, 44, 'The dotted polygon decides the order', 24, INK, 600, 'start')
+    d.text(40, 72, 'Number its sides from 0. A point on side g, place s, goes to side s, place s − g. If s is not bigger than g, use its mirror image.',
+           15, anchor='start')
+    x = 46.0
+    d.text(x - 6, 104, 'Cycles first met on', anchor='start')
+    for k, words in enumerate(('side 0', 'side 1', 'side 2')):
+        d.dot((190 + k * 92, 99), 6, RINGS[k][0], INK, .8)
+        d.text(204 + k * 92, 104, words, anchor='start')
+
+    for (cx, n), name in zip(((210, 3), (600, 4), (990, 5)), ('triangle', 'square', 'pentagon')):
+        centre, radius = (cx, 330), 140
+        at = lambda p: around(centre, radius, p / n ** 2)  # noqa: E731,B023
+        d.text(cx, 150, f'n = {n}: a dotted {name}, {n * n} points', 16, INK, 600)
+        d.dot(centre, radius, 'none', RING, 1)
+        for k, group in reversed(list(enumerate(series(n)))):
+            for i, c in enumerate(group):
+                d.shape([at(p) for p in c], RINGS[k][0], 2 if i == 0 else 1.1)
+        d.shape([at(p) for p in informing(n)], INK, 1.6, dash='1 5')
+        for g in range(n):
+            x, y = around(centre, radius * cos(pi / n) - 17, (g + .5) / n)
+            d.dot((x, y), 11, '#fff', INK, 1)
+            d.text(x, y + 5, g, 14, INK, 600)
+        for k, group in enumerate(series(n)):
+            for c in group:
+                for p in c:
+                    d.dot(at(p), 6, RINGS[k][0], INK, .8)
+        for p in range(1, n * n + 1):
+            x, y = around(centre, radius + 18, p / n ** 2)
+            d.text(x, y + 5, p, 13, INK if p % n else GREY)
+        for p in informing(n):
+            d.dot(at(p), 4.5, '#fff', GREY)
+        d.text(cx, 518, 'First met: ' + ', '.join(
+            f'{len(group)} on side {k}' for k, group in enumerate(series(n))))
+
+    d.text(40, 578, 'The rule at work, n = 3', 16, INK, 600, 'start')
+    heads = ('Point', 'Side g', 'Place s', 'Goes to')
+    columns = (70, 145, 220, 330)
+    for x, words in zip(columns, heads):
+        d.text(x, 608, words, 13)
+    p = 1
+    for row in range(6):
+        g, s = divmod(p, 3)
+        q, y = next_point(3, p), 634 + row * 26
+        mirrored = s <= g
+        for x, value in zip(columns, (p, g, s, f'side {q // 3}, place {q % 3} = {q}')):
+            d.text(x, y, value, 15, INK, 600 if x == 70 else 400)
+        if mirrored:
+            d.text(432, y, f'mirror of {9 - p} → {9 - q}', 13, anchor='start')
+        p = q
+    d.text(40, 806, '1 4 2 8 5 7, with no division: only sides and places.', anchor='start')
+    d.text(40, 830, 'In base n, side and place are the two digits of the point.', anchor='start')
+
+    centre, n, scale = (870, 772), 8, 14.5
+    d.text(centre[0], 578, 'n = 8, laid flat: each side is one ring', 16, INK, 600)
+    for k, group in enumerate(series(n)):
+        half = [[q for q in c if side(n, q) == 0] for c in group]
+        ring = sorted({q for qs in half for q in qs}, key=lambda q: place(n, q))
+        corners = [q for q in ring if sorted(place(n, q))[0] == sorted(place(n, q))[1]]
+        if len(corners) == 3:
+            d.shape([flat(centre, place(n, q), scale) for q in corners], RINGS[k][0], 10, opacity=0)
+        if k == 0:
+            d.shape([flat(centre, place(n, q), scale) for q in half[1]], INK, 1.2, dash='4 4')
+        for q in ring:
+            x, y = flat(centre, place(n, q), scale)
+            d.dot((x, y), 15, RINGS[k][0], '#fff', 1.5)
+            d.text(x, y + 4.5, q, 13, RINGS[k][1], 600)
+    for i, words in enumerate(('Half of the 56 moving points; the other half are their mirror images.',
+                               'Side 0 starts 6 cycles, side 1 starts 3, and side 2 holds the cycle of two.',
+                               'Dashed: every other point of one cycle, a third of a turn apart.')):
+        d.text(centre[0], 882 + i * 19, words, 13)
+    d.text(40, 938, 'Points and first three series: S. L. Andersen, "Second-Power N-Grams". The side rule and the rings are worked out here.',
+           12, anchor='start')
+    d.save('dotted-polygon.svg')
+
+
 if __name__ == '__main__':
     enneagram_49()
     turning_stars()
+    dotted_polygon()
