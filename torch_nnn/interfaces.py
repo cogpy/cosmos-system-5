@@ -288,6 +288,9 @@ NAMES: Dict[int, Dict[int, str]] = {
     # Virtual Knowledge divided in two. See docs/SYSTEM8_TERMS.md.
     8: {1: 'Host Idea', 2: 'Civic Knowledge', 3: 'Role Knowledge', 4: 'Conceptual Knowledge', 5: 'Somatic Knowledge',
         6: 'Emotional Knowledge', 7: 'Routines', 8: 'Behavioral Form'},
+    # And in three. See docs/SYSTEM9_TERMS.md.
+    9: {1: 'Host Idea', 2: 'Creative Knowledge', 3: 'Civic Knowledge', 4: 'Role Knowledge', 5: 'Conceptual Knowledge',
+        6: 'Somatic Knowledge', 7: 'Emotional Knowledge', 8: 'Routines', 9: 'Behavioral Form'},
 }
 
 # What a centre is where a circuit starts, where it passes through, and where it completes.

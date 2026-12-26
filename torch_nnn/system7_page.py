@@ -29,9 +29,9 @@ Every way of nesting seven centres, each with a code, a definition by [the faces
 | | A new type | Divided in two | Divided in three |
 |---|---|---|---|
 | Knowledge | System 4 | System 5: Conscious, Emotional | System 6: Conceptual, Somatic, Emotional |
-| Virtual Knowledge | System 7 | [System 8](SYSTEM8_TERMS.md): Civic, Role | System 9? |
+| Virtual Knowledge | System 7 | [System 8](SYSTEM8_TERMS.md): Civic, Role | [System 9](SYSTEM9_TERMS.md): Creative, Civic, Role |
 
-The recurrence is his. The names from System 6 on, and reading the recurrence as types of knowledge, are this project's. The question mark is what the table would predict.
+The recurrence is his. The names from System 6 on, and reading the recurrence as types of knowledge, are this project's.
 
 The four kinds of knowledge in System 7 can be told apart by what a person does with each:
 

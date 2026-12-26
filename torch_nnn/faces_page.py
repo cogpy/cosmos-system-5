@@ -73,9 +73,9 @@ Write a face as n marks, one for each corner, on or off. There are 2ⁿ patterns
 
 The DNA 384 table has the same frame: 64 conditions of six marks and 192 pairs that differ in one. That makes a term of System 6 a choice of six of its pairs, one for each mark. It is a match of structure. It does not say what a codon has to do with a term.
 
-## Systems 5 to 8
+## Systems 5 to 9
 
-`python3 -m torch_nnn.faces 6T4-2-2` defines any term of Systems 4 to 8 in the same way. [`SYSTEM7_TERMS.md`](SYSTEM7_TERMS.md) has all 115 of System 7 and [`SYSTEM8_TERMS.md`](SYSTEM8_TERMS.md) all 286 of System 8. For System 5:
+`python3 -m torch_nnn.faces 6T4-2-2` defines any term of Systems 4 to 9 in the same way. All of them are written out for [System 7](SYSTEM7_TERMS.md), [System 8](SYSTEM8_TERMS.md) and [System 9](SYSTEM9_TERMS.md). For System 5:
 
 <<FIVE>>
 '''

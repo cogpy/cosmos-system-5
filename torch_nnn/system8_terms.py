@@ -17,7 +17,7 @@ where (8) is:
 
 The first four are those of Systems 6 and 7. They reach 282 terms. In the other four Form is in
 a branch that Routines is not in, so the last two placings repeat 2 and 4 over there. Systems 6
-and 7 need neither, and with them the rule also reaches all 719 terms of System 9.
+and 7 need neither, and with them the rule also reaches all 719 terms of System 9, in system9_terms.
 """
 
 import sys
