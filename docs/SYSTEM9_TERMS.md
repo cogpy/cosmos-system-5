@@ -70,6 +70,10 @@ In the two that split 4+5, Form is with Host Idea, Creative and Civic. Role is n
 
 Rub out any one centre and a System 8 term is left on the opposite face. No two of the 719 have the same System 8 terms on their nine faces, even without counting how often each appears. Counting vertices, edges and faces alone leaves 390 of them sharing their counts with another.
 
+## As a world tree
+
+A term is a rooted tree, so it can be read as a column that joins the earth and the sky. [`WORLD_AXIS.md`](WORLD_AXIS.md) does that with numbered motifs from creation myths, and the family pages give the motifs of every term.
+
 ## Writing it again
 
 ```bash
