@@ -204,7 +204,7 @@ The same code finds a term everywhere:
 
 ### The 115 terms of System 7
 
-[`docs/SYSTEM7_TERMS.md`](docs/SYSTEM7_TERMS.md) carries the same rule one System further, and it reaches all 115 nestings with nothing added. Each has a code, a definition by the faces of the simplex, the System 6 terms on those faces, and the terms one flip away. There are no relations or drawings, and the services do not use these terms. The name of the new centre, Virtual Knowledge, is a placeholder.
+[`docs/SYSTEM7_TERMS.md`](docs/SYSTEM7_TERMS.md) carries the same rule one System further, and it reaches all 115 nestings with nothing added. Each has a code, a definition by the faces of the simplex, the System 6 terms on those faces, and the terms one flip away. There are no relations or drawings, and the services do not use these terms. The new centre, Virtual Knowledge, breaks out at 2 and pushes the others down.
 
 ### As atoms
 

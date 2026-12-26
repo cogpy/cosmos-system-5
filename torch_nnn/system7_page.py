@@ -1,11 +1,13 @@
 """Writes docs/SYSTEM7_TERMS.md. Use python3 -m torch_nnn.system7_terms --page."""
 
 from collections import Counter
+from typing import Dict
 
 from .algebra import kind
-from .faces import CODES, LETTERS, define, signature, smaller, ties
+from .faces import CODES, LETTERS, SYSTEM_3, Face, define, held, signature, smaller, ties, without
 from .flips import flips, terms
-from .interfaces import NAMES, matula, write
+from .interfaces import NAMES, Term, matula, parse, relabel, write
+from .system5_terms import SYSTEM_4, TERMS_5
 from .system7_terms import ENTRIES, PLACE, carry_on
 
 INTRO = '''# The 115 terms of System 7
@@ -20,15 +22,26 @@ Every way of nesting seven centres, each with a code, a definition by [the faces
 
 <<CENTRES>>
 
-At each step so far the new kind of knowledge has come in just before Routines: Emotional in System 5, Somatic in System 6. System 7 puts one more in the same place, so centres 1 to 4 keep their names.
+**The new centre breaks out at 2 and pushes the others down.** Idea stays at 1, and Routine and Form move along by one each time. Campbell's own names do this at every step up to System 5: Routine comes between Idea and Form, then Knowledge between Idea and Routine, then Conscious Knowledge stands apart from Emotional Knowledge below it.
 
-**"<<VIRTUAL>>" is a placeholder.** It stands for playing a part through an avatar, as in a game. Nothing but the wording depends on it. To change it, change `NAMES[7]` in `torch_nnn/interfaces.py` and write this page again.
+**Virtual Knowledge is a new type, not one more division of the old one.** It is knowledge of a part one could play, as through an avatar, and not of what is there. Campbell gives a reason to expect something new here. In *A Fisherman's Guide* he says the pattern of elaboration recurs every third System, and his Figure 48 calls System 7 an enneagram of enneagrams, as System 4 is an enneagram:
+
+| | A new type | Divided in two | Divided in three |
+|---|---|---|---|
+| Knowledge | System 4 | System 5: Conscious, Emotional | System 6: Conceptual, Emotional, Somatic |
+| Virtual Knowledge | System 7 | System 8? | System 9? |
+
+The recurrence is his. The names from System 6 on, and reading the recurrence as types of knowledge, are this project's. The question marks are what the table would predict.
+
+One thing does not quite fit. Pushed down without change, Campbell's Conscious and Emotional would stand at 3 and 4 in System 6. There the names used are Emotional and Somatic.
 
 ## The codes
 
 A code is the System 6 term that is left when Form(7) is taken away, with one more number for where (7) is.
 
 <<PLACES>>
+
+**The codes count by Form(7), though the new centre in meaning is (2).** That is how Campbell's own codes go. <<COUNTING>> So the numbers in a code say where Routines and Form stand, and the names say what broke out.
 
 This is the rule of [System 6](SYSTEM6_TERMS.md) with nothing added, and it reaches every term. **System 8 is where it runs out:** there it reaches <<EIGHT>>. The four it misses are the four pairs, 2+2+2+2, and three of those that split 4+4.
 
@@ -59,9 +72,32 @@ python3 -m torch_nnn.system7_terms 7T4-2-2-1    # one term
 '''
 
 
+SYSTEMS = {2: {1: 'Idea', 2: 'Form'}, **{n: NAMES[n] for n in range(3, 8)}}
+
+
 def centre_names() -> str:
-    out = ['| Centre | System 5 | System 6 | System 7 |', '|---:|---|---|---|']
-    return '\n'.join(out + [f"| {n} | {NAMES[5].get(n, '')} | {NAMES[6].get(n, '')} | {NAMES[7][n]} |" for n in NAMES[7]])
+    out = ['| Centre | ' + ' | '.join(f'System {n}' for n in SYSTEMS) + ' |', '|---:|' + '---|' * len(SYSTEMS)]
+    for c in NAMES[7]:
+        cells = [names.get(c, '') for names in SYSTEMS.values()]
+        out.append(f'| {c} | ' + ' | '.join(f'**{x}**' if c == 2 and n > 2 else x for n, x in zip(SYSTEMS, cells)) + ' |')
+    return '\n'.join(out)
+
+
+def rub_out(term: Term, n: int) -> Dict[int, Face]:
+    """What each centre holds once centre n is gone and those after it have closed up."""
+    return held(relabel(without(term, n), {k: k - 1 for k in range(n + 1, 8)}))
+
+
+def counting() -> str:
+    """How often taking a centre away from Campbell's own terms gives back a term with his numbers."""
+    three = [held(parse(t)) for t in SYSTEM_3.values()]
+    form, second = (sum(rub_out(parse(t), n) in three for t in SYSTEM_4.values()) for n in (4, 2))
+    his = [TERMS_5[code] for code in ('5T9-1', '5T1-1', '5T1-2')]
+    by_form, by_second = ([rub_out(e.term, n) == held(parse(SYSTEM_4[e.function])) for e in his] for n in (5, 2))
+    assert all(by_form) and by_second == [True, False, False]
+    return (f'Taking Form(5) away from the three System 5 terms he coded leaves the System 4 term in the code each time, and taking (2) '
+            f'away does so only for 5T9-1. From System 4 to 3 the two are close: his numbers come back for {form} terms of nine by Form '
+            f'and {second} by (2).')
 
 
 def places() -> str:
@@ -91,7 +127,7 @@ def page() -> str:
     parts = {
         'TOTAL': len(ENTRIES),
         'KINDS': f"{kinds['closed']} are closed, {kinds['open']} open and {kinds['bridge']} bridges",
-        'CENTRES': centre_names(), 'VIRTUAL': NAMES[7][5], 'PLACES': places(), 'EIGHT': f'{len(eight)} of {len(terms(8))}',
+        'CENTRES': centre_names(), 'COUNTING': counting(), 'PLACES': places(), 'EIGHT': f'{len(eight)} of {len(terms(8))}',
         'TIES': f'{sum(map(len, same))} of them share their counts with another.', 'TABLE': table(),
         'DEFINITIONS': '\n'.join(['| Code | Definition |', '|---|---|'] + [f'| **{e.code}** | {define(e.term)} |' for e in ENTRIES])}
     text = INTRO

@@ -11,7 +11,7 @@ from .interfaces import NAMES, centres, matula
 from .system5_terms import ENTRIES as SYSTEM_5
 from .system6_terms import ENTRIES as SYSTEM_6
 from .system6_terms import TERMS_6
-from .system7_page import page
+from .system7_page import counting, page
 from .system7_terms import ENTRIES, TERMS_7, carry_on
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -68,8 +68,12 @@ class TestTable(unittest.TestCase):
         self.assertEqual(TERMS['7T9-1-1-1'][0], TERMS_7['7T9-1-1-1'].term)
         self.assertIn('Routines holds the hexatheron it makes with', define(TERMS_7['7T9-1-1-1'].term))
 
-    def test_the_first_four_centres_keep_their_names(self):
-        self.assertEqual([NAMES[7][n] for n in (1, 2, 3, 4)], [NAMES[6][n] for n in (1, 2, 3, 4)])
+    def test_the_new_centre_breaks_out_at_2_and_pushes_the_others_down(self):
+        self.assertEqual(NAMES[7], {1: NAMES[6][1], 2: 'Virtual Knowledge', **{n + 1: NAMES[6][n] for n in range(2, 7)}})
+        self.assertEqual(NAMES[4], {1: NAMES[3][1], 2: 'Knowledge', **{n + 1: NAMES[3][n] for n in (2, 3)}})
+
+    def test_campbells_codes_count_by_form(self):
+        self.assertIn('for 6 terms of nine by Form and 5 by (2)', counting())
 
     def test_page_is_current(self):
         self.assertEqual(page(), (ROOT / 'docs' / 'SYSTEM7_TERMS.md').read_text(encoding='utf-8'))

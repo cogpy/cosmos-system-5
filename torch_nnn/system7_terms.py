@@ -18,7 +18,8 @@ So nothing here is chosen anew. The rule happens to reach every term of System 7
 reach every term of System 8.
 
 What is certain is the list: all ways of nesting seven centres. The numbers on them, and so the
-codes, are carried on. The name of centre 5 is a placeholder, see NAMES in interfaces.py.
+codes, are carried on. The new centre in meaning is 2, Virtual Knowledge, which pushes the others
+down. The codes count by Form instead, as Campbell's do. docs/SYSTEM7_TERMS.md has both.
 """
 
 import sys
