@@ -42,7 +42,7 @@ No random cut reached either number. The sequences are real units of the languag
 
 ## Terms with names in Campbell's Systems
 
-<<COUNT>> sequences have 4 to 8 patterns, so their terms are among those of Systems 4 to 8. The Term column has the nearest-pattern term and the last has every term the links allow. Terms of [System 7](SYSTEM7_TERMS.md) and [System 8](SYSTEM8_TERMS.md) have a family and no name of their own.
+<<COUNT>> sequences have 4 to 9 patterns, so their terms are among those of Systems 4 to 9. The Term column has the nearest-pattern term and the last has every term the links allow. Terms of [System 7](SYSTEM7_TERMS.md), [System 8](SYSTEM8_TERMS.md) and [System 9](SYSTEM9_TERMS.md) have a family and no name of their own. Where the links allow more than 20 terms, only their number is given.
 
 <<NAMED>>
 
@@ -82,7 +82,8 @@ A pattern can also be read as the tree of everything below it. That cannot give 
 
 def codes(patterns) -> str:
     """Every named term the links allow, Campbell's or the proposed ones."""
-    return ', '.join(sorted({CODES[m][0] for m in shapes(patterns)}))
+    found = sorted({CODES[m][0] for m in shapes(patterns)})
+    return ', '.join(found) if len(found) <= 20 else f'{len(found)} terms'
 
 
 def row(g: Group) -> str:
@@ -104,7 +105,7 @@ def page() -> str:
         tables += [row(g) for g in GROUPS if g.category == category] + ['']
     named = ['| | Sequence | Term | Name | All the links allow |', '|---:|---|---|---|---|']
     for g in GROUPS:
-        if 4 <= len(g.patterns) <= 8:
+        if 4 <= len(g.patterns) <= 9:
             code, name = CODES[matula(term(g.patterns))]
             named.append(f'| {g.number} | {g.heading} | {code} | {name} | {codes(g.patterns)} |')
     lines = []
@@ -119,7 +120,7 @@ def page() -> str:
         'LINKS': f'{sum(map(len, LARGER.values())):,}', 'FIXED': sum(len(shapes(g.patterns)) == 1 for g in GROUPS),
         'CLOSED': real.closed, 'LOOSE': {4: 'four'}[len(loose)],
         'UNSETTLED': ', '.join(map(str, loose[:-1])) + f' and {loose[-1]}', 'TRIALS': f'{TRIALS:,}',
-        'COUNT': {28: 'Twenty-six'}[len(named)], 'CHANCE': '\n'.join(lines), 'TABLE': '\n'.join(tables).strip(), 'NAMED': '\n'.join(named),
+        'COUNT': {33: 'Thirty-one'}[len(named)], 'CHANCE': '\n'.join(lines), 'TABLE': '\n'.join(tables).strip(), 'NAMED': '\n'.join(named),
         'LEAVES': len(TITLES) - len(holding)}
     text = INTRO
     for key, value in parts.items():

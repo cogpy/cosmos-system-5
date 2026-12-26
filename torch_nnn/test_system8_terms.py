@@ -10,7 +10,7 @@ from .flips import flips, terms
 from .interfaces import NAMES, centres, matula
 from .system6_terms import ENTRIES as SYSTEM_6
 from .system7_terms import ENTRIES as SYSTEM_7
-from .system7_terms import TERMS_7, carry_on, entries
+from .system7_terms import TERMS_7, carry_on
 from .system8_page import page
 from .system8_terms import ENTRIES, TERMS_8
 
@@ -49,11 +49,6 @@ class TestRule(unittest.TestCase):
                 self.assertEqual(holder == 7, e.where == 2, e.code)
                 self.assertEqual(bool(beside), e.where in (4, 6), e.code)
         self.assertEqual(Counter(e.where for e in ENTRIES), {1: 115, 2: 55, 3: 98, 4: 14, 5: 2, 6: 2})
-
-    def test_it_also_reaches_all_of_system_9(self):
-        nine = entries(9, carry_on([(e.code, e.term) for e in ENTRIES], elsewhere=True))
-        self.assertEqual({matula(e.term) for e in nine}, set(terms(9)))
-        self.assertEqual(len({e.code for e in nine}), 719)
 
 
 class TestTable(unittest.TestCase):

@@ -48,7 +48,7 @@ The first four are the rule of Systems 6 and 7. By themselves they reach 282 of 
 | 8T5-2-2-2-6 | `((((7)6)5)4)(((1)(8)2)3)` | 4+4 |
 | 8T5-2-2-4-6 | `(((1)(8)2)3)(((6)(7)5)4)` | 4+4 |
 
-With them the rule also reaches all 719 terms of System 9. It is not the last word: for System 10 it gives 1,841 of 1,842.
+With them the rule also reaches all 719 terms of [System 9](SYSTEM9_TERMS.md). It is not the last word: for System 10 it gives 1,841 of 1,842.
 
 ### What the four have in common
 

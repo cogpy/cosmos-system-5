@@ -34,6 +34,7 @@ from .system5_terms import FUNCTION, SYSTEM_4
 from .system6_terms import ENTRIES as SYSTEM_6_ENTRIES
 from .system7_terms import ENTRIES as SYSTEM_7_ENTRIES
 from .system8_terms import ENTRIES as SYSTEM_8_ENTRIES
+from .system9_terms import ENTRIES as SYSTEM_9_ENTRIES
 
 _DATA = json.loads(Path(__file__).with_name('apl_links.json').read_text(encoding='utf-8'))
 _PATTERNS = {p['number']: p for p in _DATA['patterns']}
@@ -113,11 +114,11 @@ def shapes(patterns: Sequence[int]) -> Set[int]:
     return {matula(nest(c)) for c in choices(patterns)}
 
 
-# A term of System 7 or 8 has no name of its own, only that of the System 4 term its family comes from.
+# A term of Systems 7 to 9 has no name of its own, only that of the System 4 term its family comes from.
 CODES: Dict[int, Tuple[str, str]] = {
     **{matula(parse(text)): (f'T{k}', FUNCTION[k]) for k, text in SYSTEM_4.items()},
     **{matula(e.term): (e.code, e.name) for e in (*SYSTEM_5_ENTRIES, *SYSTEM_6_ENTRIES)},
-    **{matula(e.term): (e.code, f'{e.name} family') for e in (*SYSTEM_7_ENTRIES, *SYSTEM_8_ENTRIES)}}
+    **{matula(e.term): (e.code, f'{e.name} family') for e in (*SYSTEM_7_ENTRIES, *SYSTEM_8_ENTRIES, *SYSTEM_9_ENTRIES)}}
 
 
 # --- is it more than chance? ------------------------------------------------------------------

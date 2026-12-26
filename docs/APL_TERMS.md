@@ -82,7 +82,7 @@ No random cut reached either number. The sequences are real units of the languag
 
 ## Terms with names in Campbell's Systems
 
-Twenty-six sequences have 4 to 8 patterns, so their terms are among those of Systems 4 to 8. The Term column has the nearest-pattern term and the last has every term the links allow. Terms of [System 7](SYSTEM7_TERMS.md) and [System 8](SYSTEM8_TERMS.md) have a family and no name of their own.
+Thirty-one sequences have 4 to 9 patterns, so their terms are among those of Systems 4 to 9. The Term column has the nearest-pattern term and the last has every term the links allow. Terms of [System 7](SYSTEM7_TERMS.md), [System 8](SYSTEM8_TERMS.md) and [System 9](SYSTEM9_TERMS.md) have a family and no name of their own. Where the links allow more than 20 terms, only their number is given.
 
 | | Sequence | Term | Name | All the links allow |
 |---:|---|---|---|---|
@@ -94,12 +94,17 @@ Twenty-six sequences have 4 to 8 patterns, so their terms are among those of Sys
 | 7 | Local centers | 7T7-1-1-3 | Quantized Memory family | 7T1-2-1-3, 7T3-1-1-3, 7T3-3-1-3, 7T4-1-1-3, 7T4-2-1-3, 7T4-3-1-3, 7T5-2-1-3, 7T5-3-1-3, 7T7-1-1-3, 7T7-3-1-3, 7T8-1-1-3, 7T8-3-1-3, 7T9-3-1-3 |
 | 8 | Housing | 6T7-3-2 | Quantized Memory, Facing Routines, Routines Filled by Form | 6T4-1-3, 6T4-2-4, 6T6-3-2, 6T7-3-2, 6T8-3-2 |
 | 9 | Work | 8T3-3-3-3-2 | Idea Transference family | 8T3-3-3-3-2, 8T4-3-3-3-2 |
+| 10 | Local road and path network | 9T3-1-1-1-1-3 | Idea Transference family | 66 terms |
+| 11 | Public open land | 9T8-3-2-2-4-3 | Balanced Response family | 9T8-3-2-2-4-3, 9T8-3-2-4-2-3 |
 | 12 | Local common land | 8T6-3-3-3-1 | Corporeal Body family | 8T1-3-3-2-1, 8T1-3-3-3-1, 8T4-3-3-3-1, 8T6-3-3-3-1 |
 | 13 | Transformation of the family | 5T5-1 | Physical Action, Host Intention Fueled by Emotion | 5T1-1, 5T2-1, 5T3-1, 5T4-1, 5T5-1 |
 | 14 | Transformation of work and learning | 7T3-1-3-3 | Idea Transference family | 7T2-1-3-3, 7T3-1-3-3 |
 | 15 | Transformation of local shops and gathering places | 8T3-3-3-3-3 | Idea Transference family | 8T3-3-3-3-3 |
+| 16 | The overall arrangement of a group of buildings | 9T5-3-1-1-3-1 | Physical Action family | 81 terms |
 | 17 | The position of individual buildings | 6T7-1-1 | Quantized Memory, Held in Routines, Within the Body | 6T1-2-1, 6T3-1-1, 6T3-3-1, 6T4-1-1, 6T4-2-1, 6T4-3-1, 6T5-2-1, 6T5-3-1, 6T7-1-1, 6T7-3-1, 6T8-1-1, 6T8-3-1, 6T9-3-1 |
-| 19 | Paths and squares | 8T8-3-1-1-1 | Balanced Response family | 8T1-1-1-3-1, 8T1-1-3-1-1, 8T1-2-1-1-1, 8T1-3-1-1-1, 8T2-1-1-3-1, 8T2-1-3-1-1, 8T3-1-1-3-1, 8T3-1-3-1-1, 8T3-3-1-1-1, 8T4-1-1-3-1, 8T4-1-3-1-1, 8T4-1-3-2-1, 8T4-3-1-1-1, 8T5-1-1-3-1, 8T5-1-3-2-1, 8T5-2-1-1-1, 8T5-2-2-2-1, 8T5-2-2-4-1, 8T5-3-1-1-1, 8T6-1-3-2-1, 8T6-3-1-3-1, 8T7-3-1-3-1, 8T8-1-1-3-1, 8T8-1-3-2-1, 8T8-3-1-1-1, 8T8-3-1-3-1, 8T9-1-3-2-1 |
+| 18 | Entrances, gardens, courtyards, roofs and terraces | 9T5-2-2-3-3-2 | Physical Action family | 9T2-1-3-3-3-2, 9T3-3-2-2-3-2, 9T3-3-2-4-2-3, 9T3-3-2-4-3-2, 9T3-3-2-4-4-3, 9T4-2-2-3-3-2, 9T4-2-4-3-3-2, 9T5-2-2-3-3-2, 9T8-3-2-2-3-3, 9T8-3-2-4-3-3 |
+| 19 | Paths and squares | 8T8-3-1-1-1 | Balanced Response family | 27 terms |
+| 20 | Gradients and connection of space | 9T9-1-1-1-3-1 | Universal Hierarchy family | 84 terms |
 | 22 | The most important areas and rooms (in offices, workshops and public buildings) | 7T7-3-2-1 | Quantized Memory family | 7T1-3-2-1, 7T3-3-2-1, 7T3-3-3-1, 7T4-3-2-1, 7T5-3-2-1, 7T7-3-2-1, 7T8-3-2-1 |
 | 23 | Outbuildings and access to the street and gardens | 6T9-1-1 | Universal Hierarchy, Held in Routines, Within the Body | 6T1-2-1, 6T2-1-1, 6T3-1-1, 6T3-3-1, 6T4-2-1, 6T5-1-1, 6T5-2-1, 6T5-3-1, 6T7-1-1, 6T7-3-1, 6T8-3-1, 6T9-1-1, 6T9-3-1 |
 | 27 | Fine tune the shape and size of rooms and alcoves | 7T8-1-3-3 | Balanced Response family | 7T5-1-3-3, 7T8-1-3-3 |
