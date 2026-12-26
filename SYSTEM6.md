@@ -141,12 +141,20 @@ Campbell's Form {1, 2, 5} is a corner and Emptiness {4, 7, 8} is the face opposi
 
 The 49 and the 253 are matches of counts. Which pattern stands on which point is not settled, and the star's own division (127 + 126) is not Alexander's (94 + 110 + 49).
 
+### As atoms
+
+`atomspace/system6_terms.scm` holds the 48 terms as OpenCog Atomese, 363 atoms in all. Each term is a `ConceptNode "matula:<M>"` with its Matula number, bracket form, prime exponents, the partition its branches make, and the free tree it belongs to.
+
+The atoms count the root as a node, which Campbell does not count as a centre. So System 6 is `system-order-7`, and `system-order-6` is System 5. `python3 -m torch_nnn.atomese <n>` writes any System.
+
+The file has been read with Guile, but not yet loaded into an AtomSpace.
+
 ```bash
 python3 -m torch_nnn.algebra                    # table of Systems 2 to 9
 python3 -m torch_nnn.simplex                    # bridges as splits, and the tetrahedron
 python3 -m torch_nnn.ngram                      # the enneagram for n = 2 to 8
 python3 tools/ngram_figures.py                  # redraw the two figures above
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram   # checks against direct enumeration
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_atomese   # checks against direct enumeration
 ```
 
 ## Running it
