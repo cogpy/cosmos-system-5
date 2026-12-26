@@ -2,7 +2,7 @@
 
 Every way of nesting eight centres, carried on from [the 115 terms of System 7](SYSTEM7_TERMS.md): a code, a definition by [the faces of the simplex](FACES.md), the System 7 terms it is made from, and the terms one [flip](FLIPS.md) away.
 
-**What is certain and what is not.** The list is certain: 286 nestings, of which 115 are closed, 115 open and 56 bridges. (Campbell's books give 296 terms for System 8. The count of nestings is 286.) The faces and the flips are certain too. The numbers on the centres are carried on from System 7, and with them the codes and the words. As for System 7, there are no relations, projections or drawings.
+**What is certain and what is not.** The list is certain: 286 nestings, of which 115 are closed, 115 open and 56 bridges. (Campbell's books give 296 terms for System 8. The count of nestings is 286.) The faces and the flips are certain too. The numbers on the centres are carried on from System 7, and with them the codes and the words. The drawings and relations are not written out here, but can be made for any term, see below.
 
 ## The centres
 
@@ -652,5 +652,7 @@ The Matula number is the number of the tree. The columns v to x count the centre
 
 ```bash
 python3 -m torch_nnn.system8_terms --page
-python3 -m torch_nnn.system8_terms 8T3-3-3-2-5    # one term
+python3 -m torch_nnn.system8_terms 8T3-3-3-2-5                # one term
+python3 -m torch_nnn.interfaces '((1)2)((4)3)((8)5)((7)6)'    # what it relates
+python3 tools/term_diagrams.py '((1)2)((4)3)((8)5)((7)6)'     # its drawing, as SVG
 ```

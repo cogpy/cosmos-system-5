@@ -4,7 +4,21 @@ Every way of nesting seven centres, each with a code, a definition by [the faces
 
 **What is certain and what is not.** The list is certain: 115 nestings, of which 48 are closed, 48 open and 19 bridges. So are the faces and the flips, which need only the nesting. The numbers on the centres are carried on from System 6, and with them the codes and the words. In the sources used here Campbell draws no term of either.
 
-**What is left out.** There are no R relations, P projections or drawings for System 7. Those need a rule for how seven centres face each other in one space, and there is nothing yet to choose one by.
+**The drawings and relations** of every term are on a page for each family:
+
+| Family | Codes | Terms |
+|---|---|---:|
+| [Universal Hierarchy](system7/T9.md) | 7T9 | 11 |
+| [Balanced Response](system7/T8.md) | 7T8 | 13 |
+| [Quantized Memory](system7/T7.md) | 7T7 | 11 |
+| [Corporeal Body](system7/T6.md) | 7T6 | 13 |
+| [Physical Action](system7/T5.md) | 7T5 | 17 |
+| [Organized Input](system7/T4.md) | 7T4 | 19 |
+| [Idea Transference](system7/T3.md) | 7T3 | 13 |
+| [Idea Creation](system7/T2.md) | 7T2 | 5 |
+| [Perception of Need](system7/T1.md) | 7T1 | 13 |
+
+They need a rule for how centres that share a space face each other, and Campbell gives it as far as five: two coalesce, three close on each other, four make two pairs, five a triad and a pair. So only pairs and triads face, there are as many triads as there can be, and no centre is left alone. Carried on, seven make two pairs and a triad. Only one term of System 7 has seven in one space, 7T1-3-3-3.
 
 ## The centres
 

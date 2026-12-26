@@ -7,12 +7,12 @@ from pathlib import Path
 from .algebra import kind
 from .faces import CODES, TERMS, below, define, held
 from .flips import flips, group, terms
-from .interfaces import NAMES, centres, matula
+from .interfaces import NAMES, Words, centres, matula
 from .system5_terms import ENTRIES as SYSTEM_5
 from .system6_terms import ENTRIES as SYSTEM_6
 from .system6_terms import TERMS_6
-from .system7_page import counting, page
-from .system7_terms import ENTRIES, TERMS_7, carry_on
+from .system7_page import counting, pages
+from .system7_terms import ENTRIES, TERMS_7, carry_on, title
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -79,8 +79,21 @@ class TestTable(unittest.TestCase):
     def test_campbells_codes_count_by_form(self):
         self.assertIn('for 6 terms of nine by Form and 5 by (2)', counting())
 
-    def test_page_is_current(self):
-        self.assertEqual(page(), (ROOT / 'docs' / 'SYSTEM7_TERMS.md').read_text(encoding='utf-8'))
+    def test_every_term_has_a_name_of_its_own(self):
+        self.assertEqual(len({title(e) for e in ENTRIES}), 115)
+        self.assertEqual(title(TERMS_7['7T4-2-2-1']), 'Organized Input, Drawing on Emotion, Drawing on Routines, Within the Body')
+
+    def test_words(self):
+        said = {label: text for label, _, text in Words(TERMS_7['7T4-2-2-1'].term, 1, 4).relations()}
+        self.assertEqual(said['R3'], 'what is willed, through concepts, then the sense of the body, then emotion, is directed to a routine')
+        self.assertIn('as one, relate from within each', ' '.join(Words(TERMS_7['7T1-3-3-3'].term, 1, 1).notes()))
+
+    def test_pages_are_current(self):
+        found = pages()
+        self.assertEqual({p.name for p in (ROOT / 'docs' / 'system7').iterdir()}, {f'T{k}.md' for k in range(1, 10)})
+        self.assertEqual(sum(text.count('](../figures/system7/') for text in found.values()), 115)
+        for name, text in found.items():
+            self.assertEqual(text, (ROOT / 'docs' / name).read_text(encoding='utf-8'), name)
 
 
 if __name__ == '__main__':
