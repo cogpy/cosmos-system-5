@@ -72,6 +72,10 @@ class TestTable(unittest.TestCase):
         self.assertEqual(NAMES[7], {1: NAMES[6][1], 2: 'Virtual Knowledge', **{n + 1: NAMES[6][n] for n in range(2, 7)}})
         self.assertEqual(NAMES[4], {1: NAMES[3][1], 2: 'Knowledge', **{n + 1: NAMES[3][n] for n in (2, 3)}})
 
+    def test_emotional_knowledge_stays_next_to_routines(self):
+        for n in (5, 6, 7):
+            self.assertEqual((NAMES[n][n - 2], NAMES[n][n - 1]), ('Emotional Knowledge', 'Routines'))
+
     def test_campbells_codes_count_by_form(self):
         self.assertIn('for 6 terms of nine by Form and 5 by (2)', counting())
 
