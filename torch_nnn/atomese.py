@@ -10,12 +10,17 @@ free tree it is a rooting of.
 The atoms count nodes, and Campbell counts centres. The root is a node but not a
 centre, so System n is "system-order-<n+1>": System 6 is order 7, with 48 terms.
 
-For Systems 5 and 6 the file ends with the code and name of each term, from
-docs/SYSTEM5_TERMS.md and docs/SYSTEM6_TERMS.md.
+After these come the code and name of each term of Systems 5 and 6, from
+docs/SYSTEM5_TERMS.md and docs/SYSTEM6_TERMS.md, and last the flips, from docs/FLIPS.md.
+"flips-to" says that turning one circle of the first term inside out gives the second. The
+number is the circle, as a prime factor of the first term's Matula number. A flip can be
+undone, so each one is written both ways.
 
 The rest is in the format of nestor_matula_atomspace.py. For orders 1 to 6 this writes the
 same atoms in the same order as its output, less that file's closing block of
-R_CS / R_SA / R_AC balances and drift, which does not come from the trees.
+R_CS / R_SA / R_AC balances and drift, which does not come from the trees. A whole file
+also leaves out the one truth value in that format, (stv 1 1) on the summary. The current
+AtomSpace has no truth values, and stops reading at the word stv.
 """
 
 import sys
@@ -23,10 +28,12 @@ from collections import defaultdict
 from typing import Dict, Iterator, List, Tuple
 
 from . import system5_terms, system6_terms
+from .flips import flips, terms
 from .interfaces import matula
 from .matula import MatulaNode, enumerate_matula_trees, nth_prime, prime_factorization, prime_index
 
 Partition = Tuple[int, ...]
+CERTAIN = ' (stv 1.000000 1.000000)'
 
 
 # --- the mathematics ------------------------------------------------------------
@@ -128,7 +135,7 @@ def order_atoms(nodes: int) -> List[str]:
                 evaluation('nestor-fiber-of', me, named[branches(t.root)]), evaluation('otter-quotient-orbit', me, orbit)]
         if t.matula > 1:
             out.append(evaluation('matula-incidence-vector', me, *exponents(t.matula)))
-    out.append(evaluation('otter-order-summary', order, len(trees), len(free), len(named), stv=' (stv 1.000000 1.000000)'))
+    out.append(evaluation('otter-order-summary', order, len(trees), len(free), len(named), stv=CERTAIN))
     return out
 
 
@@ -139,8 +146,14 @@ def title_atoms(n: int) -> List[str]:
             for e in sorted(entries, key=lambda e: matula(e.term)) for predicate, text in (('has-term-code', e.code), ('has-term-name', e.name))]
 
 
+def flip_atoms(n: int) -> List[str]:
+    """Each term to every other that turning one of its circles gives. Flips that give the same term are left out."""
+    return [evaluation('flips-to', f'matula:{m}', f'matula:{x}', p)
+            for m in sorted(terms(n)) for p, x in flips(m).items() if x != m]
+
+
 def system_file(n: int) -> str:
-    atoms = order_atoms(n + 1) + title_atoms(n)
+    atoms = [a.replace(CERTAIN, '') for a in order_atoms(n + 1)] + title_atoms(n) + flip_atoms(n)
     return (f';;; The terms of Campbell\'s System {n}: rooted trees with {n + 1} nodes, so "system-order-{n + 1}".\n'
             f';;; Written by python3 -m torch_nnn.atomese {n}. {len(atoms)} atoms.\n'
             '(use-modules (opencog))\n\n' + '\n'.join(atoms) + '\n')
