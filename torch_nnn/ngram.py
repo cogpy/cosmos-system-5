@@ -28,17 +28,34 @@ Hands standing an even number of steps apart are always in the same tri-mension.
 That is why Campbell's three Particular sets, four stages apart, fill Form {1, 2, 5}
 and Emptiness {4, 7, 8} in turn.
 
+One step is a 60 degree turn
+----------------------------
+The moving points can be laid out flat (see `place`) as two triangles of n(n-1)/2
+points, each the half-turn image of the other. One step then turns the whole figure
+by 60 degrees, and the two triangles are the two kinds of tri-mension. For n = 3 this
+is Andersen's cover figure of two interlocked tetrahedra seen corner-on, whose six
+crossing edges are the six terms of `simplex.py`. When n is 2, 5, 8, ... the figure
+has a point at its centre, which cannot turn: that is the short cycle.
+
+With the centre added the points number n*n - n + 1. The star with arms of the same
+length has 6(n*n - n) + 1 dots:
+
+    n = 3     7 = 1 + 6        star   37
+    n = 7    43 = 1 + 6 * 7    star  253 = 1 + 6 * 42
+
 "Adds to zero" is about remainders. The points themselves add to -1 or +1 modulo
 n*n, the two tri-mensions of a cycle taking one sign each.
 
 Source: S. L. Andersen, Foundations of Number, Structure, and Pattern (1998),
-"Second-Power N-Grams". Reading 49 as Pattern Dynamics is ours, and it is a match of
-counts: nothing here says which pattern stands on which point.
+"Second-Power N-Grams" and the cover. The flat layout and the stars are ours. So is
+reading 49 as Pattern Dynamics and 253 as A Pattern Language, and those are matches
+of counts: nothing here says which pattern stands on which point.
 """
 
-from typing import FrozenSet, Iterator, List, Tuple
+from typing import FrozenSet, Iterator, List, Set, Tuple
 
 Cycle = Tuple[int, ...]
+Spot = Tuple[int, int, int]  # on a triangular grid: three coordinates that add to 0
 
 
 def divisor(n: int) -> int:
@@ -92,11 +109,52 @@ def hands(cycle: Cycle, apart: int = 4, count: int = 3) -> Iterator[Tuple[int, .
         yield tuple(cycle[(t + apart * h) % len(cycle)] for h in range(count))
 
 
+def turn(spot: Spot) -> Spot:
+    """Turn by 60 degrees about the centre (0, 0, 0)."""
+    x, y, z = spot
+    return -y, -z, -x
+
+
+def side(n: int, p: int) -> int:
+    """
+    Which triangle a moving point is in: 0 or 1.
+
+    Write p = n*gap + step, so that it stands `step` places after a still point. The
+    remainders of a tri-mension add to divisor(n) on side 0 and to twice that on side 1.
+    """
+    gap, step = divmod(p, n)
+    if step == 0:
+        raise ValueError(f'{p} is a still point')
+    return 0 if step > gap else 1
+
+
+def place(n: int, p: int) -> Spot:
+    """Where a moving point lies in the flat figure. Mirror points are half a turn apart."""
+    if side(n, p) == 1:
+        x, y, z = place(n, n * n - p)
+        return -x, -y, -z
+    gap, step = divmod(p, n)
+    # Distances from the triangle's three sides add to n - 2; measure from its centre
+    # instead, in thirds of a grid step so that everything stays whole.
+    return tuple(3 * d - (n - 2) for d in (gap, n - 1 - step, step - gap - 1))
+
+
+def star(n: int) -> Set[Spot]:
+    """The dots of the n-th star number: a hexagon of side n and six triangular tips."""
+    arm = n - 1
+    span = range(-2 * arm, 2 * arm + 1)
+    spots = ((x, y, -x - y) for x in span for y in span)
+    return {s for s in spots if max(s) <= arm or min(s) >= -arm}
+
+
 if __name__ == '__main__':
     for n in range(2, 9):
         sizes = [len(c) for c in cycles(n)]
         parts = ' + '.join(f'{sizes.count(s)} of {s}' for s in sorted(set(sizes), reverse=True))
         print(f'n = {n}: {n * n:2} = {n} + {n * n - n:2}   divisor {divisor(n):2}   cycles: {parts}')
+    print()
+    for n in (3, 7):
+        print(f'n = {n}: centre + moving points = {n * n - n + 1}, star = {len(star(n))}')
     for n in (3, 7):
         print(f'\nn = {n}: informing', *informing(n))
         for cycle in cycles(n):

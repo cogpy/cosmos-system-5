@@ -2,8 +2,10 @@
 
 import unittest
 
-from .ngram import cycles, di_mensions, divisor, hands, informing, point, remainder_cycles, tri_mensions
-from .simplex import CYCLE, DIMENSIONS, stages
+from .ngram import (
+    cycles, di_mensions, divisor, hands, informing, place, point, remainder_cycles, side, star, tri_mensions, turn,
+)
+from .simplex import CORNERS, CYCLE, DIMENSIONS, edge, stages
 from .simplex import tri_mensions as products
 
 FORM, EMPTINESS = frozenset((1, 2, 5)), frozenset((4, 7, 8))
@@ -85,6 +87,63 @@ class System4(unittest.TestCase):
         self.assertEqual([frozenset(s) for s in stages()], [EMPTINESS, FORM] * 6)
         for h in hands(self.cycle, apart=3, count=2):  # an odd distance mixes them
             self.assertNotIn(True, [set(h) <= t for t in (FORM, EMPTINESS)])
+
+
+class TurningFigure(unittest.TestCase):
+    def test_one_step_is_a_60_degree_turn(self):
+        for n in range(2, 40):
+            for c in cycles(n):
+                for here, there in zip(c, c[1:] + c[:1]):
+                    self.assertEqual(place(n, there), turn(place(n, here)))
+
+    def test_a_turn_is_sixty_degrees(self):
+        spot = (5, -2, -3)
+        length = sum(x * x for x in spot)
+        self.assertEqual(sum(a * b for a, b in zip(spot, turn(spot))) * 2, length)  # cos 60 = 1/2
+        self.assertEqual(sum(x * x for x in turn(spot)), length)
+
+    def test_only_a_short_cycle_sits_at_the_centre(self):
+        for n in range(2, 30):
+            spots = {p: place(n, p) for c in cycles(n) for p in c}
+            self.assertEqual([p for p, s in spots.items() if s == (0, 0, 0)],
+                             [p for c in cycles(n) if len(c) == 2 for p in c])
+            if n % 3 != 2:
+                self.assertEqual(len(set(spots.values())), n * n - n)
+
+    def test_the_two_triangles_are_the_two_kinds_of_tri_mension(self):
+        for n in range(3, 30):
+            m = divisor(n)
+            points = [p for c in cycles(n) for p in c]
+            self.assertEqual(sum(side(n, p) for p in points) * 2, len(points))
+            for rs, c in zip(remainder_cycles(n), cycles(n)):
+                if len(c) == 6:
+                    for t, ps in zip(tri_mensions(rs), tri_mensions(c)):
+                        self.assertEqual({side(n, p) for p in ps}, {sum(t) // m - 1})
+
+    def test_still_points_have_no_place(self):
+        with self.assertRaises(ValueError):
+            place(7, 14)
+
+    def test_n_3_is_two_tetrahedra_seen_corner_on(self):
+        # A term is the midpoint of an edge; look along the axis from Form to Emptiness
+        corners = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]
+        front = CORNERS.index(FORM)
+        corners[0], corners[front] = corners[front], corners[0]
+        middle = {u: tuple(sum(corners[c][i] for c in edge(u)) // 2 for i in range(3)) for u in CYCLE}
+        axis = corners[front]
+        flat = {u: tuple(3 * x - a * sum(p * q for p, q in zip(m, axis)) for x, a in zip(m, axis))
+                for u, m in middle.items()}
+        for u in CYCLE:
+            for v in CYCLE:
+                self.assertEqual(sum(a * b for a, b in zip(flat[u], flat[v])),
+                                 sum(a * b for a, b in zip(place(3, u), place(3, v))))
+
+    def test_stars(self):
+        self.assertEqual([len(star(n)) for n in range(1, 9)], [6 * (n * n - n) + 1 for n in range(1, 9)])
+        dots = star(7)
+        self.assertEqual(len(dots), 253)
+        self.assertEqual({turn(d) for d in dots}, dots)
+        self.assertEqual(sum(max(map(abs, d)) <= 6 for d in dots), 127)
 
 
 class FortyNine(unittest.TestCase):

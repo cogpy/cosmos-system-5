@@ -127,12 +127,25 @@ Campbell's Form {1, 2, 5} is a corner and Emptiness {4, 7, 8} is the face opposi
 - **In each cycle of six:** three di-mensions, and two tri-mensions whose remainders add to zero mod m.
 - **In System 4** those two are Form and Emptiness. Hands an even number of steps apart always share a tri-mension, which is why the three Particular sets always fill one of the two.
 
-The 7 + 42 is a match of counts. Which pattern stands on which point is not settled.
+**One step is a 60° turn.** Laid out flat, the moving points are two triangles, one for each kind of tri-mension, and each step turns the whole figure by 60°. For n = 3 this is two interlocked tetrahedra seen corner-on, as on the cover of Andersen's book: the six points where their edges cross are the six terms. (When n is 2, 5, 8, and so on, the extra cycle of two sits at the centre.)
+
+![7, 43 and 253 as figures that turn in sixes](docs/figures/turning-stars.svg)
+
+| | Centre + groups of six | |
+|---|---|---|
+| 7 | 1 + 6·1 | the points of System 4 that move, with a centre |
+| 43 | 1 + 6·7 | the points of the 49-point figure that move, with a centre |
+| 253 | 1 + 6·42 | the seventh star number, and the count of *A Pattern Language* |
+
+![The enneagram for 9 and for 49 points](docs/figures/enneagram-49.svg)
+
+The 49 and the 253 are matches of counts. Which pattern stands on which point is not settled, and the star's own division (127 + 126) is not Alexander's (94 + 110 + 49).
 
 ```bash
 python3 -m torch_nnn.algebra                    # table of Systems 2 to 9
 python3 -m torch_nnn.simplex                    # bridges as splits, and the tetrahedron
 python3 -m torch_nnn.ngram                      # the enneagram for n = 2 to 8
+python3 tools/ngram_figures.py                  # redraw the two figures above
 python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram   # checks against direct enumeration
 ```
 
