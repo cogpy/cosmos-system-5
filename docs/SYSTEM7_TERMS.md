@@ -25,9 +25,20 @@ Every way of nesting seven centres, each with a code, a definition by [the faces
 | | A new type | Divided in two | Divided in three |
 |---|---|---|---|
 | Knowledge | System 4 | System 5: Conscious, Emotional | System 6: Conceptual, Somatic, Emotional |
-| Virtual Knowledge | System 7 | System 8? | System 9? |
+| Virtual Knowledge | System 7 | [System 8](SYSTEM8_TERMS.md): Civic, Role | System 9? |
 
-The recurrence is his. The names from System 6 on, and reading the recurrence as types of knowledge, are this project's. The question marks are what the table would predict.
+The recurrence is his. The names from System 6 on, and reading the recurrence as types of knowledge, are this project's. The question mark is what the table would predict.
+
+The four kinds of knowledge in System 7 can be told apart by what a person does with each:
+
+| | A person | It is about |
+|---|---|---|
+| Virtual (2) | wills | what could be: aspiration, volition, intuition |
+| Conceptual (3) | thinks | abstraction and reasoning |
+| Somatic (4) | senses | perception and action |
+| Emotional (5) | feels | relation and affect |
+
+This too is the project's reading. The first pairing is not new: the drawing of [5T1-3](SYSTEM5_TERMS.md) came in a file named "virtual intuitive vision", though the title may not be Campbell's.
 
 Emotional keeps its name and its place just before Routines, from 3 to 4 to 5. The one name that changes on the way down is Conscious. In System 6, with Conceptual apart from it, what is left is called Somatic. [The System 6 page](SYSTEM6_TERMS.md#the-centres) gives the reasons.
 
@@ -44,7 +55,7 @@ A code is the System 6 term that is left when Form(7) is taken away, with one mo
 
 **The codes count by Form(7), though the new centre in meaning is (2).** That is how Campbell's own codes go. Taking Form(5) away from the three System 5 terms he coded leaves the System 4 term in the code each time, and taking (2) away does so only for 5T9-1. From System 4 to 3 the two are close: his numbers come back for 6 terms of nine by Form and 5 by (2). So the numbers in a code say where Routines and Form stand, and the names say what broke out.
 
-This is the rule of [System 6](SYSTEM6_TERMS.md) with nothing added, and it reaches every term. **System 8 is where it runs out:** there it reaches 282 of 286. The four it misses are the four pairs, 2+2+2+2, and three of those that split 4+4.
+This is the rule of [System 6](SYSTEM6_TERMS.md) with nothing added, and it reaches every term. **System 8 is where it runs out:** there it reaches 282 of 286. The four it misses are the four pairs, 2+2+2+2, and three of those that split 4+4. [System 8](SYSTEM8_TERMS.md) adds what they need.
 
 A family has the name of the System 4 term its code begins with. It is not a name for the single term, so the definitions do that work here.
 

@@ -285,6 +285,9 @@ NAMES: Dict[int, Dict[int, str]] = {
     # Nor are these. The new centre breaks out at 2 and pushes the others down. See docs/SYSTEM7_TERMS.md.
     7: {1: 'Host Idea', 2: 'Virtual Knowledge', 3: 'Conceptual Knowledge', 4: 'Somatic Knowledge', 5: 'Emotional Knowledge',
         6: 'Routines', 7: 'Behavioral Form'},
+    # Virtual Knowledge divided in two. See docs/SYSTEM8_TERMS.md.
+    8: {1: 'Host Idea', 2: 'Civic Knowledge', 3: 'Role Knowledge', 4: 'Conceptual Knowledge', 5: 'Somatic Knowledge',
+        6: 'Emotional Knowledge', 7: 'Routines', 8: 'Behavioral Form'},
 }
 
 # What a centre is where a circuit starts, where it passes through, and where it completes.

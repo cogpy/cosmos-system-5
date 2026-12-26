@@ -36,8 +36,8 @@ PLACE = {1: 'round everything', 2: 'inside Routines(6)', 3: 'apart', 4: 'beside 
 class Entry(NamedTuple):
     code: str
     function: int       # the System 4 term it comes from
-    before: str         # the System 6 term left when (7) is taken away
-    where: int          # the place of 7
+    before: str         # the term of the System below that is left when Form is taken away
+    where: int          # the place of Form
     term: Term
 
     @property
@@ -53,12 +53,13 @@ def put(term: Term, new: int, holder: int) -> Term:
     return go(term) + ((Centre(new),) if holder == 0 else ())
 
 
-def carry_on(previous: Sequence[Tuple[str, Term]]) -> List[Tuple[str, int, Term]]:
+def carry_on(previous: Sequence[Tuple[str, Term]], elsewhere: bool = False) -> List[Tuple[str, int, Term]]:
     """
     The next System from the terms of the last, each with its code: (code before, place, term).
 
     The last centre is Form and the one before it Routines. This is the rule of system6_terms, for
-    any System.
+    any System. With elsewhere, Form can also go into a branch that Routines is not in: 5 inside an
+    innermost centre there, 6 beside it. Those come last, so they only fill what is still missing.
     """
     out: List[Tuple[str, int, Term]] = []
     seen = set()
@@ -82,13 +83,24 @@ def carry_on(previous: Sequence[Tuple[str, Term]]) -> List[Tuple[str, int, Term]
         if holder[code]:
             take(code, 2, put(t, form, routines))
             take(code, 4, put(t, form, holder[code]))
+    for code, t in previous if elsewhere else ():
+        for branch in t:
+            there = list(centres((branch,)))
+            if all(c.n != routines for c in there):
+                over = {x.n: c.n for c in there for x in c.inside}
+                for n in sorted(c.n for c in there if not c.inside):
+                    take(code, 5, put(t, form, n))
+                    if n in over:
+                        take(code, 6, put(t, form, over[n]))
     order = [code for code, _ in previous]
     return sorted(out, key=lambda e: (e[1], order.index(e[0])))
 
 
-ENTRIES: List[Entry] = [
-    Entry(f'7{before[1:]}-{where}', int(before[2]), before, where, term)
-    for before, where, term in carry_on([(e.code, e.term) for e in SYSTEM_6])]
+def entries(system: int, found: Sequence[Tuple[str, int, Term]]) -> List[Entry]:
+    return [Entry(f'{system}{before[1:]}-{where}', int(before[2]), before, where, term) for before, where, term in found]
+
+
+ENTRIES: List[Entry] = entries(7, carry_on([(e.code, e.term) for e in SYSTEM_6]))
 TERMS_7: Dict[str, Entry] = {e.code: e for e in ENTRIES}
 
 

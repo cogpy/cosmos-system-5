@@ -1,14 +1,14 @@
 """Writes docs/SYSTEM7_TERMS.md. Use python3 -m torch_nnn.system7_terms --page."""
 
 from collections import Counter
-from typing import Dict
+from typing import Dict, Sequence
 
 from .algebra import kind
 from .faces import CODES, LETTERS, SYSTEM_3, Face, define, held, signature, smaller, ties, without
 from .flips import flips, terms
 from .interfaces import NAMES, Term, matula, parse, relabel, write
 from .system5_terms import SYSTEM_4, TERMS_5
-from .system7_terms import ENTRIES, PLACE, carry_on
+from .system7_terms import ENTRIES, PLACE, Entry, carry_on
 
 INTRO = '''# The 115 terms of System 7
 
@@ -29,9 +29,20 @@ Every way of nesting seven centres, each with a code, a definition by [the faces
 | | A new type | Divided in two | Divided in three |
 |---|---|---|---|
 | Knowledge | System 4 | System 5: Conscious, Emotional | System 6: Conceptual, Somatic, Emotional |
-| Virtual Knowledge | System 7 | System 8? | System 9? |
+| Virtual Knowledge | System 7 | [System 8](SYSTEM8_TERMS.md): Civic, Role | System 9? |
 
-The recurrence is his. The names from System 6 on, and reading the recurrence as types of knowledge, are this project's. The question marks are what the table would predict.
+The recurrence is his. The names from System 6 on, and reading the recurrence as types of knowledge, are this project's. The question mark is what the table would predict.
+
+The four kinds of knowledge in System 7 can be told apart by what a person does with each:
+
+| | A person | It is about |
+|---|---|---|
+| Virtual (2) | wills | what could be: aspiration, volition, intuition |
+| Conceptual (3) | thinks | abstraction and reasoning |
+| Somatic (4) | senses | perception and action |
+| Emotional (5) | feels | relation and affect |
+
+This too is the project's reading. The first pairing is not new: the drawing of [5T1-3](SYSTEM5_TERMS.md) came in a file named "virtual intuitive vision", though the title may not be Campbell's.
 
 Emotional keeps its name and its place just before Routines, from 3 to 4 to 5. The one name that changes on the way down is Conscious. In System 6, with Conceptual apart from it, what is left is called Somatic. [The System 6 page](SYSTEM6_TERMS.md#the-centres) gives the reasons.
 
@@ -43,7 +54,7 @@ A code is the System 6 term that is left when Form(7) is taken away, with one mo
 
 **The codes count by Form(7), though the new centre in meaning is (2).** That is how Campbell's own codes go. <<COUNTING>> So the numbers in a code say where Routines and Form stand, and the names say what broke out.
 
-This is the rule of [System 6](SYSTEM6_TERMS.md) with nothing added, and it reaches every term. **System 8 is where it runs out:** there it reaches <<EIGHT>>. The four it misses are the four pairs, 2+2+2+2, and three of those that split 4+4.
+This is the rule of [System 6](SYSTEM6_TERMS.md) with nothing added, and it reaches every term. **System 8 is where it runs out:** there it reaches <<EIGHT>>. The four it misses are the four pairs, 2+2+2+2, and three of those that split 4+4. [System 8](SYSTEM8_TERMS.md) adds what they need.
 
 A family has the name of the System 4 term its code begins with. It is not a name for the single term, so the definitions do that work here.
 
@@ -100,16 +111,16 @@ def counting() -> str:
             f'and {second} by (2).')
 
 
-def places() -> str:
-    count = Counter(e.where for e in ENTRIES)
-    return '\n'.join(['| Last number | Form(7) is | Terms |', '|---|---|---:|'] + [f'| {k} | {text} | {count[k]} |' for k, text in PLACE.items()])
+def places(entries: Sequence[Entry], where: Dict[int, str], form: int) -> str:
+    count = Counter(e.where for e in entries)
+    return '\n'.join([f'| Last number | Form({form}) is | Terms |', '|---|---|---:|'] + [f'| {k} | {text} | {count[k]} |' for k, text in where.items()])
 
 
-def table() -> str:
-    letters = ' | '.join(LETTERS)
-    out = [f'| Code | Family | Nesting | Kind | Matula | {letters} | System 6 terms on its faces | One flip away |',
-           '|---|---|---|---|---:|' + '---:|' * len(LETTERS) + '---|---|']
-    for e in ENTRIES:
+def table(entries: Sequence[Entry], system: int) -> str:
+    letters = ' | '.join(LETTERS[:system])
+    out = [f'| Code | Family | Nesting | Kind | Matula | {letters} | System {system - 1} terms on its faces | One flip away |',
+           '|---|---|---|---|---:|' + '---:|' * system + '---|---|']
+    for e in entries:
         m = matula(e.term)
         near = [CODES[x] for x in dict.fromkeys(flips(m).values()) if x != m]
         counts = ' | '.join(map(str, signature(e.term)))
@@ -117,21 +128,30 @@ def table() -> str:
     return '\n'.join(out)
 
 
+def kinds(entries: Sequence[Entry]) -> str:
+    count = Counter(kind(matula(e.term)) for e in entries)
+    return f"{count['closed']} are closed, {count['open']} open and {count['bridge']} bridges"
+
+
+def definitions(entries: Sequence[Entry]) -> str:
+    return '\n'.join(['| Code | Definition |', '|---|---|'] + [f'| **{e.code}** | {define(e.term)} |' for e in entries])
+
+
+def fill(text: str, parts: Dict[str, object]) -> str:
+    for key, value in parts.items():
+        text = text.replace(f'<<{key}>>', str(value))
+    assert '<<' not in text
+    return text
+
+
 def page() -> str:
-    kinds = Counter(kind(matula(e.term)) for e in ENTRIES)
     same = ties([e.term for e in ENTRIES])
     # The rule for one System more
     eight = carry_on([(e.code, e.term) for e in ENTRIES])
     missed = set(terms(8)) - {matula(t) for _, _, t in eight}
     assert missed == {3 ** 4, 11 * 11, 11 * 17, 17 * 17} and len(ENTRIES) == len(terms(7))
-    parts = {
-        'TOTAL': len(ENTRIES),
-        'KINDS': f"{kinds['closed']} are closed, {kinds['open']} open and {kinds['bridge']} bridges",
-        'CENTRES': centre_names(), 'COUNTING': counting(), 'PLACES': places(), 'EIGHT': f'{len(eight)} of {len(terms(8))}',
-        'TIES': f'{sum(map(len, same))} of them share their counts with another.', 'TABLE': table(),
-        'DEFINITIONS': '\n'.join(['| Code | Definition |', '|---|---|'] + [f'| **{e.code}** | {define(e.term)} |' for e in ENTRIES])}
-    text = INTRO
-    for key, value in parts.items():
-        text = text.replace(f'<<{key}>>', str(value))
-    assert '<<' not in text
-    return text
+    return fill(INTRO, {
+        'TOTAL': len(ENTRIES), 'KINDS': kinds(ENTRIES), 'CENTRES': centre_names(), 'COUNTING': counting(),
+        'PLACES': places(ENTRIES, PLACE, 7), 'EIGHT': f'{len(eight)} of {len(terms(8))}',
+        'TIES': f'{sum(map(len, same))} of them share their counts with another.', 'TABLE': table(ENTRIES, 7),
+        'DEFINITIONS': definitions(ENTRIES)})

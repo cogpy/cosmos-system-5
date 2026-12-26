@@ -48,7 +48,7 @@ class TestTerms(unittest.TestCase):
 
     def test_small_sequences_have_a_name(self):
         for g in GROUPS:
-            if 4 <= len(g.patterns) <= 7:
+            if 4 <= len(g.patterns) <= 8:
                 self.assertTrue(all(m in CODES for m in shapes(g.patterns)), g.heading)
 
     def test_the_seven_with_seven_patterns(self):
@@ -57,6 +57,11 @@ class TestTerms(unittest.TestCase):
             6: '7T3-3-3-3', 7: '7T7-1-1-3', 14: '7T3-1-3-3', 22: '7T7-3-2-1', 27: '7T8-1-3-3', 31: '7T5-1-3-1', 33: '7T3-3-3-3'})
         self.assertTrue(all(name.endswith(' family') for _, name in found.values()))
         self.assertEqual([len(shapes(GROUPS[n - 1].patterns)) for n in (6, 33)], [1, 1])      # the links allow no other
+
+    def test_the_seven_with_eight_patterns(self):
+        self.assertEqual({g.number: CODES[matula(term(g.patterns))][0] for g in GROUPS if len(g.patterns) == 8}, {
+            9: '8T3-3-3-3-2', 12: '8T6-3-3-3-1', 15: '8T3-3-3-3-3', 19: '8T8-3-1-1-1', 28: '8T5-3-3-3-1',
+            34: '8T5-3-3-3-3', 35: '8T9-3-3-3-2'})
 
     def test_closed_is_settled_by_the_links(self):
         """One top makes every choice closed, and more than one makes none closed."""

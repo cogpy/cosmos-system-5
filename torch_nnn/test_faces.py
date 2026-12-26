@@ -16,6 +16,7 @@ from .interfaces import centres, matula, parse
 from .system5_terms import ENTRIES as SYSTEM_5_ENTRIES
 from .system6_terms import ENTRIES as SYSTEM_6_ENTRIES
 from .system7_terms import ENTRIES as SYSTEM_7_ENTRIES
+from .system8_terms import ENTRIES as SYSTEM_8_ENTRIES
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -43,7 +44,7 @@ class TestFaces(unittest.TestCase):
     def test_definitions(self):
         self.assertEqual(define(TERMS['T7'][0]), 'Idea holds the whole. Knowledge holds the face it makes with Routine and Form. '
                                                  'Routine and Form hold only themselves.')
-        self.assertEqual(len({define(t) for t, _ in TERMS.values()}), 9 + 20 + 48 + 115)
+        self.assertEqual(len({define(t) for t, _ in TERMS.values()}), 9 + 20 + 48 + 115 + 286)
 
 
 class TestLaw(unittest.TestCase):
@@ -86,8 +87,8 @@ class TestBelow(unittest.TestCase):
         self.assertEqual(below(matula(TERMS['T1'][0])), ((number[4], 4),))
 
     def test_ties(self):
-        entries = (SYSTEM_5_ENTRIES, SYSTEM_6_ENTRIES, SYSTEM_7_ENTRIES)
-        self.assertEqual([len(ties([e.term for e in x])) for x in entries], [1, 4, 17])
+        entries = (SYSTEM_5_ENTRIES, SYSTEM_6_ENTRIES, SYSTEM_7_ENTRIES, SYSTEM_8_ENTRIES)
+        self.assertEqual([len(ties([e.term for e in x])) for x in entries], [1, 4, 17, 54])
 
 
 class TestCube(unittest.TestCase):
