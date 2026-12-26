@@ -64,13 +64,36 @@ met on side 0, his second those first met on side 1, and so on: side k has
 n - 2 - 3k of them (see `series`; he gives the first three). In the flat figure they
 are rings of the triangle, side 0 the outermost, and the short cycle is the centre.
 
+The points are a matrix
+-----------------------
+Now number the sides from 1 to n. A moving point is a move: from the side it stands on
+to the side it goes to, which is never the same one. All n*n - n moves occur, once each.
+So the n*n points are an n by n matrix, from side a (row) to side b (column):
+
+    on the diagonal     the still points, a side with itself     universal
+    off the diagonal    the moving points, one side to another   particular
+
+    n = 3       to 1  2  3
+    from 1         3  1  2
+    from 2         4  6  5        Campbell's universal terms 3, 6, 9 are the diagonal
+    from 3         7  8  9
+
+A step has a simpler law here. On a clock of n + 1 hours,
+
+    (a, b)  goes to  (b, b - a)
+
+so the sides visited are a, b, b - a, -a, -b, a - b and then a again: any two numbers
+followed by differences come round in six. The mirror image changes every sign, so the
+first three say it all. They are the cycle's `profile`, and the middle one is the sum of
+the outer two. Swapping rows and columns turns cycles into cycles run backwards.
+
 "Adds to zero" is about remainders. The points themselves add to -1 or +1 modulo
 n*n, the two tri-mensions of a cycle taking one sign each.
 
 Sources: S. L. Andersen, Foundations of Number, Structure, and Pattern (1998),
 "Second-Power N-Grams" and the cover, and his table "Resolving and Informing patterns
-for S-Grams 2 through 11" (2023). The flat layout, the stars and the rule for the
-sides are ours. So is
+for S-Grams 2 through 11" (2023). The flat layout, the stars, the rule for the
+sides and the matrix are ours. So is
 reading 49 as Pattern Dynamics and 253 as A Pattern Language, and those are matches
 of counts: nothing here says which pattern stands on which point.
 """
@@ -121,6 +144,35 @@ def next_point(n: int, p: int) -> int:
     if step > gap:
         return n * step + step - gap
     return n * n - next_point(n, n * n - p)
+
+
+def move(n: int, p: int) -> Tuple[int, int]:
+    """The side a point stands on and the side it goes to, from 1 to n. A still point stays."""
+    row, place_on = divmod(p - 1, n)
+    a, b = row + 1, place_on + 1
+    if b == n:
+        return a, a
+    return a, b if b < a else b + 1
+
+
+def at(n: int, a: int, b: int) -> int:
+    """The point that goes from side a to side b."""
+    if a == b:
+        return n * a
+    return n * (a - 1) + (b if b < a else b - 1)
+
+
+def matrix(n: int) -> List[List[int]]:
+    return [[at(n, a, b) for b in range(1, n + 1)] for a in range(1, n + 1)]
+
+
+def profile(n: int, cycle: Cycle) -> Tuple[int, ...]:
+    """
+    The sides visited in the first half of a cycle, as signed hours of a clock of n + 1.
+    The second half is the same with every sign changed.
+    """
+    sides = [move(n, p)[0] for p in cycle[:(len(cycle) + 1) // 2]]
+    return tuple(s if 2 * s <= n + 1 else s - n - 1 for s in sides)
 
 
 def series(n: int) -> List[List[Cycle]]:

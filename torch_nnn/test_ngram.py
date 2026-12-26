@@ -3,8 +3,8 @@
 import unittest
 
 from .ngram import (
-    cycles, di_mensions, divisor, hands, informing, next_point, place, point, remainder_cycles, series, side, star,
-    tri_mensions, turn,
+    at, cycles, di_mensions, divisor, hands, informing, matrix, move, next_point, place, point, profile,
+    remainder_cycles, series, side, star, tri_mensions, turn,
 )
 from .simplex import CORNERS, CYCLE, DIMENSIONS, edge, stages
 from .simplex import tri_mensions as products
@@ -129,6 +129,49 @@ class DottedPolygon(unittest.TestCase):
     def test_still_points_do_not_move(self):
         with self.assertRaises(ValueError):
             next_point(4, 8)
+
+
+class Matrix(unittest.TestCase):
+    def test_every_pair_of_sides_is_one_point(self):
+        for n in range(2, 60):
+            self.assertEqual({move(n, p) for p in range(1, n * n + 1)},
+                             {(a, b) for a in range(1, n + 1) for b in range(1, n + 1)})
+            self.assertTrue(all(at(n, *move(n, p)) == p for p in range(1, n * n + 1)))
+
+    def test_the_still_points_are_the_diagonal(self):
+        for n in range(2, 60):
+            self.assertEqual([matrix(n)[k][k] for k in range(n)], informing(n))
+        self.assertEqual(matrix(3), [[3, 1, 2], [4, 6, 5], [7, 8, 9]])
+
+    def test_the_next_side_is_this_one_less_the_last(self):
+        for n in range(2, 81):
+            for c in cycles(n):
+                for here, there in zip(c, c[1:] + c[:1]):
+                    a, b = move(n, here)
+                    self.assertEqual(move(n, there), (b, (b - a) % (n + 1)))
+
+    def test_the_mirror_changes_the_sign_of_both_sides(self):
+        for n in range(2, 40):
+            for c in cycles(n):
+                for p in c:
+                    self.assertEqual(move(n, n * n - p), tuple(n + 1 - s for s in move(n, p)))
+
+    def test_a_profile_is_a_sum(self):
+        for n in range(3, 40):
+            for c in cycles(n):
+                if len(c) == 6:
+                    first, middle, last = profile(n, c)
+                    self.assertEqual((first + last - middle) % (n + 1), 0)
+        self.assertEqual([profile(7, c) for c in cycles(7)],
+                         [(1, 2, 1), (1, 3, 2), (1, 4, 3), (1, -3, 4), (1, -2, -3), (2, 4, 2), (2, -3, 3)])
+
+    def test_rows_and_columns_swapped_run_the_cycles_backwards(self):
+        for n in range(3, 40):
+            where = {p: i for i, c in enumerate(cycles(n)) for p in c}
+            for c in cycles(n):
+                back = [at(n, *move(n, p)[::-1]) for p in reversed(c)]
+                self.assertEqual(len({where[p] for p in back}), 1)
+                self.assertEqual([next_point(n, p) for p in back], back[1:] + back[:1])
 
 
 class System4(unittest.TestCase):
