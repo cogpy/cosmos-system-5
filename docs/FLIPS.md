@@ -72,9 +72,11 @@ How much that means:
 - **His numbering is not an accident.** Number the centres of the six terms in any way at all, and all six steps come out paired in only 1 case out of 3,888.
 - **The order of the cycle is not explained.** With his numbering, 12 of the 120 orders of the six terms do equally well, and 1 4 2 8 5 7 is one of them.
 
-## What it is not
+## A flip and the complement
 
-A flip is not the complement of the six-bit codes in the DNA 384 table. The complement always pairs things in twos. Flip groups in System 6 have from 2 to 7 terms.
+The complement of the six-bit codes in the DNA 384 table reverses all six marks at once, and always pairs things in twos. Flip groups in System 6 have from 2 to 7 terms, so a flip is not the complement of a term.
+
+It is the complement of what one centre holds. Give each centre a row of marks, one for every other centre, saying whether it is held. A flip leaves every row alone but one, and in that one it reverses every mark: the centre that turns lets go of what it held and holds everything it did not. [`FACES.md`](FACES.md) shows this on the simplex and the cube.
 
 ```bash
 python3 -m torch_nnn.flips            # the counts and the transpositions
