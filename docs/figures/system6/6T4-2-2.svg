@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1479.8 602.1" role="img">
+<title>6T4-2-2 Organized Input, Drawing on Routines, Routines Filled by Form</title>
+<defs>
+<linearGradient id="behind"><stop offset="0" stop-color="#858585"/><stop offset="1" stop-color="#f4f4f4"/></linearGradient>
+<linearGradient id="front"><stop offset="0" stop-color="#858585"/><stop offset=".55" stop-color="#fbfbfb"/><stop offset="1" stop-color="#8f8f8f"/></linearGradient>
+<linearGradient id="behindL" gradientTransform="rotate(180 .5 .5)"><stop offset="0" stop-color="#858585"/><stop offset="1" stop-color="#f4f4f4"/></linearGradient>
+<linearGradient id="frontL" gradientTransform="rotate(180 .5 .5)"><stop offset="0" stop-color="#858585"/><stop offset=".55" stop-color="#fbfbfb"/><stop offset="1" stop-color="#8f8f8f"/></linearGradient>
+<linearGradient id="down" x2="0" y2="1"><stop offset="0" stop-color="#858585"/><stop offset=".6" stop-color="#fbfbfb"/><stop offset="1" stop-color="#a5a5a5"/></linearGradient>
+<linearGradient id="up" x2="0" y2="1"><stop offset="0" stop-color="#a5a5a5"/><stop offset=".4" stop-color="#fbfbfb"/><stop offset="1" stop-color="#858585"/></linearGradient>
+<linearGradient id="joinL"><stop offset="0" stop-color="#8a8a8a"/><stop offset=".6" stop-color="#fbfbfb"/><stop offset="1" stop-color="#8a8a8a"/></linearGradient>
+<linearGradient id="joinT" x2="0" y2="1"><stop offset="0" stop-color="#8a8a8a"/><stop offset=".6" stop-color="#fbfbfb"/><stop offset="1" stop-color="#8a8a8a"/></linearGradient>
+<linearGradient id="fadeU" x2="0" y2="1"><stop offset="0" stop-color="#8c8c8c"/><stop offset=".6" stop-color="#000"/></linearGradient>
+<linearGradient id="fadeV" x2="0" y2="1"><stop offset=".4" stop-color="#000"/><stop offset="1" stop-color="#8c8c8c"/></linearGradient>
+<radialGradient id="away" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="350"><stop offset=".68" stop-color="#000"/><stop offset=".95" stop-color="#8c8c8c"/></radialGradient>
+<linearGradient id="awayX" gradientUnits="userSpaceOnUse" x1="-260" x2="260"><stop offset="0" stop-color="#8c8c8c"/><stop offset=".25" stop-color="#000"/><stop offset=".75" stop-color="#000"/><stop offset="1" stop-color="#8c8c8c"/></linearGradient>
+<linearGradient id="awayL" gradientUnits="userSpaceOnUse" x1="-400" x2="-200"><stop offset="0" stop-color="#8c8c8c"/><stop offset=".6" stop-color="#000"/></linearGradient>
+<radialGradient id="holeR" gradientTransform="scale(2.1 1)" cx=".03" cy=".5" r=".56"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#484848"/></radialGradient>
+<radialGradient id="holeL" gradientTransform="translate(-1.1 0) scale(2.1 1)" cx=".97" cy=".5" r=".56"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#484848"/></radialGradient>
+<radialGradient id="holeD" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#484848"/></radialGradient>
+<radialGradient id="ring" cx=".38" cy=".45" r=".7"><stop offset="0" stop-color="#ededed"/><stop offset=".45" stop-color="#cfcfcf"/><stop offset="1" stop-color="#858585"/></radialGradient>
+<linearGradient id="rim"><stop offset="0" stop-color="#cfcfcf" stop-opacity="0"/><stop offset=".62" stop-color="#e8e8e8"/><stop offset=".9" stop-color="#fff"/></linearGradient>
+<clipPath id="egg"><ellipse rx="63" ry="107"/></clipPath>
+<radialGradient id="image"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#858585"/></radialGradient>
+<linearGradient id="imageV" x2="0" y2="1"><stop offset="0" stop-color="#5a5a5a"/><stop offset=".33" stop-color="#fff"/><stop offset=".67" stop-color="#fff"/><stop offset="1" stop-color="#5a5a5a"/></linearGradient>
+</defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="739.9" y="38" text-anchor="middle" font-size="27" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">6T4-2-2 Organized Input, Drawing on Routines, Routines Filled by Form</text>
+<g transform="translate(176 329.1)"><circle r="150" fill="#808080" stroke="#000" stroke-width="2"/>
+<ellipse cx="-70.5" cy="0" rx="64.5" ry="93" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<ellipse cx="-88" cy="0" rx="43.7" ry="63.1" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<ellipse cx="-106.3" cy="0" rx="23.3" ry="37.6" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<ellipse cx="70.5" cy="0" rx="64.5" ry="93" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<ellipse cx="84.7" cy="-41.9" rx="21.9" ry="35.3" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<ellipse cx="84.7" cy="41.9" rx="21.9" ry="35.3" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="-106.3" y="11.5" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">6</text>
+<text x="-63.7" y="11.5" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">5</text>
+<text x="-25.1" y="11.5" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">4</text>
+<text x="84.7" y="-30.4" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">1</text>
+<text x="84.7" y="53.4" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">2</text>
+<text x="37" y="11.5" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">3</text></g>
+<g transform="translate(744.8 205.1)"><path d="M-180,13 C-176,4.8 -169,-29.8 -156,-36 C-143,-42.2 -115.7,-36.3 -102,-24 C-88.3,-11.7 -91,19.7 -74,38 C-57,56.3 -12.3,78 0,86" fill="none" stroke="#777" stroke-width="3.4"/>
+<path transform="translate(-119.2 -34) rotate(11.3)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
+<path d="M542,86 C556.7,80.3 619.7,74 630,52 C640.3,30 679.3,-25 604,-46 C528.7,-67 302.3,-70 178,-74 C53.7,-78 -83,-74.3 -142,-70 C-201,-65.7 -169,-61.8 -176,-48 C-183,-34.2 -182.7,2.8 -184,13" fill="none" stroke="#777" stroke-width="3.4"/>
+<path transform="translate(37.7 -75.6) rotate(179.8)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
+<path d="M-180,247 C-176,255.2 -169,289.8 -156,296 C-143,302.2 -115.7,296.3 -102,284 C-88.3,271.7 -91,240.3 -74,222 C-57,203.7 -12.3,182 0,174" fill="none" stroke="#777" stroke-width="3.4"/>
+<path transform="translate(-119.2 294) rotate(-11.3)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
+<path d="M542,174 C556.7,179.7 619.7,186 630,208 C640.3,230 679.3,285 604,306 C528.7,327 302.3,330 178,334 C53.7,338 -83,334.3 -142,330 C-201,325.7 -169,321.8 -176,308 C-183,294.2 -182.7,257.2 -184,247" fill="none" stroke="#777" stroke-width="3.4"/>
+<path transform="translate(37.7 335.6) rotate(-179.8)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
+<path d="M-194,13 C-195,-0.8 -209,-48.5 -200,-70 C-191,-91.5 -203,-107.3 -140,-116 C-77,-124.7 57,-123.7 178,-122 C299,-120.3 503.3,-123 586,-106 C668.7,-89 662.7,-56.7 674,-20 C685.3,16.7 675.7,89 654,114 C632.3,139 562.3,127.3 544,130" fill="none" stroke="#000" stroke-width="3.4"/>
+<path transform="translate(281.2 -121.2) rotate(0.4)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<path transform="translate(544 130) rotate(-179.9)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<polygon points="0,0 130,31 130,229 0,260" fill="url(#front)" stroke="#000" stroke-width="1.6"/><ellipse cx="63.7" cy="130" rx="27" ry="74" fill="url(#holeR)" stroke="#000" stroke-width="1.4"/>
+<polygon points="542,0 412,31 412,229 542,260" fill="url(#behindL)" stroke="#000" stroke-width="1.6"/><ellipse cx="478.3" cy="130" rx="27" ry="74" fill="url(#holeL)" stroke="#000" stroke-width="1.4"/>
+<polygon points="412,0 282,31 282,229 412,260" fill="url(#behindL)" stroke="#000" stroke-width="1.6"/><ellipse cx="348.3" cy="130" rx="27" ry="74" fill="url(#holeL)" stroke="#000" stroke-width="1.4"/>
+<polygon points="282,0 152,31 152,229 282,260" fill="url(#frontL)" stroke="#000" stroke-width="1.6"/><ellipse cx="218.3" cy="130" rx="27" ry="74" fill="url(#holeL)" stroke="#000" stroke-width="1.4"/>
+<path d="M-315,13 H-57 Q-65,83.2 -100,130 H-272 Q-307,83.2 -315,13 Z" fill="url(#joinT)" stroke="#000" stroke-width="1.6"/><ellipse cx="-186" cy="73" rx="75" ry="27" fill="url(#holeD)" stroke="#000" stroke-width="1.4"/>
+<path d="M-315,247 H-57 Q-65,176.8 -100,130 H-272 Q-307,176.8 -315,247 Z" fill="url(#joinT)" stroke="#000" stroke-width="1.6"/><ellipse cx="-186" cy="187" rx="75" ry="27" fill="url(#holeD)" stroke="#000" stroke-width="1.4"/>
+<path transform="translate(-186 52) rotate(90)" d="M0,0 L38,-21 V-11 H118 V-21 L156,0 L118,21 V11 H38 V21 Z" fill="#fff" stroke="#000" stroke-width="2.6" stroke-linejoin="miter"/>
+<path d="M39.7,86 C39.7,86 240.3,86 240.3,86" fill="none" stroke="#000" stroke-width="3.4"/>
+<path transform="translate(240.3 86) rotate(0)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<path d="M282,86 C282,86 370.3,86 370.3,86" fill="none" stroke="#000" stroke-width="3.4"/>
+<path transform="translate(370.3 86) rotate(0)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<path d="M412,86 C412,86 500.3,86 500.3,86" fill="none" stroke="#000" stroke-width="3.4"/>
+<path transform="translate(500.3 86) rotate(0)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<path d="M39.7,174 C39.7,174 240.3,174 240.3,174" fill="none" stroke="#000" stroke-width="3.4"/>
+<path transform="translate(240.3 174) rotate(0)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<path d="M282,174 C282,174 370.3,174 370.3,174" fill="none" stroke="#000" stroke-width="3.4"/>
+<path transform="translate(370.3 174) rotate(0)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<path d="M412,174 C412,174 500.3,174 500.3,174" fill="none" stroke="#000" stroke-width="3.4"/>
+<path transform="translate(500.3 174) rotate(0)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<path d="M502.3,130 C502.3,130 412,130 412,130" fill="none" stroke="#000" stroke-width="3.4"/>
+<path transform="translate(412 130) rotate(180)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<path d="M372.3,130 C372.3,130 282,130 282,130" fill="none" stroke="#000" stroke-width="3.4"/>
+<path transform="translate(282 130) rotate(180)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<path d="M242.3,130 C242.3,130 41.7,130 41.7,130" fill="none" stroke="#000" stroke-width="3.4"/>
+<path transform="translate(41.7 130) rotate(180)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<path d="M0,130 C-20,125.7 -91.3,113.5 -120,104.3 C-148.7,95.2 -163.3,79.9 -172,75" fill="none" stroke="#000" stroke-width="3.4"/>
+<path transform="translate(-112 106.7) rotate(-166.5)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<ellipse cx="23.4" cy="215.8" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="23.4" y="228.3" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">3</text>
+<ellipse cx="518.6" cy="215.8" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="518.6" y="228.3" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">6</text>
+<ellipse cx="388.6" cy="215.8" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="388.6" y="228.3" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">5</text>
+<ellipse cx="258.6" cy="215.8" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="258.6" y="228.3" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">4</text>
+<ellipse cx="-282" cy="52" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="-282" y="64.5" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">1</text>
+<ellipse cx="-282" cy="208" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="-282" y="220.5" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">2</text>
+<ellipse cx="218" cy="-74" rx="31" ry="37" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<ellipse cx="218" cy="334" rx="31" ry="37" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<ellipse cx="678" cy="6" rx="31" ry="37" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="-286" y="-3.4" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
+<text x="-286" y="290.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
+<text x="-344" y="142.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">1</tspan></text>
+<text x="452" y="292.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">1</tspan></text>
+<text x="322" y="292.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">2</tspan></text>
+<text x="582" y="50.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
+<text x="141" y="293.3" text-anchor="middle" font-size="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">D</text>
+<text x="218" y="-63.1" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">2</tspan></text>
+<text x="218" y="344.9" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">3</tspan></text>
+<text x="678" y="16.9" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">1</tspan></text></g>
+</svg>

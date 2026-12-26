@@ -22,6 +22,7 @@ How interfaces face each other depends on how many share a space:
     3   a triad, the only arrangement of mutually closed surfaces
     4   two pairs
     5   a triad and a coalesced pair
+    6   two triads (not his: the same rule carried on, for System 6)
 
 These are his own: "Only triadic relationships of this general kind are mutually closed",
 the "coalesced pairs of centers in Term 1", and, for five, his drawing of all five apart.
@@ -188,6 +189,7 @@ def analyse(term: Term, lead: int = 1) -> Analysis:
     relations: List[Relation] = []
     images: List[Tuple[int, int]] = []
     image_at: Optional[int] = None
+    across: Dict[Facing, Path] = {}                       # one circuit of each facing pair
 
     def add(path: Path, kind: str) -> None:
         count = sum(r.kind != 'identity' for r in relations)
@@ -212,14 +214,24 @@ def analyse(term: Term, lead: int = 1) -> Analysis:
             side = {w[0]: (w, ways[b.n if c is a else a.n]) for c in f.members for w in ways[c.n]}
             for s in order:
                 way, far = side[s]
-                add(way + tuple(reversed(_receiver(far, s, lead))), 'whole')
+                path = way + tuple(reversed(_receiver(far, s, lead)))
+                across[f] = across.get(f) or path
+                add(path, 'whole')
         elif f.kind == 'triad':
             for a in f.members:
                 for b in f.members:
                     if a is not b:
                         relations.append(Relation(f'R{a.n},{b.n}', (a.n, b.n), 'identity'))
-            nested = [w for c in f.members if c.inside for w in ways[c.n]]
-            if len({w[-1] for w in nested}) < len(nested):
+            holding = [c for c in f.members if c.inside]
+            nested = [w for c in holding for w in ways[c.n]]
+            if len(holding) > 1:
+                # Rings that hold something answer each other, every two of them both ways.
+                for s in _form_first([w[0] for w in nested]):
+                    way = next(w for w in nested if w[0] == s)
+                    for c in holding:
+                        if c.n != way[-1]:
+                            add(way + tuple(reversed(_receiver(ways[c.n], s, lead))), 'whole')
+            elif len(nested) == 2 and nested[0][1:] == nested[1][1:]:
                 # A coalesced pair behind one ring: each of the two goes on to one of the other rings.
                 # In Term 1 he lines up 1 with 4, so 1 takes the lower number. R1 is on the Form side.
                 pair = sorted(nested, key=lambda w: w[0] != lead)
@@ -227,33 +239,29 @@ def analyse(term: Term, lead: int = 1) -> Analysis:
                 for way, end in reversed(list(zip(pair, ends))):
                     add(way + end, 'whole')
             elif nested:
+                far = [w for c in f.members if not c.inside for w in ways[c.n]]
                 for s in _form_first([w[0] for w in nested]):
-                    way = next(w for w in nested if w[0] == s)
-                    others = [c for c in f.members if c.n != way[-1]]
-                    if any(c.inside for c in others):      # two rings holding something answer each other
-                        others = [c for c in others if c.inside]
-                    add(way + tuple(reversed(_receiver([w for c in others for w in ways[c.n]], s, lead))), 'whole')
+                    add(next(w for w in nested if w[0] == s) + tuple(reversed(_receiver(far, s, lead))), 'whole')
 
-    # A coalesced pair gives the centres it relates to a common inside and outside. In System 5
-    # what those centres share then shows as a virtual image between them. Campbell drew two such
+    # A coalesced pair gives the centres it relates to a common inside and outside. From System 5
+    # on what those centres share shows as a virtual image between them. Campbell drew two such
     # terms: five apart, where the pair relates from within each ring of a triad, and 5T1-2, where
     # it stands beside two centres with a wall between. He says there are three. The third here is
     # the one other term with both a triad and a pair, the pair being within one of the rings.
-    outer = {f.kind: f for f in found if f.owner is None}
-    if len(term) == 5 and 'triad' in outer:
-        a, b, c = (m.n for m in outer['triad'].members)
-        images = [(a, b), (a, c), (b, c)]
-    elif len(term) == 4 and 'facing' in outer:
-        near, far = sorted(outer['facing'].members, key=lambda c: c.height)
-        image_at = far.n
-        images = [(near.n, exits(far)[0][0])]
-    elif 'triad' in outer and any(len(c.inside) == 2 and c.height == 2 for c in term):
-        ring = next(c for c in term if c.inside)
-        images = [(ring.n, c.n) for c in term if c is not ring]
-    if len(term) == 4 and 'facing' in outer:
-        pair = next(f for f in found if f.kind == 'coalesced')
-        across = next(w.path for w in relations if w.kind == 'whole')
-        add(across + tuple(c.n for c in reversed(pair.members)), 'bipolar')   # round through both pairs
+    for owner in {f.owner for f in found}:
+        here = {f.kind: f for f in found if f.owner == owner}
+        if 'coalesced' in here and 'triad' in here:
+            a, b, c = (m.n for m in here['triad'].members)
+            images = [(a, b), (a, c), (b, c)]
+        elif 'coalesced' in here and 'facing' in here:
+            near, far = sorted(here['facing'].members, key=lambda c: c.height)
+            image_at = None if near.inside else far.n
+            images = [(exits(near)[0][0], exits(far)[0][0])]
+            pair = here['coalesced'].members
+            add(across[here['facing']] + tuple(c.n for c in reversed(pair)), 'bipolar')     # round through both pairs
+        elif 'triad' in here and any(len(c.inside) == 2 and c.height == 2 for c in here['triad'].members):
+            ring = next(c for c in here['triad'].members if len(c.inside) == 2 and c.height == 2)
+            images = [(ring.n, c.n) for c in here['triad'].members if c is not ring]
 
     if len(term) == 1:
         ways_out = [w for c in term for w in exits(c)]
@@ -271,6 +279,9 @@ NAMES: Dict[int, Dict[int, str]] = {
     3: {1: 'Idea', 2: 'Routine', 3: 'Form'},
     4: {1: 'Idea', 2: 'Knowledge', 3: 'Routine', 4: 'Form'},
     5: {1: 'Host Idea', 2: 'Conscious Knowledge', 3: 'Emotional Knowledge', 4: 'Routines', 5: 'Behavioral Form'},
+    # Not Campbell's: knowledge of ideas, of routines and of form, told apart.
+    6: {1: 'Host Idea', 2: 'Conceptual Knowledge', 3: 'Emotional Knowledge', 4: 'Somatic Knowledge', 5: 'Routines',
+        6: 'Behavioral Form'},
 }
 
 # What a centre is where a circuit starts, where it passes through, and where it completes.
@@ -279,7 +290,9 @@ ROLES: Dict[str, Tuple[str, str, str]] = {
     'Host Idea': ('the Host person', "the Host's idea", "becomes the Host's idea"),
     'Knowledge': ('what is known', 'what is known', 'registers in what is known'),
     'Conscious Knowledge': ('what is consciously known', 'conscious knowledge', 'registers in conscious knowledge'),
+    'Conceptual Knowledge': ('what is conceived', 'concepts', 'registers in conceptual knowledge'),
     'Emotional Knowledge': ('felt need', 'emotion', 'is emotionally known'),
+    'Somatic Knowledge': ('what the body senses', 'the sense of the body', 'is bodily sensed'),
     'Routine': ('the routine', 'the routine', 'is directed to a routine'),
     'Routines': ('the patterned routine', 'routines', 'is directed to a routine'),
     'Form': ('the form of the environment', 'form', 'is directed toward form'),
@@ -330,8 +343,9 @@ class Words:
             else:
                 continue
             lines.append(within + line + '.')
-        pairs = [f.members for f in self.a.facings if f.kind == 'coalesced']
-        if len(pairs) == 2 and pairs[0][0] in (self.a.term[0].inside if len(self.a.term) == 1 else self.a.term):
+        joined = [f for f in self.a.facings if f.kind == 'coalesced']
+        pairs = [f.members for f in joined]
+        if len(pairs) == 2 and joined[0].owner == joined[1].owner:
             # Campbell sets the pairs one above the other across the Perceptual Axis.
             (one, two), (low, high) = pairs
             mine, other = (two, one) if self.lead == 1 else (one, two)
@@ -359,7 +373,7 @@ class Words:
         if r.kind == 'bipolar':
             pair = self._list([self.name(n) for n in sorted(r.path[-2:])])
             return (f'{pair}, coalesced as one, share the inside and outside of {self.name(first)} and '
-                    f'{self.name(r.path[-3])}, and so join those two across {self.name(r.path[1])}')
+                    f'{self.name(r.path[-3])}, and so join those two across {self._list([self.name(n) for n in r.path[1:-3]])}')
         if r.kind == 'transfer':
             return f'{self.name(first)} assimilates {self.name(rest[-1])} by way of {self.name(rest[0])}'
         crossed = rest if r.kind == 'projection' else rest[:-1]
@@ -391,7 +405,8 @@ class Words:
             lines.append(f'{pair}, as one, relate from within each of the three closed centres.')
         if len(self.a.images) == 1:
             (a, b), = self.a.images
-            lines.append(f'A virtual image stands between {self.name(a)} and {self.name(b)}, beside {self.name(self.a.image_at)}.')
+            at = f', beside {self.name(self.a.image_at)}' if self.a.image_at else ''
+            lines.append(f'A virtual image stands between {self.name(a)} and {self.name(b)}{at}.')
         elif len(self.a.images) == 2:
             (a, b), (_, c) = self.a.images
             lines.append(f'A virtual image may stand between {self.name(a)}, which holds the pair, and {self.name(b)} with {self.name(c)}.')
