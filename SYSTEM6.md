@@ -202,6 +202,10 @@ The same code finds a term everywhere:
 
 `python3 -m torch_nnn.system6_terms --ts` writes the table the services read. The Matula numbers and unit names are as before.
 
+### The 115 terms of System 7
+
+[`docs/SYSTEM7_TERMS.md`](docs/SYSTEM7_TERMS.md) carries the same rule one System further, and it reaches all 115 nestings with nothing added. Each has a code, a definition by the faces of the simplex, the System 6 terms on those faces, and the terms one flip away. There are no relations or drawings, and the services do not use these terms. The name of the new centre, Virtual Knowledge, is a placeholder.
+
 ### As atoms
 
 `atomspace/system6_terms.scm` holds the 48 terms as OpenCog Atomese, 533 links in all. Each term is a `ConceptNode "matula:<M>"` with its Matula number, bracket form, prime exponents, the partition its branches make, the free tree it belongs to, and its code and name.
@@ -233,13 +237,14 @@ python3 -m torch_nnn.apl                        # the 36 sequences of A Pattern 
 python3 -m torch_nnn.proliferation              # enneagrams of enneagrams, Systems 4 to 10
 python3 -m torch_nnn.system5_terms 5T1-2        # what a System 5 term does; no code gives all 20
 python3 -m torch_nnn.system6_terms 6T4-2-2      # the same for System 6
+python3 -m torch_nnn.system7_terms 7T4-2-2-1    # a System 7 term, with its faces and flips
 python3 tools/term_diagrams.py                  # redraw the System 5 and 6 terms
 python3 tools/operations_figure.py              # redraw the two charts of Pattern Dynamics
 python3 tools/ngram_figures.py                  # redraw the three enneagram figures
 python3 tools/apl_figure.py                     # redraw the 36 sequences
 python3 tools/flips_figure.py                   # redraw the flips and their groups
 python3 tools/faces_figure.py                   # redraw the nine terms on tetrahedra
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_term_diagrams   # checks against direct enumeration
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_term_diagrams   # checks against direct enumeration
 ```
 
 ## Running it

@@ -282,6 +282,9 @@ NAMES: Dict[int, Dict[int, str]] = {
     # Not Campbell's: knowledge of ideas, of routines and of form, told apart.
     6: {1: 'Host Idea', 2: 'Conceptual Knowledge', 3: 'Emotional Knowledge', 4: 'Somatic Knowledge', 5: 'Routines',
         6: 'Behavioral Form'},
+    # The fifth is a placeholder: one more kind of knowledge, just before Routines, where each new one has come in.
+    7: {1: 'Host Idea', 2: 'Conceptual Knowledge', 3: 'Emotional Knowledge', 4: 'Somatic Knowledge', 5: 'Virtual Knowledge',
+        6: 'Routines', 7: 'Behavioral Form'},
 }
 
 # What a centre is where a circuit starts, where it passes through, and where it completes.

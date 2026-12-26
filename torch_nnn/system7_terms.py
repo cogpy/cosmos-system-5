@@ -1,0 +1,114 @@
+"""
+The 115 terms of System 7, by the rule that gives System 6.
+
+    python3 -m torch_nnn.system7_terms              # every term, one to a line
+    python3 -m torch_nnn.system7_terms 7T4-2-2-1    # one term, with its faces and flips
+    python3 -m torch_nnn.system7_terms --page       # docs/SYSTEM7_TERMS.md
+
+A code is the System 6 term that is left when Form(7) is taken away, with one more number for
+where (7) is:
+
+    1   round everything                       48 terms, all the closed ones
+    2   inside Routines(6)                     22
+    3   apart                                  40
+    4   beside Routines(6), inside (5)          5
+
+A placing that repeats a nesting is left out, and they are tried in the same order as for System 6.
+So nothing here is chosen anew. The rule happens to reach every term of System 7. It does not
+reach every term of System 8.
+
+What is certain is the list: all ways of nesting seven centres. The numbers on them, and so the
+codes, are carried on. The name of centre 5 is a placeholder, see NAMES in interfaces.py.
+"""
+
+import sys
+from pathlib import Path
+from typing import Dict, List, NamedTuple, Sequence, Tuple
+
+from .interfaces import Centre, Term, centres, matula, write
+from .system5_terms import FUNCTION
+from .system6_terms import ENTRIES as SYSTEM_6
+
+PLACE = {1: 'round everything', 2: 'inside Routines(6)', 3: 'apart', 4: 'beside Routines(6), inside (5)'}
+
+
+class Entry(NamedTuple):
+    code: str
+    function: int       # the System 4 term it comes from
+    before: str         # the System 6 term left when (7) is taken away
+    where: int          # the place of 7
+    term: Term
+
+    @property
+    def name(self) -> str:
+        """The name of the System 4 term. It belongs to the family, not to this term alone."""
+        return FUNCTION[self.function]
+
+
+def put(term: Term, new: int, holder: int) -> Term:
+    """The term with a new innermost centre inside holder, 0 being the outside."""
+    def go(t: Term) -> Term:
+        return tuple(Centre(c.n, go(c.inside) + ((Centre(new),) if c.n == holder else ())) for c in t)
+    return go(term) + ((Centre(new),) if holder == 0 else ())
+
+
+def carry_on(previous: Sequence[Tuple[str, Term]]) -> List[Tuple[str, int, Term]]:
+    """
+    The next System from the terms of the last, each with its code: (code before, place, term).
+
+    The last centre is Form and the one before it Routines. This is the rule of system6_terms, for
+    any System.
+    """
+    out: List[Tuple[str, int, Term]] = []
+    seen = set()
+
+    def take(code: str, where: int, term: Term) -> None:
+        if matula(term) not in seen:
+            seen.add(matula(term))
+            out.append((code, where, term))
+
+    routines = sum(1 for _ in centres(previous[0][1]))
+    form = routines + 1
+    holder = {code: next((c.n for c in centres(t) if any(x.n == routines for x in c.inside)), 0) for code, t in previous}
+    for code, t in previous:
+        take(code, 1, (Centre(form, t),))
+    for code, t in previous:
+        if not holder[code]:
+            take(code, 2, put(t, form, routines))
+    for code, t in previous:
+        take(code, 3, put(t, form, 0))
+    for code, t in previous:
+        if holder[code]:
+            take(code, 2, put(t, form, routines))
+            take(code, 4, put(t, form, holder[code]))
+    order = [code for code, _ in previous]
+    return sorted(out, key=lambda e: (e[1], order.index(e[0])))
+
+
+ENTRIES: List[Entry] = [
+    Entry(f'7{before[1:]}-{where}', int(before[2]), before, where, term)
+    for before, where, term in carry_on([(e.code, e.term) for e in SYSTEM_6])]
+TERMS_7: Dict[str, Entry] = {e.code: e for e in ENTRIES}
+
+
+def main() -> None:
+    if '--page' in sys.argv:
+        from .system7_page import page
+        path = Path(__file__).resolve().parent.parent / 'docs' / 'SYSTEM7_TERMS.md'
+        path.write_text(page(), encoding='utf-8')
+        print(path.name)
+        return
+    if not sys.argv[1:]:
+        for e in ENTRIES:
+            print(f'{e.code:11} {write(e.term):24} {matula(e.term):5}  {e.name}')
+        return
+    from .faces import show
+    unknown = [code for code in sys.argv[1:] if code not in TERMS_7]
+    if unknown:
+        sys.exit(f"no System 7 term has the code {', '.join(unknown)}")
+    for code in sys.argv[1:]:
+        show(code)
+
+
+if __name__ == '__main__':
+    main()
