@@ -1,0 +1,75 @@
+"""python -m unittest torch_nnn.test_atomese"""
+
+import re
+import unittest
+from hashlib import sha256
+from pathlib import Path
+
+from .algebra import free_trees, kind
+from .atomese import brackets, branches, exponents, order_atoms, partitions, refinements, rootings, system_file
+from .matula import enumerate_matula_trees, nth_prime
+
+COMMITTED = Path(__file__).parent.parent / 'atomspace' / 'system6_terms.scm'
+
+
+def matula(text: str) -> int:
+    """Read a bracket form back into its Matula number, without the module's own code."""
+    product, depth, start = 1, 0, 1
+    for i, ch in enumerate(text[1:-1], 1):
+        depth += 1 if ch == '(' else -1
+        if depth == 0:
+            product, start = product * nth_prime(matula(text[start:i + 1])), i + 1
+    return product
+
+
+class Atomese(unittest.TestCase):
+    def test_orders_1_to_6_match_the_original_exporter(self):
+        # nestor_matula_system6.scm, from its first atom up to the balances at its end
+        text = '\n'.join(a for n in range(1, 7) for a in order_atoms(n)) + '\n'
+        self.assertEqual(sha256(text.encode()).hexdigest(),
+                         '8a3943005a3fc1babdd0bcd26b8c1d9ad34bf15f72b741cd9721de9498902eb0')
+
+    def test_the_committed_file_is_current(self):
+        self.assertEqual(COMMITTED.read_text(), system_file(6))
+
+    def test_system_6_has_its_48_terms(self):
+        text = system_file(6)
+        forms = dict(re.findall(r'has-bracket-form"\)\s+\(ListLink \(ConceptNode "matula:(\d+)"\) \(ConceptNode "([()]+)"\)', text))
+        self.assertEqual({int(m) for m in forms}, {t.matula for t in enumerate_matula_trees(7)})
+        self.assertEqual(len(forms), 48)
+        for m, form in forms.items():
+            self.assertEqual((matula(form), form.count('(')), (int(m), 7))
+        self.assertIn('(ConceptNode "system-order-7") (NumberNode 48) (NumberNode 11) (NumberNode 11)', text)
+
+    def test_exponents_rebuild_the_number(self):
+        for t in enumerate_matula_trees(7):
+            product = 1
+            for k, e in enumerate(exponents(t.matula), 1):
+                product *= nth_prime(k) ** e
+            self.assertEqual(product, t.matula)
+
+    def test_rootings_group_the_trees_into_free_trees(self):
+        for n in range(1, 8):
+            trees = list(enumerate_matula_trees(n))
+            groups = {frozenset(rootings(t.root)) for t in trees}
+            self.assertEqual(sorted(m for g in groups for m in g), sorted(t.matula for t in trees))
+            self.assertEqual(len(groups), free_trees(n)[n])
+
+    def test_the_partition_shows_the_kind(self):
+        for t in enumerate_matula_trees(7):
+            p = branches(t.root)
+            self.assertEqual(sum(p), 6)
+            self.assertEqual(kind(t.matula), 'closed' if len(p) == 1 else 'open' if 1 in p else 'bridge')
+
+    def test_partitions_and_refinements(self):
+        self.assertEqual(list(partitions(4)), [(4,), (3, 1), (2, 2), (2, 1, 1), (1, 1, 1, 1)])
+        self.assertEqual(refinements((3, 2)), [(2, 2, 1), (3, 1, 1)])
+        self.assertEqual(refinements((1, 1)), [])
+
+    def test_brackets(self):
+        self.assertEqual([brackets(t.root) for t in sorted(enumerate_matula_trees(4), key=lambda t: t.matula)],
+                         ['(((())))', '((())())', '((()()))', '(()()())'])
+
+
+if __name__ == '__main__':
+    unittest.main()
