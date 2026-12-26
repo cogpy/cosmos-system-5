@@ -113,6 +113,8 @@ In System 4 the six particular terms are the six edges of the tetrahedron:
 | Tri-mension | product +1 | the three edges at a corner (4) |
 | Tri-mension | product −1 | the three edges round a face (4) |
 
+**What each centre holds.** A centre with everything inside it is a face of the simplex, so a term is a choice of one face for each centre. [`docs/FACES.md`](docs/FACES.md) defines every term this way. Marks on the edges and a check on the triangles are enough: no System after the third adds a rule.
+
 Campbell's Form {1, 2, 5} is a corner and Emptiness {4, 7, 8} is the face opposite. The 142857 cycle turns about that axis, so his three Particular sets, four stages apart, always fill one of the two in turn.
 
 ### The enneagram for any n
@@ -223,6 +225,7 @@ Both files have been loaded into an AtomSpace built from the source of December 
 python3 -m torch_nnn.algebra                    # table of Systems 2 to 9
 python3 -m torch_nnn.flips                      # turning circles inside out, and the groups it makes
 python3 -m torch_nnn.simplex                    # bridges as splits, and the tetrahedron
+python3 -m torch_nnn.faces 6T4-2-2              # what each centre of a term holds; no code gives System 4
 python3 -m torch_nnn.ngram                      # the enneagram for n = 2 to 8
 python3 -m torch_nnn.operations                 # the seven operations that make the terms, and their 49 laws
 python3 -m torch_nnn.pattern_fit                # how well Pattern Dynamics fits them
@@ -235,7 +238,8 @@ python3 tools/operations_figure.py              # redraw the two charts of Patte
 python3 tools/ngram_figures.py                  # redraw the three enneagram figures
 python3 tools/apl_figure.py                     # redraw the 36 sequences
 python3 tools/flips_figure.py                   # redraw the flips and their groups
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_term_diagrams   # checks against direct enumeration
+python3 tools/faces_figure.py                   # redraw the nine terms on tetrahedra
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_term_diagrams   # checks against direct enumeration
 ```
 
 ## Running it
