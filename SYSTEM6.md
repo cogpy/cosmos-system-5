@@ -153,6 +153,8 @@ For n = 7 the matrix is the chart of Pattern Dynamics. [`docs/SEVEN_OPERATIONS.m
 
 The 49 and the 253 are matches of counts. Which pattern stands on which point is not settled, and the star's own division (127 + 126) is not Alexander's (94 + 110 + 49).
 
+**Alexander's sequences as terms.** His 253 patterns come in 36 sequences, and each pattern names larger ones that it helps to complete. Put each inside the nearest of these and every sequence is a term. [`docs/APL_TERMS.md`](docs/APL_TERMS.md) gives all 36, and which parts of the result the links settle: 17 sequences are closed whatever the choice, against 6 on average when the same patterns are cut into the same lengths at random.
+
 ### Why it repeats every third System
 
 Campbell's Figure 43 calls System 4 an enneagram, System 5 two enneagrams, System 6 a primary activity of enneagrams and System 7 an "enneagram of enneagrams". `torch_nnn/proliferation.py` builds these and counts them.
@@ -211,13 +213,15 @@ python3 -m torch_nnn.simplex                    # bridges as splits, and the tet
 python3 -m torch_nnn.ngram                      # the enneagram for n = 2 to 8
 python3 -m torch_nnn.operations                 # the seven operations that make the terms, and their 49 laws
 python3 -m torch_nnn.pattern_fit                # how well Pattern Dynamics fits them
+python3 -m torch_nnn.apl                        # the 36 sequences of A Pattern Language as terms
 python3 -m torch_nnn.proliferation              # enneagrams of enneagrams, Systems 4 to 10
 python3 -m torch_nnn.system5_terms 5T1-2        # what a System 5 term does; no code gives all 20
 python3 -m torch_nnn.system6_terms 6T4-2-2      # the same for System 6
 python3 tools/term_diagrams.py                  # redraw the System 5 and 6 terms
 python3 tools/operations_figure.py              # redraw the two charts of Pattern Dynamics
 python3 tools/ngram_figures.py                  # redraw the three enneagram figures
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_term_diagrams   # checks against direct enumeration
+python3 tools/apl_figure.py                     # redraw the 36 sequences
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_term_diagrams   # checks against direct enumeration
 ```
 
 ## Running it
