@@ -309,18 +309,18 @@ def spots(members: Sequence[Centre], open_space: bool = False) -> Tuple[List[Tup
         return [(free[2], (-.46, 0, .25, .31)), (free[0], (.12, -.44, .25, .31)), (free[1], (.12, .44, .25, .31))], (.66, 0)
     if len(members) == 3 and len(held) == 1:
         if held[0].height > 3 or len(chain_of(held[0])[-1].inside) > 1 and held[0].height > 2 or len(held[0].inside) > 2:
-            return [(held[0], (-.30, 0, .62, .72)), (free[0], (.62, -.46, .20, .27)), (free[1], (.62, .46, .20, .27))], (.84, 0)
+            return [(held[0], (-.30, 0, .62, .72)), (free[0], (.61, -.45, .19, .26)), (free[1], (.61, .45, .19, .26))], (.84, 0)
         return [(held[0], (-.38, 0, .50, .62)), (free[0], (.44, -.46, .22, .29)), (free[1], (.44, .46, .22, .29))], (.80, 0)
     if len(members) == 3 and len(held) == 3:
         a, b, c = sorted(held, key=lambda c: -max(k.n for k in walk(c)))
-        return [(a, (-.44, -.34, .42, .52)), (b, (.44, -.34, .42, .52)), (c, (0, .52, .42, .40))], (0, -.8)
+        return [(a, (-.44, -.32, .40, .49)), (b, (.44, -.32, .40, .49)), (c, (0, .55, .41, .38))], (0, -.8)
     if len(members) == 3:
         a, b = sorted(held, key=lambda c: -max(k.n for k in walk(c)))
         return [(a, (-.46, -.12, .40, .60)), (b, (.46, -.12, .40, .60)), (free[0], (0, .70, .17, .22))], (0, -.8)
     if len(members) == 4 and not held:
         return [(c, (x, y, .20, .28)) for c, (x, y) in zip(free, ((-.37, -.42), (.37, -.42), (-.37, .42), (.37, .42)))], (0, 0)
     if len(members) == 4 and len(held) == 1 and (held[0].height > 2 or len(held[0].inside) > 1):
-        return [(held[0], (-.34, -.10, .52, .62)), (free[0], (.58, -.42, .20, .28)), (free[1], (.40, .62, .18, .25)), (free[2], (.76, .30, .17, .25))], (0, .84)
+        return [(held[0], (-.34, -.10, .52, .62)), (free[0], (.58, -.42, .20, .28)), (free[1], (.40, .62, .18, .25)), (free[2], (.75, .29, .17, .24))], (0, .84)
     if len(members) == 4 and len(held) == 1:
         return [(held[0], (0, 0, .34, .40)), (free[0], (-.62, -.27, .16, .28)), (free[1], (-.62, .31, .16, .28)),
                 (free[2], (.68, .02, .16, .28))], (0, .8)
@@ -328,7 +328,7 @@ def spots(members: Sequence[Centre], open_space: bool = False) -> Tuple[List[Tup
         a, b = sorted(held, key=lambda c: -max(k.n for k in walk(c)))
         return [(a, (-.44, -.30, .40, .54)), (b, (.44, -.30, .40, .54)), (free[0], (-.26, .58, .19, .25)), (free[1], (.26, .58, .19, .25))], (0, .86)
     if len(members) == 5 and len(held) == 1:
-        return [(held[0], (.42, .48, .34, .40)), (free[0], (-.18, -.26, .26, .17)), (free[1], (-.18, .22, .26, .17)),
+        return [(held[0], (.41, .47, .32, .38)), (free[0], (-.18, -.26, .26, .17)), (free[1], (-.18, .22, .26, .17)),
                 (free[2], (-.74, 0, .16, .28)), (free[3], (.44, -.46, .18, .29))], (.82, -.06)
     if len(members) == 6 and not held:
         return [(c, (x, y, .20, .25)) for c, (x, y) in zip(free, ((-.44, -.56), (-.72, .12), (-.22, .20), (.44, -.56), (.22, .20), (.72, .12)))], (0, .76)
@@ -516,7 +516,7 @@ def draw_chain(d: Drawing, ks: Sequence[int]) -> None:
     d.level(row.end + 40, H - 40, 'D')
 
 
-def draw_row(d: Drawing, a: Analysis, left: List[int], right: List[int], floors: List[int], answer: Optional['Answer'] = None) -> None:
+def draw_row(d: Drawing, a: Analysis, left: List[int], right: List[int], floors: List[int], answer: Optional['Answer'] = None) -> Row:
     """Two chains facing: Terms 5 and 8, and 3 when the walls coalesce."""
     name = paths(a)
     joined = any(r.kind == 'coalescence' for r in a.relations)
@@ -545,13 +545,14 @@ def draw_row(d: Drawing, a: Analysis, left: List[int], right: List[int], floors:
         ways = [(left, YC - apart, 'l'), (right, YC + (apart if joined else -apart), 'r')]
         projections(d, row, floors, ways, name, answer=answer)
         if answer:
-            return
+            return row
         for seq, x, y, s in ((left, 0, ways[0][1], -1), (right, row.end, ways[1][1], 1)):
             stub = 88 if joined else 46                  # past the loops that start beside it
             d.line((x + s * stub, y), (x, y), heads=())
             d.text(x + s * (stub + 28), y, 'P', 30, name[tuple(seq) + tuple(floors)][1:])
     else:
         d.level((row.gap0 + row.gap1) / 2, H - 44 if joined else H + 20, 'D')
+    return row
 
 
 def draw_stack_chain(d: Drawing, a: Analysis, pair: List[int], ks: List[int]) -> None:
@@ -605,7 +606,7 @@ def draw_stack_row(d: Drawing, a: Analysis, pair: List[int], left: List[int], ri
         curl(s, y)
         pts = [(end, y), (end + 88, y + s * 34), (end + 62, YC + s * (176 + far_up)), ((x + end) / 2, YC + s * (204 + far_up)), (x + 44, YC + s * (200 + far_up)), (x + 10, YC + s * (178 + far_up * .6)), (x + 2, YC + s * 117)]
         d.line(*pts, heads=(.72,), color=SOFT, layer=0)
-        d.tag((x + end) / 2 + (40 if s < 0 or not floors else -150), YC + s * (204 + far_up), name[(k, *left, *far)])
+        d.tag((x + end) / 2 + (40 if s < 0 or not floors else 236 if joined else -150), YC + s * (204 + far_up), name[(k, *left, *far)])
     # What comes in completes in one of the pair.
     y = YC if not joined else YC - 20
     row.through(tuple(right) + tuple(left[::-1]), y)
@@ -620,7 +621,7 @@ def draw_stack_row(d: Drawing, a: Analysis, pair: List[int], left: List[int], ri
         wall = right[-1]
         seam = row.gap0
         d.double((row.hole(inner) - 24, YC + 4), (row.hole(wall) + 24, YC + 4))
-        half_loops(d, seam, name[(wall, inner)], name[(inner, wall)], 0)
+        half_loops(d, seam, name[(wall, inner)], name[(inner, wall)], 88 if floors else 0)
         # The transfers: the near wall takes in what the far one holds, and the far wall takes in the pair.
         row.through([wall, *right[:-1][::-1]], YC + 20)
         d.line((end, YC + 20), (end + 58, YC + 42), (end + 60, YC + 118), (end - 60, YC + 172), (seam, YC + 176), (row.at[inner][0] - 34, YC + 130), (row.at[inner][0] - 20, YC + 44), (row.at[inner][0] + 2, YC + 32),
@@ -791,9 +792,14 @@ def draw_triad(d: Drawing, a: Analysis, members: Sequence[Centre], out: List[int
             h = -372 - 62 * i
             s = 1 if p[0] > q[0] else -1
             wide = 60 * i                                # the second runs outside the first all the way
+            if len(chain_of(by[start])) > 3:                 # a long chain: come in from beyond its end
+                h = q[1] - 236
             pts = [p, (p[0] + s * (40 + wide), p[1] - 74), (p[0] + s * (wide - 4), h + 74 + wide * .3), ((p[0] + q[0]) / 2, h), (q[0] + s * (10 - wide), h + 62 + wide * .3), (q[0] - s * (34 + wide), q[1] - 50), q]
+            far = i == 0 and len(chain_of(by[end])) > 2      # two circuits leave the end of one long chain
+            if far:
+                pts[1:4] = [(p[0] + s * 46, p[1] - 60), (p[0] - s * 20, h + 30), ((p[0] + q[0]) / 2, h - 14)]
             d.line(*pts, heads=(.5,), color=FADE_UP if i == 0 else INK, layer=0)
-            d.tag(p[0] + s * (30 + wide * 1.05), h + 112 + wide * .35, r.label)
+            d.tag(*((p[0] - s * 20, h + 30) if far else (p[0] + s * (30 + wide * 1.05), h + 112 + wide * .35)), r.label)
     if out:
         x0 = 336.0
         order = [k for k in where if where[k] == 180.0] + [k for k in where if where[k] != 180.0]

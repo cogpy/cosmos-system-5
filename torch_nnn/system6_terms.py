@@ -154,6 +154,8 @@ The Matula number is the one the services and the atoms use, so 6T4-2-2 runs as 
 - **A coalesced pair beside two that face each other.** As in 5T1-2, one relation goes round through both pairs.
 - **Virtual images** are put wherever one of System 5's three arrangements with an image turns up. That gives eight terms.
 
+As a check that the drawings show what the text says, two machine readings were made of them without being told the rule. They found 232 of the 235 labelled paths as listed here. The other three were projections drawn from too far along their path, in 6T1-2-1 and 6T8-3-1, and have been redrawn. This tests the drawings, not the rule.
+
 ## What is not settled
 
 - **The codes.** For System 5 this reading fits all three terms Campbell coded. One System down it fits less well. Taking Form(4) from his System 4 terms leaves a System 3 term with his numbers in six cases of nine, and not for Terms 4, 7 and 8. If he had numbered System 6, some terms could carry other numbers.

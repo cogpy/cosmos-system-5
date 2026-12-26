@@ -31,13 +31,13 @@
 <ellipse cx="-68.2" cy="26.9" rx="26.5" ry="35.3" fill="#fff" stroke="#000" stroke-width="1.8"/>
 <ellipse cx="87" cy="-63" rx="30" ry="42" fill="#fff" stroke="#000" stroke-width="1.8"/>
 <ellipse cx="60" cy="93" rx="27" ry="37.5" fill="#fff" stroke="#000" stroke-width="1.8"/>
-<ellipse cx="114" cy="45" rx="25.5" ry="37.5" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<ellipse cx="112.5" cy="43.5" rx="25.5" ry="36" fill="#fff" stroke="#000" stroke-width="1.8"/>
 <text x="-68.2" y="-45.4" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">1</text>
 <text x="-68.2" y="38.4" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">2</text>
 <text x="-10.4" y="-3.5" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">3</text>
 <text x="87" y="-51.5" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">4</text>
 <text x="60" y="104.5" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">5</text>
-<text x="114" y="56.5" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">6</text></g>
+<text x="112.5" y="55" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">6</text></g>
 <g transform="translate(792 300.6)"><path d="M-180,13 C-176,4.8 -169,-29.8 -156,-36 C-143,-42.2 -115.7,-36.3 -102,-24 C-88.3,-11.7 -91,19.7 -74,38 C-57,56.3 -12.3,78 0,86" fill="none" stroke="#777" stroke-width="3.4"/>
 <path transform="translate(-119.2 -34) rotate(11.3)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
 <path d="M282,86 C296.7,80.3 359.7,74 370,52 C380.3,30 397.7,-25 344,-46 C290.3,-67 129,-70 48,-74 C-33,-78 -104.7,-74.3 -142,-70 C-179.3,-65.7 -169,-61.8 -176,-48 C-183,-34.2 -182.7,2.8 -184,13" fill="none" stroke="#777" stroke-width="3.4"/>

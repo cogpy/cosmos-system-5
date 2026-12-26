@@ -38,10 +38,10 @@
 <text x="84" y="-3.3" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">2</text>
 <text x="0" y="97.6" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">5</text>
 <text x="0" y="-86.9" text-anchor="middle" font-size="33" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">6</text></g>
-<g transform="translate(807.3 481.4)"><path d="M166.2,-277.4 C166.2,-277.4 166.2,-312.4 166.2,-312.4 C166.2,-331.6 150.4,-347.4 131.2,-347.4 C131.2,-347.4 -290.3,-347.4 -290.3,-347.4 C-328.8,-347.4 -360.3,-315.9 -360.3,-277.4 C-360.3,-277.4 -360.3,-34 -360.3,-34 C-360.3,-23 -351.3,-14 -340.3,-14 C-340.3,-14 -320.3,-14 -320.3,-14" fill="none" stroke="url(#fadeU)" stroke-width="3.4"/>
-<path transform="translate(-243 -347.4) rotate(180)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#333"/>
-<path d="M-320.3,-22 C-320.3,-22 -362.3,-22 -362.3,-22 C-385.4,-22 -404.3,-40.9 -404.3,-64 C-404.3,-64 -404.3,-329.4 -404.3,-329.4 C-404.3,-367.9 -372.8,-399.4 -334.3,-399.4 C-334.3,-399.4 119.2,-399.4 119.2,-399.4 C152.7,-399.4 180.2,-371.9 180.2,-338.4 C180.2,-338.4 180.2,-277.4 180.2,-277.4" fill="none" stroke="#000" stroke-width="3.4"/>
-<path transform="translate(-263.4 -399.4) rotate(0)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<g transform="translate(807.3 481.4)"><path d="M166.2,-273.4 C166.2,-273.4 166.2,-310.4 166.2,-310.4 C166.2,-330.7 149.5,-347.4 129.2,-347.4 C129.2,-347.4 -290.3,-347.4 -290.3,-347.4 C-328.8,-347.4 -360.3,-315.9 -360.3,-277.4 C-360.3,-277.4 -360.3,-34 -360.3,-34 C-360.3,-23 -351.3,-14 -340.3,-14 C-340.3,-14 -320.3,-14 -320.3,-14" fill="none" stroke="url(#fadeU)" stroke-width="3.4"/>
+<path transform="translate(-243.3 -347.4) rotate(180)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#333"/>
+<path d="M-320.3,-22 C-320.3,-22 -362.3,-22 -362.3,-22 C-385.4,-22 -404.3,-40.9 -404.3,-64 C-404.3,-64 -404.3,-329.4 -404.3,-329.4 C-404.3,-367.9 -372.8,-399.4 -334.3,-399.4 C-334.3,-399.4 113.2,-399.4 113.2,-399.4 C150,-399.4 180.2,-369.2 180.2,-332.4 C180.2,-332.4 180.2,-265.4 180.2,-265.4" fill="none" stroke="#000" stroke-width="3.4"/>
+<path transform="translate(-264.4 -399.4) rotate(0)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
 <g transform="translate(-267 0) rotate(360) scale(0.82)"><polygon points="-65,-130 65,-99 65,99 -65,130" fill="url(#behind)" stroke="#000" stroke-width="1.6"/><ellipse cx="-1.3" cy="0" rx="27" ry="74" fill="url(#holeR)" stroke="#000" stroke-width="1.4"/></g>
 <g transform="translate(133.5 -231.2) rotate(120) scale(0.82)"><polygon points="-65,-130 65,-99 65,99 -65,130" fill="url(#behind)" stroke="#000" stroke-width="1.6"/><ellipse cx="-1.3" cy="0" rx="27" ry="74" fill="url(#holeR)" stroke="#000" stroke-width="1.4"/></g>
 <polygon points="336,-130 466,-99 466,99 336,130" fill="url(#front)" stroke="#000" stroke-width="1.6"/><ellipse cx="399.7" cy="0" rx="27" ry="74" fill="url(#holeR)" stroke="#000" stroke-width="1.4"/>
@@ -89,8 +89,8 @@
 <ellipse cx="211" cy="-224.7" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="211" y="-212.2" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">1</text>
 <ellipse cx="50.9" cy="195.2" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="50.9" y="207.7" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">5</text>
 <ellipse cx="359.4" cy="85.8" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="359.4" y="98.3" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">6</text>
-<ellipse cx="-360.3" cy="-214" rx="31" ry="37" fill="#fff" stroke="#000" stroke-width="1.4"/>
-<ellipse cx="-404.3" cy="-173" rx="31" ry="37" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<ellipse cx="-360.3" cy="-274" rx="31" ry="37" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<ellipse cx="-404.3" cy="-203.1" rx="31" ry="37" fill="#fff" stroke="#000" stroke-width="1.4"/>
 <text x="550" y="39.1" text-anchor="middle" font-size="26" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">P<tspan dy="7.3" font-size="16.1">1</tspan></text>
 <text x="550" y="-20.9" text-anchor="middle" font-size="26" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">P<tspan dy="7.3" font-size="16.1">2</tspan></text>
 <text x="550" y="9.1" text-anchor="middle" font-size="26" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">P<tspan dy="7.3" font-size="16.1">3</tspan></text>
@@ -101,6 +101,6 @@
 <text x="203.5" y="-114.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">1</tspan></text>
 <text x="264.9" y="-243.2" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
 <text x="206" y="228.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
-<text x="-360.3" y="-203.1" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">1</tspan></text>
-<text x="-404.3" y="-162.1" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">2</tspan></text></g>
+<text x="-360.3" y="-263.1" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">1</tspan></text>
+<text x="-404.3" y="-192.2" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">2</tspan></text></g>
 </svg>

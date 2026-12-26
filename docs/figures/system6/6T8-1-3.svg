@@ -43,12 +43,12 @@
 <path d="M0,172 C-58.8,181 -84,208 -84,247 C-84,301 64.8,322 270,322 C475.2,322 624,301 624,247 C624,208 598.8,181 540,172" fill="none" stroke="url(#fadeV)" stroke-width="3.4"/>
 <path transform="translate(172.5 320.2) rotate(2.6)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#333"/>
 <path d="M309,718 C309,718 309,741 309,741 C309,753.6 298.6,764 286,764 C286,764 -68,764 -68,764 C-102.1,764 -130,736.1 -130,702 C-130,702 -130,178 -130,178 C-130,143.9 -102.1,116 -68,116 C-68,116 0,116 0,116" fill="none" stroke="#777" stroke-width="3.4"/>
-<path transform="translate(-130 407.3) rotate(-90)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
+<path transform="translate(86.9 764) rotate(180)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
 <path d="M540,146 C540,146 608,146 608,146 C642.1,146 670,173.9 670,208 C670,208 670,702 670,702 C670,736.1 642.1,764 608,764 C608,764 384,764 384,764 C371.4,764 361,753.6 361,741 C361,741 361,718 361,718" fill="none" stroke="#000" stroke-width="3.4"/>
-<path transform="translate(670 424.2) rotate(90)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<path transform="translate(510 764) rotate(180)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
 <path transform="translate(361 718) rotate(-90)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
 <path d="M335,718 C335,718 335,758 335,758 C335,780 353,798 375,798 C375,798 658,798 658,798 C692.1,798 720,770.1 720,736 C720,736 720,178 720,178 C720,143.9 692.1,116 658,116 C658,116 540,116 540,116" fill="none" stroke="#777" stroke-width="3.4"/>
-<path transform="translate(720 387.9) rotate(-90)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
+<path transform="translate(534.1 798) rotate(-0)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
 <polygon points="0,0 130,31 130,229 0,260" fill="url(#behind)" stroke="#000" stroke-width="1.6"/><ellipse cx="63.7" cy="130" rx="27" ry="74" fill="url(#holeR)" stroke="#000" stroke-width="1.4"/>
 <polygon points="130,0 260,31 260,229 130,260" fill="url(#front)" stroke="#000" stroke-width="1.6"/><ellipse cx="193.7" cy="130" rx="27" ry="74" fill="url(#holeR)" stroke="#000" stroke-width="1.4"/>
 <polygon points="540,0 410,31 410,229 540,260" fill="url(#frontL)" stroke="#000" stroke-width="1.6"/><ellipse cx="476.3" cy="130" rx="27" ry="74" fill="url(#holeL)" stroke="#000" stroke-width="1.4"/>
@@ -102,7 +102,7 @@
 <text x="450" y="292.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">1</tspan><tspan dx="1" dy="-12.2" font-size="22.3">′</tspan></text>
 <text x="584" y="244.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
 <text x="151" y="591.3" text-anchor="middle" font-size="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">D</text>
-<text x="477" y="754.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
+<text x="509" y="736.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
 <text x="-5.4" y="-29.2" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">1</tspan></text>
 <text x="-5.4" y="311" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">2</tspan></text>
 <text x="-130" y="230.6" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">5</tspan></text>

@@ -60,15 +60,15 @@
 <path transform="translate(198.4 153.6) rotate(107.2)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
 <path transform="translate(22 276) rotate(101.3)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
 <path d="M-54,558 C-54,558 -54,581 -54,581 C-54,593.6 -64.3,604 -77,604 C-77,604 -290,604 -290,604 C-324.1,604 -352,576.1 -352,542 C-352,542 -352,-16 -352,-16 C-352,-50.1 -324.1,-78 -290,-78 C-290,-78 -130,-78 -130,-78" fill="none" stroke="#777" stroke-width="3.4"/>
-<path transform="translate(-352 128.7) rotate(-90)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
+<path transform="translate(-209.9 604) rotate(180)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
 <path d="M-22,558 C-22,558 -22,598 -22,598 C-22,620 -40,638 -62,638 C-62,638 -340,638 -340,638 C-374.1,638 -402,610.1 -402,576 C-402,576 -402,140 -402,140 C-402,105.9 -374.1,78 -340,78 C-340,78 -130,78 -130,78" fill="none" stroke="#777" stroke-width="3.4"/>
-<path transform="translate(-402 229.6) rotate(-90)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
+<path transform="translate(-218.3 638) rotate(-180)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
 <path d="M54,558 C54,558 54,581 54,581 C54,593.6 64.3,604 77,604 C77,604 290,604 290,604 C324.1,604 352,576.1 352,542 C352,542 352,-16 352,-16 C352,-50.1 324.1,-78 290,-78 C290,-78 130,-78 130,-78" fill="none" stroke="#777" stroke-width="3.4"/>
-<path transform="translate(352 128.7) rotate(-90)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
+<path transform="translate(209.9 604) rotate(0)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
 <path d="M22,558 C22,558 22,598 22,598 C22,620 40,638 62,638 C62,638 340,638 340,638 C374.1,638 402,610.1 402,576 C402,576 402,140 402,140 C402,105.9 374.1,78 340,78 C340,78 130,78 130,78" fill="none" stroke="#777" stroke-width="3.4"/>
-<path transform="translate(402 229.6) rotate(-90)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
+<path transform="translate(218.3 638) rotate(-0)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#777"/>
 <path d="M130,-64 C130,-64 390,-64 390,-64 C424.1,-64 452,-36.1 452,-2 C452,-2 452,610 452,610 C452,644.1 424.1,672 390,672 C390,672 59,672 59,672 C27.6,672 2,646.4 2,615 C2,615 2,558 2,558" fill="none" stroke="#000" stroke-width="3.4"/>
-<path transform="translate(452 228.2) rotate(90)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
+<path transform="translate(224.5 672) rotate(180)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
 <path transform="translate(2 558) rotate(-90)" d="M0,0 L-36,-13 L-26,0 L-36,13 Z" fill="#000"/>
 <path d="M-130,-201 Q-54.6,-193 0,-149 V149 Q-54.6,193 -130,201 Z" fill="url(#joinL)" stroke="#000" stroke-width="1.6"/>
 <path d="M130,-201 Q54.6,-193 0,-149 V149 Q54.6,193 130,201 Z" fill="url(#joinL)" stroke="#000" stroke-width="1.6"/>
@@ -120,7 +120,7 @@
 <ellipse cx="402" cy="274" rx="31" ry="37" fill="#fff" stroke="#000" stroke-width="1.4"/>
 <ellipse cx="452" cy="333.4" rx="31" ry="37" fill="#fff" stroke="#000" stroke-width="1.4"/>
 <text x="-164" y="431.3" text-anchor="middle" font-size="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">D</text>
-<text x="104" y="594.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
+<text x="168" y="576.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
 <text x="-352" y="42" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">3</tspan></text>
 <text x="-402" y="284.9" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">4</tspan></text>
 <text x="352" y="42" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">2</tspan></text>

@@ -83,11 +83,14 @@ def returns(d: Drawing, base: float, lines: Sequence[Line], left: float, right: 
             else:
                 pts = [(w.x, base), (w.x, deep), (wide, deep), (wide, w.home.y), (w.home.x, w.home.y)]
             at = 1 - (.16 + .19 * i) if w.home.way != 'bottom' else .5
+            runs = [math.hypot(q[0] - p[0], q[1] - p[1]) for p, q in zip(pts, pts[1:])]
+            share = (runs[0] + runs[1] * .5) / sum(runs)                  # the arrowhead goes on the run along the bottom
+            share = 1 - share if w.into else share
             run = 2
             if w.into:
                 pts = pts[::-1]
                 run, at = len(pts) - 2 - run, 1 - at
-            route(d, pts, w.label, (run, at), r=62, heads=(.36, 1) if w.into else (.66,), color=INK if w.into else SOFT)
+            route(d, pts, w.label, (run, at), r=62, heads=(share, 1) if w.into else (share,), color=INK if w.into else SOFT)
 
 
 class Answer:
@@ -122,7 +125,7 @@ class Answer:
         for i in range(len(walls) - 1, 0, -1):
             d.line((x, y0 + i * FLOOR), (x, y0 + (i - 1) * FLOOR + 44), size=.8)
 
-    def _projections(self, d: Drawing, outs: Dict[float, Tuple[int, ...]], own: Tuple[float, float], y0: float, walls: Sequence[int], y1: float,
+    def _projections(self, d: Drawing, outs: Dict[float, Tuple[int, ...]], own: float, y0: float, walls: Sequence[int], y1: float,
                      px: float, name: Dict) -> None:
         """The facing pair is inside `around`: each L0 also goes out between the two and through a plate to the right."""
         low = y0 + len(walls) * FLOOR
@@ -132,15 +135,17 @@ class Answer:
         ys = {}
         order = sorted(outs, reverse=True)
         for i, x in enumerate(order):
-            ys[x] = low + 18 + 24 * i
-        def out(x: float, frm: float, y: float, label: str) -> None:
-            route(d, [(x, frm), (x, y), (px, y)], r=16, heads=(), layer=4)
+            ys[x] = low + 26 + 32 * i
+        def out(x: float, y: float, label: str) -> None:
+            route(d, [(x, y - 24), (x, y), (px, y)], r=18, heads=(), layer=4)
             hole = px + .49 * W - 24
             d.line((hole, y), (px + len(self.around) * W + 54, y), size=.8)
             d.text(px + len(self.around) * W + 84, y, 'P', 24, label[1:])
         for x, seq in outs.items():
-            out(x + 9, low - FLOOR + 44, ys[x], name[(*seq, *walls, *self.around)])
-        out(own[0], y1 + 86, low + 18 + 24 * len(order), name[(*self.partner, *self.around)])
+            out(x, ys[x], name[(*seq, *walls, *self.around)])
+        y = low + 26 + 32 * len(order)
+        route(d, [(own, y + 24), (own, y), (px, y)], r=18, heads=(), layer=4)
+        d.text(px + len(self.around) * W + 84, y, 'P', 24, name[(*self.partner, *self.around)][1:])
         d.level(px + len(self.around) * W + 40, top + H + 14, 'D')
 
     def draw(self, d: Drawing, row: Row, walls: Sequence[int], ways: Sequence[Tuple[Sequence[int], float, str]], name: Dict) -> None:
@@ -180,17 +185,17 @@ class Answer:
             outs[x] = tuple(seq)
             if self.stack is not None and s == 'l':
                 first = seq[0] == ways[0][0][0]
-                home = Home(self.stack - 44, YC - 117, 'top') if first else Home(self.stack - 44, YC + 117, 'bottom')
+                home = Home(self.stack - 44, YC - 117, 'top') if first else Home(self.stack - 70, YC + 117, 'bottom')
             else:
                 home = Home(0.0 if s == 'l' else row.end, y, 'left' if s == 'l' else 'right')
             lines.append(Line(x, home, name[(*seq, *walls, *self.partner[::-1])], False))
         far = 152.0 if joined else 130.0
         returns(d, base, lines, (self.stack - 200 if self.stack is not None else -far), row.end + (196 if self.stack is not None else far))
         if self.around:
-            self._projections(d, outs, (next(w.x for w in lines if w.into) + 9, 0), y0, walls, y1, row.end + far + 50 * sum(w.home.way == 'right' for w in lines) + 14, name)
+            self._projections(d, outs, next(w.x for w in lines if w.into), y0, walls, y1, row.end + far + 50 * sum(w.home.way == 'right' for w in lines) + 14, name)
         row.levels(enclosed=not joined, above=joined) if self.stack is None else None
         d.level(mid - wide / 2 - 34, y0 + len(walls) * FLOOR + 8, 'D' if not self.around else '1')
-        d.level(mid + wide / 2 - 8, base + 24, '0')
+        d.level(mid + wide / 2 + 24, base + 6, '0')
 
     def under_pairs(self, d: Drawing, a: Analysis, rows: List[Tuple[int, int]], end: float) -> None:
         """Under two coalesced pairs: their four lines are already drawn as far as `end`."""
@@ -211,7 +216,7 @@ class Answer:
         lines.append(Line(2 * s, Home(s * 130, -64, 'right' if right else 'left'), into.label, True))
         returns(d, base, lines, -352, 352)
         d.level(-164, end + 8, 'D')
-        d.level(104, base + 24, '0')
+        d.level(168, base + 6, '0')
 
 
 def triad_out(d: Drawing, a: Analysis, members: Sequence[Centre], walls: List[int], partner: List[int], around: Sequence[int] = ()) -> None:
@@ -262,10 +267,10 @@ def triad_out(d: Drawing, a: Analysis, members: Sequence[Centre], walls: List[in
     lift = 60 if inner else 0
     deep = 176 if around else 0
     label = {k: name[tuple(out[k]) + tail] for k in by}
-    route(d, [(end, rows[top]), (end + 76, rows[top]), (end + 76, -312 - lift), (b0[0] + 14, -312 - lift), (b0[0] + 14, b0[1])], label[top], (2, .24), color=SOFT, heads=(.55,))
+    route(d, [(end, rows[top]), (end + 76, rows[top]), (end + 76, -312 - lift), (b0[0] + 14, -312 - lift), (b0[0] + 14, b0[1] + 9)], label[top], (2, .24), color=SOFT, heads=(.55,))
     route(d, [(b0[0] - 2, b0[1]), (b0[0] - 2, -360 - lift), (end + 128, -360 - lift), (end + 128, coming), (end, coming)], into.label, (1, .82), heads=(.36, 1))
-    route(d, [(end, rows[low]), (end + 76, rows[low]), (end + 76, 312 + deep), (b1[0] + 14, 312 + deep), (b1[0] + 14, b1[1])], label[low], (2, .72 if around else .3), color=SOFT, heads=(.55,))
-    route(d, [(end, rows[left]), (end + 128, rows[left]), (end + 128, 366 + deep), (b2[0] - 58, 366 + deep), (b2[0] - 58, 12), (b2[0], 12)], label[left], (2, .72), color=SOFT, heads=(.5,))
+    route(d, [(end, rows[low]), (end + 76, rows[low]), (end + 76, 312 + deep), (b1[0] + 14, 312 + deep), (b1[0] + 14, b1[1] - 9)], label[low], (2, .72 if around else .3), color=SOFT, heads=(.55,))
+    route(d, [(end, rows[left]), (end + 128, rows[left]), (end + 128, 366 + deep), (b2[0] - 92, 366 + deep), (b2[0] - 92, 12), (b2[0], 12)], label[left], (2, .72), color=SOFT, heads=(.5,))
     if joined:
         wall, near = walls[-1], partner[-1]
         seam = x0 + len(walls) * W
@@ -281,15 +286,14 @@ def triad_out(d: Drawing, a: Analysis, members: Sequence[Centre], walls: List[in
             d.line((x0, y), (m[0] + 130, y * 1.2), (m[0] + (40 if k != left else 70), (m[1] * .72 if k != left else 8)), (m[0] + (22 if k != left else 8), m[1] * .94 if k != left else 8), heads=(1,), color=SOFT, size=.7, width=2.6)
         route(d, [(b0[0] + 26, b0[1] + 8), (b0[0] + 26, -262), (edge + 26, -262), (edge + 26, -86), (edge, -86)], name[(near, wall, top)], (1, .5), r=50, color=SOFT, layer=1.5, heads=(.8,))
         route(d, [(b1[0] + 26, b1[1] - 8), (b1[0] + 26, 262), (edge + 26, 262), (edge + 26, 92), (edge, 92)], name[(near, wall, low)], (1, .3), r=50, color=SOFT, layer=1.5, heads=(.8,))
-        route(d, [(b2[0], 30), (b2[0] - 92, 30), (b2[0] - 92, 420), (edge + 64, 420), (edge + 64, 74), (edge, 74)], name[(near, wall, left)], (2, .5), r=70, color=SOFT, layer=0, heads=(.35,))
+        route(d, [(b2[0], 30), (b2[0] - 130, 30), (b2[0] - 130, 420), (edge - 22, 420), (edge - 22, 104)], name[(near, wall, left)], (2, .5), r=70, color=SOFT, layer=0, heads=(.35,))
     if around:
         mid = (x0 + len(walls) * W + x1) / 2
         y0 = H / 2 + 46
         xs = [mid + (i - 1.5) * 28 for i in range(4)]
         for x, k in zip(xs, (low, left, top)):
-            y = rows[k] + 9
-            route(d, [(holes[-1] - 24, y), (x, y), (x, y0)], r=20, heads=(), layer=4)
-        route(d, [(facing[0] + 24, 44), (xs[3], 44), (xs[3], y0)], r=20, heads=(), layer=4)
+            route(d, [(x - 24, rows[k]), (x, rows[k]), (x, y0)], r=20, heads=(), layer=4)
+        route(d, [(xs[3] + 24, coming), (xs[3], coming), (xs[3], y0)], r=20, heads=(), layer=4)
         for i, k in enumerate(around):
             d.floor(mid, y0 + i * FLOOR, k)
         bottom = y0 + FLOOR * len(around)
@@ -321,8 +325,8 @@ def triad_walls(d: Drawing, a: Analysis, members: Sequence[Centre], walls: List[
         outward = r.path[-1] in [c.n for c in walk(by[first])]
         t.extra(left, first) if outward else t.extra(first, left)
         high = min(b[1] - 70, -330) - 52 * i
-        pts = [(b[0] + 6 + 14 * i, b[1]), (b[0] + 6 + 14 * i, high), (q[0] - 40 - 44 * i, high), (q[0] - 40 - 44 * i, -14 - 8 * i), (q[0], -14 - 8 * i)]
-        route(d, pts if outward else pts[::-1], r.label, (2 if outward else 1, .4), r=70, color=FADE_UP if i == 0 else INK)
+        pts = [(b[0] + 6 + 14 * i, b[1] + 4 + 8 * i), (b[0] + 6 + 14 * i, high), (q[0] - 40 - 44 * i, high), (q[0] - 40 - 44 * i, -14 - 8 * i), (q[0], -14 - 8 * i)]
+        route(d, pts if outward else pts[::-1], r.label, (2, .22 + .3 * i) if outward else (1, .78 - .3 * i), r=70, color=FADE_UP if i == 0 else INK)
     out_plates(d, a, t, by, walls)
     ring_levels(d, t)
 
@@ -376,7 +380,7 @@ def held_triad(d: Drawing, a: Analysis, members: Sequence[Centre], walls: List[i
     if pair:
         x = back - 232
         d.stack(x, 0, pair[0].n, pair[1].n)
-        homes = {pair[0].n: Home(x - 6, -117, 'top'), pair[1].n: Home(x - 6, 117, 'bottom')}
+        homes = {pair[0].n: Home(x - 6, -117, 'top'), pair[1].n: Home(x + 16, 117, 'bottom')}
         trunk = [(pair[0].n, -20.0), (pair[1].n, 20.0)]
         for s, (k, y) in zip((-1, 1), trunk):
             d.line((x + 10, s * 117), (x + 34, s * 166), (x + 96, s * 178), (x + 150, s * 132), (x + 166, s * 70), (back, y), heads=(.62,), layer=0)
@@ -428,9 +432,9 @@ def held_triad(d: Drawing, a: Analysis, members: Sequence[Centre], walls: List[i
         homes = {left[0]: Home(dx, dy + YC * k, 'left'), right[0]: Home(dx + row.end * k, dy + YC * k, 'right')}
         far = dx - 150
 
-    for key, y in trunk:                                  # through a plate, if one stands behind the ring
-        if plates:
-            d.line((back + 26, y), (back + 52, y), heads=(), layer=2.5)
+    if not pair and not plates:
+        for _, y in trunk:
+            d.line((back - 34, y), (back + 4, y), size=.7, layer=3)
     seen: Dict[str, int] = {}
     for r in wholes:
         goal = next(o.n for o in others if o.n in r.path)
@@ -440,6 +444,7 @@ def held_triad(d: Drawing, a: Analysis, members: Sequence[Centre], walls: List[i
         s = -1 if goal == top else 1
         i = seen[str(s)] = seen.get(str(s), -1) + 1
         shift = b[0] + 16 * i
+        b = (b[0], b[1] - s * 9 * i)
         if home.way == 'right':
             pts = [(shift, b[1]), (shift, s * (330 + 50 * i)), (home.x + 90, s * (330 + 50 * i)), (home.x + 90, home.y), (home.x, home.y)]
             pts = [(shift, b[1]), (shift, -(330 + 50 * i)), (home.x + 40, -(330 + 50 * i)), (home.x + 40, home.y), (home.x, home.y)] if s < 0 else pts
@@ -449,7 +454,7 @@ def held_triad(d: Drawing, a: Analysis, members: Sequence[Centre], walls: List[i
             pts = [(shift, b[1]), (shift, s * (330 + 50 * i)), (far + 60, s * (330 + 50 * i)), (far + 60, home.y), (home.x, home.y)]
         else:
             pts = [(shift, b[1]), (shift, s * (330 + 50 * i)), (far, s * (330 + 50 * i)), (far, -s * 250), (home.x - 10, -s * 250), (home.x - 10, home.y)]
-        route(d, pts, r.label, (1, .3 + .26 * i), r=80, heads=(.45,), color=SOFT if i else INK)
+        route(d, pts, r.label, (1, .3 + .5 * i), r=80, heads=(.45,), color=SOFT if i else INK)
     for r in a.relations:                                  # what a second ring's content answers
         if r.kind == 'whole' and r.path[0] in [c.n for o in others for c in o.inside]:
             goal = next(o.n for o in others if o.n in r.path)
@@ -463,10 +468,13 @@ def held_triad(d: Drawing, a: Analysis, members: Sequence[Centre], walls: List[i
                 pts = [(home.x - 16, home.y), (home.x - 16, -s * 250), (far - 10, -s * 250), (far - 10, s * 440), (b[0] + 34, s * 440), (b[0] + 34, b[1])]
                 on = (3, .5)
             route(d, pts, r.label, on, r=70, heads=(.5, 1))
+            if pair:
+                up = -1 if home.way == 'top' else 1
+                d.line((back, up * 2), (back - 74, up * 14), (homes[r.path[-1]].x + 36, up * 50), heads=(1,), size=.8, layer=4)
     if a.images:
         d.image(-30, 0, 34, 150)
         d.line((-30, -204), (-30, -154), size=.6, width=2.4)
-        d.text(-26, -220, 'Virtual Image?', 21)
+        d.text(-76, -220, 'Virtual Image?', 21)
     if walls:
         out_plates(d, a, t, by, walls, trunk)
     else:
@@ -520,13 +528,12 @@ def over_pair(d: Drawing, a: Analysis, upper: Tuple[Centre, Centre], pair: Tuple
         lo, hi, floor_y = -186 - 180.0, ends[1].x + 176, YC + 250
         gap0 = len(left) * W
     else:
-        draw_row(d, a, left, right, [])
-        gap0 = len(left) * W
-        end = (len(left) + len(right)) * W + (0 if joined else GAP)
+        row = draw_row(d, a, left, right, [])
+        gap0, end = row.gap0, row.end
         ends = (Home(0, YC + (0 if not joined else 4), 'left'), Home(end, YC + (0 if not joined else 4), 'right'))
         lo, hi, floor_y = -(170.0 if joined else 134.0), end + (170 if joined else 134), H + (150 if joined else 92)
     if a.images and not joined:
-        ix = gap0 + (GAP / 2 if deep else 4)
+        ix = gap0 + (GAP / 2 if deep or len(left) + len(right) > 3 else 4)
         d.image(ix, YC, 46, 152)
         hole = (len(left) - .51) * W
         d.add(f'<ellipse cx="{n(hole)}" cy="{n(YC)}" rx="27" ry="74" fill="url(#holeR)" stroke="#000" stroke-width="1.4"/>', 2)
@@ -534,7 +541,7 @@ def over_pair(d: Drawing, a: Analysis, upper: Tuple[Centre, Centre], pair: Tuple
         d.text(ix + 236, -206, 'Virtual Image?', 21)
     elif a.images:
         d.image(gap0, YC, 30, 170, layer=1.7)
-        d.line((gap0 + 220, -190), (gap0 + 12, YC - 164), size=.6, width=2.4)
+        d.line((gap0 + 220, -190), (gap0 + 24, YC - 92), size=.6, width=2.4)
         d.text(gap0 + 290, -206, 'Virtual Image?', 21)
     mid = (ends[0].x + ends[1].x) / 2 if not deep else (lo + hi) / 2
     py = floor_y + 190
@@ -560,10 +567,14 @@ def over_pair(d: Drawing, a: Analysis, upper: Tuple[Centre, Centre], pair: Tuple
         top = py + 296
         spots = {}
         w = 262
-        for s, k, start in ((-1, left[0], (gap0 - .51 * W, H - 12)), (1, right[0], (ends[1].x - .49 * W, H - 12))):
+        for i in range(len(left) - 1):                    # through every centre on the way out
+            d.line((i * W + .49 * W - 22, YC), ((i + 1) * W, YC), dash=True, color=SOFT, heads=())
+        for s, k, start in ((-1, left[0], (gap0 - .51 * W - 22, YC)), (1, right[0], (ends[1].x - .49 * W + 22, YC))):
             q = (mid + s * 54, top)
             out = mid + s * 268
-            route(d, [start, (start[0], H + 56), (out, H + 56), (out, top - 34), (q[0], top - 34), q], r=54, dash=True, color=SOFT, heads=(.5, 1))
+            down = start[0] - s * 40
+            d.line(start, (down + s * 14, YC), dash=True, color=SOFT, heads=())
+            route(d, [(down + s * 14, YC), (down, YC), (down, H + 56), (out, H + 56), (out, top - 34), (q[0], top - 34), q], r=54, dash=True, color=SOFT, heads=(.5, 1))
             spots[k] = q[0]
         for s, k in ((-1, pair[0]), (1, pair[1])):
             q = (mid + s * 20, top)
@@ -591,8 +602,8 @@ def five_more(d: Drawing, a: Analysis, members: Sequence[Centre], lead: int, wal
         for i, k in enumerate(walls):
             d.plate(x0 + i * W, -H / 2, k, 'r', front=i == len(walls) - 1)
         end = x0 + len(walls) * W
-        starts = {ks[2]: [(-374, 0), (x0, 0)], ks[3]: [(150, -268), (110, -150), (150, -64), (x0, -64)], ks[4]: [(150, 268), (110, 150), (150, 64), (x0, 64)],
-                  lead: [(20, -88), (64, -112), (110, -32), (x0, -32)], 3 - lead: [(20, 88), (64, 112), (110, 32), (x0, 32)]}
+        starts = {ks[2]: [(-374, 0), (x0, 0)], ks[3]: [(168, -262), (214, -150), (250, -64), (x0, -64)], ks[4]: [(168, 262), (214, 150), (250, 64), (x0, 64)],
+                  lead: [(8, -74), (40, -104), (100, -44), (150, -32), (x0, -32)], 3 - lead: [(8, 74), (40, 104), (100, 44), (150, 32), (x0, 32)]}
         for r in a.relations:
             if r.kind == 'projection':
                 pts = starts[r.path[0]]
@@ -657,7 +668,7 @@ def two_stacks(d: Drawing, a: Analysis, near: Centre, far: Centre, lead: int) ->
             d.line((inn, y), (hx + k * -70, y + (hy - y) * .5), (hx - k * 24, hy + (6 if hy < YC else -6)), heads=(1,), size=.8)
             if L0[e][2] == up:
                 h = YC + up * (258 + (44 if s in (top, low) else 0))
-                pts = [(L0[e][0] - k * -6, L0[e][1]), (L0[e][0] + k * 6, h), (sx - k * 6, h), (sx - k * 6, sy)]
+                pts = [(L0[e][0] - 7, L0[e][1]), (L0[e][0] - 7, h), (sx + 7, h), (sx + 7, sy)]
                 route(d, pts, r.label, (1, .34 if s in (p, q) else .4), r=70, heads=(.62,), color=INK if s in (top, low) else SOFT)
             else:
                 edge = xl - 190
