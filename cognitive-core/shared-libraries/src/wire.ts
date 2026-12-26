@@ -22,21 +22,38 @@ export function addressOf(host: Host, term: number, root = process.env.SYSTEM6_R
   return { hostname: nameOf(unit, host), port: unit.port };
 }
 
-/** Send one request and resolve to its status code. Rejects if there is no answer in time. */
-export const ask = (host: Host, term: number, method: 'GET' | 'POST', route: string, body: unknown, timeoutMs: number): Promise<number> =>
-  new Promise((resolve, reject) => {
+interface Answer {
+  status: number;
+  body: string;
+}
+
+function exchange(host: Host, term: number, method: 'GET' | 'POST', route: string, body: unknown, timeoutMs: number): Promise<Answer> {
+  return new Promise((resolve, reject) => {
     const request = http.request({
       // A kept-alive connection may be closed by the other side just as a signal is sent
       ...addressOf(host, term), agent: false, method, path: route,
       headers: { 'content-type': 'application/json' }, signal: AbortSignal.timeout(timeoutMs)
     }, response => {
-      response.resume();
-      response.on('end', () => resolve(response.statusCode ?? 0));
+      const chunks: Buffer[] = [];
+      response.on('data', chunk => chunks.push(chunk));
+      response.on('end', () => resolve({ status: response.statusCode ?? 0, body: Buffer.concat(chunks).toString() }));
       response.on('error', reject);
     });
     request.on('error', reject);
     request.end(body === undefined ? undefined : JSON.stringify(body));
   });
+}
+
+/** Send one request and resolve to its status code. Rejects if there is no answer in time. */
+export const ask = (host: Host, term: number, method: 'GET' | 'POST', route: string, body: unknown, timeoutMs: number): Promise<number> =>
+  exchange(host, term, method, route, body, timeoutMs).then(answer => answer.status);
+
+/** Read what a unit says at a route. Rejects if it does not answer, or answers with an error. */
+export async function read(host: Host, term: number, route: string, timeoutMs: number): Promise<unknown> {
+  const { status, body } = await exchange(host, term, 'GET', route, undefined, timeoutMs);
+  if (status !== 200) throw new Error(`HTTP ${status}`);
+  return JSON.parse(body);
+}
 
 /** Also answer on the unit's own socket, when running by name. */
 export function serve(app: http.RequestListener, host: Host, term: number, root = process.env.SYSTEM6_ROOT): http.Server | undefined {

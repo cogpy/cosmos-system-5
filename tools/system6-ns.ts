@@ -11,7 +11,7 @@
  * tree <root>/<host>/<term>, each holding one socket. That tree contains its own
  * directory and its neighbours' in the tree of terms (viewOf). The closed copy is
  * mounted only for closed units and the bridges between the copies; for everything
- * else it has no name. Only the gateways use the machine's network.
+ * else it has no name. Only the gateways and the file server use the machine's network.
  *
  * Needs Linux (WSL2 is fine). Without root it uses a user namespace.
  */
@@ -25,8 +25,10 @@ import { Place, directoryOf, gatewayView, viewOf } from '../cognitive-core/share
 
 const REPO = path.join(__dirname, '..');
 const GATEWAY = 'integration-hub/api-gateway';
+const FILES = 'integration-hub/file-server';
+const FILES_PORT = '5640';
 const SHARED = 'cognitive-core/shared-libraries';
-const PACKAGES = [...new Set(UNITS.map(u => u.path)), GATEWAY];
+const PACKAGES = [...new Set(UNITS.map(u => u.path)), GATEWAY, FILES];
 const READY_TIMEOUT_MS = 60000;
 
 // Mount the unit's places into an empty view, hide the
@@ -130,6 +132,9 @@ async function run(hosts: Host[]): Promise<void> {
     });
   }
 
+  // The file tree shows what the gateways see, for every host
+  start('files', FILES, hosts.flatMap(gatewayView), false, { PORT: FILES_PORT, SYSTEM6_HOSTS: hosts.join(' ') });
+
   const sockets = hosts.flatMap(h => UNITS.map(u => path.join(directoryOf(all, h, u.term), 'http')));
   const deadline = Date.now() + READY_TIMEOUT_MS;
   let up = 0;
@@ -143,7 +148,7 @@ async function run(hosts: Host[]): Promise<void> {
     return stop(1);
   }
   const ports = hosts.map(h => `http://localhost:${h === 'a' ? 3000 : 3100}`).join(' and ');
-  console.log(`${up} units up. Gateway: ${ports}\nLogs: ${logs}\nTree: ${all}\nStop with Ctrl-C.`);
+  console.log(`${up} units up. Gateway: ${ports}\nFiles: 9P2000 on port ${FILES_PORT}\nLogs: ${logs}\nTree: ${all}\nStop with Ctrl-C.`);
 }
 
 const [command, value] = process.argv.slice(2);

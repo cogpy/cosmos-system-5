@@ -143,9 +143,35 @@ This follows Plan 9: a unit is a directory, `<root>/<host>/<term>`, holding one 
 
 This is stricter than the Docker networks, where every unit of the open copy can reach every other.
 
-It needs Linux; WSL2 is fine, and root is not needed where user namespaces are allowed. The sockets are created under the system's temporary directory, which must be on a Linux file system (in WSL, not `/mnt/c`). Units still speak HTTP over their sockets. They are not yet files you can read, and hosts on different machines are not yet joined.
+It needs Linux; WSL2 is fine, and root is not needed where user namespaces are allowed. The sockets are created under the system's temporary directory, which must be on a Linux file system (in WSL, not `/mnt/c`). Units speak HTTP to each other over their sockets. Hosts on different machines are not yet joined.
 
 Namespaces keep well-behaved units apart. They do not limit memory or contain hostile code.
+
+### As files
+
+`system6:ns` also serves the running system as a read-only file tree over 9P2000, the protocol of Plan 9 and Inferno, on port 5640:
+
+```
+clock                 the stage, the five sets, and whose turn it is
+a/27/about            what the unit is
+a/27/neighbours       what it can reach
+a/27/health           asked of the unit when opened
+a/27/state            bridges only, asked when opened
+a/27/shape/3/2/1      the term itself, as nested directories
+```
+
+In `shape`, an empty directory is a leaf and each name is a subtree's Matula number, so listing it shows the kind: an open term has an empty directory, a closed term has exactly one directory, and a bridge has several, none empty.
+
+The tree holds what the gateways see: 28 units per host. The closed copy is not there, though a bridge's `state` shows the results it joined, as the gateway's does.
+
+| From | Command |
+|---|---|
+| Linux, with 9P in the kernel | `sudo mount -t 9p -o trans=tcp,port=5640,version=9p2000,ro 127.0.0.1 /mnt/sys6` |
+| Inferno | `mount -A tcp!127.0.0.1!5640 /n/sys6` |
+| Plan 9 | `srv tcp!<address>!5640 sys6 /n/sys6` |
+| plan9port | `9p -a 'tcp!127.0.0.1!5640' read a/27/state` |
+
+There are no passwords, so it listens only on this machine. A QEMU guest with user networking reaches that as `10.0.2.2`. `FILES_ADDRESS=0.0.0.0` opens it to the network: do that only on a network you trust.
 
 ### Generated files
 

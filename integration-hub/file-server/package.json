@@ -1,0 +1,16 @@
+{
+  "name": "@cosmos/file-server",
+  "version": "1.0.0",
+  "description": "Presents a running System 6 as a read-only file tree over 9P2000",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:dev": "nodemon --exec ts-node src/index.ts",
+    "test": "jest --preset ts-jest src",
+    "lint": "eslint src/**/*.ts"
+  },
+  "dependencies": {
+    "@cosmos/cognitive-core-shared-libraries": "file:../../cognitive-core/shared-libraries"
+  }
+}
