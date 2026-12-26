@@ -109,6 +109,19 @@ Taking the nearest larger pattern puts 252 under pattern 1, itself included, and
 
 A pattern can also be read as the tree of everything below it. That cannot give each of the 253 a tree of its own: 96 of them hold nothing, so they would all be the same.
 
+## In the AtomSpace
+
+[`atomspace/apl_terms.scm`](../atomspace/apl_terms.scm) joins the sequences to their terms, using the names that `cogpy/cog253` gives to Alexander's patterns and sequences, so the two can be loaded together. It keeps apart what the links settle (`helps-complete`, `top-of`, `has-kind`) and what is only the nearest reading (`nearest-holder`, `nearest-term`). [`atomspace/apl.scm`](../atomspace/apl.scm) answers questions about them:
+
+```scheme
+(load "atomspace/apl.scm")
+(sequences-of-kind "closed")    ; the 17 that must be closed
+(tops-of 11)                    ; (58 59 65)
+(term-of-sequence 29)           ; ("T9" "Universal Hierarchy")
+(same-shape 3)                  ; (4)
+(one-flip-from 28)              ; (34)
+```
+
 ## Source
 
 *A Pattern Language* (Christopher Alexander, Sara Ishikawa, Murray Silverstein and others, Oxford University Press, 1977). Only its numbers, titles, headings and links are used here, read from saved web pages by [`tools/apl_links.py`](../tools/apl_links.py).

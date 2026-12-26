@@ -3,6 +3,7 @@ The 36 sequences of A Pattern Language as Campbell terms.
 
     python3 -m torch_nnn.apl           # one line for each sequence
     python3 -m torch_nnn.apl --page    # docs/APL_TERMS.md
+    python3 -m torch_nnn.apl --atoms > atomspace/apl_terms.scm
 
 Christopher Alexander's 253 patterns run from larger to smaller, in 36 groups. Each pattern
 names larger ones that it helps to complete and smaller ones that complete it. Put every
@@ -148,6 +149,50 @@ def chance(trials: int, seed: int = 0) -> List[Score]:
     return found
 
 
+# --- atoms ------------------------------------------------------------------------------------
+
+def sequence_name(g: Group) -> str:
+    """Its name in the AtomSpace files of cogpy/cog253, so that the two can be loaded together."""
+    return f'Sequence-{g.number}-{g.heading}'
+
+
+def atoms() -> List[str]:
+    """
+    The sequences joined to their terms. What the links settle:
+
+        helps-complete   a pattern, a larger one in its sequence
+        top-of           a pattern with nothing larger in the sequence, the sequence
+        allows-kind      a sequence, a kind that some choice of holders gives
+        has-kind         a sequence, its kind, when every choice gives the same
+
+    and what is only the nearest reading:
+
+        nearest-holder   a pattern, the one it is put inside
+        nearest-term     a sequence, the term that makes
+    """
+    from .atomese import evaluation, link
+    from .flips import flips
+    out, used = [], {}
+    for g in GROUPS:
+        me, held = sequence_name(g), holders(g.patterns)
+        m = matula(term(g.patterns))
+        used[m] = len(g.patterns)
+        out += [evaluation('helps-complete', f'Pattern-{p}', f'Pattern-{q}') for p, h in held.items() for q in h]
+        out += [evaluation('top-of', f'Pattern-{p}', me) for p in tops(g.patterns)]
+        kinds = sorted({kind(x) for x in shapes(g.patterns)})
+        out += [evaluation('allows-kind', me, k) for k in kinds]
+        if len(kinds) == 1:
+            out.append(evaluation('has-kind', me, kinds[0]))
+        out += [evaluation('nearest-holder', f'Pattern-{p}', f'Pattern-{max(h)}') for p, h in held.items() if h]
+        out.append(evaluation('nearest-term', me, f'matula:{m}'))
+    for m, n in sorted(used.items()):
+        out += [link('InheritanceLink', f'matula:{m}', f'A000081-order-{n + 1}'), evaluation('has-kind', f'matula:{m}', kind(m))]
+        if m in CODES:
+            out += [evaluation('has-term-code', f'matula:{m}', CODES[m][0]), evaluation('has-term-name', f'matula:{m}', CODES[m][1])]
+        out += [evaluation('flips-to', f'matula:{m}', f'matula:{x}', p) for p, x in flips(m).items() if x != m and x in used]
+    return out
+
+
 # --- output -----------------------------------------------------------------------------------
 
 def title(n: int) -> str:
@@ -155,6 +200,12 @@ def title(n: int) -> str:
 
 
 def main() -> None:
+    if '--atoms' in sys.argv:
+        found = atoms()
+        print(";;; The 36 sequences of A Pattern Language joined to Campbell's terms. See docs/APL_TERMS.md.\n"
+              f';;; Written by python3 -m torch_nnn.apl --atoms. {len(found)} atoms.\n'
+              '(use-modules (opencog))\n\n' + '\n'.join(found))
+        return
     if '--page' in sys.argv:
         from .apl_page import page
         path = Path(__file__).resolve().parent.parent / 'docs' / 'APL_TERMS.md'

@@ -1,10 +1,11 @@
 """python -m unittest torch_nnn.test_apl"""
 
+import re
 import unittest
 from pathlib import Path
 
 from .algebra import kind
-from .apl import CODES, GROUPS, LARGER, TITLES, chance, choices, holders, nest, score, shapes, term, tops
+from .apl import CODES, GROUPS, LARGER, TITLES, atoms, chance, choices, holders, nest, score, sequence_name, shapes, term, tops
 from .apl_page import page
 from .interfaces import centres, matula, write
 
@@ -81,6 +82,38 @@ class TestAgainstChance(unittest.TestCase):
             links = sum(len(h) for g in groups for h in holders(g).values())
             closed = sum(len(tops(g)) == 1 and len(g) > 1 for g in groups)
             self.assertEqual(score(groups), (links, closed))
+
+
+class TestAtoms(unittest.TestCase):
+    def setUp(self):
+        self.text = (ROOT / 'atomspace' / 'apl_terms.scm').read_text(encoding='utf-8')
+
+    def said(self, predicate):
+        """What the file says with a predicate, as pairs of names."""
+        found = re.findall(rf'"{predicate}"\)\n  \(ListLink \(ConceptNode "([^"]+)"\) \(ConceptNode "([^"]+)"\)', self.text)
+        self.assertEqual(len(found), self.text.count(f'"{predicate}"'))
+        return found
+
+    def test_file_is_current(self):
+        found = atoms()
+        self.assertTrue(self.text.endswith('\n\n' + '\n'.join(found) + '\n'))
+        self.assertIn(f'{len(found)} atoms.', self.text)
+        self.assertEqual(len(found), len(set(found)))
+
+    def test_what_the_links_settle(self):
+        inside = [(f'Pattern-{p}', f'Pattern-{q}') for g in GROUPS for p, h in holders(g.patterns).items() for q in h]
+        self.assertEqual(self.said('helps-complete'), inside)
+        self.assertEqual(self.said('top-of'), [(f'Pattern-{p}', sequence_name(g)) for g in GROUPS for p in tops(g.patterns)])
+        settled = {a: b for a, b in self.said('has-kind') if a.startswith('Sequence-')}
+        self.assertEqual(sum(k == 'closed' for k in settled.values()), 17)
+        self.assertEqual({sequence_name(g) for g in GROUPS} - set(settled), {sequence_name(GROUPS[n - 1]) for n in (8, 18, 25, 36)})
+
+    def test_the_nearest_reading_rebuilds_the_terms(self):
+        holder = {int(a[8:]): int(b[8:]) for a, b in self.said('nearest-holder')}
+        given = dict(self.said('nearest-term'))
+        for g in GROUPS:
+            built = nest({p: holder.get(p, 0) for p in g.patterns})
+            self.assertEqual(given[sequence_name(g)], f'matula:{matula(built)}')
 
 
 class TestWhole(unittest.TestCase):
