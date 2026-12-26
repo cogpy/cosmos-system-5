@@ -1,0 +1,419 @@
+"""
+What a term does, read off its nesting: Campbell's R and P, and the words for them.
+
+    python3 -m torch_nnn.interfaces '((4)3)(1)(2)'
+
+A term is written with each centre's number just before the bracket that closes it:
+'((4)3)(1)(2)' is centre 4 inside 3, with 1 and 2 apart. Outside everything is D.
+An innermost centre has nothing in it but L0, the light every centre shares.
+
+The rule, from his definition of a relational whole ("energy efflux from L0 within one
+or more centers completes a circuit back to L0 within another center"):
+
+    Energy leaves L0 through an innermost centre and crosses outward, interface by
+    interface. Where it comes out facing another centre it completes a circuit into
+    that centre's L0: a relational whole, R. A closed term also lets it out to D on
+    its own: a projection, P. One term can do both.
+
+How interfaces face each other depends on how many share a space:
+
+    1   nothing to face; energy passes through, and one centre directs the next
+    2   both innermost: coalesced as one. Otherwise: countercurrent R
+    3   a triad, the only arrangement of mutually closed surfaces
+    4   two pairs
+    5   a triad and a coalesced pair
+
+These are his own: "Only triadic relationships of this general kind are mutually closed",
+the "coalesced pairs of centers in Term 1", and, for five, his drawing of all five apart.
+
+One case needs more. In System 4's Term 3 the two outer walls partly coalesce, and R1 to
+R4 begin or end between a wall and its content rather than at L0. He draws that and says
+so, but gives no reason. Here it is taken to happen when both walls stand at the same
+level, which is an inference.
+
+Every labelled path in his System 3 and 4 figures comes out of this, except that R1 and
+R2 of Term 3 carry no arrowheads to compare. Which loop is called R1 is his habit of
+drawing, not part of the rule, and his sources differ on it. R3 of 5T1-2 and the virtual
+images are not derived: they are fitted to the two drawings that have them.
+"""
+
+import sys
+from dataclasses import dataclass
+from typing import Dict, Iterator, List, NamedTuple, Optional, Sequence, Tuple
+
+
+# --- terms ----------------------------------------------------------------------
+
+@dataclass(frozen=True)
+class Centre:
+    n: int
+    inside: Tuple['Centre', ...] = ()
+
+    @property
+    def height(self) -> int:
+        """Interfaces from L0 up to and including this one."""
+        return 1 + max((c.height for c in self.inside), default=0)
+
+
+Term = Tuple[Centre, ...]
+
+
+def parse(text: str) -> Term:
+    stack: List[List[Centre]] = [[]]
+    digits = ''
+    for ch in text:
+        if ch == '(':
+            stack.append([])
+        elif ch.isdigit():
+            digits += ch
+        elif ch == ')':
+            inside = tuple(stack.pop())
+            stack[-1].append(Centre(int(digits), inside))
+            digits = ''
+        elif not ch.isspace():
+            raise ValueError(f'unexpected {ch!r} in {text!r}')
+    if len(stack) != 1 or digits:
+        raise ValueError(f'unbalanced: {text!r}')
+    return tuple(stack[0])
+
+
+def write(term: Term) -> str:
+    """Centres that hold others first, then the rest in order."""
+    return ''.join(f'({write(c.inside)}{c.n})' for c in sorted(term, key=lambda c: (-c.height, c.n)))
+
+
+def centres(term: Term) -> Iterator[Centre]:
+    for c in term:
+        yield from centres(c.inside)
+        yield c
+
+
+def relabel(term: Term, names: Dict[int, int]) -> Term:
+    return tuple(Centre(names.get(c.n, c.n), relabel(c.inside, names)) for c in term)
+
+
+def regenerative(term: Term) -> Term:
+    """In the regenerative mode centres 1 and 2 change places."""
+    return relabel(term, {1: 2, 2: 1})
+
+
+def matula(term: Term) -> int:
+    from .matula import nth_prime
+    m = 1
+    for c in term:
+        m *= nth_prime(matula(c.inside))
+    return m
+
+
+# --- arrangements ---------------------------------------------------------------
+
+Path = Tuple[int, ...]
+
+
+def exits(c: Centre) -> List[Path]:
+    """The way out of c from each L0 inside it: the centres crossed, innermost first."""
+    if not c.inside:
+        return [(c.n,)]
+    return [path + (c.n,) for inner in c.inside for path in exits(inner)]
+
+
+def groups(members: Sequence[Centre]) -> List[Tuple[Centre, ...]]:
+    """How the centres sharing one space face each other: pairs and triads."""
+    m = sorted(members, key=lambda c: c.n)
+    pairs = {0: 0, 1: 2, 2: 1}[len(m) % 3] if len(m) > 1 else 0
+    return ([tuple(m[2 * i:2 * i + 2]) for i in range(pairs)]
+            + [tuple(m[i:i + 3]) for i in range(2 * pairs, len(m), 3)])
+
+
+class Facing(NamedTuple):
+    owner: Optional[int]          # the centre whose inside this is; None for D
+    kind: str                     # through, coalesced, facing, triad
+    members: Tuple[Centre, ...]
+
+
+def facings(term: Term, owner: Optional[int] = None) -> Iterator[Facing]:
+    """Every space in the term, innermost first."""
+    for c in term:
+        if c.inside:
+            yield from facings(c.inside, c.n)
+    if len(term) == 1:
+        yield Facing(owner, 'through', tuple(term))
+        return
+    for g in groups(term):
+        if len(g) == 3:
+            yield Facing(owner, 'triad', g)
+        else:
+            yield Facing(owner, 'coalesced' if all(not c.inside for c in g) else 'facing', g)
+
+
+# --- relations ------------------------------------------------------------------
+
+class Relation(NamedTuple):
+    label: str        # R1, R2 ... P1, P2 ...
+    path: Path        # the centres crossed, in order
+    kind: str         # whole, identity, coalescence, transfer, bipolar, projection
+
+
+class Analysis(NamedTuple):
+    term: Term
+    facings: Tuple[Facing, ...]
+    relations: Tuple[Relation, ...]
+    images: Tuple[Tuple[int, int], ...]      # pairs of centres with a virtual image between
+    image_at: Optional[int]                  # the interface the image stands at, if one does
+
+
+def _receiver(ways: Sequence[Path], source: int, lead: int) -> Path:
+    """
+    Which L0 a circuit completes in when there is a choice: the Idea, centre 1, or
+    centre 2 in the regenerative mode. What starts from the Idea completes in Form.
+    """
+    for way in ways:
+        if way[0] == lead:
+            return way
+    return max(ways, key=lambda w: w[0]) if source == lead else min(ways, key=lambda w: w[0])
+
+
+def _form_first(sources: Sequence[int], idea_first: bool = False) -> List[int]:
+    """Campbell numbers from the Form side in, then from the Idea up. In System 3, from the Idea."""
+    if idea_first:
+        return sorted(sources)
+    top = max(sources)
+    return [top] + sorted(s for s in sources if s != top)
+
+
+def analyse(term: Term, lead: int = 1) -> Analysis:
+    """All relations of a term. lead is 1 in the expressive mode and 2 in the regenerative."""
+    found = tuple(facings(term))
+    idea_first = sum(1 for _ in centres(term)) < 4
+    relations: List[Relation] = []
+    images: List[Tuple[int, int]] = []
+    image_at: Optional[int] = None
+
+    def add(path: Path, kind: str) -> None:
+        count = sum(r.kind != 'identity' for r in relations)
+        relations.append(Relation(f'R{count + 1}', path, kind))
+
+    for f in found:
+        ways = {c.n: exits(c) for c in f.members}
+        if f.kind == 'facing':
+            a, b = sorted(f.members, key=lambda c: -max(w[0] for w in ways[c.n]))  # a holds the Form side
+            if a.inside and b.inside and a.height == b.height:
+                # The two walls have the same inside and outside, so they coalesce too, and
+                # each side passes its own content over to the other.
+                add((a.n, b.n), 'coalescence')
+                add((b.n, a.n), 'coalescence')
+                for way in ways[a.n]:
+                    add((b.n,) + tuple(reversed(way)), 'transfer')
+                for way in ways[b.n]:
+                    add((a.n,) + tuple(reversed(way)), 'transfer')
+                order = list(reversed(_form_first([w[0] for c in f.members for w in ways[c.n]])))
+            else:
+                order = _form_first([w[0] for c in f.members for w in ways[c.n]], idea_first)
+            side = {w[0]: (w, ways[b.n if c is a else a.n]) for c in f.members for w in ways[c.n]}
+            for s in order:
+                way, far = side[s]
+                add(way + tuple(reversed(_receiver(far, s, lead))), 'whole')
+        elif f.kind == 'triad':
+            for a in f.members:
+                for b in f.members:
+                    if a is not b:
+                        relations.append(Relation(f'R{a.n},{b.n}', (a.n, b.n), 'identity'))
+            nested = [w for c in f.members if c.inside for w in ways[c.n]]
+            if len({w[-1] for w in nested}) < len(nested):
+                # A coalesced pair behind one ring: each of the two goes on to one of the other rings.
+                # In Term 1 he lines up 1 with 4, so 1 takes the lower number. R1 is on the Form side.
+                pair = sorted(nested, key=lambda w: w[0] != lead)
+                ends = sorted((w for c in f.members if not c.inside for w in ways[c.n]), key=lambda w: w[0])
+                for way, end in reversed(list(zip(pair, ends))):
+                    add(way + end, 'whole')
+            elif nested:
+                for s in _form_first([w[0] for w in nested]):
+                    way = next(w for w in nested if w[0] == s)
+                    others = [c for c in f.members if c.n != way[-1]]
+                    if any(c.inside for c in others):      # two rings holding something answer each other
+                        others = [c for c in others if c.inside]
+                    add(way + tuple(reversed(_receiver([w for c in others for w in ways[c.n]], s, lead))), 'whole')
+
+    # A coalesced pair gives the centres it relates to a common inside and outside. In System 5
+    # what those centres share then shows as a virtual image between them. Campbell drew two such
+    # terms: five apart, where the pair relates from within each ring of a triad, and 5T1-2, where
+    # it stands beside two centres with a wall between. He says there are three. The third here is
+    # the one other term with both a triad and a pair, the pair being within one of the rings.
+    outer = {f.kind: f for f in found if f.owner is None}
+    if len(term) == 5 and 'triad' in outer:
+        a, b, c = (m.n for m in outer['triad'].members)
+        images = [(a, b), (a, c), (b, c)]
+    elif len(term) == 4 and 'facing' in outer:
+        near, far = sorted(outer['facing'].members, key=lambda c: c.height)
+        image_at = far.n
+        images = [(near.n, exits(far)[0][0])]
+    elif 'triad' in outer and any(len(c.inside) == 2 and c.height == 2 for c in term):
+        ring = next(c for c in term if c.inside)
+        images = [(ring.n, c.n) for c in term if c is not ring]
+    if len(term) == 4 and 'facing' in outer:
+        pair = next(f for f in found if f.kind == 'coalesced')
+        across = next(w.path for w in relations if w.kind == 'whole')
+        add(across + tuple(c.n for c in reversed(pair.members)), 'bipolar')   # round through both pairs
+
+    if len(term) == 1:
+        ways_out = [w for c in term for w in exits(c)]
+        if len(ways_out) > 1:
+            starts = [w[0] for w in ways_out]
+            order = _form_first(starts) if any(r.kind == 'whole' for r in relations) else sorted(starts)
+            for i, s in enumerate(order, 1):
+                relations.append(Relation(f'P{i}', next(w for w in ways_out if w[0] == s), 'projection'))
+    return Analysis(term, found, tuple(relations), tuple(images), image_at)
+
+
+# --- words ----------------------------------------------------------------------
+
+NAMES: Dict[int, Dict[int, str]] = {
+    3: {1: 'Idea', 2: 'Routine', 3: 'Form'},
+    4: {1: 'Idea', 2: 'Knowledge', 3: 'Routine', 4: 'Form'},
+    5: {1: 'Host Idea', 2: 'Conscious Knowledge', 3: 'Emotional Knowledge', 4: 'Routines', 5: 'Behavioral Form'},
+}
+
+# What a centre is where a circuit starts, where it passes through, and where it completes.
+ROLES: Dict[str, Tuple[str, str, str]] = {
+    'Idea': ('the idea', 'the idea', 'becomes an idea'),
+    'Host Idea': ('the Host person', "the Host's idea", "becomes the Host's idea"),
+    'Knowledge': ('what is known', 'what is known', 'registers in what is known'),
+    'Conscious Knowledge': ('what is consciously known', 'conscious knowledge', 'registers in conscious knowledge'),
+    'Emotional Knowledge': ('felt need', 'emotion', 'is emotionally known'),
+    'Routine': ('the routine', 'the routine', 'is directed to a routine'),
+    'Routines': ('the patterned routine', 'routines', 'is directed to a routine'),
+    'Form': ('the form of the environment', 'form', 'is directed toward form'),
+    'Behavioral Form': ("the body's physical capacity", "the body's form", 'is directed toward behaviour'),
+}
+ACTS = {'is directed toward form': 'takes form', 'is directed toward behaviour': 'takes form in behaviour'}
+UNIVERSAL = (3, 6, 9)      # Terms he gives no regenerative mode
+
+
+class Words:
+    """
+    lead is 1 in the expressive mode and 2 in the regenerative. function is the System 4 term
+    this is a form of: only Term 5, physical action, completes the act; elsewhere it is an urge.
+    """
+
+    def __init__(self, term: Term, lead: int = 1, function: int = 0):
+        self.a = analyse(term, lead)
+        self.names = NAMES[sum(1 for _ in centres(term))]
+        self.lead, self.function = lead, function
+
+    def name(self, n: int) -> str:
+        return f'{self.names[n]}({n})'
+
+    def _list(self, items: Sequence[str]) -> str:
+        return items[0] if len(items) == 1 else ', '.join(items[:-1]) + ' and ' + items[-1]
+
+    def member(self, c: Centre) -> str:
+        """A centre with what is in it: 'Routines(4), holding Behavioral Form(5)'."""
+        if not c.inside:
+            return self.name(c.n)
+        return f'{self.name(c.n)} (holding {self._list([self.member(i) for i in c.inside])})'
+
+    def arrangement(self) -> List[str]:
+        """How the centres face each other, innermost space first."""
+        lines = []
+        where = {f.owner for f in self.a.facings if f.kind != 'through'}
+        for f in self.a.facings:
+            within = f'Within {self.name(f.owner)}, ' if f.owner else ''
+            m = [self.member(c) for c in f.members]
+            if f.kind == 'coalesced':
+                line = f'{m[0]} is coalesced with {m[1]}, so the two share one inside and one outside'
+            elif f.kind == 'facing' and all(c.inside for c in f.members) and len({c.height for c in f.members}) == 1:
+                line = f'{m[0]} faces {m[1]}, and the two are partly coalesced'
+            elif f.kind == 'facing':
+                line = f'{m[0]} faces {m[1]}'
+            elif f.kind == 'triad':
+                line = f'{self._list(m)} are mutually closed, and linked in pairs both ways'
+            else:
+                continue
+            lines.append(within + line + '.')
+        pairs = [f.members for f in self.a.facings if f.kind == 'coalesced']
+        if len(pairs) == 2 and pairs[0][0] in (self.a.term[0].inside if len(self.a.term) == 1 else self.a.term):
+            # Campbell sets the pairs one above the other across the Perceptual Axis.
+            (one, two), (low, high) = pairs
+            mine, other = (two, one) if self.lead == 1 else (one, two)
+            lines.append(f'{self.name(mine.n)} lines up with {self.name(low.n)} on the subjective side of the '
+                         f'Perceptual Axis, and {self.name(other.n)} with {self.name(high.n)} on the objective side.')
+        chain = []
+        inner = self.a.term
+        while len(inner) == 1:
+            chain.append(inner[0].n)
+            inner = inner[0].inside
+        if not inner:
+            directs = [self.name(n) for n in reversed(chain)]
+            lines.append(f'{directs[0]} directs ' + ', which directs '.join(directs[1:]) + '.')
+        elif chain:
+            around = [self.name(n) for n in reversed(chain) if n not in where]
+            if around:
+                lines.append('All of this is within ' + ', within '.join(around) + '.')
+        return lines
+
+    def relation(self, r: Relation) -> str:
+        first, *rest = r.path
+        start = ROLES[self.names[first]][0]
+        if r.kind == 'coalescence':
+            return f'{self.name(first)} and {self.name(rest[0])} balance each other where they join. No direction is drawn'
+        if r.kind == 'bipolar':
+            pair = self._list([self.name(n) for n in sorted(r.path[-2:])])
+            return (f'{pair}, coalesced as one, share the inside and outside of {self.name(first)} and '
+                    f'{self.name(r.path[-3])}, and so join those two across {self.name(r.path[1])}')
+        if r.kind == 'transfer':
+            return f'{self.name(first)} assimilates {self.name(rest[-1])} by way of {self.name(rest[0])}'
+        crossed = rest if r.kind == 'projection' else rest[:-1]
+        end = 'projects outward on its own' if r.kind == 'projection' else ROLES[self.names[rest[-1]]][2]
+        if self.function == 5:
+            end = ACTS.get(end, end)
+        via = ', through ' + ', then '.join(ROLES[self.names[n]][1] for n in crossed) + ',' if crossed else ''
+        return f'{start}{via} {end}'
+
+    def relations(self) -> List[Tuple[str, str, str]]:
+        """(label, path, sentence) for every numbered relation."""
+        out = []
+        for r in self.a.relations:
+            if r.kind == 'identity' and len(self.a.images) < 3:    # he labels these only in 5T1-3
+                continue
+            both = ' <-> ' if r.kind in ('bipolar', 'coalescence') else ' -> '
+            path = both.join(map(str, r.path)) + (' -> D' if r.kind == 'projection' else '')
+            if r.kind == 'coalescence' and out and out[-1][1] == both.join(map(str, r.path[::-1])):
+                out[-1] = (f'{out[-1][0]}, {r.label}', *out[-1][1:])
+                continue
+            out.append((r.label, path, self.relation(r)))
+        return out
+
+    def notes(self) -> List[str]:
+        lines = []
+        inner = [f for f in self.a.facings if f.kind == 'coalesced']
+        if len(self.a.images) == 3:
+            pair = ' and '.join(self.name(c.n) for c in inner[0].members)
+            lines.append(f'{pair}, as one, relate from within each of the three closed centres.')
+        if len(self.a.images) == 1:
+            (a, b), = self.a.images
+            lines.append(f'A virtual image stands between {self.name(a)} and {self.name(b)}, beside {self.name(self.a.image_at)}.')
+        elif len(self.a.images) == 2:
+            (a, b), (_, c) = self.a.images
+            lines.append(f'A virtual image may stand between {self.name(a)}, which holds the pair, and {self.name(b)} with {self.name(c)}.')
+        elif self.a.images:
+            lines.append('A virtual image stands between each two of them: '
+                         + '; '.join(f'{self.name(a)} and {self.name(b)}' for a, b in self.a.images) + '.')
+        if self.function in UNIVERSAL:
+            return lines
+        ends = [r.label for r in self.a.relations if r.kind == 'whole' and r.path[-1] == self.lead]
+        extra = f', so {self._list(ends)} complete{"s" if len(ends) == 1 else ""} in {self.name(3 - self.lead)} instead' if ends else ''
+        mode = 'regenerative' if self.lead == 1 else 'expressive'
+        lines.append(f'In the {mode} mode (1) and (2) change places{extra}.')
+        return lines
+
+
+def main() -> None:
+    for text in sys.argv[1:] or ['((4)3)(1)(2)']:
+        w = Words(parse(text))
+        print(write(w.a.term))
+        for line in w.arrangement() + [f'{l}  {p}: {t}' for l, p, t in w.relations()] + w.notes():
+            print('  ' + line)
+
+
+if __name__ == '__main__':
+    main()

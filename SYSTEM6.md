@@ -159,6 +159,14 @@ There are three moves: **O** puts a term inside one more circle, **S** sets a lo
 
 The enneagrams never overlap, but only System 4 is all enneagram. The two terms left over in System 5 are bridges, `((()()) (()))` and `(((())) (()))`. After that, a term left over is O or S of one left over in the System before, or a new bridge.
 
+### The 20 terms of System 5
+
+[`docs/SYSTEM5_TERMS.md`](docs/SYSTEM5_TERMS.md) gives every System 5 term a code, a name, its two drawings and its relations. Campbell drew four of them. The others are worked out from those four and from his System 4.
+
+`torch_nnn/interfaces.py` works out which centres face each other in a nesting, and so which relational wholes (R) and projections (P) it has. `tools/term_diagrams.py` draws any System 2 to 5 term in his style.
+
+The labels used elsewhere on this page translate like this: `4O` is 5T4-1, with (5) round Term 4, and `4S` is 5T4-3, with (5) apart. The exception is `2S`. Its nesting is the one Campbell drew as T1-2. The two bridges `X1` and `X2` are 5T4-2 and 5T5-2.
+
 ### As atoms
 
 `atomspace/system6_terms.scm` holds the 48 terms as OpenCog Atomese, 363 atoms in all. Each term is a `ConceptNode "matula:<M>"` with its Matula number, bracket form, prime exponents, the partition its branches make, and the free tree it belongs to.
@@ -172,8 +180,10 @@ python3 -m torch_nnn.algebra                    # table of Systems 2 to 9
 python3 -m torch_nnn.simplex                    # bridges as splits, and the tetrahedron
 python3 -m torch_nnn.ngram                      # the enneagram for n = 2 to 8
 python3 -m torch_nnn.proliferation              # enneagrams of enneagrams, Systems 4 to 10
+python3 -m torch_nnn.system5_terms 5T1-2        # what a System 5 term does; no code gives all 20
+python3 tools/term_diagrams.py                  # redraw the System 5 terms
 python3 tools/ngram_figures.py                  # redraw the two figures above
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_atomese torch_nnn.test_proliferation   # checks against direct enumeration
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_term_diagrams   # checks against direct enumeration
 ```
 
 ## Running it
