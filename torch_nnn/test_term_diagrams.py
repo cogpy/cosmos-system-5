@@ -16,6 +16,7 @@ import term_diagrams as td  # noqa: E402
 import term_engine as te  # noqa: E402
 
 from .interfaces import NAMES, Words, analyse, centres, parse, regenerative  # noqa: E402
+from .system4_terms import ENTRIES as SYSTEM_4_ENTRIES  # noqa: E402
 from .system5_terms import ENTRIES, SYSTEM_4  # noqa: E402
 from .system6_terms import ENTRIES as SYSTEM_6  # noqa: E402
 from .system7_terms import ENTRIES as SYSTEM_7  # noqa: E402
@@ -84,7 +85,7 @@ def shapes(scene):
 
 
 class TestDrawings(unittest.TestCase):
-    saved = (('system5', ENTRIES, lambda e: e.name), ('system6', SYSTEM_6, lambda e: e.name), ('system7', SYSTEM_7, title))
+    saved = (('system4', SYSTEM_4_ENTRIES, lambda e: e.name), ('system5', ENTRIES, lambda e: e.name), ('system6', SYSTEM_6, lambda e: e.name), ('system7', SYSTEM_7, title))
 
     def every(self):
         for text in LOWER:

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Atlas of nested terms</title>
+<meta name="claude:search" content="A searchable atlas of the 1,197 ways to nest four to nine centres, after Robert Campbell's Systems. Look a term up by code, Matula number, words or brackets, see its two drawings and what it relates, and step to the terms next to it. White circles on a grey field beside a large black-and-white drawing. A catalogue of rooted trees.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#fff,#191919);--ink:light-dark(#111,#f1f1f1);--soft:light-dark(#555,#b9b9b9);--line:light-dark(#d9d9d9,#3b3b3b);--dark:light-dark(#5a5a5a,#383838);--go:light-dark(#0b47e0,#8fb0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Arial,Helvetica,"Liberation Sans",sans-serif;display:grid;grid-template-columns:clamp(256px,31vw,350px) minmax(0,1fr);overflow:hidden}
+a{color:var(--go)}
+button,input,select{font:inherit;color:inherit;border-radius:0}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+#find :focus-visible{outline-color:#fff}
+.hide{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+#find{background:var(--dark);color:#fff;display:flex;flex-direction:column;height:100%;overflow:hidden}
+#find header{padding:18px 16px 12px;display:grid;gap:10px}
+#find h1{font-size:22px;line-height:1.1;margin:0}
+#q{width:100%;height:46px;padding:0 12px;border:0;background:#fff;color:#111;font-size:17px}
+#q::placeholder{color:#666}
+.pick{display:flex;gap:4px}
+.pick label{flex:1;position:relative}
+.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pick span{display:grid;place-items:center;height:44px;border:1px solid #ffffff80}
+.pick input:checked+span{background:#fff;color:#111;font-weight:bold}
+.pick input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#find select{width:100%;height:44px;padding:0 6px;border:1px solid #ffffff80;background:var(--dark);color:#fff;font-size:16px}
+#told{margin:0;font-size:14px;min-height:1.5em}
+#list{list-style:none;margin:0;padding:0 0 24px;overflow-y:auto;flex:1;overscroll-behavior:contain}
+#list a{display:grid;grid-template-columns:60px minmax(0,1fr);gap:12px;align-items:center;padding:7px 16px;color:#fff;text-decoration:none;border-top:1px solid #ffffff2e}
+#list a:hover{background:#ffffff1f}
+#list a[aria-current]{background:#fff;color:#111}
+#list a[aria-current] .disc{background:var(--dark);border-radius:50%}
+#list b{display:block;font-size:16px;line-height:1.3}
+#list small{display:block;font-size:13px;line-height:1.35}
+.disc{display:block;width:100%;aspect-ratio:1}
+
+#term{height:100%;overflow-y:auto;overscroll-behavior:contain}
+.in{max-width:1080px;padding:0 clamp(16px,3vw,40px)}
+#back{display:none}
+#term h2{font-size:clamp(30px,4vw,46px);line-height:1.05;margin:26px 0 6px;font-weight:bold}
+#name{font-size:19px;line-height:1.35;margin:0 0 14px;max-width:44em}
+#facts{display:flex;flex-wrap:wrap;gap:4px 24px;margin:0;padding:0;list-style:none;color:var(--soft)}
+#facts b,#facts code{color:var(--ink)}
+code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+#sheet{margin:18px 0 0;background:#fff;border:1px solid var(--line);overflow:auto;display:grid}
+#sheet img{display:block;max-width:100%;height:auto;margin:auto}
+#sheet.full img{max-width:none}
+#under{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;margin-top:10px;min-height:44px;color:var(--soft);font-size:14px}
+#size{height:44px;padding:0 14px;border:1px solid var(--soft);background:none;color:var(--ink);cursor:pointer}
+#term h3{font-size:21px;line-height:1.2;margin:34px 0 8px}
+#term p{max-width:46em;margin:0 0 12px}
+#says{margin:16px 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+#says li{display:grid;grid-template-columns:62px minmax(0,190px) minmax(0,1fr);gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--line)}
+#says code{color:var(--soft)}
+#near{background:var(--dark);color:#fff;margin-top:38px;padding:1px 0 34px}
+#near p{color:#fff;font-size:15px}
+.by{display:grid;grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:18px 14px;margin:12px 0 0;padding:0;list-style:none}
+.by a{display:block;color:#fff;text-decoration:none;font-size:14px;line-height:1.3}
+.by a:hover b,.by a:focus-visible b{text-decoration:underline}
+.by .disc{margin-bottom:6px;max-width:124px}
+.by b{display:block;font-size:15px}
+#more,.more{margin-top:18px;height:44px;padding:0 16px;border:1px solid #fff;background:none;color:#fff;cursor:pointer}
+#rest{padding-bottom:60px}
+
+@media(max-width:699px){
+ html,body{height:auto}
+ body{display:block;overflow:visible}
+ #find,#term,#list{height:auto;overflow:visible}
+ #find{min-height:100vh}
+ #find header{position:sticky;top:0;background:var(--dark);z-index:1}
+ body.reading #find,body:not(.reading) #term{display:none}
+ #back{display:flex;align-items:center;height:48px;margin:0 -16px;padding:0 16px;background:var(--dark);color:#fff;position:sticky;top:0;z-index:1}
+}
+@media(max-width:1000px){
+ #says li{grid-template-columns:62px minmax(0,1fr)}
+ #says li>:last-child{grid-column:1/-1}
+}
+@media(prefers-reduced-motion:no-preference){#list a,.by a{transition:background .12s}}
+</style>
+</head>
+<body>
+<nav id="find" aria-label="Find a term">
+ <header>
+  <h1>Atlas of nested terms</h1>
+  <label class="hide" for="q">Find by code, number, words or brackets</label>
+  <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="8T3-3, 209, facing emotion, ((())())">
+  <div class="pick" role="radiogroup" aria-label="System" id="systems"></div>
+  <div class="two">
+   <label><span class="hide">Family</span><select id="family"><option value="">All families</option></select></label>
+   <label><span class="hide">Kind</span><select id="kind"><option value="">All kinds</option><option value="closed">Closed</option><option value="open">Open</option><option value="bridge">Bridges</option></select></label>
+  </div>
+  <p id="told" role="status">Loading 1,197 terms</p>
+ </header>
+ <ol id="list"></ol>
+</nav>
+<main id="term" tabindex="-1">
+ <div class="in">
+  <a id="back" href="#">Back to the list</a>
+  <h2 id="code"></h2>
+  <p id="name"></p>
+  <ul id="facts"></ul>
+  <div id="sheet"><img id="look" alt=""></div>
+  <div id="under"><span id="seen">Passive view on the left, active on the right.</span><button id="size" type="button">Full size</button></div>
+  <h3>What faces what</h3>
+  <p id="faces"></p>
+  <ul id="says"></ul>
+  <p id="notes"></p>
+ </div>
+ <section id="near" aria-label="Terms next to this one"><div class="in">
+  <h3 id="h-flip">One flip away</h3>
+  <p>Turn one of the outermost circles inside out: what it held is now outside, and all that was beside it is now inside.</p>
+  <ul class="by" id="flips"></ul>
+  <div id="downs"><h3 id="h-down">On its faces</h3>
+  <p>Rub out any one centre and one of these is left. With ×3, three of the centres leave the same one.</p>
+  <ul class="by" id="down"></ul></div>
+  <div id="ups"><h3 id="h-up">It is on a face of</h3>
+  <p>One more centre makes any of these.</p>
+  <ul class="by" id="up"></ul><button class="more" id="all" type="button"></button></div>
+ </div></section>
+ <div class="in" id="rest">
+  <h3>What each centre holds</h3>
+  <p id="holds"></p>
+  <div id="apl"><h3>In A Pattern Language</h3><p id="sequence"></p></div>
+  <h3>About these terms</h3>
+  <p>A term is a way of nesting centres, and there are 9, 20, 48, 115, 286 and 719 of them for four to nine centres. Systems 4 and 5 are Robert Campbell's, who drew all of System 4 and four terms of System 5. The rest carry his rules on. The nestings are certain. The numbers, names, relations and drawings from System 6 up are this project's.</p>
+  <p>To look one up by its shape, type brackets in any order, with or without numbers: <code>((())())</code> and <code>((1)(3(2)))</code> are the same term.</p>
+ </div>
+</main>
+<script src="terms.js"></script>
+<script>
+{
+const T = window.TERMS, $ = id => document.getElementById(id)
+const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';')
+const code = s => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>')
+const FAMILY = {9: 'Universal Hierarchy', 8: 'Balanced Response', 7: 'Quantized Memory', 6: 'Corporeal Body', 5: 'Physical Action', 4: 'Organized Input', 3: 'Idea Transference', 2: 'Idea Creation', 1: 'Perception of Need'}
+const KIND = {
+  closed: ['Closed', 'one centre is round all the others'],
+  open: ['Open', 'a centre stands alone, with nothing in it and nothing round it'],
+  bridge: ['Bridge', 'more than one part, and each holds something']}
+
+// The shape of a nesting, whatever the order and the numbers: sorted brackets, or null if they do not pair up.
+const shape = text => {
+  const open = [[]]
+  for (const c of text.replace(/[^()]/g, '')) {
+    if (c === '(') open.push([])
+    else {
+      if (open.length < 2) return null
+      const inside = open.pop()
+      open.at(-1).push('(' + inside.sort().join('') + ')')
+    }
+  }
+  return open.length === 1 ? open[0].sort().join('') : null
+}
+// Words with single spaces between and one in front, so that ' ab' finds what begins with ab.
+const plain = s => ' ' + s.toLowerCase().replace(/[^a-z0-9-]+/g, ' ').trim()
+const at = new Map(), byShape = new Map(), ups = T.map(() => [])
+T.forEach((t, i) => {
+  at.set(t.c, i)
+  byShape.set(shape(t.t), i)
+  for (const [j] of t.b) ups[j].push(i)
+  t.hay = plain(`${t.c} ${t.n} ${t.o} system ${t.s}`)
+  t.deep = plain(`${t.p ? t.p[1] : ''} ${t.a} ${t.r.map(r => r[2]).join(' ')} ${t.x} ${t.f} ${(t.q || []).map(q => q[1]).join(' ')}`)
+})
+const disc = t => {
+  let out = ''
+  for (let i = 0; i < t.d.length; i += 3) out += `<ellipse cx="${(t.d[i] * .92).toFixed(1)}" cy="${t.d[i + 1]}" rx="${(t.d[i + 2] * .92).toFixed(1)}" ry="${t.d[i + 2]}"/>`
+  return `<svg class="disc" viewBox="-100 -100 200 200" fill="#fff" stroke="#111" stroke-width="3" aria-hidden="true">${out}</svg>`
+}
+
+// --- finding
+const want = {q: '', s: '', k: '', o: ''}
+let found = [], shown = 0, now = -1
+const search = () => {
+  const q = want.q.trim().toLowerCase()
+  const kept = T.map((_, i) => i).filter(i => (!want.s || T[i].s == want.s) && (!want.k || T[i].k == want.k) && (!want.o || T[i].o === want.o))
+  const say = n => `${n.toLocaleString('en')} ${n === 1 ? 'term' : 'terms'}`
+  if (!q) return [kept, say(kept.length)]
+  if (/[()]/.test(q)) {
+    const s = shape(q)
+    if (s === null) return [[], 'The brackets do not pair up yet.']
+    const n = s.length / 2, i = byShape.get(s)
+    if (i === undefined) return [[], `That nesting has ${n} ${n === 1 ? 'centre' : 'centres'}. The atlas has those with 4 to 9.`]
+    return kept.includes(i) ? [[i], 'The term with this nesting'] : [[], `${T[i].c} has this nesting, but the filters leave it out.`]
+  }
+  if (/^\d+$/.test(q) && q.length > 1) {
+    const hit = kept.filter(i => T[i].m == q)
+    return [hit, hit.length ? 'The term with this Matula number' : `No term here has the Matula number ${q}.`]
+  }
+  if (/^\d?t\d?[\d-]*$/.test(q)) {
+    const hit = kept.filter(i => { const c = T[i].c.toLowerCase(); return c.startsWith(q) || (q[0] === 't' && c.replace(/^\d/, '').startsWith(q)) })
+    const first = hit.filter(i => T[i].c.toLowerCase() === q)
+    return [[...first, ...hit.filter(i => !first.includes(i))], say(hit.length)]
+  }
+  // First the words as they were typed, in the name and then in the description, then all of them anywhere.
+  const typed = ' ' + plain(q).trim(), words = typed.trim().split(' ').map(w => ' ' + w)
+  const tiers = [[], [], []]
+  for (const i of kept) {
+    const {hay, deep} = T[i], k = hay.includes(typed) ? 0 : deep.includes(typed) ? 1 : words.every(w => hay.includes(w) || deep.includes(w)) ? 2 : 3
+    if (k < 3) tiers[k].push(i)
+  }
+  const where = ['in the name', 'in the description', 'with the words apart']
+  const told = tiers.map((t, k) => t.length ? `${t.length.toLocaleString('en')} ${where[k]}` : '').filter(Boolean).join(', then ')
+  return [tiers.flat(), told ? `Terms: ${told}` : 'Nothing has all of these words.']
+}
+const row = i => `<li><a href="#${T[i].c}"${i === now ? ' aria-current="true"' : ''}>${disc(T[i])}<span><b>${T[i].c}</b><small>${esc(T[i].n)}</small></span></a></li>`
+const more = () => {
+  $('list').insertAdjacentHTML('beforeend', found.slice(shown, shown + 80).map(row).join(''))
+  shown = Math.min(shown + 80, found.length)
+}
+const list = () => {
+  const [hits, told] = search()
+  found = hits
+  shown = 0
+  $('list').innerHTML = ''
+  $('list').scrollTop = 0
+  $('told').textContent = told
+  more()
+  try { sessionStorage.atlas = JSON.stringify(want) } catch {}
+}
+const near = el => el.scrollHeight - el.scrollTop - el.clientHeight < 900
+$('list').addEventListener('scroll', () => { if (shown < found.length && near($('list'))) more() }, {passive: true})
+addEventListener('scroll', () => { if (shown < found.length && !document.body.classList.contains('reading') && near(document.scrollingElement)) more() }, {passive: true})
+
+// --- one term
+const files = new Map()
+const drawing = async t => {
+  if (!t.g) return `../figures/system${t.s}/${t.c}.svg`
+  if (!files.has(t.g)) files.set(t.g, fetch(`drawings/${t.g}.json`).then(r => { if (!r.ok) throw r; return r.json() }))
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent((await files.get(t.g))[t.c])
+}
+const card = (i, times) => `<li><a href="#${T[i].c}">${disc(T[i])}<b>${T[i].c}${times > 1 ? ` ×${times}` : ''}</b>${esc(T[i].n.split(', ')[0])}</a></li>`
+const show = async i => {
+  const t = now = i, x = T[i]
+  document.title = `${x.c} · Atlas of nested terms`
+  $('code').textContent = x.c
+  $('name').textContent = x.n
+  $('facts').innerHTML = [
+    `<b>${KIND[x.o][0]}</b>: ${KIND[x.o][1]}`,
+    `Nesting <code>${esc(x.t)}</code>`,
+    `Matula number <b>${x.m}</b>`,
+    x.p ? `Made from <a href="#${T[x.p[0]].c}">${T[x.p[0]].c}</a> ${esc(x.p[1])}` : '',
+    x.y ? esc(x.y) : ''].filter(Boolean).map(s => `<li>${s}</li>`).join('')
+  $('faces').textContent = x.a
+  $('says').hidden = !x.r.length
+  $('says').innerHTML = x.r.map(([l, p, s]) => `<li><b>${esc(l)}</b><code>${esc(p)}</code><span>${esc(s)}</span></li>`).join('')
+  $('notes').innerHTML = code(x.x)
+  $('flips').innerHTML = x.u.length ? x.u.map(j => card(j)).join('') : '<li>None: every flip gives this term again.</li>'
+  $('downs').hidden = !x.b.length
+  $('down').innerHTML = x.b.map(([j, n]) => card(j, n)).join('')
+  $('ups').hidden = !ups[i].length
+  const first = ups[i].length > 14 ? 12 : ups[i].length
+  $('up').innerHTML = ups[i].slice(0, first).map(j => card(j)).join('')
+  $('all').hidden = first === ups[i].length
+  $('all').textContent = `Show all ${ups[i].length}`
+  $('holds').textContent = x.f
+  $('apl').hidden = !x.q
+  $('sequence').textContent = x.q ? `Read by its own links, ${x.q.map(([n, s]) => `sequence ${n}, “${s}”,`).join(' and ')} nests this way.` : ''
+  for (const a of document.querySelectorAll('#list [aria-current]')) a.removeAttribute('aria-current')
+  const mine = document.querySelector(`#list a[href="#${x.c}"]`)
+  if (mine) { mine.setAttribute('aria-current', 'true'); if (innerWidth > 699) mine.scrollIntoView({block: 'nearest'}) }
+  $('term').scrollTop = 0
+  $('look').alt = `Passive and active view of ${x.c}, ${x.n}`
+  $('seen').textContent = 'Passive view on the left, active on the right.'
+  $('look').style.opacity = .25
+  try {
+    const src = await drawing(x)
+    if (now === t) $('look').src = src
+  } catch {
+    if (now === t) { files.delete(x.g); $('look').removeAttribute('src'); $('seen').textContent = 'The drawing did not load. Choose the term again to retry.' }
+  }
+}
+$('look').onload = () => { $('look').style.opacity = 1 }
+$('look').onerror = () => { if ($('look').getAttribute('src')) $('seen').textContent = 'The drawing did not load.' }
+$('size').onclick = $('look').onclick = () => { $('size').textContent = $('sheet').classList.toggle('full') ? 'Fit to the page' : 'Full size' }
+$('all').onclick = () => { $('up').innerHTML = ups[now].map(j => card(j)).join(''); $('all').hidden = true }
+
+let kept = 0
+const go = () => {
+  const i = at.get(location.hash.slice(1).toUpperCase())
+  const reading = i !== undefined
+  if (reading && !document.body.classList.contains('reading')) kept = scrollY
+  document.body.classList.toggle('reading', reading)
+  show(reading ? i : now < 0 ? at.get('8T3-3-3-2-5') : now)
+  if (innerWidth < 700) scrollTo(0, reading ? 0 : kept)
+}
+addEventListener('hashchange', go)
+
+// --- controls
+$('systems').innerHTML = ['', 4, 5, 6, 7, 8, 9].map(s => `<label><input type="radio" name="system" id="s${s || 'all'}" value="${s}"><span>${s || 'All'}</span></label>`).join('')
+$('family').insertAdjacentHTML('beforeend', [9, 8, 7, 6, 5, 4, 3, 2, 1].map(k => `<option value="${k}">T${k} ${FAMILY[k]}</option>`).join(''))
+try { Object.assign(want, JSON.parse(sessionStorage.atlas || '{}')) } catch {}
+$('q').value = want.q
+$('family').value = want.k
+$('kind').value = want.o
+$('s' + (want.s || 'all')).checked = true
+$('q').oninput = e => { want.q = e.target.value; list() }
+$('systems').onchange = e => { want.s = e.target.value; list() }
+$('family').onchange = e => { want.k = e.target.value; list() }
+$('kind').onchange = e => { want.o = e.target.value; list() }
+$('q').onkeydown = e => { if (e.key === 'Enter' && found.length) location.hash = T[found[0]].c }
+addEventListener('keydown', e => {
+  if (e.key === '/' && !/INPUT|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); $('q').focus() }
+  const step = {ArrowDown: 1, ArrowUp: -1}[e.key], here = document.activeElement
+  if (step && (here === $('q') || here.closest?.('#list')) && found.length) {
+    e.preventDefault()
+    const j = found.indexOf(now) + step
+    if (j < 0 || j >= found.length) return
+    while (j >= shown) more()
+    location.hash = T[found[j]].c
+  }
+})
+list()
+go()
+}
+</script>
+</body>
+</html>

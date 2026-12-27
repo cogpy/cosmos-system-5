@@ -1,0 +1,80 @@
+"""python -m unittest torch_nnn.test_atlas"""
+
+import json
+import re
+import shutil
+import subprocess
+import tempfile
+import unittest
+from collections import Counter
+from pathlib import Path
+
+from .atlas import DOCS, build, data, every, group, rows
+from .interfaces import matula
+
+PAGE = (DOCS / 'atlas' / 'index.html').read_text(encoding='utf-8')
+
+
+class TestAtlas(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.terms = every()
+        cls.rows = rows(cls.terms)
+
+    def test_every_term_of_six_systems(self):
+        self.assertEqual(Counter(t.system for t in self.terms), {4: 9, 5: 20, 6: 48, 7: 115, 8: 286, 9: 719})
+        self.assertEqual(len({t.code for t in self.terms}), 1197)
+        self.assertEqual(len({matula(t.term) for t in self.terms}), 1197)
+        self.assertIn('1,197', PAGE)
+
+    def test_data_is_current(self):
+        self.assertEqual(data(), (DOCS / 'atlas' / 'terms.js').read_text(encoding='utf-8'))
+
+    def test_steps_lead_back(self):
+        """A flip can be undone, and every face is a term one centre smaller, one for each centre."""
+        for i, r in enumerate(self.rows):
+            for j in r['u']:
+                self.assertIn(i, self.rows[j]['u'], r['c'])
+                self.assertEqual(self.rows[j]['s'], r['s'])
+            self.assertEqual(sum(k for _, k in r['b']), r['s'] if r['s'] > 4 else 0, r['c'])
+            self.assertTrue(all(self.rows[j]['s'] == r['s'] - 1 for j, _ in r['b']), r['c'])
+            if 'p' in r:
+                self.assertIn(r['p'][0], [j for j, _ in r['b']], f"{r['c']}: what it is made from is on a face of it")
+
+    def test_circles(self):
+        for r in self.rows:
+            self.assertEqual(len(r['d']), 3 * r['s'], r['c'])
+            for x, y, size in zip(*[iter(r['d'])] * 3):
+                self.assertLess((x * x + y * y) ** .5 + size, 101, r['c'])
+
+    def test_every_drawing_is_there(self):
+        for t in self.terms:
+            self.assertTrue((DOCS / 'figures' / f'system{t.system}' / f'{t.code}.svg').is_file(), t.code)
+
+    def test_page_needs_nothing_from_elsewhere(self):
+        self.assertEqual(re.findall(r'(?:src|href)="(?:https?:)?//', PAGE), [])
+
+    def test_website(self):
+        self.assertLessEqual(max(Counter(map(group, self.terms)).values()), 48)
+        with tempfile.TemporaryDirectory() as folder:
+            build(Path(folder))
+            found = {}
+            for f in (Path(folder) / 'drawings').iterdir():
+                found.update({code: f.stem for code in json.loads(f.read_text(encoding='utf-8'))})
+            self.assertEqual(found, {t.code: group(t) for t in self.terms})
+            self.assertIn('"g":"9T4-closed"', (Path(folder) / 'terms.js').read_text(encoding='utf-8'))
+
+    @unittest.skipUnless(shutil.which('node'), 'needs node')
+    def test_a_nesting_is_found_in_any_order(self):
+        """Runs the page's own function on every nesting, turned round and without its numbers."""
+        shape = re.search(r'const shape = text => \{.*?\n\}\n', PAGE, re.S)[0]
+        said = subprocess.run(['node', '-e', shape + '''
+            const turn = s => [...s].reverse().map(c => c === '(' ? ')' : c === ')' ? '(' : '').join('')
+            const all = JSON.parse(require('fs').readFileSync(0, 'utf8'))
+            console.log(JSON.stringify([new Set(all.map(shape)).size, all.every(t => shape(t) === shape(turn(t))), shape('(()'), shape('())(')]))'''],
+                              input=json.dumps([r['t'] for r in self.rows]), capture_output=True, text=True, check=True).stdout
+        self.assertEqual(json.loads(said), [1197, True, None, None])
+
+
+if __name__ == '__main__':
+    unittest.main()
