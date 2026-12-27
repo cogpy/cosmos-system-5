@@ -75,7 +75,7 @@ The DNA 384 table has the same frame: 64 conditions of six marks and 192 pairs t
 
 ## Systems 5 to 9
 
-`python3 -m torch_nnn.faces 6T4-2-2` defines any term of Systems 4 to 9 in the same way. All of them are written out for [System 7](SYSTEM7_TERMS.md), [System 8](SYSTEM8_TERMS.md) and [System 9](SYSTEM9_TERMS.md). For System 5:
+`python3 -m torch_nnn.faces 6T4-2-2` defines any term of Systems 4 to 10 in the same way. All of them are written out for [System 7](SYSTEM7_TERMS.md), [System 8](SYSTEM8_TERMS.md), [System 9](SYSTEM9_TERMS.md) and [System 10](SYSTEM10_TERMS.md). For System 5:
 
 <<FIVE>>
 '''

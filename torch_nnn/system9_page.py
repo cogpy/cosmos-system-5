@@ -38,7 +38,7 @@ The new centre breaks out at 2 and pushes the others down, as at every step.
 
 "The creative process" is Campbell's name for the whole cycle. Giving it to this centre is this project's proposal. Nothing but the wording depends on it. To change it, change `NAMES[9]` in `torch_nnn/interfaces.py` and write these pages again.
 
-This closes the second group of three. If the pattern holds, System 10 begins with a new type.
+This closes the second group of three. [System 10](SYSTEM10_TERMS.md) begins the next with a new type, Archetypal Knowledge.
 
 ## The codes
 

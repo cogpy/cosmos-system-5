@@ -45,7 +45,7 @@ class TestFaces(unittest.TestCase):
     def test_definitions(self):
         self.assertEqual(define(TERMS['T7'][0]), 'Idea holds the whole. Knowledge holds the face it makes with Routine and Form. '
                                                  'Routine and Form hold only themselves.')
-        self.assertEqual(len({define(t) for t, _ in TERMS.values()}), 9 + 20 + 48 + 115 + 286 + 719)
+        self.assertEqual(len({define(t) for t, _ in TERMS.values()}), 9 + 20 + 48 + 115 + 286 + 719 + 1842)
 
 
 class TestLaw(unittest.TestCase):

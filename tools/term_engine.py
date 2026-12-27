@@ -820,7 +820,7 @@ class Scene:
         fan = 1 if down else max(1, 33 / near)                # they spread once they are out, so that each letter has its own height
         for i, ln in enumerate(gone):
             y = r.lanes.get(ln, 0)
-            far = 64 + (40 if down and i % 2 else 0)
+            far = 64 + (40 * (i % (2 if near >= 18 else 3)) if down else 0)     # letters side by side need rows
             if ln is None:                                    # Universal Hierarchy: one line, and he gives it no letter
                 for j in range(last):
                     d.line(r.frame.at(r.eye(j) - 24, 0), r.frame.at(r.near(j + 1), 0), size=.8)
@@ -833,11 +833,14 @@ class Scene:
 
     def dark(self, places: List[Point]) -> None:
         """D, where the light has gone out to. The first of these places with nothing on it, or the clearest."""
-        def clear(p: Point) -> float:
+        def clear(p: Point, enough: float = 56.0) -> float:
             line = min((math.dist(p, q) for q in self.tracks), default=99.0)
             word = min((math.dist(p, q) for q in self.spots), default=99.0)
-            return min(line, 26.0) + min(word, 56.0)
+            return min(line, 26.0) + min(word, enough)
         best = max(places, key=lambda p: (round(clear(p)), -places.index(p)))
+        if min((math.dist(best, q) for q in self.spots), default=99.0) < 57:       # it would touch a label: farther off, if it can
+            x, y = best
+            best = max((best, *places, *((x + a, y + b) for a in (0, -46, 46) for b in (0, -46, 46))), key=lambda p: round(clear(p, 70.0)))
         self.spots.append(best)
         self.d.level(*best, 'D')
 

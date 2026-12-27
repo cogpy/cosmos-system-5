@@ -46,7 +46,7 @@ The first four are the rule of Systems 6 and 7. By themselves they reach <<FOUR>
 
 <<NEW>>
 
-With them the rule also reaches all 719 terms of [System 9](SYSTEM9_TERMS.md). It is not the last word: for System 10 it gives 1,841 of 1,842.
+With them the rule also reaches all 719 terms of [System 9](SYSTEM9_TERMS.md). It is not the last word: for [System 10](SYSTEM10_TERMS.md) it gives 1,841 of 1,842, and one more place is needed.
 
 ### What the four have in common
 

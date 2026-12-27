@@ -37,6 +37,7 @@ The sequence sys(n) = A000081(n+1) counts trees by node count.
 """
 
 from __future__ import annotations
+from bisect import bisect_left
 from typing import List, Tuple, Optional, Iterator, Dict, Set
 from dataclasses import dataclass, field
 from functools import lru_cache
@@ -45,7 +46,22 @@ import math
 
 # Prime utilities
 
-@lru_cache(maxsize=10000)
+_PRIMES: List[int] = [2, 3, 5, 7, 11, 13]     # every prime up to _reach, in order
+_reach = 16
+
+
+def _sieve(limit: int) -> None:
+    """Finds the primes up to limit, or up to twice as far as before if that is more."""
+    global _reach
+    _reach = max(limit, 2 * _reach)
+    marks = bytearray([1]) * (_reach + 1)
+    marks[0] = marks[1] = 0
+    for p in range(2, math.isqrt(_reach) + 1):
+        if marks[p]:
+            marks[p * p::p] = bytes(len(range(p * p, _reach + 1, p)))
+    _PRIMES[:] = [n for n, prime in enumerate(marks) if prime]
+
+
 def nth_prime(n: int) -> int:
     """
     Return the n-th prime number (1-indexed).
@@ -53,57 +69,22 @@ def nth_prime(n: int) -> int:
     """
     if n < 1:
         raise ValueError("Prime index must be >= 1")
-
-    if n == 1:
-        return 2
-
-    # Sieve for finding primes
-    primes = [2]
-    candidate = 3
-
-    while len(primes) < n:
-        is_prime = True
-        sqrt_candidate = int(math.sqrt(candidate)) + 1
-        for p in primes:
-            if p > sqrt_candidate:
-                break
-            if candidate % p == 0:
-                is_prime = False
-                break
-        if is_prime:
-            primes.append(candidate)
-        candidate += 2
-
-    return primes[n - 1]
+    while len(_PRIMES) < n:
+        _sieve(0)
+    return _PRIMES[n - 1]
 
 
-@lru_cache(maxsize=10000)
 def prime_index(p: int) -> int:
     """
     Return the index of prime p (1-indexed).
     If p=2, return 1. If p=3, return 2. etc.
     """
-    if p < 2:
+    if p > _reach:
+        _sieve(p)
+    i = bisect_left(_PRIMES, p)
+    if i == len(_PRIMES) or _PRIMES[i] != p:
         raise ValueError(f"{p} is not prime")
-
-    if p == 2:
-        return 1
-
-    # Count primes up to p
-    count = 1  # for 2
-    for candidate in range(3, p + 1, 2):
-        is_prime = True
-        sqrt_candidate = int(math.sqrt(candidate)) + 1
-        for divisor in range(3, sqrt_candidate, 2):
-            if candidate % divisor == 0:
-                is_prime = False
-                break
-        if is_prime:
-            count += 1
-            if candidate == p:
-                return count
-
-    raise ValueError(f"{p} is not prime")
+    return i + 1
 
 
 def is_prime(n: int) -> bool:

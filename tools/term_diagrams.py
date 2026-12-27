@@ -199,7 +199,7 @@ def passive(term: Term) -> Drawing:
         d.add(f'<ellipse cx="{n(x * SLIM * k)}" cy="{n(y * k)}" rx="{n(c.r * SLIM * k)}" ry="{n(c.r * k)}" fill="#fff" stroke="#000" stroke-width="1.8"/>', 1)
         for i in c.inside:
             draw(i, x + i.x, y + i.y)
-        d.add(f'<text x="{n((x + c.at[0]) * SLIM * k)}" y="{n((y + c.at[1] + 10.5) * k)}" text-anchor="middle" font-size="{n(30 * k)}" {FONT}>{c.label}</text>', 2)
+        d.add(f'<text x="{n((x + c.at[0]) * SLIM * k)}" y="{n((y + c.at[1] + 10.5) * k)}" text-anchor="middle" font-size="{n((30 if len(c.label) < 2 else 25) * k)}" {FONT}>{c.label}</text>', 2)
     if len(term) == 1:                                       # everything is in one circle: D is only the dark ring around it
         whole = disc(term[0])
         r = whole.r + 24
