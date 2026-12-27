@@ -85,8 +85,9 @@ class Drawing:
             self.text(x, y, 'L', 36, sub)
 
     def number(self, x: float, y: float, k: int) -> None:
-        self.add(f'<ellipse cx="{n(x)}" cy="{n(y)}" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/>'
-                 f'<text x="{n(x)}" y="{n(y + 12.5)}" text-anchor="middle" font-size="35" {FONT}>{k}</text>', 5)
+        rx, size = (19.5, 35) if k < 10 else (24, 32)
+        self.add(f'<ellipse cx="{n(x)}" cy="{n(y)}" rx="{n(rx)}" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/>'
+                 f'<text x="{n(x)}" y="{n(y + 12.5)}" text-anchor="middle" font-size="{size}" {FONT}>{k}</text>', 5)
         self.reach((x - 18, y - 25), (x + 18, y + 25))
 
     def tag(self, x: float, y: float, label: str) -> None:

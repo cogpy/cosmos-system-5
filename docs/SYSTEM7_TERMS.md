@@ -40,6 +40,7 @@ They need a rule for how centres that share a space face each other, and Campbel
 |---|---|---|---|
 | Knowledge | System 4 | System 5: Conscious, Emotional | System 6: Conceptual, Somatic, Emotional |
 | Virtual Knowledge | System 7 | [System 8](SYSTEM8_TERMS.md): Civic, Role | [System 9](SYSTEM9_TERMS.md): Creative, Civic, Role |
+| Archetypal Knowledge | [System 10](SYSTEM10_TERMS.md) | | |
 
 The recurrence is his. The names from System 6 on, and reading the recurrence as types of knowledge, are this project's.
 

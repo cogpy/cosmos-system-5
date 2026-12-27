@@ -35,6 +35,7 @@ They need a rule for how centres that share a space face each other, and Campbel
 |---|---|---|---|
 | Knowledge | System 4 | System 5: Conscious, Emotional | System 6: Conceptual, Somatic, Emotional |
 | Virtual Knowledge | System 7 | [System 8](SYSTEM8_TERMS.md): Civic, Role | [System 9](SYSTEM9_TERMS.md): Creative, Civic, Role |
+| Archetypal Knowledge | [System 10](SYSTEM10_TERMS.md) | | |
 
 The recurrence is his. The names from System 6 on, and reading the recurrence as types of knowledge, are this project's.
 
@@ -117,7 +118,7 @@ def counting() -> str:
 
 
 def families(entries: Sequence[Entry]) -> str:
-    system = entries[0].code[0]
+    system = entries[0].code.split('T')[0]
     out = ['| Family | Codes | Terms |', '|---|---|---:|']
     for k in range(9, 0, -1):
         out.append(f"| [{FUNCTION[k]}](system{system}/T{k}.md) | {system}T{k} | {sum(e.function == k for e in entries)} |")
@@ -127,7 +128,7 @@ def families(entries: Sequence[Entry]) -> str:
 def describe(e: Entry, name: str, where: str) -> str:
     """One term with its drawing, how its centres face each other, and what it relates."""
     w = Words(e.term, 1, e.function)
-    system = e.code[0]
+    system = e.code.split('T')[0]
     lines = [f'### {e.code} {name}', '', f'![{e.code}](../figures/system{system}/{e.code}.svg)', '',
              f'`{write(e.term)}`: {e.before} with Form({system}) {where}.', '', ' '.join(w.arrangement()), '']
     said = w.relations()
@@ -150,7 +151,7 @@ FAMILY = '''# System <<SYSTEM>>: the <<NAME>> family
 
 def family_pages(entries: Sequence[Entry], name: Callable[[Entry], str], where: Dict[int, str], parts: str) -> Dict[str, str]:
     """A page for each family, by its path in docs."""
-    system, out = entries[0].code[0], {}
+    system, out = entries[0].code.split('T')[0], {}
     for k in range(9, 0, -1):
         found = [e for e in entries if e.function == k]
         out[f'system{system}/T{k}.md'] = fill(FAMILY, {

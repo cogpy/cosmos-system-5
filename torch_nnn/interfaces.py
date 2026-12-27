@@ -311,6 +311,9 @@ NAMES: Dict[int, Dict[int, str]] = {
     # And in three. See docs/SYSTEM9_TERMS.md.
     9: {1: 'Host Idea', 2: 'Creative Knowledge', 3: 'Civic Knowledge', 4: 'Role Knowledge', 5: 'Conceptual Knowledge',
         6: 'Somatic Knowledge', 7: 'Emotional Knowledge', 8: 'Routines', 9: 'Behavioral Form'},
+    # A third type of knowledge. See docs/SYSTEM10_TERMS.md.
+    10: {1: 'Host Idea', 2: 'Archetypal Knowledge', 3: 'Creative Knowledge', 4: 'Civic Knowledge', 5: 'Role Knowledge',
+         6: 'Conceptual Knowledge', 7: 'Somatic Knowledge', 8: 'Emotional Knowledge', 9: 'Routines', 10: 'Behavioral Form'},
 }
 
 # What a centre is where a circuit starts, where it passes through, and where it completes.
@@ -318,6 +321,7 @@ ROLES: Dict[str, Tuple[str, str, str]] = {
     'Idea': ('the idea', 'the idea', 'becomes an idea'),
     'Host Idea': ('the Host person', "the Host's idea", "becomes the Host's idea"),
     'Knowledge': ('what is known', 'what is known', 'registers in what is known'),
+    'Archetypal Knowledge': ('what every case is a case of', 'the archetype', 'joins the archetype'),
     'Creative Knowledge': ('what is being made', 'the making', 'enters into the making'),
     'Civic Knowledge': ('the shared world', 'the shared world', 'becomes part of the shared world'),
     'Role Knowledge': ('the part one would play', "one's part", "becomes one's part"),

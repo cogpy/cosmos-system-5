@@ -26,14 +26,17 @@ import sys
 from pathlib import Path
 from typing import Dict, List, NamedTuple, Sequence, Tuple
 
-from .interfaces import Centre, Term, centres, matula, write
+from .interfaces import NAMES, Centre, Term, centres, matula, write
 from .system5_terms import FUNCTION
 from .system6_terms import ENTRIES as SYSTEM_6
 from .system6_terms import FORM
 
 PLACE = {1: 'round everything', 2: 'inside Routines(6)', 3: 'apart', 4: 'beside Routines(6), inside (5)'}
-# The kinds of knowledge in a name, in the order they come before Routines and Form.
-FACULTIES = ('Thought', 'Senses', 'Emotion')
+# What the centres are called inside the name of a term, and with the article where one is needed.
+SHORT = {'Host Idea': 'Idea', 'Archetypal Knowledge': 'Archetype', 'Creative Knowledge': 'Making', 'Civic Knowledge': 'World', 'Role Knowledge': 'Role',
+         'Virtual Knowledge': 'Will', 'Conceptual Knowledge': 'Thought', 'Somatic Knowledge': 'Senses', 'Emotional Knowledge': 'Emotion',
+         'Routines': 'Routines', 'Behavioral Form': 'Form'}
+ARTICLE = {'Senses': 'the Senses', 'Role': 'a Role'}
 
 
 class Entry(NamedTuple):
@@ -62,7 +65,8 @@ def carry_on(previous: Sequence[Tuple[str, Term]], elsewhere: bool = False) -> L
 
     The last centre is Form and the one before it Routines. This is the rule of system6_terms, for
     any System. With elsewhere, Form can also go into a branch that Routines is not in: 5 inside an
-    innermost centre there, 6 beside it. Those come last, so they only fill what is still missing.
+    innermost centre there, 6 beside it. Or it can go inside another innermost centre of the branch
+    that Routines is in, which is 7. Those come last, so they only fill what is still missing.
     """
     out: List[Tuple[str, int, Term]] = []
     seen = set()
@@ -95,12 +99,18 @@ def carry_on(previous: Sequence[Tuple[str, Term]], elsewhere: bool = False) -> L
                     take(code, 5, put(t, form, n))
                     if n in over:
                         take(code, 6, put(t, form, over[n]))
+    for code, t in previous if elsewhere else ():
+        for branch in t:
+            there = list(centres((branch,)))
+            if any(c.n == routines for c in there):
+                for n in sorted(c.n for c in there if not c.inside and c.n != routines):
+                    take(code, 7, put(t, form, n))
     order = [code for code, _ in previous]
     return sorted(out, key=lambda e: (e[1], order.index(e[0])))
 
 
 def entries(system: int, found: Sequence[Tuple[str, int, Term]]) -> List[Entry]:
-    return [Entry(f'{system}{before[1:]}-{where}', int(before[2]), before, where, term) for before, where, term in found]
+    return [Entry(f"{system}T{before.split('T')[1]}-{where}", int(before.split('T')[1].split('-')[0]), before, where, term) for before, where, term in found]
 
 
 ENTRIES: List[Entry] = entries(7, carry_on([(e.code, e.term) for e in SYSTEM_6]))
@@ -112,15 +122,15 @@ def title(e: Entry) -> str:
     A name in the way of System 6, for any System from here on: the System 4 term, then where each
     centre from (5) on is, seen from the one before it. Routines and Form are always the last two.
     """
-    system = int(e.code[0])
-    short = {1: 'Idea', **dict(zip(range(system - 1, 0, -1), ('Routines', *reversed(FACULTIES)))), system: 'Form'}
+    system = int(e.code.split('T')[0])
+    short = {n: SHORT[name] for n, name in NAMES[system].items()}
     out = [e.name]
     for n, place in zip(range(5, system + 1), map(int, e.code.split('-')[1:])):
-        the = 'the Senses' if short[n] == 'Senses' else short[n]
+        the = ARTICLE.get(short[n], short[n])
         holder = next((c for c in centres(e.term) if any(x.n == n for x in c.inside)), None)
         if place == 4:
             out.append(f'{short[n - 1]} and {short[n]} Side by Side')
-        elif place == 5:
+        elif place in (5, 7):
             out.append(f"{short[holder.n]} {'Filled by Form' if n == system else f'Drawing on {the}'}")
         elif place == 6:
             out.append(f'{short[min(x.n for x in holder.inside if x.n != n)]} and {short[n]} Side by Side')

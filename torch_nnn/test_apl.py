@@ -48,14 +48,14 @@ class TestTerms(unittest.TestCase):
 
     def test_small_sequences_have_a_name(self):
         for g in GROUPS:
-            if 4 <= len(g.patterns) <= 9:
+            if 4 <= len(g.patterns) <= 10:
                 self.assertTrue(all(m in CODES for m in shapes(g.patterns)), g.heading)
 
     def test_the_seven_with_seven_patterns(self):
         found = {g.number: CODES[matula(term(g.patterns))] for g in GROUPS if len(g.patterns) == 7}
         self.assertEqual({n: code for n, (code, _) in found.items()}, {
             6: '7T3-3-3-3', 7: '7T7-1-1-3', 14: '7T3-1-3-3', 22: '7T7-3-2-1', 27: '7T8-1-3-3', 31: '7T5-1-3-1', 33: '7T3-3-3-3'})
-        self.assertTrue(all(name.endswith(' family') for _, name in found.values()))
+        self.assertEqual(found[22][1], 'Quantized Memory, Facing Emotion, Drawing on Routines, Within the Body')
         self.assertEqual([len(shapes(GROUPS[n - 1].patterns)) for n in (6, 33)], [1, 1])      # the links allow no other
 
     def test_the_seven_with_eight_patterns(self):
@@ -66,6 +66,10 @@ class TestTerms(unittest.TestCase):
     def test_the_five_with_nine_patterns(self):
         self.assertEqual({g.number: CODES[matula(term(g.patterns))][0] for g in GROUPS if len(g.patterns) == 9}, {
             10: '9T3-1-1-1-1-3', 11: '9T8-3-2-2-4-3', 16: '9T5-3-1-1-3-1', 18: '9T5-2-2-3-3-2', 20: '9T9-1-1-1-3-1'})
+
+    def test_the_three_with_ten_patterns(self):
+        self.assertEqual({g.number: CODES[matula(term(g.patterns))][0] for g in GROUPS if len(g.patterns) == 10}, {
+            21: '10T5-2-1-1-3-3-3', 24: '10T4-2-2-3-2-1-1', 25: '10T8-1-1-1-1-3-2'})
 
     def test_closed_is_settled_by_the_links(self):
         """One top makes every choice closed, and more than one makes none closed."""

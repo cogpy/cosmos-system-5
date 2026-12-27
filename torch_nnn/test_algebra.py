@@ -7,7 +7,7 @@ from .algebra import (
     TRIADS, UNITS, ZERO_DIVISORS, address, automorphisms, bridges, free_trees, heatmap, j_fraction, kind,
     nested_partitions, self_other_pairs, trees,
 )
-from .matula import MatulaNode, MatulaTree, enumerate_matula_trees, nth_prime
+from .matula import MatulaTree, enumerate_matula_trees, is_prime, nth_prime, prime_index
 
 SHAPES = {n: [t.matula for t in enumerate_matula_trees(n)] for n in range(1, 10)}
 
@@ -35,6 +35,15 @@ def rooted_at(adj, v, parent=None):
 
 
 class AlgebraTest(unittest.TestCase):
+    def test_primes_by_number(self):
+        primes = [n for n in range(2000) if is_prime(n)]
+        self.assertEqual([nth_prime(i) for i in range(1, len(primes) + 1)], primes)
+        self.assertEqual([prime_index(p) for p in primes], list(range(1, len(primes) + 1)))
+        self.assertEqual((nth_prime(52711), prime_index(648391)), (648391, 52711))     # the chains of nine and ten centres
+        for n in (-1, 0, 1, 4, 648390):
+            with self.assertRaises(ValueError):
+                prime_index(n)
+
     def test_kinds_are_counted_by_the_series(self):
         t, b = trees(9), bridges(9)
         for n in range(3, 10):
