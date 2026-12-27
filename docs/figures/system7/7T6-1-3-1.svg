@@ -126,13 +126,13 @@
 <path d="M-669.5,-378.8 C-669.5,-378.8 -694.2,-425.8 -694.2,-425.8 C-699.3,-435.6 -694.5,-443.6 -683.5,-443.6 C-683.5,-443.6 -440,-443.6 -440,-443.6" fill="none" stroke="#000" stroke-width="3.4"/>
 <path d="M-440,-443.6 C-380,-443.6 -380,-441.6 -320,-441.6" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(-320 -441.6) rotate(0.2)" d="M0,0 L-28.8,-10.4 L-20.8,0 L-28.8,10.4 Z" fill="#000"/>
-<path d="M39,-90.3 C39,-90.3 39,64 39,64" fill="none" stroke="#000" stroke-width="3.4"/>
+<path d="M39,-90.3 C39,-75.3 39,-25.7 39,-0 C39,25.7 39,53.3 39,64" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(39 64) rotate(90)" d="M0,0 L-32.4,-11.7 L-23.4,0 L-32.4,11.7 Z" fill="#000"/>
-<path d="M13,-90.3 C13,-90.3 13,104 13,104" fill="none" stroke="#000" stroke-width="3.4"/>
+<path d="M13,-90.3 C13,-75.3 13,-32.4 13,-0 C13,32.4 13,86.7 13,104" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(13 104) rotate(90)" d="M0,0 L-32.4,-11.7 L-23.4,0 L-32.4,11.7 Z" fill="#000"/>
-<path d="M-13,-90.3 C-13,-90.3 -13,64 -13,64" fill="none" stroke="#000" stroke-width="3.4"/>
+<path d="M-13,-90.3 C-13,-75.3 -13,-25.7 -13,0 C-13,25.7 -13,53.3 -13,64" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(-13 64) rotate(90)" d="M0,0 L-32.4,-11.7 L-23.4,0 L-32.4,11.7 Z" fill="#000"/>
-<path d="M-39,-90.3 C-39,-90.3 -39,104 -39,104" fill="none" stroke="#000" stroke-width="3.4"/>
+<path d="M-39,-90.3 C-39,-75.3 -39,-32.4 -39,0 C-39,32.4 -39,86.7 -39,104" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(-39 104) rotate(90)" d="M0,0 L-32.4,-11.7 L-23.4,0 L-32.4,11.7 Z" fill="#000"/>
 <ellipse cx="87.1" cy="-105.3" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="87.1" y="-92.8" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">7</text>
 <ellipse cx="165.3" cy="-416.5" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="165.3" y="-404" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">6</text>

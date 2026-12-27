@@ -7,12 +7,12 @@ from pathlib import Path
 from .algebra import kind
 from .faces import CODES, below, define, held
 from .flips import flips, terms
-from .interfaces import NAMES, centres, matula
+from .interfaces import NAMES, Words, analyse, centres, groups, matula, write
 from .system6_terms import ENTRIES as SYSTEM_6
 from .system7_terms import ENTRIES as SYSTEM_7
 from .system7_terms import TERMS_7, carry_on
-from .system8_page import page
-from .system8_terms import ENTRIES, TERMS_8
+from .system8_page import depth, pages
+from .system8_terms import ENTRIES, TERMS_8, title
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -69,8 +69,45 @@ class TestTable(unittest.TestCase):
         self.assertEqual(NAMES[8], {1: NAMES[7][1], 2: 'Civic Knowledge', 3: 'Role Knowledge', **{n + 1: NAMES[7][n] for n in range(3, 8)}})
         self.assertEqual(NAMES[7][2], 'Virtual Knowledge')
 
-    def test_page_is_current(self):
-        self.assertEqual(page(), (ROOT / 'docs' / 'SYSTEM8_TERMS.md').read_text(encoding='utf-8'))
+    def test_every_term_has_a_name_of_its_own(self):
+        self.assertEqual(len({title(e) for e in ENTRIES}), 286)
+        self.assertEqual(title(TERMS_8['8T4-2-2-1-1']), 'Organized Input, Drawing on the Senses, Drawing on Emotion, Held in Routines, Within the Body')
+        self.assertEqual([title(e).split(', ')[-1] for e in ENTRIES if e.where > 4],
+                         ['Idea Filled by Form', 'Senses Filled by Form', 'Idea and Form Side by Side', 'Idea and Form Side by Side'])
+
+    def test_depth(self):
+        """Against a count that builds no trees: forests no deeper than h are multisets of trees one less deep."""
+        upto = [[1] + [0] * 8]
+        for _ in range(8):
+            ways = [1] + [0] * 8
+            for k in range(1, 9):
+                for _ in range(upto[-1][k - 1]):
+                    for i in range(k, 9):
+                        ways[i] += ways[i - k]
+            upto.append(ways)
+        found = Counter(depth(e.term) for e in ENTRIES)
+        self.assertEqual([found[h] for h in range(1, 9)], [b[8] - a[8] for a, b in zip(upto, upto[1:])])
+        self.assertEqual(found[1] + found[2], 22)
+
+    def test_eight_in_one_space(self):
+        alone = [e for e in ENTRIES if len(e.term) == 8]
+        self.assertEqual([e.code for e in alone], ['8T1-3-3-3-3'])
+        term = alone[0].term
+        self.assertEqual([[c.n for c in g] for g in groups(term)], [[1, 2], [3, 4, 5], [6, 7, 8]])
+        self.assertEqual(analyse(term).images, ((3, 4), (3, 5), (4, 5)))
+        self.assertIn('within each of Role Knowledge(3), Conceptual Knowledge(4) and Somatic Knowledge(5).', ' '.join(Words(term).notes()))
+
+    def test_two_pairs_line_up_wherever_they_are(self):
+        for e in ENTRIES:
+            books = sum(len([g for g in groups(c) if len(g) == 2 and not any(x.inside for x in g)]) == 2 for c in (e.term, *(c.inside for c in centres(e.term))))
+            self.assertEqual(' '.join(Words(e.term).arrangement()).count('Perceptual Axis'), books, write(e.term))
+
+    def test_pages_are_current(self):
+        found = pages()
+        self.assertEqual({p.name for p in (ROOT / 'docs' / 'system8').iterdir()}, {f'T{k}.md' for k in range(1, 10)})
+        self.assertEqual(sum(text.count('](../figures/system8/') for text in found.values()), len(ENTRIES))
+        for name, text in found.items():
+            self.assertEqual(text, (ROOT / 'docs' / name).read_text(encoding='utf-8'), name)
         self.assertEqual(len(SYSTEM_7), 115)
 
 

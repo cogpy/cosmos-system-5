@@ -44,6 +44,7 @@ images are not derived: they are fitted to the two drawings that have them.
 
 import sys
 from dataclasses import dataclass
+from itertools import combinations
 from typing import Dict, Iterator, List, NamedTuple, Optional, Sequence, Tuple
 
 
@@ -256,9 +257,8 @@ def analyse(term: Term, lead: int = 1) -> Analysis:
         here = {f.kind: f for f in found if f.owner == owner}
         triads = [f for f in found if f.owner == owner and f.kind == 'triad']
         if 'coalesced' in here and triads:
-            for f in triads:
-                a, b, c = (m.n for m in f.members)
-                images += [(a, b), (a, c), (b, c)]
+            a, b, c = (m.n for m in triads[0].members)      # what coalesces is within one triad, if there are two
+            images += [(a, b), (a, c), (b, c)]
         elif 'coalesced' in here and 'facing' in here:
             near, far = sorted(here['facing'].members, key=lambda c: c.height)
             image_at = None if near.inside else far.n
@@ -363,9 +363,10 @@ class Words:
             else:
                 continue
             lines.append(within + line + '.')
-        joined = [f for f in self.a.facings if f.kind == 'coalesced']
-        pairs = [f.members for f in joined]
-        if len(pairs) == 2 and joined[0].owner == joined[1].owner:
+        for owner in dict.fromkeys(f.owner for f in self.a.facings):
+            pairs = [f.members for f in self.a.facings if f.kind == 'coalesced' and f.owner == owner]
+            if len(pairs) != 2:
+                continue
             # Campbell sets the pairs one above the other across the Perceptual Axis.
             (one, two), (low, high) = pairs
             mine, other = (two, one) if self.lead == 1 else (one, two)
@@ -403,11 +404,16 @@ class Words:
         via = ', through ' + ', then '.join(ROLES[self.names[n]][1] for n in crossed) + ',' if crossed else ''
         return f'{start}{via} {end}'
 
+    def round_a_pair(self) -> List[Facing]:
+        """The triads that have what coalesces within them, and so an image between each two rings."""
+        return [f for f in self.a.facings if f.kind == 'triad' and all((a.n, b.n) in self.a.images for a, b in combinations(f.members, 2))]
+
     def relations(self) -> List[Tuple[str, str, str]]:
         """(label, path, sentence) for every numbered relation."""
         out = []
+        labelled = {c.n for f in self.round_a_pair() for c in f.members}
         for r in self.a.relations:
-            if r.kind == 'identity' and len(self.a.images) < 3:    # he labels these only in 5T1-3
+            if r.kind == 'identity' and r.path[0] not in labelled:    # he labels these only in 5T1-3
                 continue
             both = ' <-> ' if r.kind in ('bipolar', 'coalescence') else ' -> '
             path = both.join(map(str, r.path)) + (' -> D' if r.kind == 'projection' else '')
@@ -420,10 +426,11 @@ class Words:
     def notes(self) -> List[str]:
         lines = []
         inner = [f for f in self.a.facings if f.kind == 'coalesced']
-        if len(self.a.images) == 3:
-            space = next(f.owner for f in self.a.facings if f.kind == 'triad' and {self.a.images[0][0]} <= {c.n for c in f.members})
-            pairs = [' and '.join(self.name(c.n) for c in f.members) + ', as one,' for f in inner if f.owner == space]
-            lines.append(f"{' and '.join(pairs)} relate from within each of the three closed centres.")
+        triads = [f for f in self.a.facings if f.kind == 'triad']
+        for t in self.round_a_pair():
+            pairs = [' and '.join(self.name(c.n) for c in f.members) + ', as one,' for f in inner if f.owner == t.owner]
+            closed = 'the three closed centres' if len(triads) == 1 else self._list([self.name(c.n) for c in t.members])
+            lines.append(f"{' and '.join(pairs)} relate from within each of {closed}.")
         if len(self.a.images) == 1:
             (a, b), = self.a.images
             at = f', beside {self.name(self.a.image_at)}' if self.a.image_at else ''

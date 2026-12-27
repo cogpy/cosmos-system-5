@@ -2,7 +2,23 @@
 
 Every way of nesting eight centres, carried on from [the 115 terms of System 7](SYSTEM7_TERMS.md): a code, a definition by [the faces of the simplex](FACES.md), the System 7 terms it is made from, and the terms one [flip](FLIPS.md) away.
 
-**What is certain and what is not.** The list is certain: 286 nestings, of which 115 are closed, 115 open and 56 bridges. (Campbell's books give 296 terms for System 8. The count of nestings is 286.) The faces and the flips are certain too. The numbers on the centres are carried on from System 7, and with them the codes and the words. The drawings and relations are not written out here, but can be made for any term, see below.
+**What is certain and what is not.** The list is certain: 286 nestings, of which 115 are closed, 115 open and 56 bridges. (Campbell's books give 296 terms for System 8. The count of nestings is 286.) The faces and the flips are certain too. The numbers on the centres are carried on from System 7, and with them the codes and the words.
+
+**The drawings and relations** of every term are on a page for each family:
+
+| Family | Codes | Terms |
+|---|---|---:|
+| [Universal Hierarchy](system8/T9.md) | 8T9 | 24 |
+| [Balanced Response](system8/T8.md) | 8T8 | 33 |
+| [Quantized Memory](system8/T7.md) | 8T7 | 24 |
+| [Corporeal Body](system8/T6.md) | 8T6 | 34 |
+| [Physical Action](system8/T5.md) | 8T5 | 45 |
+| [Organized Input](system8/T4.md) | 8T4 | 47 |
+| [Idea Transference](system8/T3.md) | 8T3 | 35 |
+| [Idea Creation](system8/T2.md) | 8T2 | 13 |
+| [Perception of Need](system8/T1.md) | 8T1 | 31 |
+
+They follow [the rule of System 7](SYSTEM7_TERMS.md) for how centres that share a space face each other: only pairs and triads, as many triads as there can be, and no centre left alone. So eight make a pair and two triads. Only one term has eight in one space, 8T1-3-3-3-3. A pair can be within only one of the two triads, and it is put in the first. That is a choice.
 
 ## The centres
 
@@ -59,6 +75,14 @@ All four split evenly: one into four pairs, and three into halves of four. In th
 | Host Idea, Civic, Role, **Form** | Conceptual, Somatic, Emotional, **Routines** |
 
 Up to System 7, Form that is inside anything but the whole is there with Routines. Here Form leaves Routines and joins the half that is all idea and virtual knowledge. It reads like a body in a virtual world, facing the person who senses, feels and acts. That is a reading of the names. What is certain is only that these are the terms the older rule cannot reach.
+
+## How deep they go
+
+| Deepest centre is inside | nothing | 1 other | 2 others | 3 others | 4 others | 5 others | 6 others | 7 others |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Terms | 1 | 21 | 76 | 93 | 61 | 26 | 7 | 1 |
+
+Those that go no deeper than one centre inside another are 22, the number of ways to write 8 as a sum. In them all that matters is how many centres each part has. Every term that goes deeper has a part that is itself divided, and a plain sum does not show how.
 
 ## Eight smaller terms on the faces
 
@@ -653,6 +677,5 @@ The Matula number is the number of the tree. The columns v to x count the centre
 ```bash
 python3 -m torch_nnn.system8_terms --page
 python3 -m torch_nnn.system8_terms 8T3-3-3-2-5                # one term
-python3 -m torch_nnn.interfaces '((1)2)((4)3)((8)5)((7)6)'    # what it relates
-python3 tools/term_diagrams.py '((1)2)((4)3)((8)5)((7)6)'     # its drawing, as SVG
+python3 tools/term_diagrams.py 8                             # all the drawings
 ```

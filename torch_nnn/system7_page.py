@@ -1,6 +1,7 @@
 """Writes docs/SYSTEM7_TERMS.md. Use python3 -m torch_nnn.system7_terms --page."""
 
 from collections import Counter
+from pathlib import Path
 from typing import Callable, Dict, Sequence
 
 from .algebra import kind
@@ -115,41 +116,58 @@ def counting() -> str:
             f'and {second} by (2).')
 
 
-def families() -> str:
+def families(entries: Sequence[Entry]) -> str:
+    system = entries[0].code[0]
     out = ['| Family | Codes | Terms |', '|---|---|---:|']
     for k in range(9, 0, -1):
-        out.append(f"| [{FUNCTION[k]}](system7/T{k}.md) | 7T{k} | {sum(e.function == k for e in ENTRIES)} |")
+        out.append(f"| [{FUNCTION[k]}](system{system}/T{k}.md) | {system}T{k} | {sum(e.function == k for e in entries)} |")
     return '\n'.join(out)
 
 
-def describe(e: Entry) -> str:
+def describe(e: Entry, name: str, where: str) -> str:
     """One term with its drawing, how its centres face each other, and what it relates."""
     w = Words(e.term, 1, e.function)
-    lines = [f'### {e.code} {title(e)}', '', f'![{e.code}](../figures/system7/{e.code}.svg)', '',
-             f'`{write(e.term)}`: {e.before} with Form(7) {PLACE[e.where]}.', '', ' '.join(w.arrangement()), '']
+    system = e.code[0]
+    lines = [f'### {e.code} {name}', '', f'![{e.code}](../figures/system{system}/{e.code}.svg)', '',
+             f'`{write(e.term)}`: {e.before} with Form({system}) {where}.', '', ' '.join(w.arrangement()), '']
     said = w.relations()
     lines += [f'- **{label}** {path}: {text}.' for label, path, text in said] + ([''] if said else [])
     end = ' '.join(w.notes())
     return '\n'.join(lines + ([end, ''] if end else []))
 
 
-FAMILY = '''# System 7: the <<NAME>> family
+FAMILY = '''# System <<SYSTEM>>: the <<NAME>> family
 
-<<COUNT>> of [the 115 terms of System 7](../SYSTEM7_TERMS.md), those whose codes begin with 7T<<NUMBER>>, each with a passive and an active drawing and what it relates.
+<<COUNT>> of [the <<TOTAL>> terms of System <<SYSTEM>>](../SYSTEM<<SYSTEM>>_TERMS.md), those whose codes begin with <<SYSTEM>>T<<NUMBER>>, each with a passive and an active drawing and what it relates.
 
-The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name has four parts: the System 4 term, then where Emotional Knowledge(5), Routines(6) and Form(7) are. Campbell drew none of these.
+The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. <<PARTS>> Campbell drew none of these.
 
 <<TERMS>>
 '''
 
 
+def family_pages(entries: Sequence[Entry], name: Callable[[Entry], str], where: Dict[int, str], parts: str) -> Dict[str, str]:
+    """A page for each family, by its path in docs."""
+    system, out = entries[0].code[0], {}
+    for k in range(9, 0, -1):
+        found = [e for e in entries if e.function == k]
+        out[f'system{system}/T{k}.md'] = fill(FAMILY, {
+            'SYSTEM': system, 'NAME': FUNCTION[k], 'COUNT': len(found), 'TOTAL': len(entries), 'NUMBER': k, 'PARTS': parts,
+            'TERMS': '\n'.join(describe(e, name(e), where[e.where]) for e in found).rstrip()})
+    return out
+
+
 def pages() -> Dict[str, str]:
     """Each page by its path in docs."""
-    out = {'SYSTEM7_TERMS.md': page()}
-    for k in range(9, 0, -1):
-        found = [e for e in ENTRIES if e.function == k]
-        out[f'system7/T{k}.md'] = fill(FAMILY, {'NAME': FUNCTION[k], 'COUNT': len(found), 'NUMBER': k, 'TERMS': '\n'.join(map(describe, found)).rstrip()})
-    return out
+    return {'SYSTEM7_TERMS.md': page(), **family_pages(
+        ENTRIES, title, PLACE, 'A name has four parts: the System 4 term, then where Emotional Knowledge(5), Routines(6) and Form(7) are.')}
+
+
+def write_pages(docs: Path, found: Dict[str, str]) -> None:
+    for name, text in found.items():
+        (docs / name).parent.mkdir(exist_ok=True)
+        (docs / name).write_text(text, encoding='utf-8')
+        print(name)
 
 
 def places(entries: Sequence[Entry], where: Dict[int, str], form: int) -> str:
@@ -193,7 +211,7 @@ def page() -> str:
     missed = set(terms(8)) - {matula(t) for _, _, t in eight}
     assert missed == {3 ** 4, 11 * 11, 11 * 17, 17 * 17} and len(ENTRIES) == len(terms(7))
     return fill(INTRO, {
-        'TOTAL': len(ENTRIES), 'KINDS': kinds(ENTRIES), 'FAMILIES': families(), 'CENTRES': centre_names(), 'COUNTING': counting(),
+        'TOTAL': len(ENTRIES), 'KINDS': kinds(ENTRIES), 'FAMILIES': families(ENTRIES), 'CENTRES': centre_names(), 'COUNTING': counting(),
         'PLACES': places(ENTRIES, PLACE, 7), 'EIGHT': f'{len(eight)} of {len(terms(8))}',
         'TIES': f'{sum(map(len, same))} of them share their counts with another.', 'TABLE': table(ENTRIES, 7),
         'DEFINITIONS': definitions(ENTRIES)})

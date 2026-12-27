@@ -54,6 +54,7 @@ class Drawing:
     def __init__(self) -> None:
         self.layers: Dict[float, List[str]] = {}
         self.box = [1e9, 1e9, -1e9, -1e9]
+        self.words: List[Tuple[float, float, float, float, str]] = []      # the room each letter takes
 
     def reach(self, *points: Point) -> None:
         for x, y in points:
@@ -73,6 +74,7 @@ class Drawing:
         tail += f'<tspan dx="1" dy="{n(-size * .34)}" font-size="{n(size * .62)}">\u2032</tspan>' if prime else ''
         self.add(f'<text x="{n(x)}" y="{n(y + size * .35)}" text-anchor="middle" font-size="{n(size)}" {FONT.replace('bold', 'normal') if plain else FONT}>{s}{tail}</text>', layer)
         half = max(size * .8, len(s) * size * .29)
+        self.words.append((x - half, y - size * .4, x + half, y + size * .45, s + sub))
         self.reach((x - half, y - size * .6), (x + half, y + size * .6))
 
     def level(self, x: float, y: float, sub: str) -> None:

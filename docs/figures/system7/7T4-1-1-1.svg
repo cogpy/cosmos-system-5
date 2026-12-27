@@ -91,11 +91,11 @@
 <path transform="translate(-180 -652.4) rotate(-8.4)" d="M0,0 L-28.8,-10.4 L-20.8,0 L-28.8,10.4 Z" fill="#000"/>
 <path d="M-372,-573.7 C-260,-580.3 -240,-578 -180,-578" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(-180 -578) rotate(0.2)" d="M0,0 L-28.8,-10.4 L-20.8,0 L-28.8,10.4 Z" fill="#000"/>
-<path d="M26,-90.3 C26,-90.3 26,64 26,64" fill="none" stroke="#000" stroke-width="3.4"/>
+<path d="M26,-90.3 C26,-75.3 26,-25.7 26,-0 C26,25.7 26,53.3 26,64" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(26 64) rotate(90)" d="M0,0 L-32.4,-11.7 L-23.4,0 L-32.4,11.7 Z" fill="#000"/>
-<path d="M-0,-90.3 C-0,-90.3 0,104 0,104" fill="none" stroke="#000" stroke-width="3.4"/>
+<path d="M-0,-90.3 C-0,-75.3 -0,-32.4 0,0 C0,32.4 0,86.7 0,104" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(0 104) rotate(90)" d="M0,0 L-32.4,-11.7 L-23.4,0 L-32.4,11.7 Z" fill="#000"/>
-<path d="M-26,-90.3 C-26,-90.3 -26,64 -26,64" fill="none" stroke="#000" stroke-width="3.4"/>
+<path d="M-26,-90.3 C-26,-75.3 -26,-25.7 -26,0 C-26,25.7 -26,53.3 -26,64" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(-26 64) rotate(90)" d="M0,0 L-32.4,-11.7 L-23.4,0 L-32.4,11.7 Z" fill="#000"/>
 <ellipse cx="87.1" cy="-365.3" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="87.1" y="-352.8" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">5</text>
 <ellipse cx="87.1" cy="-235.3" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="87.1" y="-222.8" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">6</text>
