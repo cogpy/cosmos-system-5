@@ -180,7 +180,7 @@ The enneagrams never overlap, but only System 4 is all enneagram. The two terms 
 
 [`docs/SYSTEM5_TERMS.md`](docs/SYSTEM5_TERMS.md) gives every System 5 term a code, a name, its two drawings and its relations. Campbell drew four of them. The others are worked out from those four and from his System 4.
 
-`torch_nnn/interfaces.py` works out which centres face each other in a nesting, and so which relational wholes (R) and projections (P) it has. `tools/term_diagrams.py` draws any System 2 to 6 term in his style.
+`torch_nnn/interfaces.py` works out which centres face each other in a nesting, and so which relational wholes (R) and projections (P) it has. `tools/term_diagrams.py` draws any System 2 to 9 term in his style.
 
 The labels used elsewhere on this page translate like this: `4O` is 5T4-1, with (5) round Term 4, and `4S` is 5T4-3, with (5) apart. The exception is `2S`. Its nesting is the one Campbell drew as T1-2. The two bridges `X1` and `X2` are 5T4-2 and 5T5-2.
 
@@ -208,7 +208,7 @@ The same code finds a term everywhere:
 
 ### The 286 terms of System 8
 
-[`docs/SYSTEM8_TERMS.md`](docs/SYSTEM8_TERMS.md) does the same for System 8. Here the rule falls four terms short, and two more places for Form are needed, both in a branch that Routines is not in. Virtual Knowledge divides into Civic and Role.
+[`docs/SYSTEM8_TERMS.md`](docs/SYSTEM8_TERMS.md) does the same for System 8. Here the rule falls four terms short, and two more places for Form are needed, both in a branch that Routines is not in. Virtual Knowledge divides into Civic and Role. Nine more pages have the drawings and relations of every term.
 
 ### The 719 terms of System 9
 
@@ -251,7 +251,7 @@ python3 -m torch_nnn.system7_terms 7T4-2-2-1    # a System 7 term, with its face
 python3 -m torch_nnn.system8_terms 8T3-3-3-2-5  # the same for System 8
 python3 -m torch_nnn.system9_terms 9T9-1-1-1-1-1  # and for System 9
 python3 -m torch_nnn.world_axis 9T6-1-1-1-1-1   # a term as a form of the world axis
-python3 tools/term_diagrams.py                  # redraw the System 5, 6 and 7 terms
+python3 tools/term_diagrams.py                  # redraw the System 5 to 8 terms
 python3 tools/term_diagrams.py '((1)2)(3)(4)'   # draw any term up to System 9
 python3 tools/operations_figure.py              # redraw the two charts of Pattern Dynamics
 python3 tools/ngram_figures.py                  # redraw the three enneagram figures
@@ -259,7 +259,7 @@ python3 tools/apl_figure.py                     # redraw the 36 sequences
 python3 tools/flips_figure.py                   # redraw the flips and their groups
 python3 tools/faces_figure.py                   # redraw the nine terms on tetrahedra
 python3 tools/axis_figure.py                    # redraw the world-axis forms
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_system8_terms torch_nnn.test_system9_terms torch_nnn.test_world_axis torch_nnn.test_term_diagrams   # checks against direct enumeration
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_system8_terms torch_nnn.test_system9_terms torch_nnn.test_world_axis torch_nnn.test_term_diagrams torch_nnn.test_system8_diagrams   # checks against direct enumeration
 ```
 
 ## Running it

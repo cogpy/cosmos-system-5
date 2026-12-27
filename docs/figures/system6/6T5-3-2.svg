@@ -90,11 +90,11 @@
 <ellipse cx="140.9" cy="195.2" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="140.9" y="207.7" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">5</text>
 <ellipse cx="-82" cy="386.4" rx="31" ry="37" fill="#fff" stroke="#000" stroke-width="1.4"/>
 <ellipse cx="-446" cy="212.7" rx="31" ry="37" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="90" y="13.3" text-anchor="middle" font-size="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">D</text>
 <text x="-420" y="-95.4" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
 <text x="203.6" y="-230.1" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
 <text x="373.5" y="287.7" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
 <text x="-284" y="164.6" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">1</tspan></text>
-<text x="90" y="13.3" text-anchor="middle" font-size="38" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">D</text>
 <text x="-82" y="397.3" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">1</tspan></text>
 <text x="-446" y="223.6" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">2</tspan></text></g>
 </svg>

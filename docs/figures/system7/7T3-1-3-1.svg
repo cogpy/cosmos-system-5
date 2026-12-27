@@ -119,11 +119,11 @@
 <path transform="translate(-398 -380) rotate(-90)" d="M0,0 L-28.8,-10.4 L-20.8,0 L-28.8,10.4 Z" fill="#000"/>
 <path d="M-378,-289.7 C-378,-289.7 -378,-380 -378,-380" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(-378 -380) rotate(-90)" d="M0,0 L-28.8,-10.4 L-20.8,0 L-28.8,10.4 Z" fill="#000"/>
-<path d="M26,-90.3 C26,-90.3 26,64 26,64" fill="none" stroke="#000" stroke-width="3.4"/>
+<path d="M26,-90.3 C26,-75.3 26,-25.7 26,-0 C26,25.7 26,53.3 26,64" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(26 64) rotate(90)" d="M0,0 L-32.4,-11.7 L-23.4,0 L-32.4,11.7 Z" fill="#000"/>
-<path d="M-0,-90.3 C-0,-90.3 0,104 0,104" fill="none" stroke="#000" stroke-width="3.4"/>
+<path d="M-0,-90.3 C-0,-75.3 -0,-32.4 0,0 C0,32.4 0,86.7 0,104" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(0 104) rotate(90)" d="M0,0 L-32.4,-11.7 L-23.4,0 L-32.4,11.7 Z" fill="#000"/>
-<path d="M-26,-90.3 C-26,-90.3 -26,64 -26,64" fill="none" stroke="#000" stroke-width="3.4"/>
+<path d="M-26,-90.3 C-26,-75.3 -26,-25.7 -26,0 C-26,25.7 -26,53.3 -26,64" fill="none" stroke="#000" stroke-width="3.4"/>
 <path transform="translate(-26 64) rotate(90)" d="M0,0 L-32.4,-11.7 L-23.4,0 L-32.4,11.7 Z" fill="#000"/>
 <ellipse cx="87.1" cy="-105.3" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="87.1" y="-92.8" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">7</text>
 <ellipse cx="155.3" cy="-422.9" rx="19.5" ry="27" fill="#fff" stroke="#000" stroke-width="1.6"/><text x="155.3" y="-410.4" text-anchor="middle" font-size="35" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">6</text>
@@ -150,7 +150,7 @@
 <text x="-322" y="-145.4" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">0</tspan></text>
 <text x="-152" y="-147.4" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">3</tspan></text>
 <text x="-210" y="-345.4" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">2</tspan></text>
-<text x="-582" y="-657.4" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">1</tspan></text>
+<text x="-278" y="-657.4" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">1</tspan></text>
 <text x="-278" y="-337.4" text-anchor="middle" font-size="36" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">L<tspan dy="10.1" font-size="22.3">1</tspan></text>
 <text x="-594" y="-499.1" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">2</tspan></text>
 <text x="-266" y="-499.1" text-anchor="middle" font-size="34" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="bold">R<tspan dy="9.5" font-size="21.1">1</tspan></text>

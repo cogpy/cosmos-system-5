@@ -33,6 +33,7 @@ from .system6_terms import FORM, ROUTINE
 
 PLACE = {1: 'round everything', 2: 'inside Routines(6)', 3: 'apart', 4: 'beside Routines(6), inside (5)'}
 EMOTION = {1: 'Held in Emotion', 2: 'Drawing on Emotion', 3: 'Facing Emotion'}
+SIDE_BY_SIDE = 'Emotion and Routines Side by Side'
 
 
 class Entry(NamedTuple):
@@ -109,18 +110,14 @@ TERMS_7: Dict[str, Entry] = {e.code: e for e in ENTRIES}
 def title(e: Entry) -> str:
     """A name in the way of System 6: the System 4 term, then where (5), (6) and (7) are."""
     a, b, c = map(int, e.code.split('-')[1:])
-    routine = {**ROUTINE, 4: 'Emotion and Routines Side by Side'}[b]
+    routine = {**ROUTINE, 4: SIDE_BY_SIDE}[b]
     return f'{e.name}, {EMOTION[a]}, {routine}, {FORM[c]}'
 
 
 def main() -> None:
     if '--page' in sys.argv:
-        from .system7_page import pages
-        docs = Path(__file__).resolve().parent.parent / 'docs'
-        for name, text in pages().items():
-            (docs / name).parent.mkdir(exist_ok=True)
-            (docs / name).write_text(text, encoding='utf-8')
-            print(name)
+        from .system7_page import pages, write_pages
+        write_pages(Path(__file__).resolve().parent.parent / 'docs', pages())
         return
     if not sys.argv[1:]:
         for e in ENTRIES:

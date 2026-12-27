@@ -190,7 +190,7 @@ class Group:
     def bounds(self) -> Tuple[float, float, float, float]:
         pts = [p for shape in self.solid() for p in shape]
         if self.kind == 'triad':
-            pts += [(self.R * 1.75, 0), (0, -self.R * 1.5), (0, self.R * 1.5)]
+            pts += [(min(self.R * 1.75, self.R + 250), 0), (0, -self.R * 1.5), (0, self.R * 1.5)]      # the loops outside need room
         xs, ys = [p[0] for p in pts], [p[1] for p in pts]
         return min(xs), min(ys), max(xs), max(ys)
 
@@ -537,6 +537,13 @@ class Scene:
         if self.walls:
             self.out()
         self.round(everything)
+        if not self.closed and self.top:
+            for g in self.top.groups:
+                if g.kind == 'triad':
+                    self.dark([self.top.frame.at(g.x - (0 if g is not self.top.host else g.R * .5), g.y)])
+                elif not g.flush:
+                    out = 24 if not self.a.images else 62
+                    self.dark([self.top.frame.at(g.x - side * (H / 2 + far), g.y + up) for far in (out, out + 30, 2 * out + 60) for side in (1, -1) for up in (0, 26, -26, 52, -52)])
         self.levels(everything)
         return d
 
@@ -585,17 +592,19 @@ class Scene:
             x, y = F.at(-H * 1.5, 0)
             for i, word in enumerate(('Perceptual', 'Axis')):
                 d.text(x + 86, y - 128 + i * 28, word, 25, plain=True)
+                self.spots += [(x + 60, y - 128 + i * 28), (x + 112, y - 128 + i * 28)]
             d.line((x + 62, y - 86), (x + 6, y - 86), size=.55, width=1.8)
             d.add(f'<path d="M{n(x)},{n(y - 140)} V{n(y + 42)}" stroke="#000" stroke-width="2" stroke-dasharray="14 5 3 5" fill="none"/>', 0)
             for sgn, word in ((-1, 'Subjective'), (1, 'Objective')):
                 d.text(x + sgn * 142, y - 40, word, 27)
+                self.spots += [(x + sgn * 142 + v, y - 40) for v in (-48, 0, 48)]
                 d.line((x + sgn * 14, y - 40), (x + sgn * 62, y - 40), size=.7, width=2.6)
         if g.kind == 'book':
             for sgn in (-1, 1):
                 for out, back in ((96.0, sgn > 0), (60.0, sgn < 0)):
                     pts = [F.at(-H / 2 + v, sgn * (W + u)) for v, u in ((-70, 0), (-52, out * .55), (0, out), (52, out * .55), (70, 0))]
                     d.line(*(pts[::-1] if back else pts), heads=(.78,), color='#555', layer=0, size=.9)
-                    self.tracks += pts
+                    self.tracks += [bezier(seg, i / 8) for seg in catmull(pts) for i in range(9)]
         if g.kind == 'coalesced' and not (s.host and s.heart is g) and not [ln for ln in self.lines if any(k in ln.out + ln.into for k in g.members) and ln.kind == 'whole']:
             self.loops(F, 0)
 
@@ -632,7 +641,10 @@ class Scene:
             p, q = (p[0] + nx * off, p[1] + ny * off), (q[0] + nx * off, q[1] + ny * off)
             mx, my = (p[0] + q[0]) / 2 - cx, (p[1] + q[1]) / 2 - cy
             k = 1 - 11 / max(math.hypot(mx, my), 11.0)
-            d.line(p, (cx + mx * k, cy + my * k), q, **style)
+            m = (cx + mx * k, cy + my * k)
+            d.line(p, m, q, **style)
+            if g.R > 300:                                    # long enough for a letter to land on
+                self.tracks += [(u[0] + (v[0] - u[0]) * i / 14, u[1] + (v[1] - u[1]) * i / 14) for u, v in ((p, m), (m, q)) for i in range(15)]
         extra: Dict[Tuple[int, int], int] = {}
         for i, a in enumerate(g.members):
             for b in g.members[i + 1:]:
@@ -673,7 +685,9 @@ class Scene:
                 p, q = polar(g.R - 24, where[a]), polar(g.R - 24, where[b])
                 mx, my = (p[0] + q[0]) / 2 - cx, (p[1] + q[1]) / 2 - cy
                 k = 1 + (112 if g.R > 300 else 62) / max(math.hypot(mx, my), 1)
-                d.image(cx + mx * k, cy + my * k, 56, 78, f'{min(a, b)},{max(a, b)}', math.degrees(math.atan2(my, mx)), layer=1)
+                x, y = cx + mx * k, cy + my * k
+                d.image(x, y, 56, 78, f'{min(a, b)},{max(a, b)}', math.degrees(math.atan2(my, mx)), layer=1)
+                self.spots += [(x + 40 * math.cos(t), y + 40 * math.sin(t)) for t in range(6)]
 
     # through the interfaces ---------------------------------------------------------------------
 
@@ -775,19 +789,31 @@ class Scene:
         r, d = self.walls, self.d
         last = len(r.ks) - 1
         down = r.frame.turn == 90
-        gone = [ln for ln in self.lines if ln.kind == 'projection'] or [None]
-        for i, ln in enumerate(sorted(gone, key=lambda ln: r.lanes.get(ln, 0))):
+        gone = sorted([ln for ln in self.lines if ln.kind == 'projection'] or [None], key=lambda ln: r.lanes.get(ln, 0))
+        near = min((r.lanes[b] - r.lanes[a] for a, b in zip(gone, gone[1:])), default=99)
+        fan = 1 if down else max(1, 33 / near)                # they spread once they are out, so that each letter has its own height
+        for i, ln in enumerate(gone):
             y = r.lanes.get(ln, 0)
             far = 64 + (40 if down and i % 2 else 0)
             if ln is None:                                    # Universal Hierarchy: one line, and he gives it no letter
                 for j in range(last):
                     d.line(r.frame.at(r.eye(j) - 24, 0), r.frame.at(r.near(j + 1), 0), size=.8)
                 d.line(r.frame.at(r.back - 78, 0), r.frame.at(r.back + 4, 0), heads=())
-            d.line(r.frame.at(r.eye(last) - 24, y), r.frame.at(far, y), size=.9)
+            d.line(r.frame.at(r.eye(last) - 24, y), r.frame.at(0, y), r.frame.at(far, y * fan), size=.9)
             if ln:
                 self.course[ln].append((r.frame.at(r.eye(last) - 24, y), r.frame.at(far, y)))
-                d.text(*r.frame.at(far + 28, y), 'P', 27, ln.label[1:])
-        d.level(*r.frame.at(34, H / 2 - 20 if not down else H * .33), 'D')
+                d.text(*r.frame.at(far + 28, y * fan), 'P', 27, ln.label[1:])
+        self.dark([r.frame.at(34, side * (H * .33 if down else H / 2 - 20 if fan == 1 else H / 2 + 14)) for side in (1, -1)])
+
+    def dark(self, places: List[Point]) -> None:
+        """D, where the light has gone out to. The first of these places with nothing on it, or the clearest."""
+        def clear(p: Point) -> float:
+            line = min((math.dist(p, q) for q in self.tracks), default=99.0)
+            word = min((math.dist(p, q) for q in self.spots), default=99.0)
+            return min(line, 26.0) + min(word, 56.0)
+        best = max(places, key=lambda p: (round(clear(p)), -places.index(p)))
+        self.spots.append(best)
+        self.d.level(*best, 'D')
 
     # outside --------------------------------------------------------------------------------------
 
@@ -925,16 +951,23 @@ class Scene:
                 continue
             half = H / 2 if not r.ring or len(r.ks) > 1 else LONG
             places = [r.frame.at(r.back - out, side * (half - up)) for out in (36, 52, 70, 92) for side in (1, -1) for up in (22, -4, -26, 52, 84, 112)]
+            places += [r.frame.at(r.back - out, side * (half + up)) for out in (20, 0, -24, 116, 140, 166, 192, 218, -50) for side in (1, -1) for up in (28, 48, 4, -22, 72, 96, -48)]
+            places = [p for p in places if not any(within(p, shape, 20) for shape in self.solid)] or places
 
             x, y = r.frame.at(r.back, 0)
-            tracks = [q for q in self.tracks if abs(q[0] - x) < 280 and abs(q[1] - y) < 280]
-            tags = [q for q in self.spots if abs(q[0] - x) < 320 and abs(q[1] - y) < 320]
+            tracks = [q for q in self.tracks if abs(q[0] - x) < 370 and abs(q[1] - y) < 370]
+            tags = [q for q in self.spots if abs(q[0] - x) < 400 and abs(q[1] - y) < 400]
 
             def clear(p: Point, tracks: List[Point] = tracks, tags: List[Point] = tags) -> float:
                 near = min((math.hypot(p[0] - q[0], p[1] - q[1]) for q in tracks), default=99)
                 tag = min((math.hypot(p[0] - q[0], p[1] - q[1]) for q in tags), default=99)
-                return min(near, 34) + min(tag, 60) * .6
+                crossed = any(abs(p[0] - q[0]) < 26 and abs(p[1] - q[1]) < 14 for q in tracks)
+                return min(near, 34) + min(tag, 60) * .6 - (30 if tag < 48 else 0) - (30 if crossed else 0)
             best = max(places, key=lambda p: (round(clear(p)), -places.index(p)))
+            if clear(best) < 40:                              # nothing free close by: look round about, nearest first
+                about = [(x + far * math.cos(t / 4), y + far * math.sin(t / 4)) for far in range(60, 330, 14) for t in range(25)]
+                free = [p for p in about if not any(within(p, shape, 20) for shape in self.solid)]
+                best = max([best, *free], key=lambda p: min(round(clear(p)), 52))      # the first of the best, so the nearest
             self.spots.append(best)
             self.d.level(*best, '0')
         # The levels between one interface and the next, L1, L2 and so on, wherever there is room for them.
@@ -946,17 +979,11 @@ class Scene:
                 else:
                     places = [r.frame.at(r.near(j) - out, side * (H / 2 + up)) for side in (1, -1) for out, up in ((30, 22), (12, 26), (40, 6))]
                 for p in places:
-                    if (all(abs(p[0] - q[0]) > 24 or abs(p[1] - q[1]) > 24 for q in self.tracks) and all(math.dist(p, q) > 50 for q in self.spots)
+                    if (all(abs(p[0] - q[0]) > 24 or abs(p[1] - q[1]) > 24 for q in self.tracks) and all(math.dist(p, q) > 60 for q in self.spots)
                             and not any(within(p, shape, 17) for shape in self.solid + self.zones)):
                         self.spots.append(p)
                         self.d.level(*p, str(deep))
                         break
-        if not self.closed and self.top:
-            for g in self.top.groups:
-                if g.kind == 'triad':
-                    self.d.level(*self.top.frame.at(g.x - (0 if not self.top.host else g.R * .5), g.y), 'D')
-                elif not g.flush:
-                    self.d.level(*self.top.frame.at(g.x - H / 2 - (24 if not self.a.images else 62), g.y), 'D')
 
 
 def active(term: Term, lead: int = 1) -> Drawing:

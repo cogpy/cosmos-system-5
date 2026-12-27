@@ -2,7 +2,7 @@
 """
 Draws any term in Campbell's style, from its nesting alone: the passive view and the active view.
 
-    python3 tools/term_diagrams.py                     # Systems 5, 6 and 7, into docs/figures/
+    python3 tools/term_diagrams.py                     # Systems 5 to 8, into docs/figures/
     python3 tools/term_diagrams.py 7                   # one System
     python3 tools/term_diagrams.py '((5)4)(1)(2)(3)'   # one term, as SVG on standard output
 
@@ -16,6 +16,7 @@ Every figure is written at the same scale, so an interface is the same size in a
 import math
 import os
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from typing import List, NamedTuple, Optional, Sequence, Tuple
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -243,8 +244,8 @@ def figure(term: Term, title: str = '', lead: int = 1, bare: bool = False, act: 
 
 
 def main() -> None:
-    from torch_nnn import system5_terms, system6_terms, system7_terms
-    known = {'5': system5_terms, '6': system6_terms, '7': system7_terms}
+    from torch_nnn import system5_terms, system6_terms, system7_terms, system8_terms
+    known = {'5': system5_terms, '6': system6_terms, '7': system7_terms, '8': system8_terms}
     asked = sys.argv[1:]
     if asked and not all(a in known for a in asked):
         for text in asked:
@@ -254,9 +255,11 @@ def main() -> None:
         folder = os.path.join(HERE, '..', 'docs', 'figures', f'system{system}')
         os.makedirs(folder, exist_ok=True)
         name = getattr(known[system], 'title', lambda e: e.name)
-        for e in known[system].ENTRIES:
-            with open(os.path.join(folder, f'{e.code}.svg'), 'w', encoding='utf-8') as f:
-                f.write(figure(e.term, f'{e.code} {name(e)}'))
+        found = known[system].ENTRIES
+        with ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as pool:
+            for e, svg in zip(found, pool.map(figure, [e.term for e in found], [f'{e.code} {name(e)}' for e in found], chunksize=8)):
+                with open(os.path.join(folder, f'{e.code}.svg'), 'w', encoding='utf-8') as f:
+                    f.write(svg)
 
 
 if __name__ == '__main__':

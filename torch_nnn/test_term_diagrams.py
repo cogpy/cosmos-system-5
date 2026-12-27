@@ -1,4 +1,5 @@
 """python -m unittest torch_nnn.test_term_diagrams"""
+# System 8 has the same checks in test_system8_diagrams, so that the two can run side by side.
 
 import math
 import os
@@ -14,12 +15,11 @@ sys.path.insert(0, os.path.join(HERE, '..', 'tools'))
 import term_diagrams as td  # noqa: E402
 import term_engine as te  # noqa: E402
 
-from .interfaces import analyse, centres, parse, regenerative  # noqa: E402
+from .interfaces import NAMES, Words, analyse, centres, parse, regenerative  # noqa: E402
 from .system5_terms import ENTRIES, SYSTEM_4  # noqa: E402
 from .system6_terms import ENTRIES as SYSTEM_6  # noqa: E402
 from .system7_terms import ENTRIES as SYSTEM_7  # noqa: E402
 from .system7_terms import title  # noqa: E402
-from .system8_terms import ENTRIES as SYSTEM_8  # noqa: E402
 from .system9_terms import ENTRIES as SYSTEM_9  # noqa: E402
 
 SVG = '{http://www.w3.org/2000/svg}'
@@ -85,13 +85,15 @@ def shapes(scene):
 
 
 class TestDrawings(unittest.TestCase):
+    saved = (('system5', ENTRIES, lambda e: e.name), ('system6', SYSTEM_6, lambda e: e.name), ('system7', SYSTEM_7, title))
+
     def every(self):
         for text in LOWER:
             yield text, parse(text), 1
         for text in SYSTEM_4.values():
             yield text, parse(text), 1
             yield text + ' R', regenerative(parse(text)), 2
-        for e in (*ENTRIES, *SYSTEM_6, *SYSTEM_7, *SYSTEM_8[::9], *SYSTEM_9[::23]):
+        for e in (*ENTRIES, *SYSTEM_6, *SYSTEM_7, *SYSTEM_9[::23]):
             yield e.code, e.term, 1
         for e in (*ENTRIES, *SYSTEM_6[::3], *SYSTEM_7[::7]):
             yield e.code + ' R', regenerative(e.term), 2
@@ -104,6 +106,19 @@ class TestDrawings(unittest.TestCase):
             for r in analyse(term, lead).relations:
                 if r.kind != 'identity':
                     self.assertIn(r.label, seen, name)
+            for labels, _, _ in Words(term, lead).relations() if len(list(centres(term))) in NAMES else ():
+                self.assertLessEqual(set(labels.split(', ')), set(seen), f'{name}: the text has what the drawing does not')
+
+    def test_letters_have_room(self):
+        """No letter is on another, and no L or D is on a line."""
+        for name, term, lead in self.every():
+            scene = drawn(term, lead)
+            words = scene.d.words
+            for i, a in enumerate(words):
+                for b in words[i + 1:]:
+                    self.assertFalse(min(a[2], b[2]) - max(a[0], b[0]) > 4 and min(a[3], b[3]) - max(a[1], b[1]) > 4, f'{name}: {a[4]} is on {b[4]}')
+                if a[4][0] in 'LD':
+                    self.assertFalse(any(a[0] + 6 < x < a[2] - 6 and a[1] + 5 < y < a[3] - 5 for x, y in scene.tracks), f'{name}: {a[4]} is on a line')
 
     def test_one_size(self):
         """An interface is one block, an opening one opening, however they are turned."""
@@ -174,12 +189,12 @@ class TestDrawings(unittest.TestCase):
             self.assertEqual(min(small, key=float), td.n(td.INNER * td.SLIM * td.LARGE), name)
 
     def test_saved_figures_are_current(self):
-        for system, entries, name in (('system5', ENTRIES, lambda e: e.name), ('system6', SYSTEM_6, lambda e: e.name), ('system7', SYSTEM_7, title)):
+        for system, entries, name in self.saved:
             folder = os.path.join(HERE, '..', 'docs', 'figures', system)
             self.assertEqual(sorted(os.listdir(folder)), sorted(f'{e.code}.svg' for e in entries))
             for e in entries:
                 with open(os.path.join(folder, f'{e.code}.svg'), encoding='utf-8') as f:
-                    self.assertEqual(f.read(), td.figure(e.term, f'{e.code} {name(e)}'), e.code)
+                    self.assertEqual(f.read(), td.figure(e.term, f'{e.code} {name(e)}', act=drawn(e.term, 1).d), e.code)
 
     def test_ids_used_are_defined(self):
         svg = td.figure(ENTRIES[0].term)
