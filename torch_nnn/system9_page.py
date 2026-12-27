@@ -1,26 +1,29 @@
-"""Writes docs/SYSTEM9_TERMS.md and a page for each family in docs/system9. Use python3 -m torch_nnn.system9_terms --page."""
+"""Writes docs/SYSTEM9_TERMS.md and four pages for each family in docs/system9. Use python3 -m torch_nnn.system9_terms --page."""
 
 from collections import Counter
-from typing import Dict
+from typing import Dict, Sequence
 
 from .algebra import kind
 from .faces import held, ties
 from .flips import terms
 from .interfaces import NAMES, matula, write
 from .system5_terms import FUNCTION
-from .system7_page import definitions, fill, kinds, places, table
+from .system7_page import NOTATION, definitions, describe, fill, kinds, places, table
+from .system7_terms import Entry, title
 from .system9_terms import ENTRIES, PLACE
 from .world_axis import label
 
 INTRO = '''# The 719 terms of System 9
 
-Every way of nesting nine centres, carried on from [the 286 terms of System 8](SYSTEM8_TERMS.md): a code, a definition by [the faces of the simplex](FACES.md), the System 8 terms it is made from, and the terms one [flip](FLIPS.md) away. There are too many for one page, so each family has its own.
+Every way of nesting nine centres, carried on from [the 286 terms of System 8](SYSTEM8_TERMS.md): a code, a definition by [the faces of the simplex](FACES.md), the System 8 terms it is made from, and the terms one [flip](FLIPS.md) away. There are too many for one page, so each family has its own, and three more with the drawings.
 
 <<FAMILIES>>
 
 A family has the name of the System 4 term its codes begin with.
 
-**What is certain and what is not.** The list is certain: <<TOTAL>> nestings, of which <<KINDS>>. So are the faces and the flips. The numbers on the centres are carried on from System 8, and with them the codes and the words. The drawings and relations are not written out here, but can be made for any term, see below.
+**What is certain and what is not.** The list is certain: <<TOTAL>> nestings, of which <<KINDS>>. So are the faces and the flips. The numbers on the centres are carried on from System 8, and with them the codes and the words.
+
+**The drawings and relations** of every term are on the pages behind the numbers in the table above: for each family its closed terms, its open ones and its bridges. They follow [the rule of System 7](SYSTEM7_TERMS.md) for how centres that share a space face each other. So nine make three triads. Only one term has nine in one space, 9T1-3-3-3-3-3.
 
 ## The centres
 
@@ -62,14 +65,15 @@ A term is a rooted tree, so it can be read as a column that joins the earth and 
 ```bash
 python3 -m torch_nnn.system9_terms --page
 python3 -m torch_nnn.system9_terms 9T3-1-3-3-2-5              # one term
-python3 -m torch_nnn.interfaces '(((1)2)((4)3)5)((9)6)((8)7)'    # what it relates
-python3 tools/term_diagrams.py '(((1)2)((4)3)5)((9)6)((8)7)'     # its drawing, as SVG
+python3 tools/term_diagrams.py 9                             # all the drawings
 ```
 '''
 
 FAMILY = '''# System 9: the <<NAME>> family
 
-<<COUNT>> of [the 719 terms of System 9](../SYSTEM9_TERMS.md), those whose codes begin with 9T<<NUMBER>>. <<KINDS>>.
+<<COUNT>> of [the 719 terms of System 9](../SYSTEM9_TERMS.md), those whose codes begin with 9T<<NUMBER>>.
+
+The drawings of these terms, how their centres face each other and what they relate are on three more pages: <<LINKS>>.
 
 ## The table
 
@@ -81,6 +85,20 @@ The Matula number is the number of the tree. The columns v to z count the centre
 
 <<DEFINITIONS>>
 '''
+
+
+DRAWN = '''# System 9: the <<NAME>> family, <<WHICH>>
+
+<<COUNT>> of [the <<OF>> terms of this family](T<<NUMBER>>.md), each with a passive and an active drawing and what it relates. <<WHAT>>
+
+<<NOTATION>> A name has six parts: the System 4 term, then where Conceptual Knowledge(5), Somatic Knowledge(6), Emotional Knowledge(7), Routines(8) and Form(9) are. Campbell drew none of these.
+
+<<TERMS>>
+'''
+
+WHICH = {'closed': ('closed terms', 'A closed term has one centre round all the others. Here it is always Form(9).'),
+         'open': ('open terms', 'An open term has a centre that stands alone, with nothing in it and nothing round it.'),
+         'bridge': ('bridges', 'A bridge is neither closed nor open: it has more than one part, and each part holds something.')}
 
 
 def centre_names() -> str:
@@ -96,7 +114,8 @@ def families() -> str:
     out = ['| Family | Codes | Terms | Closed | Open | Bridges |', '|---|---|---:|---:|---:|---:|']
     for k in range(9, 0, -1):
         found = Counter(kind(matula(e.term)) for e in ENTRIES if e.function == k)
-        out.append(f"| [{FUNCTION[k]}](system9/T{k}.md) | 9T{k} | {sum(found.values())} | {found['closed']} | {found['open']} | {found['bridge']} |")
+        out.append(f'| [{FUNCTION[k]}](system9/T{k}.md) | 9T{k} | {sum(found.values())} | '
+                   + ' | '.join(f'[{found[which]}](system9/T{k}-{which}.md)' for which in WHICH) + ' |')
     return '\n'.join(out)
 
 
@@ -105,6 +124,12 @@ def new_terms() -> str:
     assert all(held(e.term)[3] == {1, 2, 3, 9} for e in found if len(e.term) == 2) and len(found) == 3
     out = ['| Code | Nesting | Splits |', '|---|---|---|']
     return '\n'.join(out + [f"| {e.code} | `{write(e.term)}` | {'+'.join(str(n) for n in sorted(len(held(e.term)[c.n]) for c in e.term))} |" for e in found])
+
+
+def links(k: int, found: Sequence[Entry]) -> str:
+    count = Counter(kind(matula(e.term)) for e in found)
+    each = [f'[{count[which]} {words}](T{k}-{which}.md)' for which, (words, _) in WHICH.items()]
+    return f"{', '.join(each[:-1])} and {each[-1]}"
 
 
 def pages() -> Dict[str, str]:
@@ -116,6 +141,12 @@ def pages() -> Dict[str, str]:
     for k in range(9, 0, -1):
         found = [e for e in ENTRIES if e.function == k]
         out[f'system9/T{k}.md'] = fill(FAMILY, {
-            'NAME': FUNCTION[k], 'COUNT': len(found), 'NUMBER': k, 'KINDS': kinds(found), 'TABLE': table(found, 9, 'World axis', label),
+            'NAME': FUNCTION[k], 'COUNT': len(found), 'NUMBER': k, 'LINKS': links(k, found), 'TABLE': table(found, 9, 'World axis', label),
             'DEFINITIONS': definitions(found)})
+        for which, (words, what) in WHICH.items():
+            these = [e for e in found if kind(matula(e.term)) == which]
+            assert which != 'closed' or all([c.n for c in e.term] == [9] for e in these)
+            out[f'system9/T{k}-{which}.md'] = fill(DRAWN, {
+                'NAME': FUNCTION[k], 'WHICH': words, 'COUNT': len(these), 'OF': len(found), 'NUMBER': k, 'WHAT': what, 'NOTATION': NOTATION,
+                'TERMS': '\n'.join(describe(e, title(e), PLACE[e.where]) for e in these).rstrip()})
     return out

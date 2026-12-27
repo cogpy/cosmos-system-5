@@ -387,6 +387,23 @@ class Map:
         return keep
 
 
+class Near:
+    """Points by the square they are in, to find those close to a place without looking at all of them."""
+
+    def __init__(self, size: float, points: Sequence[Point]) -> None:
+        self.size, self.squares = size, {}                    # type: float, Dict[Tuple[int, int], List[Point]]
+        for p in points:
+            self.add(p)
+
+    def add(self, p: Point) -> None:
+        self.squares.setdefault((int(p[0] // self.size), int(p[1] // self.size)), []).append(p)
+
+    def to(self, p: Point) -> List[Point]:
+        """Every point within size of p, and some a little farther."""
+        i, j = int(p[0] // self.size), int(p[1] // self.size)
+        return [q for a in (i - 1, i, i + 1) for b in (j - 1, j, j + 1) for q in self.squares.get((a, b), ())]
+
+
 # --- the whole term ---------------------------------------------------------------------------
 
 class Scene:
@@ -574,9 +591,10 @@ class Scene:
                 x = -H * (1 - i // 2) if g.kind == 'book' else 0
                 d.double(F.at(x, -(W - EYE) - 24), F.at(x, (W - EYE) + 24))
         half = g.gap / 2
-        if len(g.members) == 2 and any({a, b} == {self.home[k].ks[0] for k in g.members} for a, b in self.a.images):
-            at = next((i for i, k in enumerate(g.members) if k == self.a.image_at), None)
+        if len(g.members) == 2 and any(self.parted(g, *v.images[0]) for v in self.a.views if v.kind == 'beside'):
+            at = next((i for i, k in enumerate(g.members) if k in self.a.image_at), None)
             d.image(*F.at(0, 0 if at is None else 8 if at else -8), 157, 57, turn=F.turn, layer=2.5)
+            self.spots += [F.at(v, 0) for v in (-140, 140)]
         if half:
             self.zones.append([F.at(*p) for p in box(-H / 2, -half, H / 2, half)])
         if g.kind == 'joined':
@@ -607,6 +625,14 @@ class Scene:
                     self.tracks += [bezier(seg, i / 8) for seg in catmull(pts) for i in range(9)]
         if g.kind == 'coalesced' and not (s.host and s.heart is g) and not [ln for ln in self.lines if any(k in ln.out + ln.into for k in g.members) and ln.kind == 'whole']:
             self.loops(F, 0)
+
+    def parted(self, g: Group, a: int, b: int) -> bool:
+        """Whether a is behind one of the two that face and b behind the other, however much each of them holds."""
+        def side(k: Optional[int]) -> Optional[int]:
+            while k is not None and k not in g.members:
+                k = self.parent[k]
+            return k
+        return {side(a), side(b)} == set(g.members)
 
     def loops(self, F: Frame, x: float) -> None:
         """A coalesced pair by itself: the light each has goes round to the other."""
@@ -946,6 +972,19 @@ class Scene:
             self.tags.append(tag)
 
     def levels(self, runs: List[Run]) -> None:
+        lines, words = Near(36, self.tracks), Near(62, self.spots)
+
+        def put(p: Point, sub: str) -> None:
+            self.spots.append(p)
+            words.add(p)
+            self.d.level(*p, sub)
+
+        def clear(p: Point) -> float:
+            by = lines.to(p)
+            near = min((math.dist(p, q) for q in by), default=99.0)
+            word = min((math.dist(p, q) for q in words.to(p)), default=99.0)
+            crossed = any(abs(p[0] - q[0]) < 26 and abs(p[1] - q[1]) < 14 for q in by)
+            return min(near, 34) + min(word, 60) * .6 - (30 if word < 48 else 0) - (30 if crossed else 0)
         for r in runs:
             if r.space:
                 continue
@@ -954,22 +993,13 @@ class Scene:
             places += [r.frame.at(r.back - out, side * (half + up)) for out in (20, 0, -24, 116, 140, 166, 192, 218, -50) for side in (1, -1) for up in (28, 48, 4, -22, 72, 96, -48)]
             places = [p for p in places if not any(within(p, shape, 20) for shape in self.solid)] or places
 
-            x, y = r.frame.at(r.back, 0)
-            tracks = [q for q in self.tracks if abs(q[0] - x) < 370 and abs(q[1] - y) < 370]
-            tags = [q for q in self.spots if abs(q[0] - x) < 400 and abs(q[1] - y) < 400]
-
-            def clear(p: Point, tracks: List[Point] = tracks, tags: List[Point] = tags) -> float:
-                near = min((math.hypot(p[0] - q[0], p[1] - q[1]) for q in tracks), default=99)
-                tag = min((math.hypot(p[0] - q[0], p[1] - q[1]) for q in tags), default=99)
-                crossed = any(abs(p[0] - q[0]) < 26 and abs(p[1] - q[1]) < 14 for q in tracks)
-                return min(near, 34) + min(tag, 60) * .6 - (30 if tag < 48 else 0) - (30 if crossed else 0)
-            best = max(places, key=lambda p: (round(clear(p)), -places.index(p)))
+            best = max(places, key=lambda p: round(clear(p)))     # the first of the best
             if clear(best) < 40:                              # nothing free close by: look round about, nearest first
+                x, y = r.frame.at(r.back, 0)
                 about = [(x + far * math.cos(t / 4), y + far * math.sin(t / 4)) for far in range(60, 330, 14) for t in range(25)]
                 free = [p for p in about if not any(within(p, shape, 20) for shape in self.solid)]
                 best = max([best, *free], key=lambda p: min(round(clear(p)), 52))      # the first of the best, so the nearest
-            self.spots.append(best)
-            self.d.level(*best, '0')
+            put(best, '0')
         # The levels between one interface and the next, L1, L2 and so on, wherever there is room for them.
         for r in runs:
             for j in range(0 if r.space else 1, len(r.ks)):
@@ -979,10 +1009,9 @@ class Scene:
                 else:
                     places = [r.frame.at(r.near(j) - out, side * (H / 2 + up)) for side in (1, -1) for out, up in ((30, 22), (12, 26), (40, 6))]
                 for p in places:
-                    if (all(abs(p[0] - q[0]) > 24 or abs(p[1] - q[1]) > 24 for q in self.tracks) and all(math.dist(p, q) > 60 for q in self.spots)
+                    if (all(abs(p[0] - q[0]) > 24 or abs(p[1] - q[1]) > 24 for q in lines.to(p)) and all(math.dist(p, q) > 60 for q in words.to(p))
                             and not any(within(p, shape, 17) for shape in self.solid + self.zones)):
-                        self.spots.append(p)
-                        self.d.level(*p, str(deep))
+                        put(p, str(deep))
                         break
 
 

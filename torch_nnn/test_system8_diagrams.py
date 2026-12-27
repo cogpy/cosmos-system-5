@@ -4,7 +4,8 @@ import unittest
 
 from . import test_term_diagrams as drawings
 from .interfaces import regenerative
-from .system8_terms import ENTRIES, title
+from .system7_terms import title
+from .system8_terms import ENTRIES
 
 
 class TestSystem8(drawings.TestDrawings):

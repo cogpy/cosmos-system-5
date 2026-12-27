@@ -29,11 +29,11 @@ from typing import Dict, List, NamedTuple, Sequence, Tuple
 from .interfaces import Centre, Term, centres, matula, write
 from .system5_terms import FUNCTION
 from .system6_terms import ENTRIES as SYSTEM_6
-from .system6_terms import FORM, ROUTINE
+from .system6_terms import FORM
 
 PLACE = {1: 'round everything', 2: 'inside Routines(6)', 3: 'apart', 4: 'beside Routines(6), inside (5)'}
-EMOTION = {1: 'Held in Emotion', 2: 'Drawing on Emotion', 3: 'Facing Emotion'}
-SIDE_BY_SIDE = 'Emotion and Routines Side by Side'
+# The kinds of knowledge in a name, in the order they come before Routines and Form.
+FACULTIES = ('Thought', 'Senses', 'Emotion')
 
 
 class Entry(NamedTuple):
@@ -108,10 +108,25 @@ TERMS_7: Dict[str, Entry] = {e.code: e for e in ENTRIES}
 
 
 def title(e: Entry) -> str:
-    """A name in the way of System 6: the System 4 term, then where (5), (6) and (7) are."""
-    a, b, c = map(int, e.code.split('-')[1:])
-    routine = {**ROUTINE, 4: SIDE_BY_SIDE}[b]
-    return f'{e.name}, {EMOTION[a]}, {routine}, {FORM[c]}'
+    """
+    A name in the way of System 6, for any System from here on: the System 4 term, then where each
+    centre from (5) on is, seen from the one before it. Routines and Form are always the last two.
+    """
+    system = int(e.code[0])
+    short = {1: 'Idea', **dict(zip(range(system - 1, 0, -1), ('Routines', *reversed(FACULTIES)))), system: 'Form'}
+    out = [e.name]
+    for n, place in zip(range(5, system + 1), map(int, e.code.split('-')[1:])):
+        the = 'the Senses' if short[n] == 'Senses' else short[n]
+        holder = next((c for c in centres(e.term) if any(x.n == n for x in c.inside)), None)
+        if place == 4:
+            out.append(f'{short[n - 1]} and {short[n]} Side by Side')
+        elif place == 5:
+            out.append(f"{short[holder.n]} {'Filled by Form' if n == system else f'Drawing on {the}'}")
+        elif place == 6:
+            out.append(f'{short[min(x.n for x in holder.inside if x.n != n)]} and {short[n]} Side by Side')
+        else:
+            out.append(FORM[place] if n == system else f"{('Held in', 'Drawing on', 'Facing')[place - 1]} {the}")
+    return ', '.join(out)
 
 
 def main() -> None:

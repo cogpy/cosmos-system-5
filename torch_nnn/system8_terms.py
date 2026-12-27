@@ -24,30 +24,15 @@ import sys
 from pathlib import Path
 from typing import Dict, List
 
-from .interfaces import centres, matula, write
-from .system6_terms import FORM, ROUTINE
+from .interfaces import matula, write
 from .system7_terms import ENTRIES as SYSTEM_7
-from .system7_terms import EMOTION, SIDE_BY_SIDE, Entry, carry_on, entries
+from .system7_terms import Entry, carry_on, entries
 
 PLACE = {1: 'round everything', 2: 'inside Routines(7)', 3: 'apart', 4: 'beside Routines(7), inside what holds it',
          5: 'in another branch, inside an innermost centre', 6: 'in another branch, beside an innermost centre'}
 
 ENTRIES: List[Entry] = entries(8, carry_on([(e.code, e.term) for e in SYSTEM_7], elsewhere=True))
 TERMS_8: Dict[str, Entry] = {e.code: e for e in ENTRIES}
-
-SENSES = {1: 'Held in the Senses', 2: 'Drawing on the Senses', 3: 'Facing the Senses'}
-SHORT = {1: 'Idea', 5: 'Senses'}         # what Form is with when it is away from Routines
-
-
-def title(e: Entry) -> str:
-    """A name in the way of Systems 6 and 7: the System 4 term, then where (5), (6), (7) and (8) are."""
-    a, b, c, d = map(int, e.code.split('-')[1:])
-    if d in FORM:
-        form = FORM[d]
-    else:
-        holder = next(x for x in centres(e.term) if any(i.n == 8 for i in x.inside))
-        form = f'{SHORT[holder.n]} Filled by Form' if d == 5 else f'{SHORT[next(i.n for i in holder.inside if i.n != 8)]} and Form Side by Side'
-    return f"{e.name}, {SENSES[a]}, {({**EMOTION, 4: 'Senses and Emotion Side by Side'})[b]}, {({**ROUTINE, 4: SIDE_BY_SIDE})[c]}, {form}"
 
 
 def main() -> None:

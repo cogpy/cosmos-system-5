@@ -10,9 +10,9 @@ from .flips import flips, terms
 from .interfaces import NAMES, Words, analyse, centres, groups, matula, write
 from .system6_terms import ENTRIES as SYSTEM_6
 from .system7_terms import ENTRIES as SYSTEM_7
-from .system7_terms import TERMS_7, carry_on
+from .system7_terms import TERMS_7, carry_on, title
 from .system8_page import depth, pages
-from .system8_terms import ENTRIES, TERMS_8, title
+from .system8_terms import ENTRIES, TERMS_8
 
 ROOT = Path(__file__).resolve().parent.parent
 

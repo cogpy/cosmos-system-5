@@ -136,11 +136,13 @@ def describe(e: Entry, name: str, where: str) -> str:
     return '\n'.join(lines + ([end, ''] if end else []))
 
 
+NOTATION = '''The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own.'''
+
 FAMILY = '''# System <<SYSTEM>>: the <<NAME>> family
 
 <<COUNT>> of [the <<TOTAL>> terms of System <<SYSTEM>>](../SYSTEM<<SYSTEM>>_TERMS.md), those whose codes begin with <<SYSTEM>>T<<NUMBER>>, each with a passive and an active drawing and what it relates.
 
-The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. <<PARTS>> Campbell drew none of these.
+<<NOTATION>> <<PARTS>> Campbell drew none of these.
 
 <<TERMS>>
 '''
@@ -152,7 +154,7 @@ def family_pages(entries: Sequence[Entry], name: Callable[[Entry], str], where: 
     for k in range(9, 0, -1):
         found = [e for e in entries if e.function == k]
         out[f'system{system}/T{k}.md'] = fill(FAMILY, {
-            'SYSTEM': system, 'NAME': FUNCTION[k], 'COUNT': len(found), 'TOTAL': len(entries), 'NUMBER': k, 'PARTS': parts,
+            'SYSTEM': system, 'NAME': FUNCTION[k], 'COUNT': len(found), 'TOTAL': len(entries), 'NUMBER': k, 'NOTATION': NOTATION, 'PARTS': parts,
             'TERMS': '\n'.join(describe(e, name(e), where[e.where]) for e in found).rstrip()})
     return out
 

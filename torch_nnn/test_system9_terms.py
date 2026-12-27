@@ -7,7 +7,8 @@ from pathlib import Path
 from .algebra import kind
 from .faces import CODES, below, define, held
 from .flips import flips, terms
-from .interfaces import NAMES, centres, matula
+from .interfaces import NAMES, Words, analyse, centres, groups, matula
+from .system7_terms import title
 from .system8_terms import TERMS_8
 from .system9_page import pages
 from .system9_terms import ENTRIES, TERMS_9
@@ -51,9 +52,30 @@ class TestSystem9(unittest.TestCase):
     def test_the_new_centre_pushes_the_others_down(self):
         self.assertEqual(NAMES[9], {1: NAMES[8][1], 2: 'Creative Knowledge', **{n + 1: NAMES[8][n] for n in range(2, 9)}})
 
+    def test_every_term_has_a_name_of_its_own(self):
+        self.assertEqual(len({title(e) for e in ENTRIES}), 719)
+        self.assertEqual(title(TERMS_9['9T3-1-3-3-2-5']),
+                         'Idea Transference, Held in Thought, Facing the Senses, Facing Emotion, Drawing on Routines, Senses Filled by Form')
+        self.assertEqual(title(TERMS_9['9T5-2-2-2-6-1']).split(', ')[-2:], ['Idea and Routines Side by Side', 'Within the Body'])
+
+    def test_nine_in_one_space(self):
+        term = TERMS_9['9T1-3-3-3-3-3'].term
+        self.assertEqual([[c.n for c in g] for g in groups(term)], [[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+        self.assertEqual((analyse(term).views, Words(term).relations()), ((), []))
+
+    def test_images_in_two_spaces(self):
+        """The first terms with a coalesced pair beside others in each of two spaces. Each pair has images of its own."""
+        both = {e.code: [(v.kind, len(v.images), v.at) for v in analyse(e.term).views] for e in ENTRIES if len(analyse(e.term).views) > 1}
+        self.assertEqual(both, {'9T1-2-1-3-3-3': [('beside', 1, 4), ('beside', 1, 6)], '9T1-3-1-3-3-3': [('within', 3, None), ('beside', 1, 6)],
+                                '9T4-3-1-3-3-3': [('behind', 2, None), ('beside', 1, 6)]})
+        said = Words(TERMS_9['9T1-2-1-3-3-3'].term, 1, 1).notes()
+        self.assertEqual(sum('virtual image stands between' in line for line in said), 2)
+
     def test_pages_are_current(self):
         found = pages()
-        self.assertEqual({p.name for p in (DOCS / 'system9').iterdir()}, {f'T{k}.md' for k in range(1, 10)})
+        self.assertEqual({p.name for p in (DOCS / 'system9').iterdir()}, {f'T{k}{which}.md' for k in range(1, 10) for which in ('', '-closed', '-open', '-bridge')})
+        drawn = [line for name, text in found.items() for line in text.splitlines() if '](../figures/system9/' in line]
+        self.assertEqual(sorted(drawn), sorted(f'![{e.code}](../figures/system9/{e.code}.svg)' for e in ENTRIES))
         self.assertEqual(sum(text.count('\n| **9T') for text in found.values()), 2 * 719)      # once in a table, once defined
         for name, text in found.items():
             self.assertEqual(text, (DOCS / name).read_text(encoding='utf-8'), name)

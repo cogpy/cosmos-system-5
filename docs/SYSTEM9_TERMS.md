@@ -1,22 +1,24 @@
 # The 719 terms of System 9
 
-Every way of nesting nine centres, carried on from [the 286 terms of System 8](SYSTEM8_TERMS.md): a code, a definition by [the faces of the simplex](FACES.md), the System 8 terms it is made from, and the terms one [flip](FLIPS.md) away. There are too many for one page, so each family has its own.
+Every way of nesting nine centres, carried on from [the 286 terms of System 8](SYSTEM8_TERMS.md): a code, a definition by [the faces of the simplex](FACES.md), the System 8 terms it is made from, and the terms one [flip](FLIPS.md) away. There are too many for one page, so each family has its own, and three more with the drawings.
 
 | Family | Codes | Terms | Closed | Open | Bridges |
 |---|---|---:|---:|---:|---:|
-| [Universal Hierarchy](system9/T9.md) | 9T9 | 55 | 24 | 24 | 7 |
-| [Balanced Response](system9/T8.md) | 9T8 | 85 | 33 | 33 | 19 |
-| [Quantized Memory](system9/T7.md) | 9T7 | 55 | 24 | 24 | 7 |
-| [Corporeal Body](system9/T6.md) | 9T6 | 87 | 34 | 34 | 19 |
-| [Physical Action](system9/T5.md) | 9T5 | 114 | 45 | 45 | 24 |
-| [Organized Input](system9/T4.md) | 9T4 | 117 | 47 | 47 | 23 |
-| [Idea Transference](system9/T3.md) | 9T3 | 94 | 35 | 35 | 24 |
-| [Idea Creation](system9/T2.md) | 9T2 | 34 | 13 | 13 | 8 |
-| [Perception of Need](system9/T1.md) | 9T1 | 78 | 31 | 31 | 16 |
+| [Universal Hierarchy](system9/T9.md) | 9T9 | 55 | [24](system9/T9-closed.md) | [24](system9/T9-open.md) | [7](system9/T9-bridge.md) |
+| [Balanced Response](system9/T8.md) | 9T8 | 85 | [33](system9/T8-closed.md) | [33](system9/T8-open.md) | [19](system9/T8-bridge.md) |
+| [Quantized Memory](system9/T7.md) | 9T7 | 55 | [24](system9/T7-closed.md) | [24](system9/T7-open.md) | [7](system9/T7-bridge.md) |
+| [Corporeal Body](system9/T6.md) | 9T6 | 87 | [34](system9/T6-closed.md) | [34](system9/T6-open.md) | [19](system9/T6-bridge.md) |
+| [Physical Action](system9/T5.md) | 9T5 | 114 | [45](system9/T5-closed.md) | [45](system9/T5-open.md) | [24](system9/T5-bridge.md) |
+| [Organized Input](system9/T4.md) | 9T4 | 117 | [47](system9/T4-closed.md) | [47](system9/T4-open.md) | [23](system9/T4-bridge.md) |
+| [Idea Transference](system9/T3.md) | 9T3 | 94 | [35](system9/T3-closed.md) | [35](system9/T3-open.md) | [24](system9/T3-bridge.md) |
+| [Idea Creation](system9/T2.md) | 9T2 | 34 | [13](system9/T2-closed.md) | [13](system9/T2-open.md) | [8](system9/T2-bridge.md) |
+| [Perception of Need](system9/T1.md) | 9T1 | 78 | [31](system9/T1-closed.md) | [31](system9/T1-open.md) | [16](system9/T1-bridge.md) |
 
 A family has the name of the System 4 term its codes begin with.
 
-**What is certain and what is not.** The list is certain: 719 nestings, of which 286 are closed, 286 open and 147 bridges. So are the faces and the flips. The numbers on the centres are carried on from System 8, and with them the codes and the words. The drawings and relations are not written out here, but can be made for any term, see below.
+**What is certain and what is not.** The list is certain: 719 nestings, of which 286 are closed, 286 open and 147 bridges. So are the faces and the flips. The numbers on the centres are carried on from System 8, and with them the codes and the words.
+
+**The drawings and relations** of every term are on the pages behind the numbers in the table above: for each family its closed terms, its open ones and its bridges. They follow [the rule of System 7](SYSTEM7_TERMS.md) for how centres that share a space face each other. So nine make three triads. Only one term has nine in one space, 9T1-3-3-3-3-3.
 
 ## The centres
 
@@ -79,6 +81,5 @@ A term is a rooted tree, so it can be read as a column that joins the earth and 
 ```bash
 python3 -m torch_nnn.system9_terms --page
 python3 -m torch_nnn.system9_terms 9T3-1-3-3-2-5              # one term
-python3 -m torch_nnn.interfaces '(((1)2)((4)3)5)((9)6)((8)7)'    # what it relates
-python3 tools/term_diagrams.py '(((1)2)((4)3)5)((9)6)((8)7)'     # its drawing, as SVG
+python3 tools/term_diagrams.py 9                             # all the drawings
 ```

@@ -80,6 +80,7 @@
 <g transform="translate(715 0) rotate(180) translate(0 -130)"><path d="M0,0 Q78,5 130,42 V218 Q78,255 0,260 Z" fill="url(#front)" stroke="#000" stroke-width="1.6"/><ellipse cx="63.7" cy="130" rx="27" ry="74" fill="url(#holeR)" stroke="#000" stroke-width="1.4"/></g>
 <path d="M-335,96 C-330.7,105.3 -330.7,140.7 -309,152 C-287.3,163.3 -239.7,164 -205,164 C-170.3,164 -122.7,163.3 -101,152 C-79.3,140.7 -79.3,105.3 -75,96" fill="none" stroke="#000" stroke-width="3" stroke-dasharray="15 9"/>
 <path d="M-335,-96 C-330.7,-105.3 -330.7,-140.7 -309,-152 C-287.3,-163.3 -239.7,-164 -205,-164 C-170.3,-164 -122.7,-163.3 -101,-152 C-79.3,-140.7 -79.3,-105.3 -75,-96" fill="none" stroke="#000" stroke-width="3" stroke-dasharray="15 9"/>
+<ellipse cx="-205" cy="-0" rx="157" ry="57" transform="rotate(270 -205 -0)" fill="url(#imageV)" stroke="#000" stroke-width="2.4" stroke-dasharray="11 7"/>
 <path transform="translate(-295.3 -0) rotate(-0)" d="M0,0 L38,-21 V-11 H142.6 V-21 L180.6,0 L142.6,21 V11 H38 V21 Z" fill="#fff" stroke="#000" stroke-width="2.6" stroke-linejoin="miter"/>
 <path transform="translate(494.7 0) rotate(-0)" d="M0,0 L38,-21 V-11 H142.6 V-21 L180.6,0 L142.6,21 V11 H38 V21 Z" fill="#fff" stroke="#000" stroke-width="2.6" stroke-linejoin="miter"/>
 <path transform="translate(-585 -90.3) rotate(90)" d="M0,0 L38,-21 V-11 H142.6 V-21 L180.6,0 L142.6,21 V11 H38 V21 Z" fill="#fff" stroke="#000" stroke-width="2.6" stroke-linejoin="miter"/>

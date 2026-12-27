@@ -8,8 +8,8 @@ from .flips import terms
 from .interfaces import NAMES, Term, matula, write
 from .system7_page import definitions, families, family_pages, fill, kinds, places, table
 from .system7_terms import ENTRIES as SYSTEM_7
-from .system7_terms import carry_on
-from .system8_terms import ENTRIES, PLACE, title
+from .system7_terms import carry_on, title
+from .system8_terms import ENTRIES, PLACE
 
 INTRO = '''# The 286 terms of System 8
 
