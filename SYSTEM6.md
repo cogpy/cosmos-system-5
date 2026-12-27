@@ -212,7 +212,7 @@ The same code finds a term everywhere:
 
 ### The 719 terms of System 9
 
-[`docs/SYSTEM9_TERMS.md`](docs/SYSTEM9_TERMS.md) has them on nine pages, one for each family. The rule of System 8 reaches them all. The new centre is Creative Knowledge, above Civic and Role.
+[`docs/SYSTEM9_TERMS.md`](docs/SYSTEM9_TERMS.md) has them on nine pages, one for each family, and 27 more with the drawings and relations of every term. The rule of System 8 reaches them all. The new centre is Creative Knowledge, above Civic and Role.
 
 [`docs/WORLD_AXIS.md`](docs/WORLD_AXIS.md) reads the System 9 terms as forms of the world axis, by the numbered motifs of M. A. van der Sluijs, and says what that does not show.
 
@@ -251,7 +251,7 @@ python3 -m torch_nnn.system7_terms 7T4-2-2-1    # a System 7 term, with its face
 python3 -m torch_nnn.system8_terms 8T3-3-3-2-5  # the same for System 8
 python3 -m torch_nnn.system9_terms 9T9-1-1-1-1-1  # and for System 9
 python3 -m torch_nnn.world_axis 9T6-1-1-1-1-1   # a term as a form of the world axis
-python3 tools/term_diagrams.py                  # redraw the System 5 to 8 terms
+python3 tools/term_diagrams.py                  # redraw the System 5 to 9 terms
 python3 tools/term_diagrams.py '((1)2)(3)(4)'   # draw any term up to System 9
 python3 tools/operations_figure.py              # redraw the two charts of Pattern Dynamics
 python3 tools/ngram_figures.py                  # redraw the three enneagram figures
@@ -259,7 +259,7 @@ python3 tools/apl_figure.py                     # redraw the 36 sequences
 python3 tools/flips_figure.py                   # redraw the flips and their groups
 python3 tools/faces_figure.py                   # redraw the nine terms on tetrahedra
 python3 tools/axis_figure.py                    # redraw the world-axis forms
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_system8_terms torch_nnn.test_system9_terms torch_nnn.test_world_axis torch_nnn.test_term_diagrams torch_nnn.test_system8_diagrams   # checks against direct enumeration
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_system8_terms torch_nnn.test_system9_terms torch_nnn.test_world_axis torch_nnn.test_term_diagrams torch_nnn.test_system8_diagrams torch_nnn.test_system9_diagrams   # checks against direct enumeration
 ```
 
 ## Running it

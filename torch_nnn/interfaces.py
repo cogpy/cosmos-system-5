@@ -44,7 +44,6 @@ images are not derived: they are fitted to the two drawings that have them.
 
 import sys
 from dataclasses import dataclass
-from itertools import combinations
 from typing import Dict, Iterator, List, NamedTuple, Optional, Sequence, Tuple
 
 
@@ -160,12 +159,28 @@ class Relation(NamedTuple):
     kind: str         # whole, identity, coalescence, transfer, bipolar, projection
 
 
+class View(NamedTuple):
+    """The virtual images that one coalesced pair gives."""
+    kind: str                                # beside: beside two that face. within: within three. behind: behind one of three
+    images: Tuple[Tuple[int, int], ...]
+    at: Optional[int] = None                 # the interface the image stands at, if one does
+
+
 class Analysis(NamedTuple):
     term: Term
     facings: Tuple[Facing, ...]
     relations: Tuple[Relation, ...]
-    images: Tuple[Tuple[int, int], ...]      # pairs of centres with a virtual image between
-    image_at: Optional[int]                  # the interface the image stands at, if one does
+    views: Tuple['View', ...]
+
+    @property
+    def images(self) -> Tuple[Tuple[int, int], ...]:
+        """Pairs of centres with a virtual image between."""
+        return tuple(pair for v in self.views for pair in v.images)
+
+    @property
+    def image_at(self) -> Tuple[int, ...]:
+        """The interfaces that an image stands at."""
+        return tuple(v.at for v in self.views if v.at)
 
 
 def _receiver(ways: Sequence[Path], source: int, lead: int) -> Path:
@@ -192,8 +207,7 @@ def analyse(term: Term, lead: int = 1) -> Analysis:
     found = tuple(facings(term))
     idea_first = sum(1 for _ in centres(term)) < 4
     relations: List[Relation] = []
-    images: List[Tuple[int, int]] = []
-    image_at: Optional[int] = None
+    views: List[View] = []
     across: Dict[Facing, Path] = {}                       # one circuit of each facing pair
 
     def add(path: Path, kind: str) -> None:
@@ -258,17 +272,16 @@ def analyse(term: Term, lead: int = 1) -> Analysis:
         triads = [f for f in found if f.owner == owner and f.kind == 'triad']
         if 'coalesced' in here and triads:
             a, b, c = (m.n for m in triads[0].members)      # what coalesces is within one triad, if there are two
-            images += [(a, b), (a, c), (b, c)]
+            views.append(View('within', ((a, b), (a, c), (b, c))))
         elif 'coalesced' in here and 'facing' in here:
             near, far = sorted(here['facing'].members, key=lambda c: c.height)
-            image_at = None if near.inside else far.n
-            images.append((exits(near)[0][0], exits(far)[0][0]))
+            views.append(View('beside', ((exits(near)[0][0], exits(far)[0][0]),), None if near.inside else far.n))
             pair = here['coalesced'].members
             add(across[here['facing']] + tuple(c.n for c in reversed(pair)), 'bipolar')     # round through both pairs
         for f in triads if 'coalesced' not in here else ():
             ring = next((c for c in f.members if len(c.inside) == 2 and c.height == 2), None)
             if ring:
-                images += [(ring.n, c.n) for c in f.members if c is not ring]
+                views.append(View('behind', tuple((ring.n, c.n) for c in f.members if c is not ring)))
 
     if len(term) == 1:
         ways_out = [w for c in term for w in exits(c)]
@@ -277,7 +290,7 @@ def analyse(term: Term, lead: int = 1) -> Analysis:
             order = _form_first(starts) if any(r.kind == 'whole' for r in relations) else sorted(starts)
             for i, s in enumerate(order, 1):
                 relations.append(Relation(f'P{i}', next(w for w in ways_out if w[0] == s), 'projection'))
-    return Analysis(term, found, tuple(relations), tuple(images), image_at)
+    return Analysis(term, found, tuple(relations), tuple(views))
 
 
 # --- words ----------------------------------------------------------------------
@@ -406,7 +419,8 @@ class Words:
 
     def round_a_pair(self) -> List[Facing]:
         """The triads that have what coalesces within them, and so an image between each two rings."""
-        return [f for f in self.a.facings if f.kind == 'triad' and all((a.n, b.n) in self.a.images for a, b in combinations(f.members, 2))]
+        within = {v.images[0] for v in self.a.views if v.kind == 'within'}
+        return [f for f in self.a.facings if f.kind == 'triad' and (f.members[0].n, f.members[1].n) in within]
 
     def relations(self) -> List[Tuple[str, str, str]]:
         """(label, path, sentence) for every numbered relation."""
@@ -431,16 +445,14 @@ class Words:
             pairs = [' and '.join(self.name(c.n) for c in f.members) + ', as one,' for f in inner if f.owner == t.owner]
             closed = 'the three closed centres' if len(triads) == 1 else self._list([self.name(c.n) for c in t.members])
             lines.append(f"{' and '.join(pairs)} relate from within each of {closed}.")
-        if len(self.a.images) == 1:
-            (a, b), = self.a.images
-            at = f', beside {self.name(self.a.image_at)}' if self.a.image_at else ''
-            lines.append(f'A virtual image stands between {self.name(a)} and {self.name(b)}{at}.')
-        elif len(self.a.images) == 2:
-            (a, b), (_, c) = self.a.images
-            lines.append(f'A virtual image may stand between {self.name(a)}, which holds the pair, and {self.name(b)} with {self.name(c)}.')
-        elif self.a.images:
-            lines.append('A virtual image stands between each two of them: '
-                         + '; '.join(f'{self.name(a)} and {self.name(b)}' for a, b in self.a.images) + '.')
+        for v in self.a.views:
+            a, b = v.images[0]
+            if v.kind == 'beside':
+                lines.append(f"A virtual image stands between {self.name(a)} and {self.name(b)}{f', beside {self.name(v.at)}' if v.at else ''}.")
+            elif v.kind == 'behind':
+                lines.append(f'A virtual image may stand between {self.name(a)}, which holds the pair, and {self.name(b)} with {self.name(v.images[1][1])}.')
+            else:
+                lines.append(f"A virtual image stands between each two of them: {'; '.join(f'{self.name(x)} and {self.name(y)}' for x, y in v.images)}.")
         if self.function in UNIVERSAL:
             return lines
         ends = [r.label for r in self.a.relations if r.kind == 'whole' and r.path[-1] == self.lead]

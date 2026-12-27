@@ -26,12 +26,9 @@ TERMS_9: Dict[str, Entry] = {e.code: e for e in ENTRIES}
 
 def main() -> None:
     if '--page' in sys.argv:
+        from .system7_page import write_pages
         from .system9_page import pages
-        docs = Path(__file__).resolve().parent.parent / 'docs'
-        for name, text in pages().items():
-            (docs / name).parent.mkdir(exist_ok=True)
-            (docs / name).write_text(text, encoding='utf-8')
-            print(name)
+        write_pages(Path(__file__).resolve().parent.parent / 'docs', pages())
         return
     if not sys.argv[1:]:
         for e in ENTRIES:

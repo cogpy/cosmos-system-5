@@ -54,6 +54,7 @@ class Drawing:
     def __init__(self) -> None:
         self.layers: Dict[float, List[str]] = {}
         self.box = [1e9, 1e9, -1e9, -1e9]
+        self.images: List[Point] = []
         self.words: List[Tuple[float, float, float, float, str]] = []      # the room each letter takes
 
     def reach(self, *points: Point) -> None:
@@ -138,6 +139,7 @@ class Drawing:
         self.number(x + lx * math.cos(t) - ly * math.sin(t), y + lx * math.sin(t) + ly * math.cos(t), k)
 
     def image(self, x: float, y: float, rx: float, ry: float, label: str = '', turn: float = 0, layer: int = 2, at: Point = (0, 0)) -> None:
+        self.images.append((x, y))
         self.add(f'<ellipse cx="{n(x)}" cy="{n(y)}" rx="{n(rx)}" ry="{n(ry)}" transform="rotate({n(turn)} {n(x)} {n(y)})" '
                  f'fill="url(#{"image" if label else "imageV"})" stroke="#000" stroke-width="2.4" stroke-dasharray="11 7"/>', layer)
         self.reach((x - rx, y - ry), (x + rx, y + ry))
