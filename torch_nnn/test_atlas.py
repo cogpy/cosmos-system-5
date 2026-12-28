@@ -9,7 +9,7 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
-from .atlas import DOCS, build, data, every, group, rows
+from .atlas import DOCS, build, data, every, files, rows
 from .interfaces import matula
 
 PAGE = (DOCS / 'atlas' / 'index.html').read_text(encoding='utf-8')
@@ -21,14 +21,19 @@ class TestAtlas(unittest.TestCase):
         cls.terms = every()
         cls.rows = rows(cls.terms)
 
-    def test_every_term_of_six_systems(self):
-        self.assertEqual(Counter(t.system for t in self.terms), {4: 9, 5: 20, 6: 48, 7: 115, 8: 286, 9: 719})
-        self.assertEqual(len({t.code for t in self.terms}), 1197)
-        self.assertEqual(len({matula(t.term) for t in self.terms}), 1197)
-        self.assertIn('1,197', PAGE)
+    def test_every_term_of_seven_systems(self):
+        self.assertEqual(Counter(t.system for t in self.terms), {4: 9, 5: 20, 6: 48, 7: 115, 8: 286, 9: 719, 10: 1842})
+        self.assertEqual(len({t.code for t in self.terms}), 3039)
+        self.assertEqual(len({matula(t.term) for t in self.terms}), 3039)
+        self.assertEqual(len(re.findall('3,039', PAGE)), 2)
 
     def test_data_is_current(self):
-        self.assertEqual(data(), (DOCS / 'atlas' / 'terms.js').read_text(encoding='utf-8'))
+        found = data()
+        self.assertEqual({p.name for p in (DOCS / 'atlas' / 'text').iterdir()}, {f'{n}.js' for n in range(4, 11)})
+        for name, text in found.items():
+            self.assertTrue(text == (DOCS / 'atlas' / name).read_text(encoding='utf-8'), name)
+        for n in range(4, 11):                               # one line for each term, in the same order
+            self.assertEqual(found[f'text/{n}.js'].count('\n[') , sum(t.system == n for t in self.terms))
 
     def test_steps_lead_back(self):
         """A flip can be undone, and every face is a term one centre smaller, one for each centre."""
@@ -55,14 +60,15 @@ class TestAtlas(unittest.TestCase):
         self.assertEqual(re.findall(r'(?:src|href)="(?:https?:)?//', PAGE), [])
 
     def test_website(self):
-        self.assertLessEqual(max(Counter(map(group, self.terms)).values()), 48)
+        where = files(self.terms)
+        self.assertLessEqual(max(Counter(where.values()).values()), 30)
         with tempfile.TemporaryDirectory() as folder:
             build(Path(folder))
             found = {}
             for f in (Path(folder) / 'drawings').iterdir():
                 found.update({code: f.stem for code in json.loads(f.read_text(encoding='utf-8'))})
-            self.assertEqual(found, {t.code: group(t) for t in self.terms})
-            self.assertIn('"g":"9T4-closed"', (Path(folder) / 'terms.js').read_text(encoding='utf-8'))
+            self.assertEqual(found, where)
+            self.assertIn('"g":"9T4-2"', (Path(folder) / 'terms.js').read_text(encoding='utf-8'))
 
     @unittest.skipUnless(shutil.which('node'), 'needs node')
     def test_a_nesting_is_found_in_any_order(self):
@@ -73,7 +79,7 @@ class TestAtlas(unittest.TestCase):
             const all = JSON.parse(require('fs').readFileSync(0, 'utf8'))
             console.log(JSON.stringify([new Set(all.map(shape)).size, all.every(t => shape(t) === shape(turn(t))), shape('(()'), shape('())(')]))'''],
                               input=json.dumps([r['t'] for r in self.rows]), capture_output=True, text=True, check=True).stdout
-        self.assertEqual(json.loads(said), [1197, True, None, None])
+        self.assertEqual(json.loads(said), [3039, True, None, None])
 
 
 if __name__ == '__main__':

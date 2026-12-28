@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Atlas of nested terms</title>
-<meta name="claude:search" content="A searchable atlas of the 1,197 ways to nest four to nine centres, after Robert Campbell's Systems. Look a term up by code, Matula number, words or brackets, see its two drawings and what it relates, and step to the terms next to it. White circles on a grey field beside a large black-and-white drawing. A catalogue of rooted trees.">
+<meta name="claude:search" content="A searchable atlas of the 3,039 ways to nest four to ten centres, after Robert Campbell's Systems. Look a term up by code, Matula number, words or brackets, see its two drawings and what it relates, and step to the terms next to it. White circles on a grey field beside a large black-and-white drawing. A catalogue of rooted trees.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 :root{color-scheme:light dark;--paper:light-dark(#fff,#191919);--ink:light-dark(#111,#f1f1f1);--soft:light-dark(#555,#b9b9b9);--line:light-dark(#d9d9d9,#3b3b3b);--dark:light-dark(#5a5a5a,#383838);--go:light-dark(#0b47e0,#8fb0ff)}
@@ -95,7 +95,7 @@ code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
    <label><span class="hide">Family</span><select id="family"><option value="">All families</option></select></label>
    <label><span class="hide">Kind</span><select id="kind"><option value="">All kinds</option><option value="closed">Closed</option><option value="open">Open</option><option value="bridge">Bridges</option></select></label>
   </div>
-  <p id="told" role="status">Loading 1,197 terms</p>
+  <p id="told" role="status">Loading 3,039 terms</p>
  </header>
  <ol id="list"></ol>
 </nav>
@@ -128,7 +128,7 @@ code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
   <p id="holds"></p>
   <div id="apl"><h3>In A Pattern Language</h3><p id="sequence"></p></div>
   <h3>About these terms</h3>
-  <p>A term is a way of nesting centres, and there are 9, 20, 48, 115, 286 and 719 of them for four to nine centres. Systems 4 and 5 are Robert Campbell's, who drew all of System 4 and four terms of System 5. The rest carry his rules on. The nestings are certain. The numbers, names, relations and drawings from System 6 up are this project's.</p>
+  <p>A term is a way of nesting centres, and there are 9, 20, 48, 115, 286, 719 and 1,842 of them for four to ten centres. Systems 4 and 5 are Robert Campbell's, who drew all of System 4 and four terms of System 5. The rest carry his rules on. The nestings are certain. The numbers, names, relations and drawings from System 6 up are this project's.</p>
   <p>To look one up by its shape, type brackets in any order, with or without numbers: <code>((())())</code> and <code>((1)(3(2)))</code> are the same term.</p>
  </div>
 </main>
@@ -165,8 +165,29 @@ T.forEach((t, i) => {
   byShape.set(shape(t.t), i)
   for (const [j] of t.b) ups[j].push(i)
   t.hay = plain(`${t.c} ${t.n} ${t.o} system ${t.s}`)
-  t.deep = plain(`${t.p ? t.p[1] : ''} ${t.a} ${t.r.map(r => r[2]).join(' ')} ${t.x} ${t.f} ${(t.q || []).map(q => q[1]).join(' ')}`)
+  t.deep = plain(`${t.p ? t.p[1] : ''} ${(t.q || []).map(q => q[1]).join(' ')}`)
 })
+
+// The descriptions of a System are in a file of their own, read once when something needs them.
+const texts = new Map()
+window.TEXT = (system, rows) => {
+  const mine = T.filter(t => t.s === system)
+  rows.forEach(([a, r, x, f], i) => {
+    const t = mine[i]
+    Object.assign(t, {a, r, x, f})
+    t.deep = plain(`${t.deep} ${a} ${r.map(r => r[2]).join(' ')} ${x} ${f}`)
+  })
+}
+const text = system => {
+  if (!texts.has(system)) texts.set(system, new Promise((done, failed) => {
+    const s = document.createElement('script')
+    s.src = `text/${system}.js`
+    s.onload = done
+    s.onerror = () => { texts.delete(system); failed() }
+    document.head.append(s)
+  }))
+  return texts.get(system)
+}
 const disc = t => {
   let out = ''
   for (let i = 0; i < t.d.length; i += 3) out += `<ellipse cx="${(t.d[i] * .92).toFixed(1)}" cy="${t.d[i + 1]}" rx="${(t.d[i + 2] * .92).toFixed(1)}" ry="${t.d[i + 2]}"/>`
@@ -185,15 +206,15 @@ const search = () => {
     const s = shape(q)
     if (s === null) return [[], 'The brackets do not pair up yet.']
     const n = s.length / 2, i = byShape.get(s)
-    if (i === undefined) return [[], `That nesting has ${n} ${n === 1 ? 'centre' : 'centres'}. The atlas has those with 4 to 9.`]
+    if (i === undefined) return [[], `That nesting has ${n} ${n === 1 ? 'centre' : 'centres'}. The atlas has those with 4 to 10.`]
     return kept.includes(i) ? [[i], 'The term with this nesting'] : [[], `${T[i].c} has this nesting, but the filters leave it out.`]
   }
   if (/^\d+$/.test(q) && q.length > 1) {
     const hit = kept.filter(i => T[i].m == q)
     return [hit, hit.length ? 'The term with this Matula number' : `No term here has the Matula number ${q}.`]
   }
-  if (/^\d?t\d?[\d-]*$/.test(q)) {
-    const hit = kept.filter(i => { const c = T[i].c.toLowerCase(); return c.startsWith(q) || (q[0] === 't' && c.replace(/^\d/, '').startsWith(q)) })
+  if (/^\d{0,2}t\d?[\d-]*$/.test(q)) {
+    const hit = kept.filter(i => { const c = T[i].c.toLowerCase(); return c.startsWith(q) || (q[0] === 't' && c.replace(/^\d+/, '').startsWith(q)) })
     const first = hit.filter(i => T[i].c.toLowerCase() === q)
     return [[...first, ...hit.filter(i => !first.includes(i))], say(hit.length)]
   }
@@ -206,6 +227,12 @@ const search = () => {
   }
   const where = ['in the name', 'in the description', 'with the words apart']
   const told = tiers.map((t, k) => t.length ? `${t.length.toLocaleString('en')} ${where[k]}` : '').filter(Boolean).join(', then ')
+  const unread = [4, 5, 6, 7, 8, 9, 10].filter(s => (!want.s || s == want.s) && T.find(t => t.s === s).a === undefined)
+  if (unread.length) {
+    Promise.all(unread.map(text)).then(() => { if (want.q.trim().toLowerCase() === q) list(true) },
+      () => { if (want.q.trim().toLowerCase() === q) $('told').textContent = `${told ? `Terms: ${told}. ` : ''}The descriptions did not load, so only names were searched.` })
+    return [tiers.flat(), told ? `Terms: ${told}. Reading the descriptions` : 'Reading the descriptions']
+  }
   return [tiers.flat(), told ? `Terms: ${told}` : 'Nothing has all of these words.']
 }
 const row = i => `<li><a href="#${T[i].c}"${i === now ? ' aria-current="true"' : ''}>${disc(T[i])}<span><b>${T[i].c}</b><small>${esc(T[i].n)}</small></span></a></li>`
@@ -213,14 +240,14 @@ const more = () => {
   $('list').insertAdjacentHTML('beforeend', found.slice(shown, shown + 80).map(row).join(''))
   shown = Math.min(shown + 80, found.length)
 }
-const list = () => {
-  const [hits, told] = search()
+const list = again => {
+  const [hits, told] = search(), top = $('list').scrollTop
   found = hits
   shown = 0
   $('list').innerHTML = ''
-  $('list').scrollTop = 0
   $('told').textContent = told
   more()
+  $('list').scrollTop = again === true ? top : 0
   try { sessionStorage.atlas = JSON.stringify(want) } catch {}
 }
 const near = el => el.scrollHeight - el.scrollTop - el.clientHeight < 900
@@ -235,6 +262,14 @@ const drawing = async t => {
   return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent((await files.get(t.g))[t.c])
 }
 const card = (i, times) => `<li><a href="#${T[i].c}">${disc(T[i])}<b>${T[i].c}${times > 1 ? ` ×${times}` : ''}</b>${esc(T[i].n.split(', ')[0])}</a></li>`
+const tell = x => {
+  const here = x.a !== undefined
+  $('faces').textContent = here ? x.a : 'Reading the description'
+  $('says').hidden = !here || !x.r.length
+  $('says').innerHTML = here ? x.r.map(([l, p, s]) => `<li><b>${esc(l)}</b><code>${esc(p)}</code><span>${esc(s)}</span></li>`).join('') : ''
+  $('notes').innerHTML = here ? code(x.x) : ''
+  $('holds').textContent = here ? x.f : ''
+}
 const show = async i => {
   const t = now = i, x = T[i]
   document.title = `${x.c} · Atlas of nested terms`
@@ -246,10 +281,7 @@ const show = async i => {
     `Matula number <b>${x.m}</b>`,
     x.p ? `Made from <a href="#${T[x.p[0]].c}">${T[x.p[0]].c}</a> ${esc(x.p[1])}` : '',
     x.y ? esc(x.y) : ''].filter(Boolean).map(s => `<li>${s}</li>`).join('')
-  $('faces').textContent = x.a
-  $('says').hidden = !x.r.length
-  $('says').innerHTML = x.r.map(([l, p, s]) => `<li><b>${esc(l)}</b><code>${esc(p)}</code><span>${esc(s)}</span></li>`).join('')
-  $('notes').innerHTML = code(x.x)
+  tell(x)
   $('flips').innerHTML = x.u.length ? x.u.map(j => card(j)).join('') : '<li>None: every flip gives this term again.</li>'
   $('downs').hidden = !x.b.length
   $('down').innerHTML = x.b.map(([j, n]) => card(j, n)).join('')
@@ -258,7 +290,6 @@ const show = async i => {
   $('up').innerHTML = ups[i].slice(0, first).map(j => card(j)).join('')
   $('all').hidden = first === ups[i].length
   $('all').textContent = `Show all ${ups[i].length}`
-  $('holds').textContent = x.f
   $('apl').hidden = !x.q
   $('sequence').textContent = x.q ? `Read by its own links, ${x.q.map(([n, s]) => `sequence ${n}, “${s}”,`).join(' and ')} nests this way.` : ''
   for (const a of document.querySelectorAll('#list [aria-current]')) a.removeAttribute('aria-current')
@@ -268,6 +299,7 @@ const show = async i => {
   $('look').alt = `Passive and active view of ${x.c}, ${x.n}`
   $('seen').textContent = 'Passive view on the left, active on the right.'
   $('look').style.opacity = .25
+  if (x.a === undefined) text(x.s).then(() => { if (now === t) tell(x) }, () => { if (now === t) $('faces').textContent = 'The description did not load. Choose the term again to retry.' })
   try {
     const src = await drawing(x)
     if (now === t) $('look').src = src
@@ -292,7 +324,7 @@ const go = () => {
 addEventListener('hashchange', go)
 
 // --- controls
-$('systems').innerHTML = ['', 4, 5, 6, 7, 8, 9].map(s => `<label><input type="radio" name="system" id="s${s || 'all'}" value="${s}"><span>${s || 'All'}</span></label>`).join('')
+$('systems').innerHTML = ['', 4, 5, 6, 7, 8, 9, 10].map(s => `<label><input type="radio" name="system" id="s${s || 'all'}" value="${s}"><span>${s || 'All'}</span></label>`).join('')
 $('family').insertAdjacentHTML('beforeend', [9, 8, 7, 6, 5, 4, 3, 2, 1].map(k => `<option value="${k}">T${k} ${FAMILY[k]}</option>`).join(''))
 try { Object.assign(want, JSON.parse(sessionStorage.atlas || '{}')) } catch {}
 $('q').value = want.q

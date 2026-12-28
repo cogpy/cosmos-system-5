@@ -15,7 +15,9 @@ import sys
 from pathlib import Path
 from typing import Dict, List
 
-from .interfaces import matula, write
+from .algebra import kind
+from .interfaces import Term, matula, write
+from .matula import prime_index
 from .system7_terms import Entry, carry_on, entries
 from .system9_terms import ENTRIES as SYSTEM_9
 
@@ -25,6 +27,16 @@ PLACE = {1: 'round everything', 2: 'inside Routines(9)', 3: 'apart', 4: 'beside 
 
 ENTRIES: List[Entry] = entries(10, carry_on([(e.code, e.term) for e in SYSTEM_9], elsewhere=True))
 TERMS_10: Dict[str, Entry] = {e.code: e for e in ENTRIES}
+
+
+def part(term: Term) -> str:
+    """
+    Closed, open or bridge, and for the first two what is left without the outer or the lone centre:
+    'closed-open' is a closed term round an open one. It keeps the pages to 68 terms each.
+    """
+    m = matula(term)
+    which = kind(m)
+    return which if which == 'bridge' else f'{which}-{kind(prime_index(m) if which == "closed" else m // 2)}'
 
 
 def main() -> None:

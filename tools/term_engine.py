@@ -78,8 +78,15 @@ def overlap(p: Poly, q: Poly) -> bool:
 def within(p: Point, shape: Poly, grow: float) -> bool:
     """Whether p is in a convex shape or nearer to it than grow."""
     x, y = p
-    sides = [((b[0] - a[0]) * (y - a[1]) - (b[1] - a[1]) * (x - a[0])) / (math.hypot(b[0] - a[0], b[1] - a[1]) or 1) for a, b in zip(shape, shape[1:] + shape[:1])]
-    return all(v > -grow for v in sides) or all(v < grow for v in sides)
+    one = other = True                                       # on the same side of every edge, whichever way round they go
+    ax, ay = shape[-1]
+    for bx, by in shape:
+        v = ((bx - ax) * (y - ay) - (by - ay) * (x - ax)) / (math.hypot(bx - ax, by - ay) or 1)
+        one, other = one and v > -grow, other and v < grow
+        if not (one or other):
+            return False
+        ax, ay = bx, by
+    return True
 
 
 # --- the parts --------------------------------------------------------------------------------
@@ -286,6 +293,7 @@ class Space:
 class Map:
     """A grid over the drawing for the lines that go round. They may cross one another but not run together."""
     STEP = 26.0
+    EDGE = 24
 
     def __init__(self, solid: List[Poly], zones: List[Poly], room: float) -> None:
         xs = [x for s in solid for x, _ in s]
@@ -297,7 +305,16 @@ class Map:
         for shapes, grow, into in ((solid, 13.0, self.shut), (zones, 0.0, self.shut), (solid, 34.0, self.close)):
             for s in shapes:
                 self.fill(s, grow, into)
-        self.used: Dict[Tuple[int, int], Set[int]] = {}
+        # The same as one number for each cell, with an edge round it: 1 shut, 2 off the grid.
+        self.wide = self.ny + 2 * self.EDGE
+        self.wall = bytearray([2]) * ((self.nx + 2 * self.EDGE) * self.wide)
+        self.near = [0.0] * len(self.wall)
+        self.busy = [0] * len(self.wall), [0] * len(self.wall)     # going across, going up or down
+        for i in range(self.nx):
+            for j in range(self.ny):
+                k = (i + self.EDGE) * self.wide + j + self.EDGE
+                self.wall[k] = (i, j) in self.shut
+                self.near[k] = 1.2 if (i, j) in self.close else 0.0
         self.lost = 0
 
     def fill(self, shape: Poly, grow: float, into: Set[Tuple[int, int]]) -> None:
@@ -320,6 +337,44 @@ class Map:
     def point(self, c: Tuple[int, int]) -> Point:
         return self.x0 + c[0] * self.STEP, self.y0 + c[1] * self.STEP
 
+    def track(self, start: Tuple[int, int], first: int, goal: Tuple[int, int], last: int) -> List[Tuple[Tuple[int, int], int]]:
+        """
+        The cheapest way from cell to cell, as each cell and the way it is entered. A turn costs 7, and so does
+        reaching the goal from the wrong side. Going along another line costs 60 a cell and crossing one costs 3.
+        A cell is one number here, and a cell with a way in is four times that and a bit.
+        """
+        wide, edge, wall, near, busy = self.wide, self.EDGE, self.wall, self.near, self.busy
+        step = (wide, 1, -wide, -1)
+        s, g = (start[0] + edge) * wide + start[1] + edge, (goal[0] + edge) * wide + goal[1] + edge
+        best, came, done = [1e18] * (4 * len(wall)), {}, bytearray(4 * len(wall))
+        best[4 * s + first] = 0.0
+        heap = [(0.0, 4 * s + first)]
+        while heap:
+            here = heapq.heappop(heap)[1]
+            if done[here]:
+                continue
+            done[here] = 1
+            c, w = here >> 2, here & 3
+            if c == g:
+                out = [here]
+                while out[-1] in came:
+                    out.append(came[out[-1]])
+                return [((k // 4 // wide - edge, k // 4 % wide - edge), k & 3) for k in reversed(out)]
+            so_far = best[here] + 1
+            for v in range(4):
+                q = c + step[v]
+                if v == w ^ 2 or wall[q] and (q != g or wall[q] == 2):
+                    continue
+                cost = (so_far if v == w else so_far + 7) + near[q] + busy[v & 1][q]
+                if q == g and v != last:
+                    cost += 7
+                k = 4 * q + v
+                if cost < best[k]:
+                    best[k] = cost
+                    came[k] = here
+                    heapq.heappush(heap, (cost + abs(q // wide - edge - goal[0]) + abs(q % wide - edge - goal[1]), k))
+        return []
+
     def find(self, a: Point, da: Point, b: Point, db: Point) -> List[Point]:
         """The corners of the best way from a, leaving along da, to b, arriving against db."""
         ways = ((1, 0), (0, 1), (-1, 0), (0, -1))
@@ -333,41 +388,15 @@ class Map:
         start, goal = out(a, da), out(b, db)
         first = max(range(4), key=lambda i: ways[i][0] * da[0] + ways[i][1] * da[1])
         last = max(range(4), key=lambda i: -ways[i][0] * db[0] - ways[i][1] * db[1])
-        best = {(start, first): 0.0}
-        came: Dict[Tuple[Tuple[int, int], int], Tuple[Tuple[int, int], int]] = {}
-        heap = [(0.0, start, first)]
-        end = None
-        while heap:
-            _, c, w = heapq.heappop(heap)
-            here = best[(c, w)]
-            if c == goal:
-                end = (c, w)
-                break
-            for v in range(4):
-                if (v + 2) % 4 == w:
-                    continue
-                q = (c[0] + ways[v][0], c[1] + ways[v][1])
-                if not (0 <= q[0] < self.nx and 0 <= q[1] < self.ny) or q in self.shut and q != goal:
-                    continue
-                cost = here + 1 + (7 if v != w else 0) + (1.2 if q in self.close else 0)
-                busy = self.used.get(q)
-                if busy:
-                    cost += 60 if v % 2 in busy else 3
-                if q == goal and v != last:
-                    cost += 7
-                if cost < best.get((q, v), 1e18):
-                    best[(q, v)] = cost
-                    came[(q, v)] = (c, w)
-                    heapq.heappush(heap, (cost + abs(q[0] - goal[0]) + abs(q[1] - goal[1]), q, v))
-        if end is None:
+        track = self.track(start, first, goal, last)
+        if not track:
             self.lost += 1
             return [a, self.point(start), self.point(goal), b]
-        track = [end]
-        while track[-1] in came:
-            track.append(came[track[-1]])
-        track.reverse()
         for c, w in track:
-            self.used.setdefault(c, set()).add(w % 2)
+            busy = self.busy[w % 2]
+            k = (c[0] + self.EDGE) * self.wide + c[1] + self.EDGE
+            busy[k] = 60
+            self.busy[1 - w % 2][k] = max(3, self.busy[1 - w % 2][k])
         cells = [c for c, _ in track]
         turns = [cells[0]] + [q for p, q, r in zip(cells, cells[1:], cells[2:]) if (q[0] - p[0], q[1] - p[1]) != (r[0] - q[0], r[1] - q[1])] + [cells[-1]]
         pts = [self.point(c) for c in turns]
