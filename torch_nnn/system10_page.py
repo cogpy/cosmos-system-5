@@ -1,26 +1,27 @@
-"""Writes docs/SYSTEM10_TERMS.md and a page for each family in docs/system10. Use python3 -m torch_nnn.system10_terms --page."""
+"""Writes docs/SYSTEM10_TERMS.md and eight pages for each family in docs/system10. Use python3 -m torch_nnn.system10_terms --page."""
 
 from collections import Counter
-from typing import Dict
+from typing import Dict, Sequence
 
-from .algebra import kind
 from .faces import define, held, ties
 from .flips import terms
 from .interfaces import NAMES, matula, write
 from .system5_terms import FUNCTION
-from .system7_page import fill, kinds, places, table
+from .system7_page import NOTATION, describe, fill, kinds, places, table
 from .system7_terms import Entry, title
-from .system10_terms import ENTRIES, PLACE, TERMS_10
+from .system10_terms import ENTRIES, PLACE, TERMS_10, part
 
 INTRO = '''# The 1,842 terms of System 10
 
-Every way of nesting ten centres, carried on from [the 719 terms of System 9](SYSTEM9_TERMS.md): a code, a name, a definition by [the faces of the simplex](FACES.md), the System 9 terms it is made from, and the terms one [flip](FLIPS.md) away. Each family has its own page.
+Every way of nesting ten centres, carried on from [the 719 terms of System 9](SYSTEM9_TERMS.md): a code, a name, a definition by [the faces of the simplex](FACES.md), the System 9 terms it is made from, and the terms one [flip](FLIPS.md) away. Each family has its own page, and seven more with the drawings.
 
 <<FAMILIES>>
 
-A family has the name of the System 4 term its codes begin with.
+A family has the name of the System 4 term its codes begin with. A closed term has one centre round all the others, and an open one has a centre that stands alone. The pages part them by what is left without that centre, which is a System 9 term.
 
-**What is certain and what is not.** The list is certain: <<TOTAL>> nestings, of which <<KINDS>>. So are the faces and the flips. The numbers on the centres are carried on from System 9, and with them the codes and the words. The drawings and relations are not written out here, but can be made for any term, see below.
+**What is certain and what is not.** The list is certain: <<TOTAL>> nestings, of which <<KINDS>>. So are the faces and the flips. The numbers on the centres are carried on from System 9, and with them the codes and the words.
+
+**The drawings and relations** of every term are on the pages behind the numbers in the table above. They follow [the rule of System 7](SYSTEM7_TERMS.md) for how centres that share a space face each other. So ten make two pairs and two triads. Only one term has ten in one space, 10T1-3-3-3-3-3-3, and the pairs are put within the first of its triads.
 
 ## The centres
 
@@ -72,14 +73,15 @@ The largest face a centre other than Form can hold has nine corners. It is an en
 ```bash
 python3 -m torch_nnn.system10_terms --page
 python3 -m torch_nnn.system10_terms <<CODE>>                       # one term
-python3 -m torch_nnn.interfaces '<<NESTING>>'    # what it relates
-python3 tools/term_diagrams.py '<<NESTING>>'     # its drawing, as SVG
+python3 tools/term_diagrams.py 10                                  # all the drawings
 ```
 '''
 
 FAMILY = '''# System 10: the <<NAME>> family
 
-<<COUNT>> of [the 1,842 terms of System 10](../SYSTEM10_TERMS.md), those whose codes begin with 10T<<NUMBER>>. <<KINDS>>.
+<<COUNT>> of [the 1,842 terms of System 10](../SYSTEM10_TERMS.md), those whose codes begin with 10T<<NUMBER>>.
+
+The drawings of these terms, how their centres face each other and what they relate are on seven more pages: <<LINKS>>.
 
 A name has seven parts: the System 4 term, then where Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Form(10) are.
 
@@ -95,6 +97,27 @@ The Matula number is the number of the tree. The columns v to y count the centre
 '''
 
 
+DRAWN = '''# System 10: the <<NAME>> family, <<WHICH>>
+
+<<COUNT>> of [the <<OF>> terms of this family](T<<NUMBER>>.md), each with a passive and an active drawing and what it relates. <<WHAT>>
+
+<<NOTATION>> A name has seven parts: the System 4 term, then where Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Form(10) are. Campbell drew none of these.
+
+<<TERMS>>
+'''
+
+ROUND = 'Form(10) is round all the others. Without it, what is left is'
+BESIDE = 'One centre stands alone, with nothing in it and nothing round it. Without it, what is left is'
+PARTS = {
+    'closed-closed': ('closed terms round a closed one', f'{ROUND} closed too.'),
+    'closed-open': ('closed terms round an open one', f'{ROUND} open: a centre in it stands alone.'),
+    'closed-bridge': ('closed terms round a bridge', f'{ROUND} a bridge: more than one part, and each holds something.'),
+    'open-closed': ('open terms beside a closed one', f'{BESIDE} closed: one centre is round all the rest.'),
+    'open-open': ('open terms beside an open one', f'{BESIDE} open too: another stands alone.'),
+    'open-bridge': ('open terms beside a bridge', f'{BESIDE} a bridge: more than one part, and each holds something.'),
+    'bridge': ('bridges', 'A bridge is neither closed nor open: it has more than one part, and each part holds something.')}
+
+
 def centre_names() -> str:
     systems = range(4, 11)
     out = ['| Centre | ' + ' | '.join(f'System {n}' for n in systems) + ' |', '|---:|' + '---|' * len(systems)]
@@ -105,10 +128,12 @@ def centre_names() -> str:
 
 
 def families() -> str:
-    out = ['| Family | Codes | Terms | Closed | Open | Bridges |', '|---|---|---:|---:|---:|---:|']
+    out = ['| Family | Codes | Terms | Closed, round a closed one | round an open one | round a bridge | Open, beside a closed one | beside an open one | '
+           'beside a bridge | Bridges |', '|---|---|---:|' + '---:|' * 7]
     for k in range(9, 0, -1):
-        found = Counter(kind(matula(e.term)) for e in ENTRIES if e.function == k)
-        out.append(f"| [{FUNCTION[k]}](system10/T{k}.md) | 10T{k} | {sum(found.values())} | {found['closed']} | {found['open']} | {found['bridge']} |")
+        found = Counter(part(e.term) for e in ENTRIES if e.function == k)
+        out.append(f'| [{FUNCTION[k]}](system10/T{k}.md) | 10T{k} | {sum(found.values())} | '
+                   + ' | '.join(f'[{found[which]}](system10/T{k}-{which}.md)' if found[which] else '0' for which in PARTS) + ' |')
     return '\n'.join(out)
 
 
@@ -118,6 +143,12 @@ def missing() -> Entry:
     assert [sorted(held(one.term)[c.n]) for c in one.term] == [[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]] and [c.n for c in one.term] == [5, 6]
     assert [sorted((p.n, p.inside[0].n) for p in c.inside) for c in one.term] == [[(2, 1), (3, 4)], [(7, 10), (8, 9)]]
     return one
+
+
+def links(k: int, found: Sequence[Entry]) -> str:
+    count = Counter(part(e.term) for e in found)
+    each = [f'[{count[which]} {words}](T{k}-{which}.md)' for which, (words, _) in PARTS.items() if count[which]]
+    return f"{', '.join(each[:-1])} and {each[-1]}"
 
 
 def pages() -> Dict[str, str]:
@@ -131,6 +162,13 @@ def pages() -> Dict[str, str]:
     for k in range(9, 0, -1):
         found = [e for e in ENTRIES if e.function == k]
         out[f'system10/T{k}.md'] = fill(FAMILY, {
-            'NAME': FUNCTION[k], 'COUNT': len(found), 'NUMBER': k, 'KINDS': kinds(found), 'TABLE': table(found, 10),
+            'NAME': FUNCTION[k], 'COUNT': len(found), 'NUMBER': k, 'LINKS': links(k, found), 'TABLE': table(found, 10),
             'DEFINITIONS': '\n'.join(['| Code | Name | Definition |', '|---|---|---|'] + [f'| **{e.code}** | {title(e)} | {define(e.term)} |' for e in found])})
+        for which, (words, what) in PARTS.items():
+            these = [e for e in found if part(e.term) == which]
+            assert not which.startswith('closed') or all([c.n for c in e.term] == [10] for e in these)
+            if these:
+                out[f'system10/T{k}-{which}.md'] = fill(DRAWN, {
+                    'NAME': FUNCTION[k], 'WHICH': words, 'COUNT': len(these), 'OF': len(found), 'NUMBER': k, 'WHAT': what, 'NOTATION': NOTATION,
+                    'TERMS': '\n'.join(describe(e, title(e), PLACE[e.where]) for e in these).rstrip()})
     return out

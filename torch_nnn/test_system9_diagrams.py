@@ -16,17 +16,21 @@ from .system7_terms import title
 from .system9_terms import ENTRIES
 
 
-class System9(drawings.TestDrawings):
-    """The checks of test_term_diagrams on every System 9 term of one kind."""
+class Part(drawings.TestDrawings):
+    """The checks of test_term_diagrams on some of the terms of one large System."""
 
-    which = ''
+    system, every_term, which = '', ENTRIES, ''
+
+    @staticmethod
+    def part(term):
+        return kind(matula(term))
 
     @classmethod
     def setUpClass(cls):
         if not cls.which:
             raise unittest.SkipTest('this is what the three parts share')
-        cls.entries = [e for e in ENTRIES if kind(matula(e.term)) == cls.which]
-        cls.saved = (('system9', cls.entries, title),)
+        cls.entries = [e for e in cls.every_term if cls.part(e.term) in cls.which.split()]
+        cls.saved = ((cls.system, cls.entries, title),)
 
     @classmethod
     def tearDownClass(cls):
@@ -40,23 +44,23 @@ class System9(drawings.TestDrawings):
             yield e.code + ' R', regenerative(e.term), 2
 
     def figures_there(self, folder, entries):
-        """Its share of the folder. TestClosed looks for what does not belong."""
+        """Its share of the folder. The first part looks for what does not belong."""
         there = sorted(os.listdir(folder))
         self.assertLessEqual({f'{e.code}.svg' for e in entries}, set(there))
-        if self.which == 'closed':
-            self.assertEqual(there, sorted(f'{e.code}.svg' for e in ENTRIES))
+        if self.which in ('closed', 'closed-closed'):
+            self.assertEqual(there, sorted(f'{e.code}.svg' for e in self.every_term))
 
 
-class TestClosed(System9):
-    which = 'closed'
+class TestClosed(Part):
+    system, which = 'system9', 'closed'
 
 
-class TestOpen(System9):
-    which = 'open'
+class TestOpen(Part):
+    system, which = 'system9', 'open'
 
 
-class TestBridges(System9):
-    which = 'bridge'
+class TestBridges(Part):
+    system, which = 'system9', 'bridge'
 
 
 if __name__ == '__main__':

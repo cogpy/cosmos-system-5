@@ -1,22 +1,24 @@
 # The 1,842 terms of System 10
 
-Every way of nesting ten centres, carried on from [the 719 terms of System 9](SYSTEM9_TERMS.md): a code, a name, a definition by [the faces of the simplex](FACES.md), the System 9 terms it is made from, and the terms one [flip](FLIPS.md) away. Each family has its own page.
+Every way of nesting ten centres, carried on from [the 719 terms of System 9](SYSTEM9_TERMS.md): a code, a name, a definition by [the faces of the simplex](FACES.md), the System 9 terms it is made from, and the terms one [flip](FLIPS.md) away. Each family has its own page, and seven more with the drawings.
 
-| Family | Codes | Terms | Closed | Open | Bridges |
-|---|---|---:|---:|---:|---:|
-| [Universal Hierarchy](system10/T9.md) | 10T9 | 131 | 55 | 55 | 21 |
-| [Balanced Response](system10/T8.md) | 10T8 | 222 | 85 | 85 | 52 |
-| [Quantized Memory](system10/T7.md) | 10T7 | 131 | 55 | 55 | 21 |
-| [Corporeal Body](system10/T6.md) | 10T6 | 223 | 87 | 87 | 49 |
-| [Physical Action](system10/T5.md) | 10T5 | 292 | 114 | 114 | 64 |
-| [Organized Input](system10/T4.md) | 10T4 | 294 | 117 | 117 | 60 |
-| [Idea Transference](system10/T3.md) | 10T3 | 256 | 94 | 94 | 68 |
-| [Idea Creation](system10/T2.md) | 10T2 | 91 | 34 | 34 | 23 |
-| [Perception of Need](system10/T1.md) | 10T1 | 202 | 78 | 78 | 46 |
+| Family | Codes | Terms | Closed, round a closed one | round an open one | round a bridge | Open, beside a closed one | beside an open one | beside a bridge | Bridges |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Universal Hierarchy](system10/T9.md) | 10T9 | 131 | [24](system10/T9-closed-closed.md) | [24](system10/T9-closed-open.md) | [7](system10/T9-closed-bridge.md) | [24](system10/T9-open-closed.md) | [24](system10/T9-open-open.md) | [7](system10/T9-open-bridge.md) | [21](system10/T9-bridge.md) |
+| [Balanced Response](system10/T8.md) | 10T8 | 222 | [33](system10/T8-closed-closed.md) | [33](system10/T8-closed-open.md) | [19](system10/T8-closed-bridge.md) | [33](system10/T8-open-closed.md) | [33](system10/T8-open-open.md) | [19](system10/T8-open-bridge.md) | [52](system10/T8-bridge.md) |
+| [Quantized Memory](system10/T7.md) | 10T7 | 131 | [24](system10/T7-closed-closed.md) | [24](system10/T7-closed-open.md) | [7](system10/T7-closed-bridge.md) | [24](system10/T7-open-closed.md) | [24](system10/T7-open-open.md) | [7](system10/T7-open-bridge.md) | [21](system10/T7-bridge.md) |
+| [Corporeal Body](system10/T6.md) | 10T6 | 223 | [34](system10/T6-closed-closed.md) | [34](system10/T6-closed-open.md) | [19](system10/T6-closed-bridge.md) | [34](system10/T6-open-closed.md) | [34](system10/T6-open-open.md) | [19](system10/T6-open-bridge.md) | [49](system10/T6-bridge.md) |
+| [Physical Action](system10/T5.md) | 10T5 | 292 | [45](system10/T5-closed-closed.md) | [45](system10/T5-closed-open.md) | [24](system10/T5-closed-bridge.md) | [45](system10/T5-open-closed.md) | [45](system10/T5-open-open.md) | [24](system10/T5-open-bridge.md) | [64](system10/T5-bridge.md) |
+| [Organized Input](system10/T4.md) | 10T4 | 294 | [47](system10/T4-closed-closed.md) | [47](system10/T4-closed-open.md) | [23](system10/T4-closed-bridge.md) | [47](system10/T4-open-closed.md) | [47](system10/T4-open-open.md) | [23](system10/T4-open-bridge.md) | [60](system10/T4-bridge.md) |
+| [Idea Transference](system10/T3.md) | 10T3 | 256 | [35](system10/T3-closed-closed.md) | [35](system10/T3-closed-open.md) | [24](system10/T3-closed-bridge.md) | [35](system10/T3-open-closed.md) | [35](system10/T3-open-open.md) | [24](system10/T3-open-bridge.md) | [68](system10/T3-bridge.md) |
+| [Idea Creation](system10/T2.md) | 10T2 | 91 | [13](system10/T2-closed-closed.md) | [13](system10/T2-closed-open.md) | [8](system10/T2-closed-bridge.md) | [13](system10/T2-open-closed.md) | [13](system10/T2-open-open.md) | [8](system10/T2-open-bridge.md) | [23](system10/T2-bridge.md) |
+| [Perception of Need](system10/T1.md) | 10T1 | 202 | [31](system10/T1-closed-closed.md) | [31](system10/T1-closed-open.md) | [16](system10/T1-closed-bridge.md) | [31](system10/T1-open-closed.md) | [31](system10/T1-open-open.md) | [16](system10/T1-open-bridge.md) | [46](system10/T1-bridge.md) |
 
-A family has the name of the System 4 term its codes begin with.
+A family has the name of the System 4 term its codes begin with. A closed term has one centre round all the others, and an open one has a centre that stands alone. The pages part them by what is left without that centre, which is a System 9 term.
 
-**What is certain and what is not.** The list is certain: 1,842 nestings, of which 719 are closed, 719 open and 404 bridges. So are the faces and the flips. The numbers on the centres are carried on from System 9, and with them the codes and the words. The drawings and relations are not written out here, but can be made for any term, see below.
+**What is certain and what is not.** The list is certain: 1,842 nestings, of which 719 are closed, 719 open and 404 bridges. So are the faces and the flips. The numbers on the centres are carried on from System 9, and with them the codes and the words.
+
+**The drawings and relations** of every term are on the pages behind the numbers in the table above. They follow [the rule of System 7](SYSTEM7_TERMS.md) for how centres that share a space face each other. So ten make two pairs and two triads. Only one term has ten in one space, 10T1-3-3-3-3-3-3, and the pairs are put within the first of its triads.
 
 ## The centres
 
@@ -87,6 +89,5 @@ The largest face a centre other than Form can hold has nine corners. It is an en
 ```bash
 python3 -m torch_nnn.system10_terms --page
 python3 -m torch_nnn.system10_terms 10T3-1-3-2-4-2-7                       # one term
-python3 -m torch_nnn.interfaces '(((1)2)((4)3)5)(((10)7)((9)8)6)'    # what it relates
-python3 tools/term_diagrams.py '(((1)2)((4)3)5)(((10)7)((9)8)6)'     # its drawing, as SVG
+python3 tools/term_diagrams.py 10                                  # all the drawings
 ```

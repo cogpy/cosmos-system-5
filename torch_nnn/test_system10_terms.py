@@ -7,13 +7,13 @@ from pathlib import Path
 from .algebra import kind
 from .faces import CODES, below, define, held
 from .flips import flips, terms
-from .interfaces import NAMES, ROLES, Words, centres, matula, write
+from .interfaces import NAMES, ROLES, Words, analyse, centres, groups, matula, write
 from .system7_terms import carry_on, title
 from .system8_terms import ENTRIES as SYSTEM_8
 from .system9_terms import ENTRIES as SYSTEM_9
 from .system9_terms import TERMS_9
 from .system10_page import pages
-from .system10_terms import ENTRIES, TERMS_10
+from .system10_terms import ENTRIES, TERMS_10, part
 
 DOCS = Path(__file__).resolve().parent.parent / 'docs'
 MISSED = '10T3-1-3-2-4-2-7'
@@ -83,9 +83,22 @@ class TestTable(unittest.TestCase):
         said = {path: text for _, path, text in Words(TERMS_10[MISSED].term, 1, 3).relations()}
         self.assertEqual(said['1 -> 2 -> 3 -> 4'], 'the Host person, through the archetype, then the making, becomes part of the shared world')
 
+    def test_ten_in_one_space(self):
+        term = TERMS_10['10T1-3-3-3-3-3-3'].term
+        self.assertEqual([[c.n for c in g] for g in groups(term)], [[1, 2], [3, 4], [5, 6, 7], [8, 9, 10]])
+        self.assertEqual([(v.kind, v.images) for v in analyse(term).views], [('within', ((5, 6), (5, 7), (6, 7)))])
+
+    def test_parts(self):
+        self.assertEqual(Counter(part(e.term) for e in ENTRIES), {
+            'closed-closed': 286, 'closed-open': 286, 'closed-bridge': 147, 'open-closed': 286, 'open-open': 286, 'open-bridge': 147, 'bridge': 404})
+
     def test_pages_are_current(self):
         found = pages()
-        self.assertEqual({p.name for p in (DOCS / 'system10').iterdir()}, {f'T{k}.md' for k in range(1, 10)})
+        self.assertEqual({f'system10/{p.name}' for p in (DOCS / 'system10').iterdir()}, set(found) - {'SYSTEM10_TERMS.md'})
+        self.assertEqual(len(found), 1 + 9 * 8)
+        drawn = [line for text in found.values() for line in text.splitlines() if '](../figures/system10/' in line]
+        self.assertEqual(sorted(drawn), sorted(f'![{e.code}](../figures/system10/{e.code}.svg)' for e in ENTRIES))
+        self.assertLessEqual(max(text.count('\n### ') for name, text in found.items() if '-' in name), 68)
         self.assertEqual(sum(text.count('\n| **10T') for text in found.values()), 2 * 1842)      # once in a table, once defined
         for name, text in found.items():
             self.assertEqual(text, (DOCS / name).read_text(encoding='utf-8'), name)
