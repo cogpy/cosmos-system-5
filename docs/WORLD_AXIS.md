@@ -54,6 +54,10 @@ Motif 262 is a tree with its crown in the ground. For a term with a single colum
 - 286 terms of System 9 have a single column. 149 of them can be turned over into themselves, and 8 look the same whichever summit goes into the ground.
 - With two or more columns the ground is not an end of the tree, so nothing can be turned over in this way.
 
+## Names
+
+[`ARCHETYPES.md`](ARCHETYPES.md) gives every term of System 9 a name in these images, such as Three Crescents or Three Pillars, on a Mountain of Three Steps.
+
 ## What this does not show
 
 - **The numbers do not match.** There are 466 motifs and 719 terms, and the one is not a list of the other.

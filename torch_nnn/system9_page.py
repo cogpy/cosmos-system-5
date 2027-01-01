@@ -58,7 +58,7 @@ Rub out any one centre and a System 8 term is left on the opposite face. No two 
 
 ## As a world tree
 
-A term is a rooted tree, so it can be read as a column that joins the earth and the sky. [`WORLD_AXIS.md`](WORLD_AXIS.md) does that with numbered motifs from creation myths, and the family pages give the motifs of every term.
+A term is a rooted tree, so it can be read as a column that joins the earth and the sky. [`WORLD_AXIS.md`](WORLD_AXIS.md) does that with numbered motifs from creation myths, and the family pages give the motifs of every term. [`ARCHETYPES.md`](ARCHETYPES.md) names every term in the same images.
 
 ## Writing it again
 

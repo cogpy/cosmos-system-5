@@ -214,7 +214,7 @@ The same code finds a term everywhere:
 
 [`docs/SYSTEM9_TERMS.md`](docs/SYSTEM9_TERMS.md) has them on nine pages, one for each family, and 27 more with the drawings and relations of every term. The rule of System 8 reaches them all. The new centre is Creative Knowledge, above Civic and Role.
 
-[`docs/WORLD_AXIS.md`](docs/WORLD_AXIS.md) reads the System 9 terms as forms of the world axis, by the numbered motifs of M. A. van der Sluijs, and says what that does not show.
+[`docs/WORLD_AXIS.md`](docs/WORLD_AXIS.md) reads the System 9 terms as forms of the world axis, by the numbered motifs of M. A. van der Sluijs, and says what that does not show. [`docs/ARCHETYPES.md`](docs/ARCHETYPES.md) gives each of the 719 a name in the same images: 433 particular ones, and 286 universal ones named after what they hold.
 
 ### The 1,842 terms of System 10
 
@@ -268,6 +268,7 @@ python3 -m torch_nnn.system8_terms 8T3-3-3-2-5  # the same for System 8
 python3 -m torch_nnn.system9_terms 9T9-1-1-1-1-1  # and for System 9
 python3 -m torch_nnn.system10_terms 10T3-1-3-2-4-2-7  # and for System 10
 python3 -m torch_nnn.world_axis 9T6-1-1-1-1-1   # a term as a form of the world axis
+python3 -m torch_nnn.archetypes Three Crescents # a System 9 term by its name from the myths, or by its code
 python3 tools/term_diagrams.py                  # redraw the System 4 to 10 terms
 python3 -m torch_nnn.polygraph 5+5 529 T8       # a partition, a Matula number or a code, with the chances
 python3 -m torch_nnn.polygraph --page           # docs/POLYGRAPH.md and docs/polygraph
@@ -279,7 +280,8 @@ python3 tools/apl_figure.py                     # redraw the 36 sequences
 python3 tools/flips_figure.py                   # redraw the flips and their groups
 python3 tools/faces_figure.py                   # redraw the nine terms on tetrahedra
 python3 tools/axis_figure.py                    # redraw the world-axis forms
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_system8_terms torch_nnn.test_system9_terms torch_nnn.test_system10_terms torch_nnn.test_world_axis torch_nnn.test_term_diagrams torch_nnn.test_system8_diagrams torch_nnn.test_system9_diagrams torch_nnn.test_system10_diagrams torch_nnn.test_atlas torch_nnn.test_polygraph   # checks against direct enumeration
+python3 tools/archetypes_figure.py              # redraw the images in the names
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_system8_terms torch_nnn.test_system9_terms torch_nnn.test_system10_terms torch_nnn.test_world_axis torch_nnn.test_archetypes torch_nnn.test_term_diagrams torch_nnn.test_system8_diagrams torch_nnn.test_system9_diagrams torch_nnn.test_system10_diagrams torch_nnn.test_atlas torch_nnn.test_polygraph   # checks against direct enumeration
 ```
 
 ## Running it
