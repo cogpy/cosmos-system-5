@@ -33,8 +33,9 @@ the "coalesced pairs of centers in Term 1", and, for five, his drawing of all fi
 
 One case needs more. In System 4's Term 3 the two outer walls partly coalesce, and R1 to
 R4 begin or end between a wall and its content rather than at L0. He draws that and says
-so, but gives no reason. Here it is taken to happen when both walls stand at the same
-level, which is an inference.
+so, but gives no reason. Here it is taken to happen whenever both walls hold something,
+which is an inference. It is then the one way two centres can face in which neither can go
+into the other: see crossings.py.
 
 Every labelled path in his System 3 and 4 figures comes out of this, except that R1 and
 R2 of Term 3 carry no arrowheads to compare. Which loop is called R1 is his habit of
@@ -136,6 +137,11 @@ class Facing(NamedTuple):
     members: Tuple[Centre, ...]
 
 
+def partly_coalesced(members: Sequence[Centre]) -> bool:
+    """Whether two that face each other do so as in System 4's Term 3: each of them holds something."""
+    return len(members) == 2 and all(c.inside for c in members)
+
+
 def facings(term: Term, owner: Optional[int] = None) -> Iterator[Facing]:
     """Every space in the term, innermost first."""
     for c in term:
@@ -218,8 +224,8 @@ def analyse(term: Term, lead: int = 1) -> Analysis:
         ways = {c.n: exits(c) for c in f.members}
         if f.kind == 'facing':
             a, b = sorted(f.members, key=lambda c: -max(w[0] for w in ways[c.n]))  # a holds the Form side
-            if a.inside and b.inside and a.height == b.height:
-                # The two walls have the same inside and outside, so they coalesce too, and
+            if partly_coalesced(f.members):
+                # Neither wall is next to L0, so the walls coalesce as well as they can, and
                 # each side passes its own content over to the other.
                 add((a.n, b.n), 'coalescence')
                 add((b.n, a.n), 'coalescence')
@@ -371,7 +377,7 @@ class Words:
             m = [self.member(c) for c in f.members]
             if f.kind == 'coalesced':
                 line = f'{m[0]} is coalesced with {m[1]}, so the two share one inside and one outside'
-            elif f.kind == 'facing' and all(c.inside for c in f.members) and len({c.height for c in f.members}) == 1:
+            elif partly_coalesced(f.members):
                 line = f'{m[0]} faces {m[1]}, and the two are partly coalesced'
             elif f.kind == 'facing':
                 line = f'{m[0]} faces {m[1]}'

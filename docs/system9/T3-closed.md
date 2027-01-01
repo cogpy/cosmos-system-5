@@ -131,16 +131,20 @@ Within Routines(8), Creative Knowledge(2) (holding Host Idea(1)), Civic Knowledg
 
 **9.** Behavioral Form(9) holds 8T3-1-3-2-1. In orbit 207, a lobster, two flips from its lowest term, 9T3-1-3-3-2-5. 63 of 362,880 histories lead to it.
 
-Within Conceptual Knowledge(5), Creative Knowledge(2) (holding Host Idea(1)) faces Civic Knowledge(3) (holding Role Knowledge(4)), and the two are partly coalesced. Within Routines(8), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Role Knowledge(4)) and Creative Knowledge(2) (holding Host Idea(1))) faces Somatic Knowledge(6) (holding Emotional Knowledge(7)). All of this is within Behavioral Form(9).
+Within Conceptual Knowledge(5), Creative Knowledge(2) (holding Host Idea(1)) faces Civic Knowledge(3) (holding Role Knowledge(4)), and the two are partly coalesced. Within Routines(8), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Role Knowledge(4)) and Creative Knowledge(2) (holding Host Idea(1))) faces Somatic Knowledge(6) (holding Emotional Knowledge(7)), and the two are partly coalesced. All of this is within Behavioral Form(9).
 
 - **R1, R2** 3 <-> 2: Civic Knowledge(3) and Creative Knowledge(2) balance each other where they join. No direction is drawn.
 - **R3** 2 -> 3 -> 4: Creative Knowledge(2) assimilates Role Knowledge(4) by way of Civic Knowledge(3).
 - **R4** 3 -> 2 -> 1: Civic Knowledge(3) assimilates Host Idea(1) by way of Creative Knowledge(2).
 - **R5** 1 -> 2 -> 3 -> 4: the Host person, through the making, then the shared world, becomes one's part.
 - **R6** 4 -> 3 -> 2 -> 1: the part one would play, through the shared world, then the making, becomes the Host's idea.
-- **R7** 7 -> 6 -> 5 -> 2 -> 1: felt need, through the sense of the body, then concepts, then the making, becomes the Host's idea.
-- **R8** 1 -> 2 -> 5 -> 6 -> 7: the Host person, through the making, then concepts, then the sense of the body, is emotionally known.
-- **R9** 4 -> 3 -> 5 -> 6 -> 7: the part one would play, through the shared world, then concepts, then the sense of the body, is emotionally known.
+- **R7, R8** 6 <-> 5: Somatic Knowledge(6) and Conceptual Knowledge(5) balance each other where they join. No direction is drawn.
+- **R9** 5 -> 6 -> 7: Conceptual Knowledge(5) assimilates Emotional Knowledge(7) by way of Somatic Knowledge(6).
+- **R10** 6 -> 5 -> 3 -> 4: Somatic Knowledge(6) assimilates Role Knowledge(4) by way of Conceptual Knowledge(5).
+- **R11** 6 -> 5 -> 2 -> 1: Somatic Knowledge(6) assimilates Host Idea(1) by way of Conceptual Knowledge(5).
+- **R12** 4 -> 3 -> 5 -> 6 -> 7: the part one would play, through the shared world, then concepts, then the sense of the body, is emotionally known.
+- **R13** 1 -> 2 -> 5 -> 6 -> 7: the Host person, through the making, then concepts, then the sense of the body, is emotionally known.
+- **R14** 7 -> 6 -> 5 -> 2 -> 1: felt need, through the sense of the body, then concepts, then the making, becomes the Host's idea.
 - **P1** 7 -> 6 -> 8 -> 9 -> D: felt need, through the sense of the body, then routines, then the body's form, projects outward on its own.
 - **P2** 1 -> 2 -> 5 -> 8 -> 9 -> D: the Host person, through the making, then concepts, then routines, then the body's form, projects outward on its own.
 - **P3** 4 -> 3 -> 5 -> 8 -> 9 -> D: the part one would play, through the shared world, then concepts, then routines, then the body's form, projects outward on its own.
@@ -332,16 +336,20 @@ Within Conceptual Knowledge(5), Creative Knowledge(2) (holding Host Idea(1)) fac
 
 **9.** Behavioral Form(9) holds 8T3-1-1-3-2. In orbit 299, a lobster, two flips from its lowest term, 9T3-1-3-2-4-2. 84 of 362,880 histories lead to it.
 
-Within Conceptual Knowledge(5), Creative Knowledge(2) (holding Host Idea(1)) faces Civic Knowledge(3) (holding Role Knowledge(4)), and the two are partly coalesced. Within Behavioral Form(9), Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Role Knowledge(4)) and Creative Knowledge(2) (holding Host Idea(1)))) faces Emotional Knowledge(7) (holding Routines(8)).
+Within Conceptual Knowledge(5), Creative Knowledge(2) (holding Host Idea(1)) faces Civic Knowledge(3) (holding Role Knowledge(4)), and the two are partly coalesced. Within Behavioral Form(9), Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Role Knowledge(4)) and Creative Knowledge(2) (holding Host Idea(1)))) faces Emotional Knowledge(7) (holding Routines(8)), and the two are partly coalesced.
 
 - **R1, R2** 3 <-> 2: Civic Knowledge(3) and Creative Knowledge(2) balance each other where they join. No direction is drawn.
 - **R3** 2 -> 3 -> 4: Creative Knowledge(2) assimilates Role Knowledge(4) by way of Civic Knowledge(3).
 - **R4** 3 -> 2 -> 1: Civic Knowledge(3) assimilates Host Idea(1) by way of Creative Knowledge(2).
 - **R5** 1 -> 2 -> 3 -> 4: the Host person, through the making, then the shared world, becomes one's part.
 - **R6** 4 -> 3 -> 2 -> 1: the part one would play, through the shared world, then the making, becomes the Host's idea.
-- **R7** 8 -> 7 -> 6 -> 5 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, then the making, becomes the Host's idea.
-- **R8** 1 -> 2 -> 5 -> 6 -> 7 -> 8: the Host person, through the making, then concepts, then the sense of the body, then emotion, is directed to a routine.
-- **R9** 4 -> 3 -> 5 -> 6 -> 7 -> 8: the part one would play, through the shared world, then concepts, then the sense of the body, then emotion, is directed to a routine.
+- **R7, R8** 7 <-> 6: Emotional Knowledge(7) and Somatic Knowledge(6) balance each other where they join. No direction is drawn.
+- **R9** 6 -> 7 -> 8: Somatic Knowledge(6) assimilates Routines(8) by way of Emotional Knowledge(7).
+- **R10** 7 -> 6 -> 5 -> 3 -> 4: Emotional Knowledge(7) assimilates Role Knowledge(4) by way of Somatic Knowledge(6).
+- **R11** 7 -> 6 -> 5 -> 2 -> 1: Emotional Knowledge(7) assimilates Host Idea(1) by way of Somatic Knowledge(6).
+- **R12** 4 -> 3 -> 5 -> 6 -> 7 -> 8: the part one would play, through the shared world, then concepts, then the sense of the body, then emotion, is directed to a routine.
+- **R13** 1 -> 2 -> 5 -> 6 -> 7 -> 8: the Host person, through the making, then concepts, then the sense of the body, then emotion, is directed to a routine.
+- **R14** 8 -> 7 -> 6 -> 5 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, then the making, becomes the Host's idea.
 - **P1** 8 -> 7 -> 9 -> D: the patterned routine, through emotion, then the body's form, projects outward on its own.
 - **P2** 1 -> 2 -> 5 -> 6 -> 9 -> D: the Host person, through the making, then concepts, then the sense of the body, then the body's form, projects outward on its own.
 - **P3** 4 -> 3 -> 5 -> 6 -> 9 -> D: the part one would play, through the shared world, then concepts, then the sense of the body, then the body's form, projects outward on its own.
@@ -354,14 +362,19 @@ Within Conceptual Knowledge(5), Creative Knowledge(2) (holding Host Idea(1)) fac
 
 **9.** Behavioral Form(9) holds 8T3-3-1-3-2. In orbit 234, a lobster, two flips from its lowest term, 9T3-3-2-4-2-3. 420 of 362,880 histories lead to it.
 
-Within Somatic Knowledge(6), Creative Knowledge(2) (holding Host Idea(1)), Civic Knowledge(3) (holding Role Knowledge(4)) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Role Knowledge(4)), Creative Knowledge(2) (holding Host Idea(1)) and Conceptual Knowledge(5)) faces Emotional Knowledge(7) (holding Routines(8)).
+Within Somatic Knowledge(6), Creative Knowledge(2) (holding Host Idea(1)), Civic Knowledge(3) (holding Role Knowledge(4)) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Role Knowledge(4)), Creative Knowledge(2) (holding Host Idea(1)) and Conceptual Knowledge(5)) faces Emotional Knowledge(7) (holding Routines(8)), and the two are partly coalesced.
 
 - **R1** 4 -> 3 -> 2 -> 1: the part one would play, through the shared world, then the making, becomes the Host's idea.
 - **R2** 1 -> 2 -> 3 -> 4: the Host person, through the making, then the shared world, becomes one's part.
-- **R3** 8 -> 7 -> 6 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then the making, becomes the Host's idea.
-- **R4** 1 -> 2 -> 6 -> 7 -> 8: the Host person, through the making, then the sense of the body, then emotion, is directed to a routine.
-- **R5** 4 -> 3 -> 6 -> 7 -> 8: the part one would play, through the shared world, then the sense of the body, then emotion, is directed to a routine.
-- **R6** 5 -> 6 -> 7 -> 8: what is conceived, through the sense of the body, then emotion, is directed to a routine.
+- **R3, R4** 7 <-> 6: Emotional Knowledge(7) and Somatic Knowledge(6) balance each other where they join. No direction is drawn.
+- **R5** 6 -> 7 -> 8: Somatic Knowledge(6) assimilates Routines(8) by way of Emotional Knowledge(7).
+- **R6** 7 -> 6 -> 3 -> 4: Emotional Knowledge(7) assimilates Role Knowledge(4) by way of Somatic Knowledge(6).
+- **R7** 7 -> 6 -> 2 -> 1: Emotional Knowledge(7) assimilates Host Idea(1) by way of Somatic Knowledge(6).
+- **R8** 7 -> 6 -> 5: Emotional Knowledge(7) assimilates Conceptual Knowledge(5) by way of Somatic Knowledge(6).
+- **R9** 5 -> 6 -> 7 -> 8: what is conceived, through the sense of the body, then emotion, is directed to a routine.
+- **R10** 4 -> 3 -> 6 -> 7 -> 8: the part one would play, through the shared world, then the sense of the body, then emotion, is directed to a routine.
+- **R11** 1 -> 2 -> 6 -> 7 -> 8: the Host person, through the making, then the sense of the body, then emotion, is directed to a routine.
+- **R12** 8 -> 7 -> 6 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then the making, becomes the Host's idea.
 - **P1** 8 -> 7 -> 9 -> D: the patterned routine, through emotion, then the body's form, projects outward on its own.
 - **P2** 1 -> 2 -> 6 -> 9 -> D: the Host person, through the making, then the sense of the body, then the body's form, projects outward on its own.
 - **P3** 4 -> 3 -> 6 -> 9 -> D: the part one would play, through the shared world, then the sense of the body, then the body's form, projects outward on its own.
@@ -727,17 +740,22 @@ Within Somatic Knowledge(6), Emotional Knowledge(7) is coalesced with Routines(8
 
 **9.** Behavioral Form(9) holds 8T3-1-3-2-4. In orbit 322, a lobster, one flip from its lowest term, 9T3-1-3-2-4-3. 168 of 362,880 histories lead to it.
 
-Within Conceptual Knowledge(5), Creative Knowledge(2) (holding Host Idea(1)) faces Civic Knowledge(3) (holding Role Knowledge(4)), and the two are partly coalesced. Within Somatic Knowledge(6), Emotional Knowledge(7) is coalesced with Routines(8), so the two share one inside and one outside. Within Behavioral Form(9), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Role Knowledge(4)) and Creative Knowledge(2) (holding Host Idea(1))) faces Somatic Knowledge(6) (holding Emotional Knowledge(7) and Routines(8)).
+Within Conceptual Knowledge(5), Creative Knowledge(2) (holding Host Idea(1)) faces Civic Knowledge(3) (holding Role Knowledge(4)), and the two are partly coalesced. Within Somatic Knowledge(6), Emotional Knowledge(7) is coalesced with Routines(8), so the two share one inside and one outside. Within Behavioral Form(9), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Role Knowledge(4)) and Creative Knowledge(2) (holding Host Idea(1))) faces Somatic Knowledge(6) (holding Emotional Knowledge(7) and Routines(8)), and the two are partly coalesced.
 
 - **R1, R2** 3 <-> 2: Civic Knowledge(3) and Creative Knowledge(2) balance each other where they join. No direction is drawn.
 - **R3** 2 -> 3 -> 4: Creative Knowledge(2) assimilates Role Knowledge(4) by way of Civic Knowledge(3).
 - **R4** 3 -> 2 -> 1: Civic Knowledge(3) assimilates Host Idea(1) by way of Creative Knowledge(2).
 - **R5** 1 -> 2 -> 3 -> 4: the Host person, through the making, then the shared world, becomes one's part.
 - **R6** 4 -> 3 -> 2 -> 1: the part one would play, through the shared world, then the making, becomes the Host's idea.
-- **R7** 8 -> 6 -> 5 -> 2 -> 1: the patterned routine, through the sense of the body, then concepts, then the making, becomes the Host's idea.
-- **R8** 1 -> 2 -> 5 -> 6 -> 8: the Host person, through the making, then concepts, then the sense of the body, is directed to a routine.
-- **R9** 4 -> 3 -> 5 -> 6 -> 7: the part one would play, through the shared world, then concepts, then the sense of the body, is emotionally known.
-- **R10** 7 -> 6 -> 5 -> 2 -> 1: felt need, through the sense of the body, then concepts, then the making, becomes the Host's idea.
+- **R7, R8** 6 <-> 5: Somatic Knowledge(6) and Conceptual Knowledge(5) balance each other where they join. No direction is drawn.
+- **R9** 5 -> 6 -> 7: Conceptual Knowledge(5) assimilates Emotional Knowledge(7) by way of Somatic Knowledge(6).
+- **R10** 5 -> 6 -> 8: Conceptual Knowledge(5) assimilates Routines(8) by way of Somatic Knowledge(6).
+- **R11** 6 -> 5 -> 3 -> 4: Somatic Knowledge(6) assimilates Role Knowledge(4) by way of Conceptual Knowledge(5).
+- **R12** 6 -> 5 -> 2 -> 1: Somatic Knowledge(6) assimilates Host Idea(1) by way of Conceptual Knowledge(5).
+- **R13** 7 -> 6 -> 5 -> 2 -> 1: felt need, through the sense of the body, then concepts, then the making, becomes the Host's idea.
+- **R14** 4 -> 3 -> 5 -> 6 -> 7: the part one would play, through the shared world, then concepts, then the sense of the body, is emotionally known.
+- **R15** 1 -> 2 -> 5 -> 6 -> 8: the Host person, through the making, then concepts, then the sense of the body, is directed to a routine.
+- **R16** 8 -> 6 -> 5 -> 2 -> 1: the patterned routine, through the sense of the body, then concepts, then the making, becomes the Host's idea.
 - **P1** 8 -> 6 -> 9 -> D: the patterned routine, through the sense of the body, then the body's form, projects outward on its own.
 - **P2** 1 -> 2 -> 5 -> 9 -> D: the Host person, through the making, then concepts, then the body's form, projects outward on its own.
 - **P3** 4 -> 3 -> 5 -> 9 -> D: the part one would play, through the shared world, then concepts, then the body's form, projects outward on its own.

@@ -59,7 +59,7 @@ What faces what depends on how many centres share a space:
 
 Three things are added to that:
 
-- **Partial coalescence.** In System 4's Term 3 the two centres that face each other each hold one more, and Campbell draws them partly coalesced. R1 and R2 then join those two, and R3 and R4 each run from one of them to the L0 the other holds. 5T3-1 and 5T4-2 are drawn the same way. In 5T4-2, where (3) holds two centres, there is one more such circuit.
+- **Partial coalescence.** In System 4's Term 3 the two centres that face each other each hold one more, and Campbell draws them partly coalesced. R1 and R2 then join those two, and R3 and R4 each run from one of them to the L0 the other holds. 5T3-1, 5T4-2 and 5T5-2 are drawn the same way. In 5T4-2, where (3) holds two centres, there is one more such circuit. In 5T5-2 one of the two is deeper than the other.
 - **Which end.** Campbell says of Terms 2 and 4 that a circuit which could complete in (1) or (2) completes in (1), and in (2) in the regenerative mode. This page extends that. A circuit from the Idea completes in Form(5), any other completes in the Idea if it can, and otherwise in the lowest number. Where two members of a triad each hold a centre, their circuits complete in each other.
 - **The figures with virtual images.** R3 of 5T1-2 and the images of 5T1-2 and 5T1-3 are copied from his drawings, not derived. The image in 5T4-3 is copied from the draft and is a guess.
 
@@ -74,7 +74,7 @@ Each sentence is put together from the path: what the first centre is as a sourc
 - **The codes.** The draft reads them differently: T1-2 as Term 2 with one more centre apart, and T1-3 as Term 3 with one more apart, which is 5T3-3 here. Campbell also calls T1-1 somatic and T1-2 sympathetic, and gives T1-3 the work of the parasympathetic system. The second number may stand for those three.
 - **R numbers.** Campbell's book and his one-page System 4 sheet number Terms 3 and 5 differently, and his System 3 figures differ too. Here R1 is on the side of Form, as in most of the book.
 - **R3 and R4 of 5T3-1.** In System 4's Term 3 his figure and his text give these two labels to opposite loops. The figure is followed.
-- **When centres partly coalesce.** He does not say. Here it happens when both hold others and are equally deep, as in Term 3.
+- **When centres partly coalesce.** He does not say, and Term 3 is his only example. Here it happens whenever both hold others, even if one is deeper. Then it is the one way two centres can face each other in which neither can go into the other: see [`CROSSINGS.md`](CROSSINGS.md#coalesced-centres).
 - **Where some circuits end.** In 5T3-3, 5T5-3, 5T6-3, 5T7-3 and 5T8-3 there was more than one place a circuit could complete, and Campbell has no figure to settle it. The rule under "Which end" chose.
 - **The third virtual image.** Campbell says three of the 20 terms have one, and drew two. See 5T4-3.
 - **The regenerative mode.** For System 4 he describes the exchange of (1) and (2) for Terms 1, 2, 4, 5, 7 and 8, and gives Terms 3, 6 and 9 no regenerative mode. This page carries that over. It may be wrong for System 5. He describes the exchange there only for T1-1 and T1-2, but has said elsewhere that all the terms have expressive and regenerative modes.
@@ -283,12 +283,15 @@ In the regenerative mode (1) and (2) change places, so R8 completes in Conscious
 
 **3 + 2.** Emotional Knowledge(3) holds one centre inside another; Routines(4) holds one centre. In orbit 15, a chain of 6, of which it is the lowest term. One of its flips gives the same term back. 10 of 120 histories lead to it.
 
-Emotional Knowledge(3) (holding Conscious Knowledge(2) (holding Host Idea(1))) faces Routines(4) (holding Behavioral Form(5)).
+Emotional Knowledge(3) (holding Conscious Knowledge(2) (holding Host Idea(1))) faces Routines(4) (holding Behavioral Form(5)), and the two are partly coalesced.
 
-- **R1** 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then conscious knowledge, becomes the Host's idea.
-- **R2** 1 -> 2 -> 3 -> 4 -> 5: the Host person, through conscious knowledge, then emotion, then routines, takes form in behaviour.
+- **R1, R2** 4 <-> 3: Routines(4) and Emotional Knowledge(3) balance each other where they join. No direction is drawn.
+- **R3** 3 -> 4 -> 5: Emotional Knowledge(3) assimilates Behavioral Form(5) by way of Routines(4).
+- **R4** 4 -> 3 -> 2 -> 1: Routines(4) assimilates Host Idea(1) by way of Emotional Knowledge(3).
+- **R5** 1 -> 2 -> 3 -> 4 -> 5: the Host person, through conscious knowledge, then emotion, then routines, takes form in behaviour.
+- **R6** 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then conscious knowledge, becomes the Host's idea.
 
-In the regenerative mode (1) and (2) change places, so R1 completes in Conscious Knowledge(2) instead. The draft heads its drawing of this T0O, and one of its lists calls it T05, Discretion Transfer.
+In the regenerative mode (1) and (2) change places, so R6 completes in Conscious Knowledge(2) instead. The draft heads its drawing of this T0O, and one of its lists calls it T05, Discretion Transfer.
 
 ### 5T1-3 Virtual Intuitive Vision
 

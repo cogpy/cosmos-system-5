@@ -48,15 +48,19 @@ In the regenerative mode (1) and (2) change places.
 
 **7 + 2 + 1.** Somatic Knowledge(7) holds 6T7-3-2; Routines(9) holds one centre; Emotional Knowledge(8) stands alone. In orbit 663, a lobster, one flip from its lowest term, 10T8-3-2-2-4-3-2. 5,400 of 3,628,800 histories lead to it.
 
-Within Archetypal Knowledge(2), Creative Knowledge(3) is coalesced with Civic Knowledge(4), so the two share one inside and one outside. Within Somatic Knowledge(7), Host Idea(1) (holding Archetypal Knowledge(2) (holding Creative Knowledge(3) and Civic Knowledge(4))) faces Role Knowledge(5) (holding Conceptual Knowledge(6)). Somatic Knowledge(7) (holding Host Idea(1) (holding Archetypal Knowledge(2) (holding Creative Knowledge(3) and Civic Knowledge(4))) and Role Knowledge(5) (holding Conceptual Knowledge(6))), Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10)) are mutually closed, and linked in pairs both ways.
+Within Archetypal Knowledge(2), Creative Knowledge(3) is coalesced with Civic Knowledge(4), so the two share one inside and one outside. Within Somatic Knowledge(7), Host Idea(1) (holding Archetypal Knowledge(2) (holding Creative Knowledge(3) and Civic Knowledge(4))) faces Role Knowledge(5) (holding Conceptual Knowledge(6)), and the two are partly coalesced. Somatic Knowledge(7) (holding Host Idea(1) (holding Archetypal Knowledge(2) (holding Creative Knowledge(3) and Civic Knowledge(4))) and Role Knowledge(5) (holding Conceptual Knowledge(6))), Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10)) are mutually closed, and linked in pairs both ways.
 
-- **R1** 6 -> 5 -> 1 -> 2 -> 3: what is conceived, through one's part, then the Host's idea, then the archetype, enters into the making.
-- **R2** 3 -> 2 -> 1 -> 5 -> 6: what is being made, through the archetype, then the Host's idea, then one's part, registers in conceptual knowledge.
-- **R3** 4 -> 2 -> 1 -> 5 -> 6: the shared world, through the archetype, then the Host's idea, then one's part, registers in conceptual knowledge.
-- **R4** 10 -> 9 -> 7 -> 1 -> 2 -> 3: the body's physical capacity, through routines, then the sense of the body, then the Host's idea, then the archetype, enters into the making.
-- **R5** 3 -> 2 -> 1 -> 7 -> 9 -> 10: what is being made, through the archetype, then the Host's idea, then the sense of the body, then routines, is directed toward behaviour.
-- **R6** 4 -> 2 -> 1 -> 7 -> 9 -> 10: the shared world, through the archetype, then the Host's idea, then the sense of the body, then routines, is directed toward behaviour.
-- **R7** 6 -> 5 -> 7 -> 9 -> 10: what is conceived, through one's part, then the sense of the body, then routines, is directed toward behaviour.
+- **R1, R2** 5 <-> 1: Role Knowledge(5) and Host Idea(1) balance each other where they join. No direction is drawn.
+- **R3** 1 -> 5 -> 6: Host Idea(1) assimilates Conceptual Knowledge(6) by way of Role Knowledge(5).
+- **R4** 5 -> 1 -> 2 -> 3: Role Knowledge(5) assimilates Creative Knowledge(3) by way of Host Idea(1).
+- **R5** 5 -> 1 -> 2 -> 4: Role Knowledge(5) assimilates Civic Knowledge(4) by way of Host Idea(1).
+- **R6** 4 -> 2 -> 1 -> 5 -> 6: the shared world, through the archetype, then the Host's idea, then one's part, registers in conceptual knowledge.
+- **R7** 3 -> 2 -> 1 -> 5 -> 6: what is being made, through the archetype, then the Host's idea, then one's part, registers in conceptual knowledge.
+- **R8** 6 -> 5 -> 1 -> 2 -> 3: what is conceived, through one's part, then the Host's idea, then the archetype, enters into the making.
+- **R9** 10 -> 9 -> 7 -> 1 -> 2 -> 3: the body's physical capacity, through routines, then the sense of the body, then the Host's idea, then the archetype, enters into the making.
+- **R10** 3 -> 2 -> 1 -> 7 -> 9 -> 10: what is being made, through the archetype, then the Host's idea, then the sense of the body, then routines, is directed toward behaviour.
+- **R11** 4 -> 2 -> 1 -> 7 -> 9 -> 10: the shared world, through the archetype, then the Host's idea, then the sense of the body, then routines, is directed toward behaviour.
+- **R12** 6 -> 5 -> 7 -> 9 -> 10: what is conceived, through one's part, then the sense of the body, then routines, is directed toward behaviour.
 
 In the regenerative mode (1) and (2) change places.
 
