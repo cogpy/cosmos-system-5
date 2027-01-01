@@ -44,6 +44,8 @@ The ways to grow are as many as the rooted trees with one node marked ([A000107]
 - **Growing and then taking the partition is the same as taking the partition and then growing.** So the partitions grow by themselves: a new circle stands alone with the chance 1 / (n + 1), and goes into one of the circles of size k with the chance k / (n + 1) for each. The share of a partition is then the share of all permutations of n things whose cycles have those lengths.
 - **The same holds for orbits**, which also grow by themselves.
 
+**A circle can also go on a wall,** half in and half out. Then it is a door between the two terms it makes by going in or coming out. So the terms that grow from one term are joined up, as its spaces are by its walls. [`CROSSINGS.md`](CROSSINGS.md) follows these doors, which join all the terms of a System, and compares them with what Campbell calls coalesced.
+
 All of this is checked exactly, with fractions, for every term of the ten Systems.
 
 ## What it shows

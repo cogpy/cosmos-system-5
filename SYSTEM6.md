@@ -224,6 +224,8 @@ The same code finds a term everywhere:
 
 [docs/POLYGRAPH.md](docs/POLYGRAPH.md) joins each System to the next with the chance of every step. Put one more circle into any space of a term, each as likely as the next, and every term has an exact share of the n! ways to get there. Partitions (A000041) and orbits (A000055) then grow by themselves in the same way, so each term can be found under both: 138 partitions, 3,046 terms and 435 orbits.
 
+[docs/CROSSINGS.md](docs/CROSSINGS.md) adds circles that cross. A circle on a wall is a door between two terms of one System, and the doors join them all. It compares this with what Campbell calls coalesced.
+
 Open [`docs/polygraph/index.html`](docs/polygraph/index.html) in a browser to see it and follow any of them from System 1 to 10. Each orbit has one term whose Matula number is lower than that of any flip of it, and is called by that number. The names of Systems 6 to 10 were made shorter with what this shows, in `torch_nnn/term_names.py`.
 
 ### Looking a term up
@@ -272,6 +274,7 @@ python3 -m torch_nnn.archetypes Three Crescents # a System 9 term by its name fr
 python3 tools/term_diagrams.py                  # redraw the System 4 to 10 terms
 python3 -m torch_nnn.polygraph 5+5 529 T8       # a partition, a Matula number or a code, with the chances
 python3 -m torch_nnn.polygraph --page           # docs/POLYGRAPH.md and docs/polygraph
+python3 -m torch_nnn.crossings T4 T3            # the doors of a term, where one circle can go through one wall
 python3 -m torch_nnn.atlas                      # after a change to any term, the data of docs/atlas
 python3 tools/term_diagrams.py '((1)2)(3)(4)'   # draw any term up to System 10
 python3 tools/operations_figure.py              # redraw the two charts of Pattern Dynamics
@@ -280,8 +283,9 @@ python3 tools/apl_figure.py                     # redraw the 36 sequences
 python3 tools/flips_figure.py                   # redraw the flips and their groups
 python3 tools/faces_figure.py                   # redraw the nine terms on tetrahedra
 python3 tools/axis_figure.py                    # redraw the world-axis forms
+python3 tools/crossings_figure.py               # redraw the doors of System 4
 python3 tools/archetypes_figure.py              # redraw the images in the names
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_system8_terms torch_nnn.test_system9_terms torch_nnn.test_system10_terms torch_nnn.test_world_axis torch_nnn.test_archetypes torch_nnn.test_term_diagrams torch_nnn.test_system8_diagrams torch_nnn.test_system9_diagrams torch_nnn.test_system10_diagrams torch_nnn.test_atlas torch_nnn.test_polygraph   # checks against direct enumeration
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_system8_terms torch_nnn.test_system9_terms torch_nnn.test_system10_terms torch_nnn.test_world_axis torch_nnn.test_archetypes torch_nnn.test_term_diagrams torch_nnn.test_system8_diagrams torch_nnn.test_system9_diagrams torch_nnn.test_system10_diagrams torch_nnn.test_atlas torch_nnn.test_polygraph torch_nnn.test_crossings   # checks against direct enumeration
 ```
 
 ## Running it
