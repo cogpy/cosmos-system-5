@@ -81,6 +81,8 @@ Rub out one centre of a term and a term of the System below is left. Most terms 
 
 The new centre of System 8 is Civic Knowledge, the shared world that people build. The new centre of System 9 is Creative Knowledge, the making that goes on. So the 286 terms can be read as the patterns of a city, as architecture, and the 719 as those of a world that is always being created. That is a reading of the names of the centres.
 
+![Every term of System 8, with its two forms in System 9 on either side, and the 147 bridges below](figures/city-and-world.svg)
+
 The two numbers have a measure in common, 11 x 13 = 143:
 
 | | Terms | |
@@ -93,12 +95,28 @@ The two numbers have a measure in common, 11 x 13 = 143:
 
 So the five of System 9 is two and two and one. Everything in System 8 is there twice, once with a centre round it and once with a centre beside it, and each time it brings its two. The bridges, which are new, bring the one and the 4 that are left over.
 
+**The city has two equal halves.** Its closed terms and its open ones are both System 7 over again, 115 each. Of its 56 bridges, 28 have a pair side by side with the rest, which is a centre that holds one empty centre, and 28 have none. So 143 is the closed terms with the first 28, and 143 the open terms with the others:
+
+| System | Closed, and bridges with a pair | Open, and bridges without |
+|---:|---:|---:|
+| 6 | 25 | 23 |
+| 7 | 59 | 56 |
+| 8 | 143 | 143 |
+| 9 | 353 | 366 |
+| 10 | 890 | 952 |
+
+Below System 8 the first half is the larger, and above it the second. System 8 is where they are equal, and the only System with bridges where they are, up to System 30.
+
+**The bridges are three times 49.** 147 is 3 x 7 x 7. Alexander's language has three divisions, and the last of them, Construction, has the 49 patterns from 205 to 253. They are the patterns for making a building, and the new centre of System 9 is the making. So the part that is new in System 9 is as large as Construction three times over. 49 is also the number in Tim Winton's Pattern Dynamics, one source and 48 patterns.
+
 719 is also 720 - 1, and 720 is 1 x 2 x 3 x 4 x 5 x 6. The 120-cell, the four-dimensional relative of the dodecahedron, has that many pentagons. A full shell with one place left open is a good image of what lets a thing move, as in a sliding puzzle. The [doors](CROSSINGS.md) do follow such a rule: only an empty circle can go through a wall, and two circles that cross are stuck when no region of them is empty.
 
 How far this goes:
 
 - **Two becomes five because of how fast the Systems grow.** System 8 has 2.49 times as many terms as System 7, and System 9 has 2.51 times as many as System 8. Two and a half lies between.
-- **143 measures no other System.** System 7 has 115 terms, and System 10 has 12 x 143 + 126.
+- **143 measures no other of the ten Systems.** System 7 has 115 terms, and System 10 has 12 x 143 + 126.
+- **Nothing found divides the bridges into three 49s.** The picture sets them in three squares, and the colours run across the squares. By the sizes of what stands side by side there is no way to do it. Of Systems 4 to 30, only System 9 has a number of bridges that 49 divides.
+- **Construction is no more like a bridge than the rest.** In [Alexander's sequences as terms](APL_TERMS.md), 5 of the 49 patterns of Construction are in a sequence that is a bridge, and 16 of the other 204.
 - **Nothing in the terms makes 720 and leaves one out,** as far as has been found. So the link with the 120-cell is a likeness of numbers, and the open place is an image, not a result.
 
 ## What this does not show
@@ -115,5 +133,7 @@ The motifs are from M. A. van der Sluijs, *Traditional Cosmology: The Global Myt
 python3 -m torch_nnn.archetypes 9T4-2-4-3-2-4     # the name of a term, and what it is under
 python3 -m torch_nnn.archetypes Three Crescents   # the term with a name, or all that have the words
 python3 -m torch_nnn.archetypes --page            # write these pages again
-python3 tools/archetypes_figure.py                # redraw the figure
+python3 tools/archetypes_figure.py                # redraw the images
+python3 -m torch_nnn.city                         # the halves of each System
+python3 tools/city_figure.py                      # redraw the city and the world
 ```
