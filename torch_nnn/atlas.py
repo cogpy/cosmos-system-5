@@ -11,8 +11,8 @@ or a search needs the descriptions.
 The page opens straight from a checkout and takes its drawings from docs/figures. A web server
 gets them in 121 files of up to 30, instead of 3,039.
 
-A term is found by its code, its Matula number, words, or a nesting written in any order and with
-or without numbers. From a term one can go to those a flip away, to the smaller ones on its faces,
+A term is found by its code, its Matula number, its partition, its orbit, words, or a nesting written
+in any order and with or without numbers. From a term one can go to those a flip away, to the smaller ones on its faces,
 and to the larger ones it is a face of.
 """
 
@@ -29,6 +29,7 @@ from .apl import term as apl_term
 from .faces import below, define
 from .flips import flips
 from .interfaces import Term, Words, matula, write
+from .polygraph import lowest, made_of, partition, place, plus
 from .system4_terms import ENTRIES as SYSTEM_4
 from .system5_terms import ENTRIES as SYSTEM_5
 from .system5_terms import PLACE as PLACE_5
@@ -67,8 +68,8 @@ def every() -> List[Listed]:
     out = [Listed(4, e.code, e.name, e.function, e.term, '', '', "Campbell's own term, drawn again here.") for e in SYSTEM_4]
     out += [Listed(5, e.code, e.name, e.function, e.term, f'T{e.function}', f'with Form(5) {PLACE_5[e.where]}', f'{origin(e)}.') for e in SYSTEM_5]
     out += [Listed(6, e.code, e.name, e.function, e.term, e.before, f'with Form(6) {PLACE_6[e.places[1]]}', '') for e in SYSTEM_6]
-    for system, entries, place in ((7, SYSTEM_7, PLACE_7), (8, SYSTEM_8, PLACE_8), (9, SYSTEM_9, PLACE_9), (10, SYSTEM_10, PLACE_10)):
-        out += [Listed(system, e.code, title(e), e.function, e.term, e.before, f'with Form({system}) {place[e.where]}', '') for e in entries]
+    for system, entries, where in ((7, SYSTEM_7, PLACE_7), (8, SYSTEM_8, PLACE_8), (9, SYSTEM_9, PLACE_9), (10, SYSTEM_10, PLACE_10)):
+        out += [Listed(system, e.code, title(e), e.function, e.term, e.before, f'with Form({system}) {where[e.where]}', '') for e in entries]
     return out
 
 
@@ -115,6 +116,7 @@ def rows(terms: Sequence[Listed], site: bool = False) -> List[Dict[str, object]]
         m = matula(t.term)
         row: Dict[str, object] = {
             'c': t.code, 'n': t.name, 's': t.system, 'k': t.function, 't': write(t.term), 'm': m, 'o': kind(m), 'd': discs(t.term),
+            'i': plus(partition(m)), 'l': lowest(m),
             'u': [at[x] for x in dict.fromkeys(flips(m).values()) if x != m],
             'b': [[at[x], times] for x, times in below(m)] if t.system > 4 else []}
         if t.before:
@@ -130,9 +132,10 @@ def rows(terms: Sequence[Listed], site: bool = False) -> List[Dict[str, object]]
 
 
 def said(t: Listed) -> List[object]:
-    """What faces what, the relations, the notes on them, and what each centre holds."""
+    """What faces what, the relations, the notes on them, what each centre holds, and what fills its circles with its place in its orbit."""
     w = Words(t.term, 1, t.function)
-    return [' '.join(w.arrangement()), w.relations(), ' '.join(w.notes() + ([REMARKS[t.code]] if t.code in REMARKS else [])), define(t.term)]
+    return [' '.join(w.arrangement()), w.relations(), ' '.join(w.notes() + ([REMARKS[t.code]] if t.code in REMARKS else [])), define(t.term),
+            f'{made_of(t.term)} {place(matula(t.term))}']
 
 
 def _lines(items: Sequence[object]) -> str:

@@ -130,13 +130,14 @@ REMARKS = {
 
 
 def describe(e: Entry, lead: int = 1, picture: bool = False) -> str:
+    from .polygraph import placed       # it needs the terms of every System
     term = e.term if lead == 1 else regenerative(e.term)
     w = Words(term, lead, e.function)
     lines = [f'### {e.code} {e.name}', '']
     if picture:
         lines += [f'![{e.code}](figures/system5/{e.code}.svg)', '']
     lines += [f"`{write(term)}`: System 4's Term {e.function}, {FUNCTION[e.function]}, with Form(5) {PLACE[e.where]}. "
-              f"{e.draft} in the draft. {origin(e)}.", '', ' '.join(w.arrangement()), '']
+              f"{e.draft} in the draft. {origin(e)}.", '', placed(e.term), '', ' '.join(w.arrangement()), '']
     said = w.relations()
     lines += [f'- **{label}** {path}: {text}.' for label, path, text in said]
     lines += [''] if said else []

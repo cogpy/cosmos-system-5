@@ -83,7 +83,7 @@ FAMILY = '''# System 10: the <<NAME>> family
 
 The drawings of these terms, how their centres face each other and what they relate are on seven more pages: <<LINKS>>.
 
-A name has seven parts: the System 4 term, then where Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Form(10) are.
+A name is the System 4 term, then where Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Form(10) are.
 
 ## The table
 
@@ -101,7 +101,7 @@ DRAWN = '''# System 10: the <<NAME>> family, <<WHICH>>
 
 <<COUNT>> of [the <<OF>> terms of this family](T<<NUMBER>>.md), each with a passive and an active drawing and what it relates. <<WHAT>>
 
-<<NOTATION>> A name has seven parts: the System 4 term, then where Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Form(10) are. Campbell drew none of these.
+<<NOTATION>> A name is the System 4 term, then where Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Form(10) are. Campbell drew none of these.
 
 <<TERMS>>
 '''
