@@ -67,7 +67,7 @@ The first six are the rule of Systems 8 and 9. By themselves they reach 1,841 of
 
 ### The term that was missing
 
-**10T3-1-3-2-4-2-7** is `(((1)2)((4)3)5)(((10)7)((9)8)6)`: Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, Drawing on Routines, Senses Filled by Form. It is two branches of the same shape, and each is one centre round two pairs of the same shape:
+**10T3-1-3-2-4-2-7** is `(((1)2)((4)3)5)(((10)7)((9)8)6)`: Idea Transference, Held in a Role, Facing Thought Round the Senses and Emotion Round Routines, Senses Round Form. It is two branches of the same shape, and each is one centre round two pairs of the same shape:
 
 | | Round it all | One pair | The other pair |
 |---|---|---|---|

@@ -2,13 +2,15 @@
 
 13 of [the 91 terms of this family](T2.md), each with a passive and an active drawing and what it relates. Form(10) is round all the others. Without it, what is left is closed too.
 
-The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name has seven parts: the System 4 term, then where Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Form(10) are. Campbell drew none of these.
+The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name is the System 4 term, then where Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Form(10) are. Campbell drew none of these.
 
-### 10T2-1-1-1-1-1-1 Idea Creation, Held in a Role, Held in Thought, Held in the Senses, Held in Emotion, Held in Routines, Within the Body
+### 10T2-1-1-1-1-1-1 Idea Creation, Held from a Role to the Body
 
 ![10T2-1-1-1-1-1-1](../figures/system10/10T2-1-1-1-1-1-1.svg)
 
 `((((((((4)3)(1)(2)5)6)7)8)9)10)`: 9T2-1-1-1-1-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-1-1-1-1. In orbit 1147, a spider with legs 6, 2, 1, 1, five flips from its lowest term, 10T2-1-3-2-2-2-2. 6 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. All of this is within Conceptual Knowledge(6), within Somatic Knowledge(7), within Emotional Knowledge(8), within Routines(9), within Behavioral Form(10).
 
@@ -19,11 +21,13 @@ Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Kno
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Archetypal Knowledge(2) instead.
 
-### 10T2-1-3-1-1-1-1 Idea Creation, Held in a Role, Facing Thought, Held in the Senses, Held in Emotion, Held in Routines, Within the Body
+### 10T2-1-3-1-1-1-1 Idea Creation, Held in a Role, Facing Thought, Held from the Senses to the Body
 
 ![10T2-1-3-1-1-1-1](../figures/system10/10T2-1-3-1-1-1-1.svg)
 
 `(((((((4)3)(1)(2)5)(6)7)8)9)10)`: 9T2-1-3-1-1-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-3-1-1-1. In orbit 814, a caterpillar with leaves 1, 2, 1, 0, 0, 1, four flips from its lowest term, 10T2-1-3-2-2-2-3. 36 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. Within Somatic Knowledge(7), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2)) faces Conceptual Knowledge(6). All of this is within Emotional Knowledge(8), within Routines(9), within Behavioral Form(10).
 
@@ -39,11 +43,13 @@ Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Kno
 
 In the regenerative mode (1) and (2) change places, so R1 and R2 complete in Archetypal Knowledge(2) instead.
 
-### 10T2-1-3-2-1-1-1 Idea Creation, Held in a Role, Facing Thought, Drawing on the Senses, Held in Emotion, Held in Routines, Within the Body
+### 10T2-1-3-2-1-1-1 Idea Creation, Held in a Role, Facing Thought Round the Senses, Held from Emotion to the Body
 
 ![10T2-1-3-2-1-1-1](../figures/system10/10T2-1-3-2-1-1-1.svg)
 
 `((((((4)3)(1)(2)5)((7)6)8)9)10)`: 9T2-1-3-2-1-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-3-2-1-1. In orbit 555, a lobster, three flips from its lowest term, 10T2-1-3-2-2-3-2. 126 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(8), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2)) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7)). All of this is within Routines(9), within Behavioral Form(10).
 
@@ -59,11 +65,13 @@ Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Kno
 
 In the regenerative mode (1) and (2) change places, so R1 and R2 complete in Archetypal Knowledge(2) instead.
 
-### 10T2-1-1-3-1-1-1 Idea Creation, Held in a Role, Held in Thought, Facing the Senses, Held in Emotion, Held in Routines, Within the Body
+### 10T2-1-1-3-1-1-1 Idea Creation, Held in a Role and Thought, Facing the Senses, Held from Emotion to the Body
 
 ![10T2-1-1-3-1-1-1](../figures/system10/10T2-1-1-3-1-1-1.svg)
 
 `(((((((4)3)(1)(2)5)6)(7)8)9)10)`: 9T2-1-1-3-1-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-1-3-1-1. In orbit 1073, a caterpillar with leaves 1, 2, 0, 1, 0, 1, four flips from its lowest term, 10T2-1-3-2-4-2-2. 42 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(8), Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2))) faces Somatic Knowledge(7). All of this is within Routines(9), within Behavioral Form(10).
 
@@ -79,11 +87,13 @@ Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Kno
 
 In the regenerative mode (1) and (2) change places, so R1 and R2 complete in Archetypal Knowledge(2) instead.
 
-### 10T2-1-3-3-1-1-1 Idea Creation, Held in a Role, Facing Thought, Facing the Senses, Held in Emotion, Held in Routines, Within the Body
+### 10T2-1-3-3-1-1-1 Idea Creation, Held in a Role, Facing Thought and the Senses, Held from Emotion to the Body
 
 ![10T2-1-3-3-1-1-1](../figures/system10/10T2-1-3-3-1-1-1.svg)
 
 `((((((4)3)(1)(2)5)(6)(7)8)9)10)`: 9T2-1-3-3-1-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-3-3-1-1. In orbit 740, a caterpillar with leaves 1, 2, 2, 0, 1, three flips from its lowest term, 10T2-1-3-2-2-3-3. 126 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(8), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2)), Conceptual Knowledge(6) and Somatic Knowledge(7) are mutually closed, and linked in pairs both ways. All of this is within Routines(9), within Behavioral Form(10).
 
@@ -99,11 +109,13 @@ Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Kno
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Archetypal Knowledge(2) instead.
 
-### 10T2-1-3-2-2-1-1 Idea Creation, Held in a Role, Facing Thought, Drawing on the Senses, Drawing on Emotion, Held in Routines, Within the Body
+### 10T2-1-3-2-2-1-1 Idea Creation, Held in a Role, Facing Thought Round the Senses Round Emotion, Held in Routines and the Body
 
 ![10T2-1-3-2-2-1-1](../figures/system10/10T2-1-3-2-2-1-1.svg)
 
 `(((((4)3)(1)(2)5)(((8)7)6)9)10)`: 9T2-1-3-2-2-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-3-2-2-1. In orbit 555, a lobster, two flips from its lowest term, 10T2-1-3-2-2-3-2. 336 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. Within Routines(9), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2)) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8))), and the two are partly coalesced. All of this is within Behavioral Form(10).
 
@@ -124,11 +136,13 @@ Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Kno
 
 In the regenerative mode (1) and (2) change places, so R1 and R11 complete in Archetypal Knowledge(2) instead.
 
-### 10T2-1-1-3-2-1-1 Idea Creation, Held in a Role, Held in Thought, Facing the Senses, Drawing on Emotion, Held in Routines, Within the Body
+### 10T2-1-1-3-2-1-1 Idea Creation, Held in a Role and Thought, Facing the Senses Round Emotion, Held in Routines and the Body
 
 ![10T2-1-1-3-2-1-1](../figures/system10/10T2-1-1-3-2-1-1.svg)
 
 `((((((4)3)(1)(2)5)6)((8)7)9)10)`: 9T2-1-1-3-2-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-1-3-2-1. In orbit 851, a lobster, three flips from its lowest term, 10T3-1-3-2-4-4-2. 168 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. Within Routines(9), Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2))) faces Somatic Knowledge(7) (holding Emotional Knowledge(8)). All of this is within Behavioral Form(10).
 
@@ -144,11 +158,13 @@ Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Kno
 
 In the regenerative mode (1) and (2) change places, so R1 and R2 complete in Archetypal Knowledge(2) instead.
 
-### 10T2-1-3-3-2-1-1 Idea Creation, Held in a Role, Facing Thought, Facing the Senses, Drawing on Emotion, Held in Routines, Within the Body
+### 10T2-1-3-3-2-1-1 Idea Creation, Held in a Role, Facing Thought, and the Senses Round Emotion, Held in Routines and the Body
 
 ![10T2-1-3-3-2-1-1](../figures/system10/10T2-1-3-3-2-1-1.svg)
 
 `(((((4)3)(1)(2)5)((8)7)(6)9)10)`: 9T2-1-3-3-2-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-3-3-2-1. In orbit 666, a lobster, two flips from its lowest term, 10T3-3-2-4-4-2-3. 1,008 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. Within Routines(9), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2)), Conceptual Knowledge(6) and Somatic Knowledge(7) (holding Emotional Knowledge(8)) are mutually closed, and linked in pairs both ways. All of this is within Behavioral Form(10).
 
@@ -165,11 +181,13 @@ Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Kno
 
 In the regenerative mode (1) and (2) change places, so R1 and R2 complete in Archetypal Knowledge(2) instead.
 
-### 10T2-1-1-1-3-1-1 Idea Creation, Held in a Role, Held in Thought, Held in the Senses, Facing Emotion, Held in Routines, Within the Body
+### 10T2-1-1-1-3-1-1 Idea Creation, Held from a Role to the Senses, Facing Emotion, Held in Routines and the Body
 
 ![10T2-1-1-1-3-1-1](../figures/system10/10T2-1-1-1-3-1-1.svg)
 
 `(((((((4)3)(1)(2)5)6)7)(8)9)10)`: 9T2-1-1-1-3-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-1-1-3-1. In orbit 1517, a caterpillar with leaves 1, 2, 0, 0, 1, 1, four flips from its lowest term, 10T2-1-3-2-2-4-2. 48 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. Within Routines(9), Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2)))) faces Emotional Knowledge(8). All of this is within Behavioral Form(10).
 
@@ -185,11 +203,13 @@ Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Kno
 
 In the regenerative mode (1) and (2) change places, so R1 and R2 complete in Archetypal Knowledge(2) instead.
 
-### 10T2-1-3-1-3-1-1 Idea Creation, Held in a Role, Facing Thought, Held in the Senses, Facing Emotion, Held in Routines, Within the Body
+### 10T2-1-3-1-3-1-1 Idea Creation, Held in a Role, Facing Thought, Held in the Senses, Facing Emotion, Held in Routines and the Body
 
 ![10T2-1-3-1-3-1-1](../figures/system10/10T2-1-3-1-3-1-1.svg)
 
 `((((((4)3)(1)(2)5)(6)7)(8)9)10)`: 9T2-1-3-1-3-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-3-1-3-1. In orbit 962, a caterpillar with leaves 1, 2, 1, 1, 1, three flips from its lowest term, 10T2-1-3-2-4-2-3. 288 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. Within Somatic Knowledge(7), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2)) faces Conceptual Knowledge(6). Within Routines(9), Somatic Knowledge(7) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2)) and Conceptual Knowledge(6)) faces Emotional Knowledge(8). All of this is within Behavioral Form(10).
 
@@ -211,11 +231,13 @@ Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Kno
 
 In the regenerative mode (1) and (2) change places, so R1, R2 and R6 complete in Archetypal Knowledge(2) instead.
 
-### 10T2-1-1-3-3-1-1 Idea Creation, Held in a Role, Held in Thought, Facing the Senses, Facing Emotion, Held in Routines, Within the Body
+### 10T2-1-1-3-3-1-1 Idea Creation, Held in a Role and Thought, Facing the Senses and Emotion, Held in Routines and the Body
 
 ![10T2-1-1-3-3-1-1](../figures/system10/10T2-1-1-3-3-1-1.svg)
 
 `((((((4)3)(1)(2)5)6)(7)(8)9)10)`: 9T2-1-1-3-3-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-1-3-3-1. In orbit 1369, a caterpillar with leaves 1, 2, 0, 2, 1, three flips from its lowest term, 10T2-1-3-2-4-4-2. 168 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. Within Routines(9), Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2))), Somatic Knowledge(7) and Emotional Knowledge(8) are mutually closed, and linked in pairs both ways. All of this is within Behavioral Form(10).
 
@@ -231,11 +253,13 @@ Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Kno
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Archetypal Knowledge(2) instead.
 
-### 10T2-1-3-3-3-1-1 Idea Creation, Held in a Role, Facing Thought, Facing the Senses, Facing Emotion, Held in Routines, Within the Body
+### 10T2-1-3-3-3-1-1 Idea Creation, Held in a Role, Facing All from Thought to Emotion, Held in Routines and the Body
 
 ![10T2-1-3-3-3-1-1](../figures/system10/10T2-1-3-3-3-1-1.svg)
 
 `(((((4)3)(1)(2)5)(6)(7)(8)9)10)`: 9T2-1-3-3-3-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-3-3-3-1. In orbit 888, a caterpillar with leaves 1, 3, 2, 1, two flips from its lowest term, 10T2-1-3-3-3-3-2. 336 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. Within Routines(9), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2)) faces Conceptual Knowledge(6). Within Routines(9), Somatic Knowledge(7) is coalesced with Emotional Knowledge(8), so the two share one inside and one outside. All of this is within Behavioral Form(10).
 
@@ -254,11 +278,13 @@ Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Kno
 
 A virtual image stands between Conceptual Knowledge(6) and Civic Knowledge(4), beside Role Knowledge(5). In the regenerative mode (1) and (2) change places, so R1 and R2 complete in Archetypal Knowledge(2) instead.
 
-### 10T2-1-3-2-4-1-1 Idea Creation, Held in a Role, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, Held in Routines, Within the Body
+### 10T2-1-3-2-4-1-1 Idea Creation, Held in a Role, Facing Thought Round the Senses and Emotion, Held in Routines and the Body
 
 ![10T2-1-3-2-4-1-1](../figures/system10/10T2-1-3-2-4-1-1.svg)
 
 `(((((4)3)(1)(2)5)((7)(8)6)9)10)`: 9T2-1-3-2-4-1 with Form(10) round everything.
+
+**10.** Behavioral Form(10) holds 9T2-1-3-2-4-1. In orbit 777, a lobster, two flips from its lowest term, 10T2-1-3-2-4-3-2. 336 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Host Idea(1), Archetypal Knowledge(2) and Creative Knowledge(3) (holding Civic Knowledge(4)) are mutually closed, and linked in pairs both ways. Within Conceptual Knowledge(6), Somatic Knowledge(7) is coalesced with Emotional Knowledge(8), so the two share one inside and one outside. Within Routines(9), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Host Idea(1) and Archetypal Knowledge(2)) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7) and Emotional Knowledge(8)). All of this is within Behavioral Form(10).
 

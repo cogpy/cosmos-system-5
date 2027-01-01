@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Polygraph of ten Systems</title>
+<meta name="claude:search" content="An interactive flow diagram of how nested circles grow, for one to ten centres. Every partition, rooted tree and free tree is drawn with the exact chance of each step between them. Choose one to trace what it came from, what it grows to, and what it turns into when a circle is turned inside out.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#fff,#191919);--ink:light-dark(#111,#f1f1f1);--soft:light-dark(#555,#b9b9b9);--line:light-dark(#d9d9d9,#3b3b3b);--dark:light-dark(#5a5a5a,#383838);--go:light-dark(#0b47e0,#8fb0ff);--tint:light-dark(#f1f1f1,#262626);
+--closed:light-dark(#257de0,#338ced);--open:light-dark(#f47230,#e76624);--bridge:light-dark(#00b894,#00a888);--orbit:light-dark(#8a8a8a,#8c8c8c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,Helvetica,"Liberation Sans",sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit;border-radius:0}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+.hide{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+h1,h2,h3{line-height:1.1;margin:0;font-weight:bold}
+
+#top{background:var(--dark);color:#fff;padding:22px clamp(16px,3vw,40px) 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 40px;align-items:end}
+#top h1{font-size:clamp(28px,3.4vw,42px)}
+#top p{margin:6px 0 0;max-width:46em}
+#sums{display:flex;gap:10px 26px;flex-wrap:wrap;margin:0}
+#sums div{display:flex;flex-direction:column-reverse}
+#sums dt{font-size:14px}
+#sums dd{margin:0;font-size:26px;line-height:1.1;font-weight:bold;font-variant-numeric:tabular-nums}
+
+#all{display:grid;grid-template-columns:minmax(0,1fr) 372px;align-items:start}
+#left{padding:16px clamp(16px,2vw,28px) 40px;border-right:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.pick{display:flex;border:1px solid var(--soft)}
+.pick label{position:relative}
+.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pick span{display:grid;place-items:center;min-height:42px;padding:0 13px}
+.pick label+label span{border-left:1px solid var(--line)}
+.pick input:checked+span{background:var(--ink);color:var(--paper);font-weight:bold}
+.pick input:focus-visible+span{outline:3px solid var(--go);outline-offset:2px}
+#find{position:relative;flex:1 1 230px;max-width:360px}
+#q{width:100%;height:44px;padding:0 12px;border:1px solid var(--soft);background:var(--paper)}
+#hits{position:absolute;z-index:5;left:0;right:0;top:44px;margin:0;padding:0;list-style:none;background:var(--paper);border:1px solid var(--soft);border-top:0;max-height:330px;overflow:auto}
+#hits:empty{display:none}
+#hits button{display:block;width:100%;min-height:44px;padding:6px 12px;border:0;background:none;text-align:left;font-size:14px;line-height:1.3}
+#hits button:hover,#hits button:focus{background:var(--tint)}
+#hits li{padding:0}#hits p{margin:0;padding:10px 12px;font-size:14px}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--soft);margin:12px 0 4px;min-height:21px}
+.key i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+#clear{min-height:30px;padding:0 10px;border:1px solid var(--soft);background:none;font-size:14px}
+.scroll{overflow-x:auto;position:relative}
+#flow{display:block;width:100%;min-width:760px;height:clamp(420px,62vh,640px);cursor:default}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--paper);padding:7px 10px;font-size:14px;line-height:1.35;max-width:300px;display:none}
+
+#close{margin-top:30px;border-top:1px solid var(--line);padding-top:22px}
+#close h2{font-size:24px;margin-bottom:12px}
+#close select{height:44px;padding:0 10px;border:1px solid var(--soft);background:var(--paper)}
+#told{color:var(--soft);font-size:14px;margin:12px 0 14px}
+#groups{display:flex;flex-wrap:wrap;gap:18px 22px;align-items:flex-start}
+.g{max-width:100%}
+.g>button{display:block;padding:0 0 3px;min-height:26px;border:0;background:none;text-align:left;font-size:14px;line-height:1.25;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.g>button:hover b{text-decoration:underline}
+.g.on>button b{background:var(--ink);color:var(--paper);padding:0 5px}
+.g small{color:var(--soft);font-size:13px}
+.g canvas{display:block;cursor:pointer}
+
+#what{position:sticky;top:0;max-height:100vh;overflow-y:auto;overscroll-behavior:contain;padding:18px 20px 34px}
+#head{display:grid;grid-template-columns:112px minmax(0,1fr);gap:6px 16px;align-items:center;width:100%;padding:0;border:0;background:none;text-align:left}
+#head canvas{width:112px;height:112px}
+#head.plain{grid-template-columns:minmax(0,1fr)}#head.plain canvas{display:none}
+#code{font-size:25px;overflow-wrap:anywhere;display:block;line-height:1.1;font-weight:bold}
+#name{display:block;margin-top:5px;font-size:15px;line-height:1.35}
+#facts{margin:14px 0 0;padding:0;list-style:none;font-size:15px}
+#facts li{padding:7px 0;border-top:1px solid var(--line)}
+#facts button,.rows button{color:var(--go);text-decoration:underline;border:0;background:none;padding:0}
+#what h3{font-size:17px;margin:22px 0 2px}
+#what h3+p{margin:2px 0 6px;font-size:14px;color:var(--soft)}
+.rows{margin:6px 0 0;padding:0;list-style:none}
+.rows button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;width:100%;min-height:44px;padding:6px 0;text-align:left;text-decoration:none;color:var(--ink);font-size:14px;line-height:1.3;align-content:center}
+.rows button:hover b{text-decoration:underline}
+.rows i{grid-column:1/-1;height:4px;background:var(--c,var(--orbit));width:var(--w)}
+.rows .n{font-variant-numeric:tabular-nums}
+.more{margin-top:6px;min-height:40px;padding:0 12px;border:1px solid var(--soft);background:none;font-size:14px}
+#up{display:none}
+
+#say{background:var(--tint);padding:30px clamp(16px,3vw,40px) 46px}
+#say h2{font-size:clamp(24px,2.6vw,32px);margin-bottom:18px}
+#say .four{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 40px}
+#say h3{font-size:19px;margin-bottom:7px}
+#say p{margin:0 0 10px;max-width:38em}
+.stack{display:grid;grid-template-columns:86px minmax(0,1fr);gap:6px 10px;align-items:center;font-size:14px}
+.stack div{display:flex;gap:2px;height:30px}
+.stack div span{display:grid;place-items:center;color:#111;font-weight:bold;font-size:13px}
+
+@media(max-width:1040px){
+ #top{grid-template-columns:minmax(0,1fr)}
+ #all{grid-template-columns:minmax(0,1fr)}
+ #left{border-right:0;padding-bottom:110px}
+ #what{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:6;background:var(--paper);border-top:3px solid var(--ink);max-height:72px;overflow:hidden;padding:8px 16px}
+ #what.up{max-height:68vh;overflow-y:auto;padding-bottom:30px}
+ #head{grid-template-columns:52px minmax(0,1fr) auto}#head canvas{width:52px;height:52px}
+ #head.plain{grid-template-columns:minmax(0,1fr) auto}
+ #code{font-size:18px}
+ #what:not(.up) #name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px;margin-top:2px}
+ #up{display:block;font-size:14px;text-decoration:underline;color:var(--go)}
+ #say{padding-bottom:110px}
+}
+@media(max-width:520px){.pick span{padding:0 10px}#find{max-width:none}}
+</style>
+</head>
+<body>
+<header id="top">
+ <div><h1>Polygraph of ten Systems</h1>
+ <p>Start with one circle and keep adding another, each time in any space that is there. Every way of nesting up to ten circles then has an exact chance of turning up. Left to right, this is where all the chances go.</p></div>
+ <dl id="sums"></dl>
+</header>
+<div id="all">
+<main id="left">
+ <div class="bar">
+  <div class="pick" role="radiogroup" aria-label="What to draw" id="sorts">
+   <label><input type="radio" name="sort" id="s-parts" value="parts" checked><span>Partitions</span></label>
+   <label><input type="radio" name="sort" id="s-terms" value="terms"><span>Terms</span></label>
+   <label><input type="radio" name="sort" id="s-orbits" value="orbits"><span>Orbits</span></label>
+  </div>
+  <div id="find"><label class="hide" for="q">Find a code, a Matula number, a partition or words</label>
+  <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="T8, 529, 5+5, orbit 12, idea creation">
+  <ul id="hits"></ul></div>
+ </div>
+ <p class="key" id="key"></p>
+ <div class="scroll"><canvas id="flow" role="img" aria-label="Flow of chances from System 1 to System 10. The same numbers are listed beside it for whatever is chosen."></canvas></div>
+ <section id="close">
+  <h2>One System up close</h2>
+  <div class="bar">
+   <label><span class="hide">System</span><select id="system"></select></label>
+   <div class="pick" role="radiogroup" aria-label="Group by" id="by">
+    <label><input type="radio" name="by" id="b-parts" value="parts" checked><span>By partition</span></label>
+    <label><input type="radio" name="by" id="b-orbits" value="orbits"><span>By orbit</span></label>
+   </div>
+  </div>
+  <p id="told"></p>
+  <div id="groups"></div>
+ </section>
+</main>
+<aside id="what" aria-label="What is chosen">
+ <button type="button" id="head" aria-expanded="false"><canvas id="pic" aria-hidden="true"></canvas><span><span id="code"></span><span id="name"></span></span><span id="up">More</span></button>
+ <ul id="facts"></ul>
+ <div id="lists"></div>
+</aside>
+</div>
+<section id="say">
+ <h2>What the grouping shows</h2>
+ <div class="four">
+  <div><h3>Closed terms are common but unlikely</h3>
+  <p>In System 10 there are as many terms with one circle round everything as terms with a circle on its own. Yet few orders of adding circles lead to the first, and most lead to the second.</p>
+  <div class="stack" id="stack"></div></div>
+  <div><h3>A partition sets the odds of a flip</h3>
+  <p>Turn a circle with <i>k</i> centres in it inside out, itself included, and the chance is multiplied by <i>k</i> over <i>n</i> + 1 − <i>k</i>. Nothing else about the term matters. A term that looks the same from several places has the chances of all of them.</p></div>
+  <div><h3>Each orbit has one lowest number</h3>
+  <p>A Matula number says what fills each circle: 529 is p(9) × p(9), so both circles hold term 9, which is T3. Flips change the number, and in all 435 orbits exactly one term is lower than every flip of it. Nearly always it is the one where no circle holds more than half.</p></div>
+  <div><h3>Partition and orbit nearly name a term</h3>
+  <p>Of the 1,842 terms of System 10, 882 are the only one with their partition in their orbit, and never more than five share both. So each term is described by the two, and by the smaller terms its circles hold.</p></div>
+  <div><h3>What is certain</h3>
+  <p>The lists, the numbers and the chances are exact. That circles are added at random is a choice made here. Systems 1 to 4, and some terms of System 5, are Robert Campbell’s, with his names. The other names carry his on and are this project’s.</p></div>
+ </div>
+</section>
+<div id="tip"></div>
+<script src="data.js"></script>
+<script>
+{
+const G = window.POLYGRAPH, LAST = 10, $ = id => document.getElementById(id)
+const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';')
+const num = x => x.toLocaleString('en')
+const pct = x => x >= 1e-5 || !x ? Number((x * 100).toPrecision(3)) + '%' : 'under 0.001%'
+const KIND = ['closed', 'bridge', 'open'], SAID = {closed: 'Closed: one circle round all the rest', open: 'Open: a circle stands on its own', bridge: 'Bridge: several circles, and each holds something'}
+const kindOf = p => p.length < 2 && p[0] > 1 ? 'closed' : p[p.length - 1] === 1 ? 'open' : 'bridge'
+const colour = name => { const e = document.createElement('i'); e.style.color = `var(--${name})`; document.body.append(e); const c = getComputedStyle(e).color; e.remove(); return c }
+let C = {}
+const colours = () => { for (const k of ['closed', 'open', 'bridge', 'orbit', 'ink', 'paper', 'soft', 'line', 'tint']) C[k] = colour(k) }
+
+// One shape for all three sorts: what it is called, its share of histories, what it grows to, and its colour.
+const N = {parts: [], terms: [], orbits: []}, byCode = new Map(), byNumber = new Map(), byPart = new Map(), byOrbit = new Map()
+for (let n = 1; n <= LAST; n++) {
+  const S = G[n]
+  N.parts[n] = S.parts.map(([p, h, to], i) => ({sort: 'parts', n, i, p, h, w: h / S.all, to, kind: kindOf(p), label: p.join(' + '), id: 'p-' + p.join('-'), has: []}))
+  N.orbits[n] = S.orbits.map(([m, shape, h, to], i) => ({sort: 'orbits', n, i, m, shape, h, w: h / S.all, to, kind: 'orbit', label: 'Orbit ' + m, id: 'o-' + m, has: []}))
+  N.terms[n] = S.terms.map(([m, code, name, part, orbit, h, to, discs], i) => {
+    const t = {sort: 'terms', n, i, m, label: code, name, part: N.parts[n][part], orbit: N.orbits[n][orbit], h, w: h / S.all, to, discs, kind: N.parts[n][part].kind, id: code}
+    t.part.has.push(t); t.orbit.has.push(t); byCode.set(code.toUpperCase(), t); byNumber.set(m, t)
+    return t
+  })
+  for (const p of N.parts[n]) byPart.set(p.label, p)
+  for (const o of N.orbits[n]) { o.has.sort((a, b) => a.m - b.m); byOrbit.set(o.m, o) }
+}
+const from = {}
+for (const sort in N) {
+  from[sort] = N[sort].map(row => row.map(() => []))
+  for (let n = 1; n < LAST; n++) N[sort][n].forEach((x, i) => x.to.forEach(([j, ways]) => from[sort][n + 1][j].push([i, ways])))
+}
+const primes = (() => { const top = 700000, no = new Uint8Array(top), out = [0]; for (let i = 2; i < top; i++) if (!no[i]) { out.push(i); for (let j = i * i; j < top; j += i) no[j] = 1 } return out })()
+const index = new Map(primes.map((p, i) => [p, i]))
+const inside = m => { const out = []; for (let d = 2; d * d <= m; d++) while (m % d === 0) { out.push(index.get(d)); m /= d } if (m > 1) out.push(index.get(m)); return out }
+const flip = (m, k) => k * primes[m / primes[k]]
+
+// --- the flow
+let sort = 'parts', now = null, at = [], W = 0, H = 0
+const flow = $('flow'), TOP = 34, END = 14, BAR = 9
+const order = {
+  parts: n => [...N.parts[n]].sort((a, b) => KIND.indexOf(a.kind) - KIND.indexOf(b.kind) || a.i - b.i),
+  terms: n => order.parts(n).flatMap(p => p.has),
+  orbits: n => N.orbits[n]}
+const fit = (c, w, h) => { const d = Math.min(devicePixelRatio || 1, 2); c.width = Math.round(w * d); c.height = Math.round(h * d); const g = c.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); return g }
+const layout = () => {
+  const gaps = n => sort === 'orbits' ? N.orbits[n].length - 1 : N.parts[n].length - 1
+  at = []
+  for (let n = 1; n <= LAST; n++) {
+    const gap = Math.min(sort === 'orbits' ? 1 : 4, 110 / Math.max(gaps(n), 1)), use = H - TOP - END - gap * gaps(n), x = 22 + (n - 1) * (W - 92 - BAR) / (LAST - 1)
+    let y = TOP, before = null
+    at[n] = []
+    for (const o of order[sort](n)) {
+      if (before && (sort !== 'terms' || o.part !== before.part)) y += gap
+      at[n][o.i] = {x, y, h: o.w * use, out: 0, in: 0, o}
+      y += o.w * use
+      before = o
+    }
+  }
+}
+const band = (g, x0, a0, a1, x1, b0, b1) => { const m = (x0 + x1) / 2; g.moveTo(x0, a0); g.bezierCurveTo(m, a0, m, b0, x1, b0); g.lineTo(x1, b1); g.bezierCurveTo(m, b1, m, a1, x0, a1); g.closePath() }
+// The share of the histories of the chosen one that pass through each other one, before it and after it.
+const trace = o => {
+  const r = []
+  r[o.n] = new Map([[o.i, 1]])
+  const steps = []
+  for (let n = o.n; n > 1; n--) { r[n - 1] = new Map(); for (const [j, s] of r[n]) for (const [i, ways] of from[o.sort][n][j]) { const f = s * N[o.sort][n - 1][i].w * ways / n / N[o.sort][n][j].w; r[n - 1].set(i, (r[n - 1].get(i) || 0) + f); steps.push([n - 1, i, j, f]) } }
+  for (let n = o.n; n < LAST; n++) { r[n + 1] = new Map(); for (const [i, s] of r[n]) for (const [j, ways] of N[o.sort][n][i].to) { const f = s * ways / (n + 1); r[n + 1].set(j, (r[n + 1].get(j) || 0) + f); steps.push([n, i, j, f]) } }
+  return [r, steps]
+}
+const draw = () => {
+  W = flow.clientWidth; H = flow.clientHeight
+  if (!W) return
+  const g = fit(flow, W, H), chosen = now && now.sort === sort ? now : null
+  layout()
+  g.textBaseline = 'alphabetic'
+  for (let n = 1; n <= LAST; n++) { g.fillStyle = C.ink; g.font = 'bold 15px Arial,sans-serif'; g.textAlign = 'center'; g.fillText(n === 1 ? 'System 1' : n, n === 1 ? 32 : at[n][0].x + BAR / 2, 18) }
+  const layers = {closed: new Path2D(), open: new Path2D(), bridge: new Path2D(), orbit: new Path2D()}
+  for (let n = 1; n < LAST; n++) {
+    const use = at[n + 1].map(q => q.h / q.o.w), rank = new Map(order[sort](n + 1).map((o, i) => [o.i, i]))
+    for (const o of order[sort](n)) {
+      const a = at[n][o.i]
+      for (const [j, ways] of [...o.to].sort((x, y) => rank.get(x[0]) - rank.get(y[0]))) {
+        const b = at[n + 1][j], f = ways / (n + 1), t0 = a.h * f, t1 = o.w * f * use[j]
+        band(layers[b.o.kind], a.x + BAR, a.y + a.out, a.y + a.out + Math.max(t0, .35), b.x, b.y + b.in, b.y + b.in + Math.max(t1, .35))
+        a.out += t0; b.in += t1
+      }
+    }
+  }
+  for (const k in layers) { g.globalAlpha = chosen ? .1 : sort === 'orbits' ? .42 : .38; g.fillStyle = C[k]; g.fill(layers[k]) }
+  g.globalAlpha = chosen ? .35 : 1
+  for (let n = 1; n <= LAST; n++) for (const q of at[n]) { g.fillStyle = C[q.o.kind]; g.fillRect(q.x, q.y, BAR, Math.max(q.h, .7)) }
+  g.globalAlpha = 1
+  if (chosen) {
+    const [r, steps] = trace(chosen), mid = (n, i) => at[n][i].y + at[n][i].h / 2
+    g.lineCap = 'round'
+    for (const [n, i, j, f] of steps) {
+      const a = at[n][i], b = at[n + 1][j], x0 = a.x + BAR, m = (x0 + b.x) / 2
+      g.strokeStyle = C.ink; g.globalAlpha = Math.min(.18 + f, .85); g.lineWidth = Math.max(26 * f, .6)
+      g.beginPath(); g.moveTo(x0, mid(n, i)); g.bezierCurveTo(m, mid(n, i), m, mid(n + 1, j), b.x, mid(n + 1, j)); g.stroke()
+    }
+    g.globalAlpha = 1
+    for (let n = 1; n <= LAST; n++) for (const [i, s] of r[n]) {
+      const q = at[n][i], h = Math.max(q.h, 2, 26 * s)
+      g.fillStyle = C[q.o.kind]; g.fillRect(q.x, mid(n, i) - h / 2, BAR, h)
+    }
+    const q = at[chosen.n][chosen.i], h = Math.max(q.h, 14)
+    g.strokeStyle = C.ink; g.lineWidth = 3; g.strokeRect(q.x - 3.5, q.y + q.h / 2 - h / 2 - 2, BAR + 7, h + 4)
+  }
+  // Names for whatever has the room for one.
+  g.font = '13px Arial,sans-serif'; g.textAlign = 'left'
+  for (let n = 1; n <= LAST; n++) {
+    let free = 0
+    for (const o of order[sort](n)) {
+      const q = at[n][o.i], y = q.y + q.h / 2, mine = o === chosen, text = sort === 'orbits' ? o.m : sort === 'parts' ? o.p.join('+') : o.label
+      if (!mine && (q.h < 15 || y - 8 < free || chosen)) continue
+      const w = g.measureText(text).width, x = q.x + BAR + 5 + w > W ? q.x - w - 8 : q.x + BAR + 5
+      g.globalAlpha = .82; g.fillStyle = C.paper; g.fillRect(x - 2, y - 8, w + 4, 16); g.globalAlpha = 1
+      g.fillStyle = C.ink; g.fillText(text, x, y + 4.5); free = y + 8
+    }
+  }
+}
+const under = e => {
+  const b = flow.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top
+  let best = null, gap = 9
+  for (let n = 1; n <= LAST; n++) if (Math.abs(x - at[n][0].x - BAR / 2) < 16) for (const q of at[n]) { const d = y < q.y ? q.y - y : y > q.y + q.h ? y - q.y - q.h : 0; if (d < gap) { gap = d; best = q.o } }
+  return best
+}
+
+// --- small pictures of terms
+const picture = (g, t, x, y, r, on) => {
+  const d = t.discs, line = Math.max(r / 22, .8)
+  if (on) { g.fillStyle = C.ink; g.fillRect(x - r - 2, y - r - 2, 2 * r + 4, 2 * r + 4) }
+  const s = (r - line) / Math.max(...d.filter((_, i) => i % 3 === 0).map((v, i) => Math.hypot(d[3 * i], d[3 * i + 1]) + d[3 * i + 2]))
+  for (let i = 0; i < d.length; i += 3) {
+    g.beginPath(); g.arc(x + d[i] * s, y + d[i + 1] * s, d[i + 2] * s, 0, 7)
+    g.fillStyle = on ? C.paper : C[t.kind]; g.globalAlpha = on ? .25 : .2; g.fill()
+    g.globalAlpha = 1; g.strokeStyle = on ? C.paper : C[t.kind]; g.lineWidth = line; g.stroke()
+  }
+}
+
+// --- one System
+let near = 6, by = 'parts', watch = null
+const cell = n => n < 5 ? 58 : n < 7 ? 46 : n < 8 ? 38 : n < 9 ? 32 : 26
+const paint = el => {
+  const list = el.list, s = cell(near), c = el.querySelector('canvas'), cols = +c.dataset.cols, g = fit(c, cols * s, Math.ceil(list.length / cols) * s)
+  list.forEach((t, k) => {
+    const x = (k % cols + .5) * s, y = (Math.floor(k / cols) + .5) * s
+    const mate = now && now !== t && (now.sort === 'terms' ? (by === 'parts' ? t.orbit === now.orbit : t.part === now.part) : t.orbit === now || t.part === now)
+    if (mate) { g.fillStyle = C.tint; g.fillRect(x - s / 2, y - s / 2, s, s); g.strokeStyle = C.ink; g.lineWidth = 1.5; g.strokeRect(x - s / 2 + 1, y - s / 2 + 1, s - 2, s - 2) }
+    picture(g, t, x, y, s / 2 - 4, now === t)
+  })
+  el.drawn = true
+}
+const close = () => {
+  const list = by === 'parts' ? order.parts(near) : [...N.orbits[near]].sort((a, b) => b.w - a.w), s = cell(near), room = $('groups').clientWidth || 600
+  watch?.disconnect()
+  watch = new IntersectionObserver(es => es.forEach(e => { e.target.seen = e.isIntersecting; if (e.isIntersecting && !e.target.drawn) paint(e.target) }), {rootMargin: '300px'})
+  $('told').textContent = by === 'parts' ? `${num(G[near].terms.length)} terms under ${list.length} partitions. Under each, terms of one orbit are together. Choose a term to see where else its orbit turns up.`
+    : `${num(G[near].terms.length)} terms in ${list.length} orbits, the likeliest first. In each, the lowest number comes first. Choose a term to see what else has its partition.`
+  $('groups').innerHTML = list.map(o => {
+    const cols = Math.max(1, Math.min(o.has.length, Math.floor(room / s), Math.max(Math.ceil(Math.sqrt(o.has.length * 3)), Math.ceil(118 / s))))
+    return `<div class="g" data-id="${o.id}"><button type="button" data-go="${o.id}"><b>${by === 'parts' ? o.p.join('+') : o.m}</b> <small>${pct(o.w)}</small></button><canvas data-cols="${cols}" style="width:${cols * s}px;height:${Math.ceil(o.has.length / cols) * s}px"></canvas></div>`
+  }).join('')
+  ;[...$('groups').children].forEach((el, i) => { el.list = list[i].has; watch.observe(el) })
+  mark()
+}
+const mark = () => { for (const el of $('groups').children) { el.classList.toggle('on', !!now && (el.dataset.id === now.id || el.dataset.id === now.part?.id || el.dataset.id === now.orbit?.id)); el.drawn = false; if (el.seen) paint(el) } }
+
+// --- what is chosen
+const row = (o, share, note) => `<li><button type="button" data-go="${o.id}"><span><b>${esc(o.label)}</b> ${o.sort === 'terms' ? esc(o.name) : o.sort === 'orbits' ? esc(o.shape) : ''}</span><span class="n">${note || pct(share)}</span>${share === null ? '' : `<i style="--w:${Math.max(share * 100, .6)}%;--c:var(--${o.kind})"></i>`}</button></li>`
+let held = []
+const rows = (title, said, list) => {
+  if (!list.length) return ''
+  const k = held.push(list) - 1, few = list.length > 8 ? 6 : list.length
+  return `<h3>${title}</h3>${said ? `<p>${said}</p>` : ''}<ul class="rows" id="r${k}">${list.slice(0, few).map(a => row(...a)).join('')}</ul>${few < list.length ? `<button type="button" class="more" data-all="${k}">Show all ${num(list.length)}</button>` : ''}`
+}
+const show = () => {
+  const o = now, all = G[o.n].all, most = (a, b) => b[1] - a[1]
+  held = []
+  $('head').classList.toggle('plain', o.sort !== 'terms')
+  $('code').textContent = o.label
+  $('name').textContent = o.sort === 'terms' ? o.name : o.sort === 'parts' ? SAID[o.kind] : o.shape[0].toUpperCase() + o.shape.slice(1)
+  const facts = [`System ${o.n}. ${num(o.h)} of ${num(all)} histories lead${o.h === 1 ? 's' : ''} here, ${pct(o.w)}`]
+  let lists = ''
+  if (o.sort === 'terms') {
+    const k = inside(o.m), low = o.orbit.has[0]
+    facts.push(`Matula number <b>${o.m}</b> = ${k.map(x => `p(${x})`).join(' × ')}`, `Partition <button type="button" data-go="${o.part.id}">${o.part.label}</button>. ${SAID[o.kind]}`,
+      `<button type="button" data-go="${o.orbit.id}">Orbit ${o.orbit.m}</button>, ${esc(o.orbit.shape)}${low === o ? '. This is its lowest term' : ''}`)
+    const fills = new Map()
+    for (const x of k) if (x > 1) fills.set(x, (fills.get(x) || 0) + 1)
+    lists += rows('What fills its circles', 'Each holds a term of a smaller System. The bar is the chance of that one, given the size.', [...fills].map(([x, v]) => { const t = byNumber.get(x); return [t, t.w, `${v > 1 ? `${v} × ` : ''}${pct(t.w)}`] }))
+    lists += rows('Flips to', 'The odds are for one place against another.', [...new Set(k)].map(x => { const s = x === 1 ? 1 : byNumber.get(x).n + 1, t = byNumber.get(flip(o.m, x)); return [t, s / (o.n + 1), t === o ? 'itself' : `${s} to ${o.n + 1 - s}`] }))
+  } else if (o.sort === 'parts') {
+    facts.push(`${num(o.has.length)} term${o.has.length > 1 ? 's' : ''} in ${num(new Set(o.has.map(t => t.orbit)).size)} orbit${new Set(o.has.map(t => t.orbit)).size > 1 ? 's' : ''}`, `As many as permutations of ${o.n} with cycles of these lengths`)
+    for (const s of [...new Set(o.p)].filter(s => s > 1)) lists += rows(`A circle of ${s} holds a term of System ${s - 1}`, '', N.terms[s - 1].map(t => [t, t.w]).sort(most))
+    lists += rows('Its terms', 'The share of each among them.', o.has.map(t => [t, t.h / o.h]).sort(most))
+  } else {
+    facts.push(`${o.has.length} term${o.has.length > 1 ? 's' : ''}, all turned into one another by flips`)
+    lists += rows('Its terms', 'From the lowest number up, with the share of each.', o.has.map(t => [t, t.h / o.h]))
+  }
+  lists += rows('Comes from', 'Of the histories that lead here, the share that came this way.', from[o.sort][o.n][o.i].map(([i, ways]) => { const x = N[o.sort][o.n - 1][i]; return [x, x.w * ways / o.n / o.w] }).sort(most))
+  if (o.n < LAST) lists += rows('Grows to', `The chance of each with one more circle.`, o.to.map(([j, ways]) => [N[o.sort][o.n + 1][j], ways / (o.n + 1), `${ways} in ${o.n + 1}`]).sort(most))
+  $('facts').innerHTML = facts.map(f => `<li>${f}</li>`).join('')
+  $('lists').innerHTML = lists
+  $('what').scrollTop = 0
+  if (o.sort === 'terms') { const c = $('pic'); picture(fit(c, 112, 112), o, 56, 56, 53, false) }
+  document.title = `${o.label} · Polygraph of ten Systems`
+}
+const intro = () => {
+  held = []
+  const what = {parts: 'partition', terms: 'term', orbits: 'orbit'}[sort]
+  $('head').classList.add('plain')
+  $('code').textContent = 'All chances'
+  $('name').textContent = 'Each bar is as tall as its share of the histories, which are the orders of adding circles. Choose one to follow what leads to it and what it leads to.'
+  $('facts').innerHTML = ''
+  $('lists').innerHTML = rows(`The likeliest ${what} in each System`, '', N[sort].map(l => l.reduce((a, b) => b.w > a.w ? b : a)).map(o => [o, o.w, `System ${o.n}: ${pct(o.w)}`]).filter(Boolean))
+  document.title = 'Polygraph of ten Systems'
+}
+const none = () => { now = null; history.replaceState(null, '', location.pathname + location.search); intro(); draw(); mark(); key() }
+const get = id => { const s = decodeURIComponent(id); return s.startsWith('p-') ? byPart.get(s.slice(2).split('-').join(' + ')) : s.startsWith('o-') ? byOrbit.get(+s.slice(2)) : byCode.get(s.toUpperCase()) }
+const choose = (o, quiet) => {
+  now = o
+  if (!quiet) history.replaceState(null, '', '#' + o.id)
+  if (o.sort !== sort) { sort = o.sort; $('s-' + sort).checked = true; key() }
+  show(); draw()
+  const s = flow.parentNode; if (s.scrollWidth > s.clientWidth) s.scrollTo({left: at[o.n][o.i].x - s.clientWidth * .6})
+  if (o.n !== near) { near = o.n; $('system').value = near; close() } else mark()
+  $('clear')?.removeAttribute('hidden')
+}
+const key = () => { $('key').innerHTML = (sort === 'orbits' ? '<span><i style="background:var(--orbit)"></i>An orbit: all the terms that flips turn into one another</span>' : ['closed', 'bridge', 'open'].map(k => `<span><i style="background:var(--${k})"></i>${SAID[k]}</span>`).join('')) + `<button type="button" id="clear"${now ? '' : ' hidden'}>Show all chances</button>` }
+
+// --- finding
+const find = text => {
+  const q = text.trim().toLowerCase(), t = q.toUpperCase().replace(/\s/g, '')
+  if (!q) return null
+  if (/^orbit \d+$/.test(q)) return [byOrbit.get(+q.slice(6)) || byNumber.get(+q.slice(6))?.orbit].filter(Boolean)
+  if (/^[\d\s]+\+[\d\s+]*\d$/.test(q)) { const p = q.split('+').map(Number).sort((a, b) => b - a); return [byPart.get(p.join(' + '))].filter(Boolean) }
+  if (/^\d+$/.test(q)) return [byNumber.get(+q), byOrbit.get(+q), +q <= LAST ? byPart.get(q) : null].filter(Boolean)
+  const all = N.terms.flat()
+  if (/^\d*[ST]\d?[\d-]*$/.test(t)) { const hit = all.filter(x => x.label.toUpperCase().startsWith(t)); return hit.length ? hit : all.filter(x => x.label.replace(/^\d+/, '').startsWith(t)) }
+  const words = q.split(/[\s,]+/)
+  return all.filter(x => words.every(w => (' ' + x.name.toLowerCase()).includes(' ' + w)))
+}
+const hits = () => {
+  const found = find($('q').value)
+  $('hits').innerHTML = !found ? '' : found.length ? found.slice(0, 30).map(o => `<li><button type="button" data-go="${o.id}"><b>${esc(o.label)}</b> ${esc(o.sort === 'terms' ? o.name : o.sort === 'orbits' ? o.shape : 'partition')}</button></li>`).join('') + (found.length > 30 ? `<li><p>and ${num(found.length - 30)} more</p></li>` : '') : '<li><p>Nothing here has that code, number, partition or those words.</p></li>'
+}
+
+// --- starting
+$('sums').innerHTML = [['partitions', N.parts], ['terms', N.terms], ['orbits', N.orbits]].map(([t, l]) => `<div><dt>${t}</dt><dd>${num(l.flat().length)}</dd></div>`).join('') + `<div><dt>ways to grow</dt><dd>${num(N.terms.flat().reduce((a, t) => a + t.to.length, 0))}</dd></div>`
+$('stack').innerHTML = [['of terms', t => 1 / N.terms[10].length], ['of histories', t => t.w]].map(([name, f]) => `<span>${name}</span><div>${KIND.map(k => { const s = N.terms[10].filter(t => t.kind === k).reduce((a, t) => a + f(t), 0); return `<span style="width:${s * 100}%;background:var(--${k})" title="${k}">${Math.round(s * 100)}%</span>` }).join('')}</div>`).join('') + `<span></span><p class="key" style="margin:0">${KIND.map(k => `<span><i style="background:var(--${k})"></i>${k}</span>`).join('')}</p>`
+$('system').innerHTML = Array.from({length: LAST}, (_, i) => `<option value="${i + 1}">System ${i + 1}</option>`).join('')
+$('sorts').onchange = e => {
+  sort = e.target.value
+  if (now) { const t = now.sort === 'terms' ? now : now.has.reduce((a, b) => b.w > a.w ? b : a); choose(sort === 'terms' ? t : sort === 'parts' ? t.part : t.orbit) } else { intro(); draw() }
+  key()
+}
+$('by').onchange = e => { by = e.target.value; close() }
+$('system').onchange = e => { near = +e.target.value; close() }
+$('q').oninput = hits
+$('q').onkeydown = e => { if (e.key === 'Enter') { const f = find(e.target.value); if (f?.length) { choose(f[0]); $('hits').innerHTML = '' } } if (e.key === 'Escape') $('hits').innerHTML = '' }
+addEventListener('click', e => {
+  const go = e.target.closest('[data-go]'), all = e.target.closest('[data-all]')
+  if (go) { choose(get(go.dataset.go)); $('hits').innerHTML = '' }
+  else if (all) { $('r' + all.dataset.all).innerHTML = held[all.dataset.all].map(a => row(...a)).join(''); all.remove() }
+  else if (e.target.id === 'clear') none()
+  else if (!e.target.closest('#find')) $('hits').innerHTML = ''
+})
+$('head').onclick = () => { const up = $('what').classList.toggle('up'); $('up').textContent = up ? 'Less' : 'More'; $('head').setAttribute('aria-expanded', up) }
+const tip = $('tip'), say = (e, o) => {
+  tip.style.display = o ? 'block' : 'none'
+  if (!o) return
+  tip.innerHTML = `<b>${esc(o.label)}</b>${o.sort === 'terms' ? ` ${esc(o.name)}<br>${o.part.label}, orbit ${o.orbit.m}` : o.sort === 'orbits' ? `<br>${esc(o.shape)}, ${o.has.length} terms` : `<br>${num(o.has.length)} term${o.has.length > 1 ? 's' : ''}`}<br>${pct(o.w)} of histories`
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + 'px'
+  tip.style.top = (e.clientY + tip.offsetHeight + 24 > innerHeight ? e.clientY - tip.offsetHeight - 12 : e.clientY + 16) + 'px'
+}
+flow.onmousemove = e => { const o = under(e); flow.style.cursor = o ? 'pointer' : 'default'; say(e, o) }
+flow.onmouseleave = $('groups').onmouseleave = () => say()
+flow.onclick = e => { const o = under(e); if (o) choose(o) }
+const dot = e => { const c = e.target.closest('canvas'); if (!c) return null; const b = c.getBoundingClientRect(), s = cell(near); return c.parentNode.list[Math.floor((e.clientY - b.top) / s) * +c.dataset.cols + Math.floor((e.clientX - b.left) / s)] }
+$('groups').onmousemove = e => say(e, dot(e))
+$('groups').onclick = e => { const t = dot(e); if (t) choose(t) }
+const again = () => { colours(); draw(); mark(); if (now) show() }
+const sizes = new ResizeObserver(() => { if (flow.clientWidth !== W || flow.clientHeight !== H) draw() })
+let wide = 0
+const rooms = new ResizeObserver(() => { const w = $('groups').clientWidth; if (Math.abs(w - wide) > 30) { wide = w; close() } })
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', again)
+new MutationObserver(again).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']})
+addEventListener('hashchange', () => { const o = get(location.hash.slice(1)); if (o && o !== now) choose(o, true) })
+colours()
+$('system').value = near
+key()
+const first = get(location.hash.slice(1))
+if (first) choose(first, true)
+else { intro(); draw(); close() }
+sizes.observe(flow); rooms.observe($('groups'))
+}
+</script>
+</body>
+</html>

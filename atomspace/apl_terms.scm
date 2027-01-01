@@ -2089,7 +2089,7 @@
   (ListLink (ConceptNode "matula:51") (ConceptNode "6T7-3-2")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:51") (ConceptNode "Quantized Memory, Facing Routines, Routines Filled by Form")))
+  (ListLink (ConceptNode "matula:51") (ConceptNode "Quantized Memory, Facing Routines Round Form")))
 (InheritanceLink (ConceptNode "matula:72") (ConceptNode "A000081-order-8"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2099,7 +2099,7 @@
   (ListLink (ConceptNode "matula:72") (ConceptNode "7T3-3-3-3")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:72") (ConceptNode "Idea Transference, Facing Emotion, Facing Routines, Answered by Form")))
+  (ListLink (ConceptNode "matula:72") (ConceptNode "Idea Transference, Facing All from Emotion to Form")))
 (InheritanceLink (ConceptNode "matula:73") (ConceptNode "A000081-order-7"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2119,7 +2119,7 @@
   (ListLink (ConceptNode "matula:92") (ConceptNode "7T3-1-3-3")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:92") (ConceptNode "Idea Transference, Held in Emotion, Facing Routines, Answered by Form")))
+  (ListLink (ConceptNode "matula:92") (ConceptNode "Idea Transference, Held in Emotion, Facing Routines and Form")))
 (InheritanceLink (ConceptNode "matula:108") (ConceptNode "A000081-order-9"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2129,7 +2129,7 @@
   (ListLink (ConceptNode "matula:108") (ConceptNode "8T3-3-3-3-2")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:108") (ConceptNode "Idea Transference, Facing the Senses, Facing Emotion, Facing Routines, Routines Filled by Form")))
+  (ListLink (ConceptNode "matula:108") (ConceptNode "Idea Transference, Facing the Senses and Emotion, and Routines Round Form")))
 (InheritanceLink (ConceptNode "matula:127") (ConceptNode "A000081-order-7"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2139,7 +2139,7 @@
   (ListLink (ConceptNode "matula:127") (ConceptNode "6T9-1-1")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:127") (ConceptNode "Universal Hierarchy, Held in Routines, Within the Body")))
+  (ListLink (ConceptNode "matula:127") (ConceptNode "Universal Hierarchy, Held in Routines and the Body")))
 (InheritanceLink (ConceptNode "matula:132") (ConceptNode "A000081-order-9"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2149,7 +2149,7 @@
   (ListLink (ConceptNode "matula:132") (ConceptNode "8T9-3-3-3-2")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:132") (ConceptNode "Universal Hierarchy, Facing the Senses, Facing Emotion, Facing Routines, Routines Filled by Form")))
+  (ListLink (ConceptNode "matula:132") (ConceptNode "Universal Hierarchy, Facing the Senses and Emotion, and Routines Round Form")))
 (InheritanceLink (ConceptNode "matula:144") (ConceptNode "A000081-order-9"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2159,7 +2159,7 @@
   (ListLink (ConceptNode "matula:144") (ConceptNode "8T3-3-3-3-3")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:144") (ConceptNode "Idea Transference, Facing the Senses, Facing Emotion, Facing Routines, Answered by Form")))
+  (ListLink (ConceptNode "matula:144") (ConceptNode "Idea Transference, Facing All from the Senses to Form")))
 (InheritanceLink (ConceptNode "matula:150") (ConceptNode "A000081-order-10"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2169,7 +2169,7 @@
   (ListLink (ConceptNode "matula:150") (ConceptNode "9T5-2-2-3-3-2")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:150") (ConceptNode "Physical Action, Drawing on Thought, Drawing on the Senses, Facing Emotion, Facing Routines, Routines Filled by Form")))
+  (ListLink (ConceptNode "matula:150") (ConceptNode "Physical Action, Drawing on Thought Round the Senses, Facing Emotion, and Routines Round Form")))
 (InheritanceLink (ConceptNode "matula:160") (ConceptNode "A000081-order-9"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2179,7 +2179,7 @@
   (ListLink (ConceptNode "matula:160") (ConceptNode "8T5-3-3-3-3")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:160") (ConceptNode "Physical Action, Facing the Senses, Facing Emotion, Facing Routines, Answered by Form")))
+  (ListLink (ConceptNode "matula:160") (ConceptNode "Physical Action, Facing All from the Senses to Form")))
 (EvaluationLink
   (PredicateNode "flips-to")
   (ListLink (ConceptNode "matula:160") (ConceptNode "matula:409") (NumberNode 2)))
@@ -2192,7 +2192,7 @@
   (ListLink (ConceptNode "matula:164") (ConceptNode "7T8-1-3-3")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:164") (ConceptNode "Balanced Response, Held in Emotion, Facing Routines, Answered by Form")))
+  (ListLink (ConceptNode "matula:164") (ConceptNode "Balanced Response, Held in Emotion, Facing Routines and Form")))
 (InheritanceLink (ConceptNode "matula:233") (ConceptNode "A000081-order-8"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2202,7 +2202,7 @@
   (ListLink (ConceptNode "matula:233") (ConceptNode "7T7-3-2-1")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:233") (ConceptNode "Quantized Memory, Facing Emotion, Drawing on Routines, Within the Body")))
+  (ListLink (ConceptNode "matula:233") (ConceptNode "Quantized Memory, Facing Emotion Round Routines, Within the Body")))
 (InheritanceLink (ConceptNode "matula:271") (ConceptNode "A000081-order-8"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2222,7 +2222,7 @@
   (ListLink (ConceptNode "matula:277") (ConceptNode "6T7-1-1")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:277") (ConceptNode "Quantized Memory, Held in Routines, Within the Body")))
+  (ListLink (ConceptNode "matula:277") (ConceptNode "Quantized Memory, Held in Routines and the Body")))
 (InheritanceLink (ConceptNode "matula:409") (ConceptNode "A000081-order-9"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2232,7 +2232,7 @@
   (ListLink (ConceptNode "matula:409") (ConceptNode "8T5-3-3-3-1")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:409") (ConceptNode "Physical Action, Facing the Senses, Facing Emotion, Facing Routines, Within the Body")))
+  (ListLink (ConceptNode "matula:409") (ConceptNode "Physical Action, Facing All from the Senses to Routines, Within the Body")))
 (EvaluationLink
   (PredicateNode "flips-to")
   (ListLink (ConceptNode "matula:409") (ConceptNode "matula:160") (NumberNode 409)))
@@ -2245,7 +2245,7 @@
   (ListLink (ConceptNode "matula:442") (ConceptNode "9T8-3-2-2-4-3")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:442") (ConceptNode "Balanced Response, Facing Thought, Drawing on the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Answered by Form")))
+  (ListLink (ConceptNode "matula:442") (ConceptNode "Balanced Response, Facing Thought Round the Senses Round Emotion and Routines, and Form")))
 (InheritanceLink (ConceptNode "matula:554") (ConceptNode "A000081-order-8"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2255,7 +2255,7 @@
   (ListLink (ConceptNode "matula:554") (ConceptNode "7T7-1-1-3")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:554") (ConceptNode "Quantized Memory, Held in Emotion, Held in Routines, Answered by Form")))
+  (ListLink (ConceptNode "matula:554") (ConceptNode "Quantized Memory, Held in Emotion and Routines, Answered by Form")))
 (InheritanceLink (ConceptNode "matula:881") (ConceptNode "A000081-order-9"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2265,7 +2265,7 @@
   (ListLink (ConceptNode "matula:881") (ConceptNode "8T6-3-3-3-1")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:881") (ConceptNode "Corporeal Body, Facing the Senses, Facing Emotion, Facing Routines, Within the Body")))
+  (ListLink (ConceptNode "matula:881") (ConceptNode "Corporeal Body, Facing All from the Senses to Routines, Within the Body")))
 (InheritanceLink (ConceptNode "matula:1144") (ConceptNode "A000081-order-12"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2279,7 +2279,7 @@
   (ListLink (ConceptNode "matula:1688") (ConceptNode "10T5-2-1-1-3-3-3")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:1688") (ConceptNode "Physical Action, Drawing on a Role, Held in Thought, Held in the Senses, Facing Emotion, Facing Routines, Answered by Form")))
+  (ListLink (ConceptNode "matula:1688") (ConceptNode "Physical Action, Drawing on a Role, Held in Thought and the Senses, Facing All from Emotion to Form")))
 (InheritanceLink (ConceptNode "matula:3943") (ConceptNode "A000081-order-9"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2289,7 +2289,7 @@
   (ListLink (ConceptNode "matula:3943") (ConceptNode "8T8-3-1-1-1")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:3943") (ConceptNode "Balanced Response, Facing the Senses, Held in Emotion, Held in Routines, Within the Body")))
+  (ListLink (ConceptNode "matula:3943") (ConceptNode "Balanced Response, Facing the Senses, Held from Emotion to the Body")))
 (InheritanceLink (ConceptNode "matula:4153") (ConceptNode "A000081-order-11"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2299,7 +2299,7 @@
   (ListLink (ConceptNode "matula:4153") (ConceptNode "10T4-2-2-3-2-1-1")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:4153") (ConceptNode "Organized Input, Drawing on a Role, Drawing on Thought, Facing the Senses, Drawing on Emotion, Held in Routines, Within the Body")))
+  (ListLink (ConceptNode "matula:4153") (ConceptNode "Organized Input, Drawing on a Role Round Thought, Facing the Senses Round Emotion, Held in Routines and the Body")))
 (InheritanceLink (ConceptNode "matula:5333") (ConceptNode "A000081-order-10"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2309,7 +2309,7 @@
   (ListLink (ConceptNode "matula:5333") (ConceptNode "9T5-3-1-1-3-1")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:5333") (ConceptNode "Physical Action, Facing Thought, Held in the Senses, Held in Emotion, Facing Routines, Within the Body")))
+  (ListLink (ConceptNode "matula:5333") (ConceptNode "Physical Action, Facing Thought, Held in the Senses and Emotion, Facing Routines, Within the Body")))
 (InheritanceLink (ConceptNode "matula:6002") (ConceptNode "A000081-order-10"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2319,7 +2319,7 @@
   (ListLink (ConceptNode "matula:6002") (ConceptNode "9T3-1-1-1-1-3")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:6002") (ConceptNode "Idea Transference, Held in Thought, Held in the Senses, Held in Emotion, Held in Routines, Answered by Form")))
+  (ListLink (ConceptNode "matula:6002") (ConceptNode "Idea Transference, Held from Thought to Routines, Answered by Form")))
 (InheritanceLink (ConceptNode "matula:11827") (ConceptNode "A000081-order-10"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2329,7 +2329,7 @@
   (ListLink (ConceptNode "matula:11827") (ConceptNode "9T9-1-1-1-3-1")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:11827") (ConceptNode "Universal Hierarchy, Held in Thought, Held in the Senses, Held in Emotion, Facing Routines, Within the Body")))
+  (ListLink (ConceptNode "matula:11827") (ConceptNode "Universal Hierarchy, Held from Thought to Emotion, Facing Routines, Within the Body")))
 (InheritanceLink (ConceptNode "matula:25581") (ConceptNode "A000081-order-11"))
 (EvaluationLink
   (PredicateNode "has-kind")
@@ -2339,4 +2339,4 @@
   (ListLink (ConceptNode "matula:25581") (ConceptNode "10T8-1-1-1-1-3-2")))
 (EvaluationLink
   (PredicateNode "has-term-name")
-  (ListLink (ConceptNode "matula:25581") (ConceptNode "Balanced Response, Held in a Role, Held in Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form")))
+  (ListLink (ConceptNode "matula:25581") (ConceptNode "Balanced Response, Held from a Role to Emotion, Facing Routines Round Form")))

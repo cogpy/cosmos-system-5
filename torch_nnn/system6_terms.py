@@ -34,9 +34,8 @@ from .algebra import kind
 from .interfaces import Centre, Term, Words, analyse, matula, regenerative, write
 from .system5_terms import ENTRIES as SYSTEM_5
 from .system5_terms import FUNCTION, anchor
+from .term_names import full_name
 
-ROUTINE = {1: 'Held in Routines', 2: 'Drawing on Routines', 3: 'Facing Routines'}
-FORM = {1: 'Within the Body', 2: 'Routines Filled by Form', 3: 'Answered by Form', 4: 'Routines and Form Side by Side'}
 PLACE = {1: 'round everything', 2: 'inside Routines(5)', 3: 'apart', 4: 'beside Routines(5)'}
 
 
@@ -52,7 +51,7 @@ class Entry(NamedTuple):
 
     @property
     def name(self) -> str:
-        return f'{FUNCTION[self.function]}, {ROUTINE[self.places[0]]}, {FORM[self.places[1]]}'
+        return full_name(self.code, FUNCTION[self.function], self.term)
 
     @property
     def before(self) -> str:
@@ -88,12 +87,13 @@ TERMS_6: Dict[str, Entry] = {e.code: e for e in ENTRIES}
 
 
 def describe(e: Entry, lead: int = 1, picture: bool = False) -> str:
+    from .polygraph import placed       # it needs the terms of every System
     term = e.term if lead == 1 else regenerative(e.term)
     w = Words(term, lead, e.function)
     lines = [f'### {e.code} {e.name}', '']
     if picture:
         lines += [f'![{e.code}](figures/system6/{e.code}.svg)', '']
-    lines += [f'`{write(term)}`: {e.before} with Form(6) {PLACE[e.places[1]]}.', '', ' '.join(w.arrangement()), '']
+    lines += [f'`{write(term)}`: {e.before} with Form(6) {PLACE[e.places[1]]}.', '', placed(e.term), '', ' '.join(w.arrangement()), '']
     said = w.relations()
     lines += [f'- **{label}** {path}: {text}.' for label, path, text in said] + ([''] if said else [])
     end = ' '.join(w.notes())
@@ -155,7 +155,7 @@ As in System 5, a placing that repeats a nesting is left out. Putting (6) apart 
 
 The eight bridges are 6T4-2-2, 6T5-2-2, 6T3-3-2, 6T6-3-2, 6T7-3-2, 6T8-3-2, 6T9-3-2 and 6T4-2-4. All of them have Routines(5) or (4) holding Form(6).
 
-A name has three parts: the System 4 term, where Routines(5) is, and where Form(6) is.
+A name is the System 4 term, then where Routines(5) and Form(6) are.
 
 <<TABLE>>
 

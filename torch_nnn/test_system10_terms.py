@@ -72,8 +72,8 @@ class TestTable(unittest.TestCase):
 
     def test_names_and_definitions(self):
         self.assertEqual(len({title(e) for e in ENTRIES}), 1842)
-        self.assertEqual(title(TERMS_10[MISSED]), 'Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, '
-                                                  'Drawing on Routines, Senses Filled by Form')
+        self.assertEqual(title(TERMS_10[MISSED]), 'Idea Transference, Held in a Role, Facing Thought Round the Senses and Emotion Round Routines, '
+                                                  'Senses Round Form')
         self.assertEqual(len({define(e.term) for e in ENTRIES}), 1842)
         self.assertIn('Routines holds the enneazetton it makes with', define(TERMS_10['10T9-1-1-1-1-1-1'].term))
 

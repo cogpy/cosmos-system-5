@@ -71,9 +71,9 @@ class TestTable(unittest.TestCase):
 
     def test_every_term_has_a_name_of_its_own(self):
         self.assertEqual(len({title(e) for e in ENTRIES}), 286)
-        self.assertEqual(title(TERMS_8['8T4-2-2-1-1']), 'Organized Input, Drawing on the Senses, Drawing on Emotion, Held in Routines, Within the Body')
+        self.assertEqual(title(TERMS_8['8T4-2-2-1-1']), 'Organized Input, Drawing on the Senses Round Emotion, Held in Routines and the Body')
         self.assertEqual([title(e).split(', ')[-1] for e in ENTRIES if e.where > 4],
-                         ['Idea Filled by Form', 'Senses Filled by Form', 'Idea and Form Side by Side', 'Idea and Form Side by Side'])
+                         ['Idea Round Form', 'Senses Round Form', 'Idea and Form Side by Side', 'Idea and Form Side by Side'])
 
     def test_depth(self):
         """Against a count that builds no trees: forests no deeper than h are multisets of trees one less deep."""

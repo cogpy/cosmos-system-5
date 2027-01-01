@@ -91,7 +91,7 @@ DRAWN = '''# System 9: the <<NAME>> family, <<WHICH>>
 
 <<COUNT>> of [the <<OF>> terms of this family](T<<NUMBER>>.md), each with a passive and an active drawing and what it relates. <<WHAT>>
 
-<<NOTATION>> A name has six parts: the System 4 term, then where Conceptual Knowledge(5), Somatic Knowledge(6), Emotional Knowledge(7), Routines(8) and Form(9) are. Campbell drew none of these.
+<<NOTATION>> A name is the System 4 term, then where Conceptual Knowledge(5), Somatic Knowledge(6), Emotional Knowledge(7), Routines(8) and Form(9) are. Campbell drew none of these.
 
 <<TERMS>>
 '''

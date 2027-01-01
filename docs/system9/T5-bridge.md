@@ -2,13 +2,15 @@
 
 24 of [the 114 terms of this family](T5.md), each with a passive and an active drawing and what it relates. A bridge is neither closed nor open: it has more than one part, and each part holds something.
 
-The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name has six parts: the System 4 term, then where Conceptual Knowledge(5), Somatic Knowledge(6), Emotional Knowledge(7), Routines(8) and Form(9) are. Campbell drew none of these.
+The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name is the System 4 term, then where Conceptual Knowledge(5), Somatic Knowledge(6), Emotional Knowledge(7), Routines(8) and Form(9) are. Campbell drew none of these.
 
-### 9T5-2-2-2-2-2 Physical Action, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Drawing on Routines, Routines Filled by Form
+### 9T5-2-2-2-2-2 Physical Action, Drawing on Thought Round the Senses Round Emotion Round Routines Round Form
 
 ![9T5-2-2-2-2-2](../figures/system9/9T5-2-2-2-2-2.svg)
 
 `((((((9)8)7)6)5)4)(((1)2)3)`: 8T5-2-2-2-2 with Form(9) inside Routines(8).
+
+**6 + 3.** Civic Knowledge(3) holds one centre inside another; Role Knowledge(4) holds 5T9-1. In orbit 341, a chain of 10, one flip from its lowest term, 9T5-2-2-2-5-2. 84 of 362,880 histories lead to it.
 
 Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7) (holding Routines(8) (holding Behavioral Form(9)))))).
 
@@ -17,11 +19,13 @@ Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces 
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T5-1-3-2-2-2 Physical Action, Held in Thought, Facing the Senses, Drawing on Emotion, Drawing on Routines, Routines Filled by Form
+### 9T5-1-3-2-2-2 Physical Action, Held in Thought, Facing the Senses Round Emotion Round Routines Round Form
 
 ![9T5-1-3-2-2-2](../figures/system9/9T5-1-3-2-2-2.svg)
 
 `((((1)2)3)(4)5)((((9)8)7)6)`: 8T5-1-3-2-2 with Form(9) inside Routines(8).
+
+**5 + 4.** Conceptual Knowledge(5) holds T5, Physical Action; Somatic Knowledge(6) holds S3-1, Discretion. In orbit 310, a spider with legs 5, 3, 1, one flip from its lowest term, 9T5-2-2-2-2-3. 504 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4). Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) and Role Knowledge(4)) faces Somatic Knowledge(6) (holding Emotional Knowledge(7) (holding Routines(8) (holding Behavioral Form(9)))), and the two are partly coalesced.
 
@@ -37,11 +41,13 @@ Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Creative Knowledge(2
 
 In the regenerative mode (1) and (2) change places, so R1 and R10 complete in Creative Knowledge(2) instead.
 
-### 9T5-1-1-3-2-2 Physical Action, Held in Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 9T5-1-1-3-2-2 Physical Action, Held in Thought and the Senses, Facing Emotion Round Routines Round Form
 
 ![9T5-1-1-3-2-2](../figures/system9/9T5-1-1-3-2-2.svg)
 
 `(((((1)2)3)(4)5)6)(((9)8)7)`: 8T5-1-1-3-2 with Form(9) inside Routines(8).
+
+**6 + 3.** Somatic Knowledge(6) holds 5T5-1; Emotional Knowledge(7) holds one centre inside another. In orbit 310, a spider with legs 5, 3, 1, two flips from its lowest term, 9T5-2-2-2-2-3. 336 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4). Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) and Role Knowledge(4))) faces Emotional Knowledge(7) (holding Routines(8) (holding Behavioral Form(9))).
 
@@ -53,11 +59,13 @@ Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Creative Knowledge(2
 
 In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Creative Knowledge(2) instead.
 
-### 9T5-2-1-3-2-2 Physical Action, Drawing on Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 9T5-2-1-3-2-2 Physical Action, Drawing on Thought, Held in the Senses, Facing Emotion Round Routines Round Form
 
 ![9T5-2-1-3-2-2](../figures/system9/9T5-2-1-3-2-2.svg)
 
 `((((1)2)3)((5)4)6)(((9)8)7)`: 8T5-2-1-3-2 with Form(9) inside Routines(8).
+
+**6 + 3.** Somatic Knowledge(6) holds 5T5-2; Emotional Knowledge(7) holds one centre inside another. In orbit 165, a spider with legs 4, 3, 2, one flip from its lowest term, 9T5-2-2-2-3-2. 840 of 362,880 histories lead to it.
 
 Within Somatic Knowledge(6), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4) (holding Conceptual Knowledge(5)). Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) and Role Knowledge(4) (holding Conceptual Knowledge(5))) faces Emotional Knowledge(7) (holding Routines(8) (holding Behavioral Form(9))).
 
@@ -69,11 +77,13 @@ Within Somatic Knowledge(6), Civic Knowledge(3) (holding Creative Knowledge(2) (
 
 In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Creative Knowledge(2) instead.
 
-### 9T5-3-1-3-2-2 Physical Action, Facing Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 9T5-3-1-3-2-2 Physical Action, Facing Thought, Held in the Senses, Facing Emotion Round Routines Round Form
 
 ![9T5-3-1-3-2-2](../figures/system9/9T5-3-1-3-2-2.svg)
 
 `((((1)2)3)(4)(5)6)(((9)8)7)`: 8T5-3-1-3-2 with Form(9) inside Routines(8).
+
+**6 + 3.** Somatic Knowledge(6) holds 5T5-3; Emotional Knowledge(7) holds one centre inside another. In orbit 220, a spider with legs 4, 3, 1, 1, one flip from its lowest term, 9T5-2-2-2-3-3. 840 of 362,880 histories lead to it.
 
 Within Somatic Knowledge(6), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role Knowledge(4) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role Knowledge(4) and Conceptual Knowledge(5)) faces Emotional Knowledge(7) (holding Routines(8) (holding Behavioral Form(9))).
 
@@ -85,11 +95,13 @@ Within Somatic Knowledge(6), Civic Knowledge(3) (holding Creative Knowledge(2) (
 
 In the regenerative mode (1) and (2) change places, so R2 completes in Creative Knowledge(2) instead.
 
-### 9T5-2-2-3-2-2 Physical Action, Drawing on Thought, Drawing on the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 9T5-2-2-3-2-2 Physical Action, Drawing on Thought Round the Senses, Facing Emotion Round Routines Round Form
 
 ![9T5-2-2-3-2-2](../figures/system9/9T5-2-2-3-2-2.svg)
 
 `(((1)2)3)(((6)5)4)(((9)8)7)`: 8T5-2-2-3-2 with Form(9) inside Routines(8).
+
+**3 + 3 + 3.** Civic Knowledge(3), Role Knowledge(4) and Emotional Knowledge(7) each hold one centre inside another. In orbit 125, a spider with legs 3, 3, 3, of which it is the lowest term. 280 of 362,880 histories lead to it.
 
 Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6))) and Emotional Knowledge(7) (holding Routines(8) (holding Behavioral Form(9))) are mutually closed, and linked in pairs both ways.
 
@@ -102,11 +114,13 @@ Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role 
 
 In the regenerative mode (1) and (2) change places, so R1 and R5 complete in Creative Knowledge(2) instead.
 
-### 9T5-1-1-1-3-2 Physical Action, Held in Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T5-1-1-1-3-2 Physical Action, Held from Thought to Emotion, Facing Routines Round Form
 
 ![9T5-1-1-1-3-2](../figures/system9/9T5-1-1-1-3-2.svg)
 
 `((((((1)2)3)(4)5)6)7)((9)8)`: 8T5-1-1-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T5-1-1; Routines(8) holds one centre. In orbit 310, a spider with legs 5, 3, 1, three flips from its lowest term, 9T5-2-2-2-2-3. 144 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4). Emotional Knowledge(7) (holding Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) and Role Knowledge(4)))) faces Routines(8) (holding Behavioral Form(9)).
 
@@ -118,11 +132,13 @@ Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Creative Knowledge(2
 
 In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Creative Knowledge(2) instead.
 
-### 9T5-2-1-1-3-2 Physical Action, Drawing on Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T5-2-1-1-3-2 Physical Action, Drawing on Thought, Held in the Senses and Emotion, Facing Routines Round Form
 
 ![9T5-2-1-1-3-2](../figures/system9/9T5-2-1-1-3-2.svg)
 
 `(((((1)2)3)((5)4)6)7)((9)8)`: 8T5-2-1-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T5-2-1; Routines(8) holds one centre. In orbit 165, a spider with legs 4, 3, 2, two flips from its lowest term, 9T5-2-2-2-3-2. 360 of 362,880 histories lead to it.
 
 Within Somatic Knowledge(6), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4) (holding Conceptual Knowledge(5)). Emotional Knowledge(7) (holding Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) and Role Knowledge(4) (holding Conceptual Knowledge(5)))) faces Routines(8) (holding Behavioral Form(9)).
 
@@ -134,11 +150,13 @@ Within Somatic Knowledge(6), Civic Knowledge(3) (holding Creative Knowledge(2) (
 
 In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Creative Knowledge(2) instead.
 
-### 9T5-3-1-1-3-2 Physical Action, Facing Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T5-3-1-1-3-2 Physical Action, Facing Thought, Held in the Senses and Emotion, Facing Routines Round Form
 
 ![9T5-3-1-1-3-2](../figures/system9/9T5-3-1-1-3-2.svg)
 
 `(((((1)2)3)(4)(5)6)7)((9)8)`: 8T5-3-1-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T5-3-1; Routines(8) holds one centre. In orbit 220, a spider with legs 4, 3, 1, 1, two flips from its lowest term, 9T5-2-2-2-3-3. 360 of 362,880 histories lead to it.
 
 Within Somatic Knowledge(6), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role Knowledge(4) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Emotional Knowledge(7) (holding Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role Knowledge(4) and Conceptual Knowledge(5))) faces Routines(8) (holding Behavioral Form(9)).
 
@@ -150,11 +168,13 @@ Within Somatic Knowledge(6), Civic Knowledge(3) (holding Creative Knowledge(2) (
 
 In the regenerative mode (1) and (2) change places, so R2 completes in Creative Knowledge(2) instead.
 
-### 9T5-2-2-1-3-2 Physical Action, Drawing on Thought, Drawing on the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T5-2-2-1-3-2 Physical Action, Drawing on Thought Round the Senses, Held in Emotion, Facing Routines Round Form
 
 ![9T5-2-2-1-3-2](../figures/system9/9T5-2-2-1-3-2.svg)
 
 `((((1)2)3)(((6)5)4)7)((9)8)`: 8T5-2-2-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T5-2-2; Routines(8) holds one centre. In orbit 125, a spider with legs 3, 3, 3, one flip from its lowest term, 9T5-2-2-3-2-2. 360 of 362,880 histories lead to it.
 
 Within Emotional Knowledge(7), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6))), and the two are partly coalesced. Emotional Knowledge(7) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) and Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6)))) faces Routines(8) (holding Behavioral Form(9)).
 
@@ -169,11 +189,13 @@ Within Emotional Knowledge(7), Civic Knowledge(3) (holding Creative Knowledge(2)
 
 In the regenerative mode (1) and (2) change places, so R6 and R7 complete in Creative Knowledge(2) instead.
 
-### 9T5-3-2-1-3-2 Physical Action, Facing Thought, Drawing on the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T5-3-2-1-3-2 Physical Action, Facing Thought Round the Senses, Held in Emotion, Facing Routines Round Form
 
 ![9T5-3-2-1-3-2](../figures/system9/9T5-3-2-1-3-2.svg)
 
 `((((1)2)3)((6)5)(4)7)((9)8)`: 8T5-3-2-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T5-3-2; Routines(8) holds one centre. In orbit 150, a spider with legs 3, 3, 2, 1, one flip from its lowest term, 9T5-2-2-3-3-2. 2,160 of 362,880 histories lead to it.
 
 Within Emotional Knowledge(7), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role Knowledge(4) and Conceptual Knowledge(5) (holding Somatic Knowledge(6)) are mutually closed, and linked in pairs both ways. Emotional Knowledge(7) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role Knowledge(4) and Conceptual Knowledge(5) (holding Somatic Knowledge(6))) faces Routines(8) (holding Behavioral Form(9)).
 
@@ -186,11 +208,13 @@ Within Emotional Knowledge(7), Civic Knowledge(3) (holding Creative Knowledge(2)
 
 In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Creative Knowledge(2) instead.
 
-### 9T5-1-3-1-3-2 Physical Action, Held in Thought, Facing the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T5-1-3-1-3-2 Physical Action, Held in Thought, Facing the Senses, Held in Emotion, Facing Routines Round Form
 
 ![9T5-1-3-1-3-2](../figures/system9/9T5-1-3-1-3-2.svg)
 
 `(((((1)2)3)(4)5)(6)7)((9)8)`: 8T5-1-3-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T5-1-3; Routines(8) holds one centre. In orbit 290, a caterpillar with leaves 1, 0, 1, 1, 0, 1, one flip from its lowest term, 9T5-1-3-2-2-3. 864 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4). Within Emotional Knowledge(7), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) and Role Knowledge(4)) faces Somatic Knowledge(6). Emotional Knowledge(7) (holding Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) and Role Knowledge(4)) and Somatic Knowledge(6)) faces Routines(8) (holding Behavioral Form(9)).
 
@@ -206,11 +230,13 @@ Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Creative Knowledge(2
 
 In the regenerative mode (1) and (2) change places, so R1, R3 and R6 complete in Creative Knowledge(2) instead.
 
-### 9T5-3-3-1-3-2 Physical Action, Facing Thought, Facing the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T5-3-3-1-3-2 Physical Action, Facing Thought and the Senses, Held in Emotion, Facing Routines Round Form
 
 ![9T5-3-3-1-3-2](../figures/system9/9T5-3-3-1-3-2.svg)
 
 `((((1)2)3)(4)(5)(6)7)((9)8)`: 8T5-3-3-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T5-3-3; Routines(8) holds one centre. In orbit 200, a spider with legs 3, 3, 1, 1, 1, one flip from its lowest term, 9T5-2-2-3-3-3. 720 of 362,880 histories lead to it.
 
 Within Emotional Knowledge(7), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4). Within Emotional Knowledge(7), Conceptual Knowledge(5) is coalesced with Somatic Knowledge(6), so the two share one inside and one outside. Emotional Knowledge(7) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role Knowledge(4), Conceptual Knowledge(5) and Somatic Knowledge(6)) faces Routines(8) (holding Behavioral Form(9)).
 
@@ -225,11 +251,13 @@ Within Emotional Knowledge(7), Civic Knowledge(3) (holding Creative Knowledge(2)
 
 A virtual image stands between Role Knowledge(4) and Host Idea(1), beside Civic Knowledge(3). In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Creative Knowledge(2) instead.
 
-### 9T5-2-2-2-3-2 Physical Action, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Facing Routines, Routines Filled by Form
+### 9T5-2-2-2-3-2 Physical Action, Drawing on Thought Round the Senses Round Emotion, Facing Routines Round Form
 
 ![9T5-2-2-2-3-2](../figures/system9/9T5-2-2-2-3-2.svg)
 
 `((((7)6)5)4)(((1)2)3)((9)8)`: 8T5-2-2-2-3 with Form(9) inside Routines(8).
+
+**4 + 3 + 2.** Civic Knowledge(3) holds one centre inside another; Role Knowledge(4) holds S3-1, Discretion; Routines(8) holds one centre. In orbit 165, a spider with legs 4, 3, 2, of which it is the lowest term. 1,260 of 362,880 histories lead to it.
 
 Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7)))) and Routines(8) (holding Behavioral Form(9)) are mutually closed, and linked in pairs both ways.
 
@@ -242,11 +270,13 @@ Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role 
 
 In the regenerative mode (1) and (2) change places, so R1 and R5 complete in Creative Knowledge(2) instead.
 
-### 9T5-2-2-4-3-2 Physical Action, Drawing on Thought, Drawing on the Senses, Senses and Emotion Side by Side, Facing Routines, Routines Filled by Form
+### 9T5-2-2-4-3-2 Physical Action, Drawing on Thought Round the Senses and Emotion, Facing Routines Round Form
 
 ![9T5-2-2-4-3-2](../figures/system9/9T5-2-2-4-3-2.svg)
 
 `(((1)2)3)(((6)(7)5)4)((9)8)`: 8T5-2-2-4-3 with Form(9) inside Routines(8).
+
+**4 + 3 + 2.** Civic Knowledge(3) holds one centre inside another; Role Knowledge(4) holds S3-3, Goal; Routines(8) holds one centre. In orbit 255, a lobster, of which it is the lowest term. 1,260 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Somatic Knowledge(6) is coalesced with Emotional Knowledge(7), so the two share one inside and one outside. Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) and Emotional Knowledge(7))) and Routines(8) (holding Behavioral Form(9)) are mutually closed, and linked in pairs both ways.
 
@@ -261,11 +291,13 @@ Within Conceptual Knowledge(5), Somatic Knowledge(6) is coalesced with Emotional
 
 In the regenerative mode (1) and (2) change places, so R1, R5 and R7 complete in Creative Knowledge(2) instead.
 
-### 9T5-2-2-2-5-2 Physical Action, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Idea Drawing on Routines, Routines Filled by Form
+### 9T5-2-2-2-5-2 Physical Action, Drawing on Thought Round the Senses Round Emotion, Idea Round Routines, Drawing on Form
 
 ![9T5-2-2-2-5-2](../figures/system9/9T5-2-2-2-5-2.svg)
 
 `(((((9)8)1)2)3)((((7)6)5)4)`: 8T5-2-2-2-5 with Form(9) inside Routines(8).
+
+**5 + 4.** Civic Knowledge(3) holds T9, Universal Hierarchy; Role Knowledge(4) holds S3-1, Discretion. In orbit 341, a chain of 10, of which it is the lowest term. One of its flips gives the same term back. 126 of 362,880 histories lead to it.
 
 Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1) (holding Routines(8) (holding Behavioral Form(9))))) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7)))).
 
@@ -274,11 +306,13 @@ Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1) (holding
 
 In the regenerative mode (1) and (2) change places.
 
-### 9T5-2-2-2-2-4 Physical Action, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Drawing on Routines, Routines and Form Side by Side
+### 9T5-2-2-2-2-4 Physical Action, Drawing on Thought Round the Senses Round Emotion Round Routines and Form
 
 ![9T5-2-2-2-2-4](../figures/system9/9T5-2-2-2-2-4.svg)
 
 `(((((8)(9)7)6)5)4)(((1)2)3)`: 8T5-2-2-2-2 with Form(9) beside Routines(8), inside what holds it.
+
+**6 + 3.** Civic Knowledge(3) holds one centre inside another; Role Knowledge(4) holds 5T7-1. In orbit 527, a spider with legs 7, 1, 1, two flips from its lowest term, 9T5-2-2-2-2-6. 84 of 362,880 histories lead to it.
 
 Within Emotional Knowledge(7), Routines(8) is coalesced with Behavioral Form(9), so the two share one inside and one outside. Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7) (holding Routines(8) and Behavioral Form(9))))).
 
@@ -288,11 +322,13 @@ Within Emotional Knowledge(7), Routines(8) is coalesced with Behavioral Form(9),
 
 In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Creative Knowledge(2) instead.
 
-### 9T5-1-3-2-2-4 Physical Action, Held in Thought, Facing the Senses, Drawing on Emotion, Drawing on Routines, Routines and Form Side by Side
+### 9T5-1-3-2-2-4 Physical Action, Held in Thought, Facing the Senses Round Emotion Round Routines and Form
 
 ![9T5-1-3-2-2-4](../figures/system9/9T5-1-3-2-2-4.svg)
 
 `((((1)2)3)(4)5)(((8)(9)7)6)`: 8T5-1-3-2-2 with Form(9) beside Routines(8), inside what holds it.
+
+**5 + 4.** Conceptual Knowledge(5) holds T5, Physical Action; Somatic Knowledge(6) holds S3-3, Goal. In orbit 493, a caterpillar with leaves 2, 0, 0, 1, 0, 1, of which it is the lowest term. 504 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4). Within Emotional Knowledge(7), Routines(8) is coalesced with Behavioral Form(9), so the two share one inside and one outside. Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) and Role Knowledge(4)) faces Somatic Knowledge(6) (holding Emotional Knowledge(7) (holding Routines(8) and Behavioral Form(9))).
 
@@ -305,11 +341,13 @@ Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Creative Knowledge(2
 
 In the regenerative mode (1) and (2) change places, so R1, R3 and R6 complete in Creative Knowledge(2) instead.
 
-### 9T5-1-1-3-2-4 Physical Action, Held in Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 9T5-1-1-3-2-4 Physical Action, Held in Thought and the Senses, Facing Emotion Round Routines and Form
 
 ![9T5-1-1-3-2-4](../figures/system9/9T5-1-1-3-2-4.svg)
 
 `(((((1)2)3)(4)5)6)((8)(9)7)`: 8T5-1-1-3-2 with Form(9) beside Routines(8), inside what holds it.
+
+**6 + 3.** Somatic Knowledge(6) holds 5T5-1; Emotional Knowledge(7) holds two centres side by side. In orbit 493, a caterpillar with leaves 2, 0, 0, 1, 0, 1, one flip from its lowest term, 9T5-1-3-2-2-4. 336 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4). Within Emotional Knowledge(7), Routines(8) is coalesced with Behavioral Form(9), so the two share one inside and one outside. Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) and Role Knowledge(4))) faces Emotional Knowledge(7) (holding Routines(8) and Behavioral Form(9)).
 
@@ -322,11 +360,13 @@ Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Creative Knowledge(2
 
 In the regenerative mode (1) and (2) change places, so R1, R3 and R6 complete in Creative Knowledge(2) instead.
 
-### 9T5-2-1-3-2-4 Physical Action, Drawing on Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 9T5-2-1-3-2-4 Physical Action, Drawing on Thought, Held in the Senses, Facing Emotion Round Routines and Form
 
 ![9T5-2-1-3-2-4](../figures/system9/9T5-2-1-3-2-4.svg)
 
 `((((1)2)3)((5)4)6)((8)(9)7)`: 8T5-2-1-3-2 with Form(9) beside Routines(8), inside what holds it.
+
+**6 + 3.** Somatic Knowledge(6) holds 5T5-2; Emotional Knowledge(7) holds two centres side by side. In orbit 255, a lobster, one flip from its lowest term, 9T5-2-2-4-3-2. 840 of 362,880 histories lead to it.
 
 Within Somatic Knowledge(6), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) faces Role Knowledge(4) (holding Conceptual Knowledge(5)). Within Emotional Knowledge(7), Routines(8) is coalesced with Behavioral Form(9), so the two share one inside and one outside. Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))) and Role Knowledge(4) (holding Conceptual Knowledge(5))) faces Emotional Knowledge(7) (holding Routines(8) and Behavioral Form(9)).
 
@@ -339,11 +379,13 @@ Within Somatic Knowledge(6), Civic Knowledge(3) (holding Creative Knowledge(2) (
 
 In the regenerative mode (1) and (2) change places, so R1, R3 and R6 complete in Creative Knowledge(2) instead.
 
-### 9T5-3-1-3-2-4 Physical Action, Facing Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 9T5-3-1-3-2-4 Physical Action, Facing Thought, Held in the Senses, Facing Emotion Round Routines and Form
 
 ![9T5-3-1-3-2-4](../figures/system9/9T5-3-1-3-2-4.svg)
 
 `((((1)2)3)(4)(5)6)((8)(9)7)`: 8T5-3-1-3-2 with Form(9) beside Routines(8), inside what holds it.
+
+**6 + 3.** Somatic Knowledge(6) holds 5T5-3; Emotional Knowledge(7) holds two centres side by side. In orbit 340, a caterpillar with leaves 2, 0, 2, 0, 1, one flip from its lowest term, 9T5-2-2-4-3-3. 840 of 362,880 histories lead to it.
 
 Within Somatic Knowledge(6), Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role Knowledge(4) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(7), Routines(8) is coalesced with Behavioral Form(9), so the two share one inside and one outside. Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1))), Role Knowledge(4) and Conceptual Knowledge(5)) faces Emotional Knowledge(7) (holding Routines(8) and Behavioral Form(9)).
 
@@ -356,11 +398,13 @@ Within Somatic Knowledge(6), Civic Knowledge(3) (holding Creative Knowledge(2) (
 
 In the regenerative mode (1) and (2) change places, so R2 and R6 complete in Creative Knowledge(2) instead.
 
-### 9T5-2-2-2-5-4 Physical Action, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Idea Drawing on Routines, Routines and Form Side by Side
+### 9T5-2-2-2-5-4 Physical Action, Drawing on Thought Round the Senses Round Emotion, Idea Round Routines, Routines and Form Side by Side
 
 ![9T5-2-2-2-5-4](../figures/system9/9T5-2-2-2-5-4.svg)
 
 `((((8)(9)1)2)3)((((7)6)5)4)`: 8T5-2-2-2-5 with Form(9) beside Routines(8), inside what holds it.
+
+**5 + 4.** Civic Knowledge(3) holds T7, Quantized Memory; Role Knowledge(4) holds S3-1, Discretion. In orbit 527, a spider with legs 7, 1, 1, one flip from its lowest term, 9T5-2-2-2-2-6. 126 of 362,880 histories lead to it.
 
 Within Host Idea(1), Routines(8) is coalesced with Behavioral Form(9), so the two share one inside and one outside. Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1) (holding Routines(8) and Behavioral Form(9)))) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7)))), and the two are partly coalesced.
 
@@ -374,11 +418,13 @@ Within Host Idea(1), Routines(8) is coalesced with Behavioral Form(9), so the tw
 
 In the regenerative mode (1) and (2) change places.
 
-### 9T5-2-2-2-2-6 Physical Action, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Drawing on Routines, Idea and Form Side by Side
+### 9T5-2-2-2-2-6 Physical Action, Drawing on Thought Round the Senses Round Emotion Round Routines, Idea and Form Side by Side
 
 ![9T5-2-2-2-2-6](../figures/system9/9T5-2-2-2-2-6.svg)
 
 `(((((8)7)6)5)4)(((1)(9)2)3)`: 8T5-2-2-2-2 with Form(9) in another branch, beside an innermost centre.
+
+**5 + 4.** Civic Knowledge(3) holds S3-3, Goal; Role Knowledge(4) holds T9, Universal Hierarchy. In orbit 527, a spider with legs 7, 1, 1, of which it is the lowest term. 126 of 362,880 histories lead to it.
 
 Within Creative Knowledge(2), Host Idea(1) is coalesced with Behavioral Form(9), so the two share one inside and one outside. Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1) and Behavioral Form(9))) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7) (holding Routines(8))))).
 
@@ -388,11 +434,13 @@ Within Creative Knowledge(2), Host Idea(1) is coalesced with Behavioral Form(9),
 
 In the regenerative mode (1) and (2) change places, so R3 completes in Creative Knowledge(2) instead.
 
-### 9T5-2-2-2-4-6 Physical Action, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Idea and Form Side by Side
+### 9T5-2-2-2-4-6 Physical Action, Drawing on Thought Round the Senses Round Emotion and Routines, Idea and Form Side by Side
 
 ![9T5-2-2-2-4-6](../figures/system9/9T5-2-2-2-4-6.svg)
 
 `((((7)(8)6)5)4)(((1)(9)2)3)`: 8T5-2-2-2-4 with Form(9) in another branch, beside an innermost centre.
+
+**5 + 4.** Civic Knowledge(3) holds S3-3, Goal; Role Knowledge(4) holds T7, Quantized Memory. In orbit 1003, a caterpillar with leaves 2, 0, 0, 0, 0, 2, of which it is the lowest term. One of its flips gives the same term back. 126 of 362,880 histories lead to it.
 
 Within Creative Knowledge(2), Host Idea(1) is coalesced with Behavioral Form(9), so the two share one inside and one outside. Within Somatic Knowledge(6), Emotional Knowledge(7) is coalesced with Routines(8), so the two share one inside and one outside. Civic Knowledge(3) (holding Creative Knowledge(2) (holding Host Idea(1) and Behavioral Form(9))) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7) and Routines(8)))).
 

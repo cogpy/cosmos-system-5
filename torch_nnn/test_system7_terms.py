@@ -81,7 +81,7 @@ class TestTable(unittest.TestCase):
 
     def test_every_term_has_a_name_of_its_own(self):
         self.assertEqual(len({title(e) for e in ENTRIES}), 115)
-        self.assertEqual(title(TERMS_7['7T4-2-2-1']), 'Organized Input, Drawing on Emotion, Drawing on Routines, Within the Body')
+        self.assertEqual(title(TERMS_7['7T4-2-2-1']), 'Organized Input, Drawing on Emotion Round Routines, Within the Body')
 
     def test_words(self):
         said = {label: text for label, _, text in Words(TERMS_7['7T4-2-2-1'].term, 1, 4).relations()}

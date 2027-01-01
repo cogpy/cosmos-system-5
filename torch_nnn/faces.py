@@ -36,6 +36,7 @@ from .system5_terms import FUNCTION, SYSTEM_4
 from .system5_terms import ENTRIES as SYSTEM_5_ENTRIES
 from .system6_terms import ENTRIES as SYSTEM_6_ENTRIES
 from .system7_terms import ENTRIES as SYSTEM_7_ENTRIES
+from .system7_terms import title
 from .system8_terms import ENTRIES as SYSTEM_8_ENTRIES
 from .system9_terms import ENTRIES as SYSTEM_9_ENTRIES
 from .system10_terms import ENTRIES as SYSTEM_10_ENTRIES
@@ -178,8 +179,8 @@ def define(term: Term) -> str:
 
 TERMS: Dict[str, Tuple[Term, str]] = {
     **{f'T{k}': (parse(SYSTEM_4[k]), FUNCTION[k]) for k in range(9, 0, -1)},
-    **{e.code: (e.term, e.name)
-       for e in (*SYSTEM_5_ENTRIES, *SYSTEM_6_ENTRIES, *SYSTEM_7_ENTRIES, *SYSTEM_8_ENTRIES, *SYSTEM_9_ENTRIES, *SYSTEM_10_ENTRIES)}}
+    **{e.code: (e.term, e.name) for e in (*SYSTEM_5_ENTRIES, *SYSTEM_6_ENTRIES)},
+    **{e.code: (e.term, title(e)) for e in (*SYSTEM_7_ENTRIES, *SYSTEM_8_ENTRIES, *SYSTEM_9_ENTRIES, *SYSTEM_10_ENTRIES)}}
 CODES: Dict[int, str] = {**{matula(parse(text)): f'S3-{k}' for k, text in SYSTEM_3.items()},
                          **{matula(t): code for code, (t, _) in TERMS.items()}}
 

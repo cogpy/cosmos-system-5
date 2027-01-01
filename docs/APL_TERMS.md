@@ -90,35 +90,35 @@ Thirty-four sequences have 4 to 10 patterns, so their terms are among those of S
 | 3 | Major structures which define the city | T8 | Balanced Response | T6, T8 |
 | 4 | Communities and neighborhoods | T8 | Balanced Response | T6, T8 |
 | 5 | Community networks | 5T4-3 | Organized Input, Shared Between Routine and Form | 5T4-3 |
-| 6 | Character of local environments | 7T3-3-3-3 | Idea Transference, Facing Emotion, Facing Routines, Answered by Form | 7T3-3-3-3 |
-| 7 | Local centers | 7T7-1-1-3 | Quantized Memory, Held in Emotion, Held in Routines, Answered by Form | 7T1-2-1-3, 7T3-1-1-3, 7T3-3-1-3, 7T4-1-1-3, 7T4-2-1-3, 7T4-3-1-3, 7T5-2-1-3, 7T5-3-1-3, 7T7-1-1-3, 7T7-3-1-3, 7T8-1-1-3, 7T8-3-1-3, 7T9-3-1-3 |
-| 8 | Housing | 6T7-3-2 | Quantized Memory, Facing Routines, Routines Filled by Form | 6T4-1-3, 6T4-2-4, 6T6-3-2, 6T7-3-2, 6T8-3-2 |
-| 9 | Work | 8T3-3-3-3-2 | Idea Transference, Facing the Senses, Facing Emotion, Facing Routines, Routines Filled by Form | 8T3-3-3-3-2, 8T4-3-3-3-2 |
-| 10 | Local road and path network | 9T3-1-1-1-1-3 | Idea Transference, Held in Thought, Held in the Senses, Held in Emotion, Held in Routines, Answered by Form | 66 terms |
-| 11 | Public open land | 9T8-3-2-2-4-3 | Balanced Response, Facing Thought, Drawing on the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Answered by Form | 9T8-3-2-2-4-3, 9T8-3-2-4-2-3 |
-| 12 | Local common land | 8T6-3-3-3-1 | Corporeal Body, Facing the Senses, Facing Emotion, Facing Routines, Within the Body | 8T1-3-3-2-1, 8T1-3-3-3-1, 8T4-3-3-3-1, 8T6-3-3-3-1 |
+| 6 | Character of local environments | 7T3-3-3-3 | Idea Transference, Facing All from Emotion to Form | 7T3-3-3-3 |
+| 7 | Local centers | 7T7-1-1-3 | Quantized Memory, Held in Emotion and Routines, Answered by Form | 7T1-2-1-3, 7T3-1-1-3, 7T3-3-1-3, 7T4-1-1-3, 7T4-2-1-3, 7T4-3-1-3, 7T5-2-1-3, 7T5-3-1-3, 7T7-1-1-3, 7T7-3-1-3, 7T8-1-1-3, 7T8-3-1-3, 7T9-3-1-3 |
+| 8 | Housing | 6T7-3-2 | Quantized Memory, Facing Routines Round Form | 6T4-1-3, 6T4-2-4, 6T6-3-2, 6T7-3-2, 6T8-3-2 |
+| 9 | Work | 8T3-3-3-3-2 | Idea Transference, Facing the Senses and Emotion, and Routines Round Form | 8T3-3-3-3-2, 8T4-3-3-3-2 |
+| 10 | Local road and path network | 9T3-1-1-1-1-3 | Idea Transference, Held from Thought to Routines, Answered by Form | 66 terms |
+| 11 | Public open land | 9T8-3-2-2-4-3 | Balanced Response, Facing Thought Round the Senses Round Emotion and Routines, and Form | 9T8-3-2-2-4-3, 9T8-3-2-4-2-3 |
+| 12 | Local common land | 8T6-3-3-3-1 | Corporeal Body, Facing All from the Senses to Routines, Within the Body | 8T1-3-3-2-1, 8T1-3-3-3-1, 8T4-3-3-3-1, 8T6-3-3-3-1 |
 | 13 | Transformation of the family | 5T5-1 | Physical Action, Host Intention Fueled by Emotion | 5T1-1, 5T2-1, 5T3-1, 5T4-1, 5T5-1 |
-| 14 | Transformation of work and learning | 7T3-1-3-3 | Idea Transference, Held in Emotion, Facing Routines, Answered by Form | 7T2-1-3-3, 7T3-1-3-3 |
-| 15 | Transformation of local shops and gathering places | 8T3-3-3-3-3 | Idea Transference, Facing the Senses, Facing Emotion, Facing Routines, Answered by Form | 8T3-3-3-3-3 |
-| 16 | The overall arrangement of a group of buildings | 9T5-3-1-1-3-1 | Physical Action, Facing Thought, Held in the Senses, Held in Emotion, Facing Routines, Within the Body | 81 terms |
-| 17 | The position of individual buildings | 6T7-1-1 | Quantized Memory, Held in Routines, Within the Body | 6T1-2-1, 6T3-1-1, 6T3-3-1, 6T4-1-1, 6T4-2-1, 6T4-3-1, 6T5-2-1, 6T5-3-1, 6T7-1-1, 6T7-3-1, 6T8-1-1, 6T8-3-1, 6T9-3-1 |
-| 18 | Entrances, gardens, courtyards, roofs and terraces | 9T5-2-2-3-3-2 | Physical Action, Drawing on Thought, Drawing on the Senses, Facing Emotion, Facing Routines, Routines Filled by Form | 9T2-1-3-3-3-2, 9T3-3-2-2-3-2, 9T3-3-2-4-2-3, 9T3-3-2-4-3-2, 9T3-3-2-4-4-3, 9T4-2-2-3-3-2, 9T4-2-4-3-3-2, 9T5-2-2-3-3-2, 9T8-3-2-2-3-3, 9T8-3-2-4-3-3 |
-| 19 | Paths and squares | 8T8-3-1-1-1 | Balanced Response, Facing the Senses, Held in Emotion, Held in Routines, Within the Body | 27 terms |
-| 20 | Gradients and connection of space | 9T9-1-1-1-3-1 | Universal Hierarchy, Held in Thought, Held in the Senses, Held in Emotion, Facing Routines, Within the Body | 84 terms |
-| 21 | The most important areas and rooms (in a house) | 10T5-2-1-1-3-3-3 | Physical Action, Drawing on a Role, Held in Thought, Held in the Senses, Facing Emotion, Facing Routines, Answered by Form | 10T1-2-1-1-3-3-3, 10T2-1-3-1-3-3-3, 10T3-1-3-1-3-3-3, 10T3-3-1-1-3-3-3, 10T4-2-1-1-3-3-3, 10T4-2-2-1-3-3-3, 10T5-2-1-1-3-3-3, 10T5-2-2-1-3-3-3, 10T5-3-2-1-3-3-3, 10T5-3-3-1-3-3-3, 10T8-3-2-1-3-3-3, 10T8-3-3-1-3-3-3 |
-| 22 | The most important areas and rooms (in offices, workshops and public buildings) | 7T7-3-2-1 | Quantized Memory, Facing Emotion, Drawing on Routines, Within the Body | 7T1-3-2-1, 7T3-3-2-1, 7T3-3-3-1, 7T4-3-2-1, 7T5-3-2-1, 7T7-3-2-1, 7T8-3-2-1 |
-| 23 | Outbuildings and access to the street and gardens | 6T9-1-1 | Universal Hierarchy, Held in Routines, Within the Body | 6T1-2-1, 6T2-1-1, 6T3-1-1, 6T3-3-1, 6T4-2-1, 6T5-1-1, 6T5-2-1, 6T5-3-1, 6T7-1-1, 6T7-3-1, 6T8-3-1, 6T9-1-1, 6T9-3-1 |
-| 24 | Knit the inside of the building to the outside | 10T4-2-2-3-2-1-1 | Organized Input, Drawing on a Role, Drawing on Thought, Facing the Senses, Drawing on Emotion, Held in Routines, Within the Body | 10T1-3-3-3-2-1-1, 10T2-1-3-3-2-1-1, 10T3-3-2-2-3-1-1, 10T3-3-2-4-2-1-1, 10T3-3-2-4-3-1-1, 10T3-3-2-4-4-1-1, 10T3-3-3-2-5-1-1, 10T3-3-3-3-2-1-1, 10T3-3-3-3-3-1-1, 10T4-2-2-3-2-1-1, 10T4-2-4-3-2-1-1, 10T4-3-3-3-2-1-1, 10T5-3-3-3-2-1-1, 10T6-3-3-3-2-1-1, 10T8-3-3-3-2-1-1 |
-| 25 | Arrange the gardens, and the places in the gardens | 10T8-1-1-1-1-3-2 | Balanced Response, Held in a Role, Held in Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form | 142 terms |
-| 27 | Fine tune the shape and size of rooms and alcoves | 7T8-1-3-3 | Balanced Response, Held in Emotion, Facing Routines, Answered by Form | 7T5-1-3-3, 7T8-1-3-3 |
-| 28 | Give the walls some depth | 8T5-3-3-3-1 | Physical Action, Facing the Senses, Facing Emotion, Facing Routines, Within the Body | 8T1-3-3-2-1, 8T1-3-3-3-1, 8T5-3-3-3-1 |
+| 14 | Transformation of work and learning | 7T3-1-3-3 | Idea Transference, Held in Emotion, Facing Routines and Form | 7T2-1-3-3, 7T3-1-3-3 |
+| 15 | Transformation of local shops and gathering places | 8T3-3-3-3-3 | Idea Transference, Facing All from the Senses to Form | 8T3-3-3-3-3 |
+| 16 | The overall arrangement of a group of buildings | 9T5-3-1-1-3-1 | Physical Action, Facing Thought, Held in the Senses and Emotion, Facing Routines, Within the Body | 81 terms |
+| 17 | The position of individual buildings | 6T7-1-1 | Quantized Memory, Held in Routines and the Body | 6T1-2-1, 6T3-1-1, 6T3-3-1, 6T4-1-1, 6T4-2-1, 6T4-3-1, 6T5-2-1, 6T5-3-1, 6T7-1-1, 6T7-3-1, 6T8-1-1, 6T8-3-1, 6T9-3-1 |
+| 18 | Entrances, gardens, courtyards, roofs and terraces | 9T5-2-2-3-3-2 | Physical Action, Drawing on Thought Round the Senses, Facing Emotion, and Routines Round Form | 9T2-1-3-3-3-2, 9T3-3-2-2-3-2, 9T3-3-2-4-2-3, 9T3-3-2-4-3-2, 9T3-3-2-4-4-3, 9T4-2-2-3-3-2, 9T4-2-4-3-3-2, 9T5-2-2-3-3-2, 9T8-3-2-2-3-3, 9T8-3-2-4-3-3 |
+| 19 | Paths and squares | 8T8-3-1-1-1 | Balanced Response, Facing the Senses, Held from Emotion to the Body | 27 terms |
+| 20 | Gradients and connection of space | 9T9-1-1-1-3-1 | Universal Hierarchy, Held from Thought to Emotion, Facing Routines, Within the Body | 84 terms |
+| 21 | The most important areas and rooms (in a house) | 10T5-2-1-1-3-3-3 | Physical Action, Drawing on a Role, Held in Thought and the Senses, Facing All from Emotion to Form | 10T1-2-1-1-3-3-3, 10T2-1-3-1-3-3-3, 10T3-1-3-1-3-3-3, 10T3-3-1-1-3-3-3, 10T4-2-1-1-3-3-3, 10T4-2-2-1-3-3-3, 10T5-2-1-1-3-3-3, 10T5-2-2-1-3-3-3, 10T5-3-2-1-3-3-3, 10T5-3-3-1-3-3-3, 10T8-3-2-1-3-3-3, 10T8-3-3-1-3-3-3 |
+| 22 | The most important areas and rooms (in offices, workshops and public buildings) | 7T7-3-2-1 | Quantized Memory, Facing Emotion Round Routines, Within the Body | 7T1-3-2-1, 7T3-3-2-1, 7T3-3-3-1, 7T4-3-2-1, 7T5-3-2-1, 7T7-3-2-1, 7T8-3-2-1 |
+| 23 | Outbuildings and access to the street and gardens | 6T9-1-1 | Universal Hierarchy, Held in Routines and the Body | 6T1-2-1, 6T2-1-1, 6T3-1-1, 6T3-3-1, 6T4-2-1, 6T5-1-1, 6T5-2-1, 6T5-3-1, 6T7-1-1, 6T7-3-1, 6T8-3-1, 6T9-1-1, 6T9-3-1 |
+| 24 | Knit the inside of the building to the outside | 10T4-2-2-3-2-1-1 | Organized Input, Drawing on a Role Round Thought, Facing the Senses Round Emotion, Held in Routines and the Body | 10T1-3-3-3-2-1-1, 10T2-1-3-3-2-1-1, 10T3-3-2-2-3-1-1, 10T3-3-2-4-2-1-1, 10T3-3-2-4-3-1-1, 10T3-3-2-4-4-1-1, 10T3-3-3-2-5-1-1, 10T3-3-3-3-2-1-1, 10T3-3-3-3-3-1-1, 10T4-2-2-3-2-1-1, 10T4-2-4-3-2-1-1, 10T4-3-3-3-2-1-1, 10T5-3-3-3-2-1-1, 10T6-3-3-3-2-1-1, 10T8-3-3-3-2-1-1 |
+| 25 | Arrange the gardens, and the places in the gardens | 10T8-1-1-1-1-3-2 | Balanced Response, Held from a Role to Emotion, Facing Routines Round Form | 142 terms |
+| 27 | Fine tune the shape and size of rooms and alcoves | 7T8-1-3-3 | Balanced Response, Held in Emotion, Facing Routines and Form | 7T5-1-3-3, 7T8-1-3-3 |
+| 28 | Give the walls some depth | 8T5-3-3-3-1 | Physical Action, Facing All from the Senses to Routines, Within the Body | 8T1-3-3-2-1, 8T1-3-3-3-1, 8T5-3-3-3-1 |
 | 29 | Let the structure grow directly from your plans and your conception of the buildings | T9 | Universal Hierarchy | T6, T7, T8, T9 |
 | 30 | Work out the complete structural layout | 5T9-1 | Primary Universal Term, Universal Hierarchy | 5T2-1, 5T3-1, 5T4-1, 5T5-1, 5T6-1, 5T8-1, 5T9-1 |
 | 31 | Mark the column locations and erect the main frame | 7T5-1-3-1 | Physical Action, Held in Emotion, Facing Routines, Within the Body | 7T2-1-3-1, 7T4-2-2-1, 7T5-1-3-1 |
 | 32 | Fix the exact positions for openings and frame them | 5T2-1 | Idea Creation from an Emotional Routine | 5T1-1, 5T2-1 |
-| 33 | Put in the following subsidiary patterns | 7T3-3-3-3 | Idea Transference, Facing Emotion, Facing Routines, Answered by Form | 7T3-3-3-3 |
-| 34 | Put in the surfaces and indoor details | 8T5-3-3-3-3 | Physical Action, Facing the Senses, Facing Emotion, Facing Routines, Answered by Form | 8T3-3-3-3-3, 8T5-3-3-3-3 |
-| 35 | Build outdoor details | 8T9-3-3-3-2 | Universal Hierarchy, Facing the Senses, Facing Emotion, Facing Routines, Routines Filled by Form | 8T3-1-3-3-3, 8T4-1-3-3-3, 8T7-1-3-3-3, 8T7-3-3-3-2, 8T8-1-3-3-3, 8T8-3-3-3-2, 8T9-3-3-3-2 |
+| 33 | Put in the following subsidiary patterns | 7T3-3-3-3 | Idea Transference, Facing All from Emotion to Form | 7T3-3-3-3 |
+| 34 | Put in the surfaces and indoor details | 8T5-3-3-3-3 | Physical Action, Facing All from the Senses to Form | 8T3-3-3-3-3, 8T5-3-3-3-3 |
+| 35 | Build outdoor details | 8T9-3-3-3-2 | Universal Hierarchy, Facing the Senses and Emotion, and Routines Round Form | 8T3-1-3-3-3, 8T4-1-3-3-3, 8T7-1-3-3-3, 8T7-3-3-3-2, 8T8-1-3-3-3, 8T8-3-3-3-2, 8T9-3-3-3-2 |
 | 36 | Complete the building | 5T4-2 | Goal Transfer, Organized Input Drawing on Physical Resources | 5T4-2, 5T8-3 |
 
 The match is one of shape. Patterns 205 to 208 can be read as Term 9 because each of them helps to complete the one before. That does not make them about what Campbell's Term 9 is about.

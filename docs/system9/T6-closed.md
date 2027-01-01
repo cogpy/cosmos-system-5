@@ -2,13 +2,15 @@
 
 34 of [the 87 terms of this family](T6.md), each with a passive and an active drawing and what it relates. A closed term has one centre round all the others. Here it is always Form(9).
 
-The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name has six parts: the System 4 term, then where Conceptual Knowledge(5), Somatic Knowledge(6), Emotional Knowledge(7), Routines(8) and Form(9) are. Campbell drew none of these.
+The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name is the System 4 term, then where Conceptual Knowledge(5), Somatic Knowledge(6), Emotional Knowledge(7), Routines(8) and Form(9) are. Campbell drew none of these.
 
-### 9T6-1-1-1-1-1 Corporeal Body, Held in Thought, Held in the Senses, Held in Emotion, Held in Routines, Within the Body
+### 9T6-1-1-1-1-1 Corporeal Body, Held from Thought to the Body
 
 ![9T6-1-1-1-1-1](../figures/system9/9T6-1-1-1-1-1.svg)
 
 `(((((((1)(2)(3)4)5)6)7)8)9)`: 8T6-1-1-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-1-1-1-1. In orbit 589, a spider with legs 6, 1, 1, 1, five flips from its lowest term, 9T6-3-2-2-2-2. 1 of 362,880 histories leads to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. All of this is within Conceptual Knowledge(5), within Somatic Knowledge(6), within Emotional Knowledge(7), within Routines(8), within Behavioral Form(9).
 
@@ -16,11 +18,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P2** 2 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9 -> D: what is being made, through one's part, then concepts, then the sense of the body, then emotion, then routines, then the body's form, projects outward on its own.
 - **P3** 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9 -> D: the shared world, through one's part, then concepts, then the sense of the body, then emotion, then routines, then the body's form, projects outward on its own.
 
-### 9T6-3-1-1-1-1 Corporeal Body, Facing Thought, Held in the Senses, Held in Emotion, Held in Routines, Within the Body
+### 9T6-3-1-1-1-1 Corporeal Body, Facing Thought, Held from the Senses to the Body
 
 ![9T6-3-1-1-1-1](../figures/system9/9T6-3-1-1-1-1.svg)
 
 `((((((1)(2)(3)4)(5)6)7)8)9)`: 8T6-3-1-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-1-1-1. In orbit 418, a caterpillar with leaves 3, 1, 0, 0, 1, four flips from its lowest term, 9T6-3-2-2-2-3. 5 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Somatic Knowledge(6), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5). All of this is within Emotional Knowledge(7), within Routines(8), within Behavioral Form(9).
 
@@ -33,11 +37,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P3** 2 -> 4 -> 6 -> 7 -> 8 -> 9 -> D: what is being made, through one's part, then the sense of the body, then emotion, then routines, then the body's form, projects outward on its own.
 - **P4** 3 -> 4 -> 6 -> 7 -> 8 -> 9 -> D: the shared world, through one's part, then the sense of the body, then emotion, then routines, then the body's form, projects outward on its own.
 
-### 9T6-3-2-1-1-1 Corporeal Body, Facing Thought, Drawing on the Senses, Held in Emotion, Held in Routines, Within the Body
+### 9T6-3-2-1-1-1 Corporeal Body, Facing Thought Round the Senses, Held from Emotion to the Body
 
 ![9T6-3-2-1-1-1](../figures/system9/9T6-3-2-1-1-1.svg)
 
 `(((((1)(2)(3)4)((6)5)7)8)9)`: 8T6-3-2-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-2-1-1. In orbit 285, a lobster, three flips from its lowest term, 9T6-3-2-2-3-2. 15 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(7), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5) (holding Somatic Knowledge(6)), and the two are partly coalesced. All of this is within Routines(8), within Behavioral Form(9).
 
@@ -55,11 +61,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P3** 2 -> 4 -> 7 -> 8 -> 9 -> D: what is being made, through one's part, then emotion, then routines, then the body's form, projects outward on its own.
 - **P4** 3 -> 4 -> 7 -> 8 -> 9 -> D: the shared world, through one's part, then emotion, then routines, then the body's form, projects outward on its own.
 
-### 9T6-1-3-1-1-1 Corporeal Body, Held in Thought, Facing the Senses, Held in Emotion, Held in Routines, Within the Body
+### 9T6-1-3-1-1-1 Corporeal Body, Held in Thought, Facing the Senses, Held from Emotion to the Body
 
 ![9T6-1-3-1-1-1](../figures/system9/9T6-1-3-1-1-1.svg)
 
 `((((((1)(2)(3)4)5)(6)7)8)9)`: 8T6-1-3-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-1-3-1-1. In orbit 551, a caterpillar with leaves 3, 0, 1, 0, 1, four flips from its lowest term, 9T6-3-2-4-2-2. 6 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(7), Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3))) faces Somatic Knowledge(6). All of this is within Routines(8), within Behavioral Form(9).
 
@@ -72,11 +80,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P3** 2 -> 4 -> 5 -> 7 -> 8 -> 9 -> D: what is being made, through one's part, then concepts, then emotion, then routines, then the body's form, projects outward on its own.
 - **P4** 3 -> 4 -> 5 -> 7 -> 8 -> 9 -> D: the shared world, through one's part, then concepts, then emotion, then routines, then the body's form, projects outward on its own.
 
-### 9T6-3-3-1-1-1 Corporeal Body, Facing Thought, Facing the Senses, Held in Emotion, Held in Routines, Within the Body
+### 9T6-3-3-1-1-1 Corporeal Body, Facing Thought and the Senses, Held from Emotion to the Body
 
 ![9T6-3-3-1-1-1](../figures/system9/9T6-3-3-1-1-1.svg)
 
 `(((((1)(2)(3)4)(5)(6)7)8)9)`: 8T6-3-3-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-3-1-1. In orbit 380, a caterpillar with leaves 3, 2, 0, 1, three flips from its lowest term, 9T6-3-2-2-3-3. 15 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(7), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)), Conceptual Knowledge(5) and Somatic Knowledge(6) are mutually closed, and linked in pairs both ways. All of this is within Routines(8), within Behavioral Form(9).
 
@@ -89,11 +99,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 7 -> 8 -> 9 -> D: the shared world, through one's part, then emotion, then routines, then the body's form, projects outward on its own.
 - **P5** 5 -> 7 -> 8 -> 9 -> D: what is conceived, through emotion, then routines, then the body's form, projects outward on its own.
 
-### 9T6-3-2-2-1-1 Corporeal Body, Facing Thought, Drawing on the Senses, Drawing on Emotion, Held in Routines, Within the Body
+### 9T6-3-2-2-1-1 Corporeal Body, Facing Thought Round the Senses Round Emotion, Held in Routines and the Body
 
 ![9T6-3-2-2-1-1](../figures/system9/9T6-3-2-2-1-1.svg)
 
 `(((((7)6)5)((1)(2)(3)4)8)9)`: 8T6-3-2-2-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-2-2-1. In orbit 285, a lobster, two flips from its lowest term, 9T6-3-2-2-3-2. 35 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Routines(8), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7))). All of this is within Behavioral Form(9).
 
@@ -106,11 +118,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P3** 2 -> 4 -> 8 -> 9 -> D: what is being made, through one's part, then routines, then the body's form, projects outward on its own.
 - **P4** 3 -> 4 -> 8 -> 9 -> D: the shared world, through one's part, then routines, then the body's form, projects outward on its own.
 
-### 9T6-1-3-2-1-1 Corporeal Body, Held in Thought, Facing the Senses, Drawing on Emotion, Held in Routines, Within the Body
+### 9T6-1-3-2-1-1 Corporeal Body, Held in Thought, Facing the Senses Round Emotion, Held in Routines and the Body
 
 ![9T6-1-3-2-1-1](../figures/system9/9T6-1-3-2-1-1.svg)
 
 `(((((1)(2)(3)4)5)((7)6)8)9)`: 8T6-1-3-2-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-1-3-2-1. In orbit 437, a lobster, three flips from its lowest term, 9T3-1-3-2-4-4. 21 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Routines(8), Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3))) faces Somatic Knowledge(6) (holding Emotional Knowledge(7)). All of this is within Behavioral Form(9).
 
@@ -123,11 +137,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P3** 2 -> 4 -> 5 -> 8 -> 9 -> D: what is being made, through one's part, then concepts, then routines, then the body's form, projects outward on its own.
 - **P4** 3 -> 4 -> 5 -> 8 -> 9 -> D: the shared world, through one's part, then concepts, then routines, then the body's form, projects outward on its own.
 
-### 9T6-3-3-2-1-1 Corporeal Body, Facing Thought, Facing the Senses, Drawing on Emotion, Held in Routines, Within the Body
+### 9T6-3-3-2-1-1 Corporeal Body, Facing Thought, and the Senses Round Emotion, Held in Routines and the Body
 
 ![9T6-3-3-2-1-1](../figures/system9/9T6-3-3-2-1-1.svg)
 
 `((((1)(2)(3)4)((7)6)(5)8)9)`: 8T6-3-3-2-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-3-2-1. In orbit 342, a lobster, two flips from its lowest term, 9T3-3-2-4-4-3. 105 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Routines(8), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)), Conceptual Knowledge(5) and Somatic Knowledge(6) (holding Emotional Knowledge(7)) are mutually closed, and linked in pairs both ways. All of this is within Behavioral Form(9).
 
@@ -141,11 +157,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 8 -> 9 -> D: the shared world, through one's part, then routines, then the body's form, projects outward on its own.
 - **P5** 5 -> 8 -> 9 -> D: what is conceived, through routines, then the body's form, projects outward on its own.
 
-### 9T6-1-1-3-1-1 Corporeal Body, Held in Thought, Held in the Senses, Facing Emotion, Held in Routines, Within the Body
+### 9T6-1-1-3-1-1 Corporeal Body, Held in Thought and the Senses, Facing Emotion, Held in Routines and the Body
 
 ![9T6-1-1-3-1-1](../figures/system9/9T6-1-1-3-1-1.svg)
 
 `((((((1)(2)(3)4)5)6)(7)8)9)`: 8T6-1-1-3-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-1-1-3-1. In orbit 779, a caterpillar with leaves 3, 0, 0, 1, 1, four flips from its lowest term, 9T6-3-2-2-4-2. 7 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Routines(8), Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)))) faces Emotional Knowledge(7). All of this is within Behavioral Form(9).
 
@@ -158,11 +176,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P3** 2 -> 4 -> 5 -> 6 -> 8 -> 9 -> D: what is being made, through one's part, then concepts, then the sense of the body, then routines, then the body's form, projects outward on its own.
 - **P4** 3 -> 4 -> 5 -> 6 -> 8 -> 9 -> D: the shared world, through one's part, then concepts, then the sense of the body, then routines, then the body's form, projects outward on its own.
 
-### 9T6-3-1-3-1-1 Corporeal Body, Facing Thought, Held in the Senses, Facing Emotion, Held in Routines, Within the Body
+### 9T6-3-1-3-1-1 Corporeal Body, Facing Thought, Held in the Senses, Facing Emotion, Held in Routines and the Body
 
 ![9T6-3-1-3-1-1](../figures/system9/9T6-3-1-3-1-1.svg)
 
 `(((((1)(2)(3)4)(5)6)(7)8)9)`: 8T6-3-1-3-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-1-3-1. In orbit 494, a caterpillar with leaves 3, 1, 1, 1, three flips from its lowest term, 9T6-3-2-4-2-3. 35 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Somatic Knowledge(6), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5). Within Routines(8), Somatic Knowledge(6) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) and Conceptual Knowledge(5)) faces Emotional Knowledge(7). All of this is within Behavioral Form(9).
 
@@ -181,11 +201,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 6 -> 8 -> 9 -> D: the shared world, through one's part, then the sense of the body, then routines, then the body's form, projects outward on its own.
 - **P5** 5 -> 6 -> 8 -> 9 -> D: what is conceived, through the sense of the body, then routines, then the body's form, projects outward on its own.
 
-### 9T6-1-3-3-1-1 Corporeal Body, Held in Thought, Facing the Senses, Facing Emotion, Held in Routines, Within the Body
+### 9T6-1-3-3-1-1 Corporeal Body, Held in Thought, Facing the Senses and Emotion, Held in Routines and the Body
 
 ![9T6-1-3-3-1-1](../figures/system9/9T6-1-3-3-1-1.svg)
 
 `(((((1)(2)(3)4)5)(6)(7)8)9)`: 8T6-1-3-3-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-1-3-3-1. In orbit 703, a caterpillar with leaves 3, 0, 2, 1, three flips from its lowest term, 9T2-1-3-2-4-4. 21 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Routines(8), Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3))), Somatic Knowledge(6) and Emotional Knowledge(7) are mutually closed, and linked in pairs both ways. All of this is within Behavioral Form(9).
 
@@ -198,11 +220,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 5 -> 8 -> 9 -> D: the shared world, through one's part, then concepts, then routines, then the body's form, projects outward on its own.
 - **P5** 6 -> 8 -> 9 -> D: what the body senses, through routines, then the body's form, projects outward on its own.
 
-### 9T6-3-3-3-1-1 Corporeal Body, Facing Thought, Facing the Senses, Facing Emotion, Held in Routines, Within the Body
+### 9T6-3-3-3-1-1 Corporeal Body, Facing All from Thought to Emotion, Held in Routines and the Body
 
 ![9T6-3-3-3-1-1](../figures/system9/9T6-3-3-3-1-1.svg)
 
 `((((1)(2)(3)4)(5)(6)(7)8)9)`: 8T6-3-3-3-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-3-3-1. In orbit 456, a caterpillar with leaves 3, 3, 1, two flips from its lowest term, 9T6-3-3-3-3-2. 35 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Routines(8), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5). Within Routines(8), Somatic Knowledge(6) is coalesced with Emotional Knowledge(7), so the two share one inside and one outside. All of this is within Behavioral Form(9).
 
@@ -220,11 +244,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 
 A virtual image stands between Conceptual Knowledge(5) and Host Idea(1), beside Role Knowledge(4).
 
-### 9T6-3-2-4-1-1 Corporeal Body, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, Held in Routines, Within the Body
+### 9T6-3-2-4-1-1 Corporeal Body, Facing Thought Round the Senses and Emotion, Held in Routines and the Body
 
 ![9T6-3-2-4-1-1](../figures/system9/9T6-3-2-4-1-1.svg)
 
 `((((1)(2)(3)4)((6)(7)5)8)9)`: 8T6-3-2-4-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-2-4-1. In orbit 399, a lobster, two flips from its lowest term, 9T6-3-2-4-3-2. 35 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Conceptual Knowledge(5), Somatic Knowledge(6) is coalesced with Emotional Knowledge(7), so the two share one inside and one outside. Within Routines(8), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5) (holding Somatic Knowledge(6) and Emotional Knowledge(7)), and the two are partly coalesced. All of this is within Behavioral Form(9).
 
@@ -245,11 +271,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 8 -> 9 -> D: the shared world, through one's part, then routines, then the body's form, projects outward on its own.
 - **P5** 6 -> 5 -> 8 -> 9 -> D: what the body senses, through concepts, then routines, then the body's form, projects outward on its own.
 
-### 9T6-3-2-2-2-1 Corporeal Body, Facing Thought, Drawing on the Senses, Drawing on Emotion, Drawing on Routines, Within the Body
+### 9T6-3-2-2-2-1 Corporeal Body, Facing Thought Round the Senses Round Emotion Round Routines, Within the Body
 
 ![9T6-3-2-2-2-1](../figures/system9/9T6-3-2-2-2-1.svg)
 
 `(((((8)7)6)5)((1)(2)(3)4)9)`: 8T6-3-2-2-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-2-2-2. In orbit 418, a caterpillar with leaves 3, 1, 0, 0, 1, one flip from its lowest term, 9T6-3-2-2-2-3. 70 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7) (holding Routines(8)))).
 
@@ -262,11 +290,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P3** 2 -> 4 -> 9 -> D: what is being made, through one's part, then the body's form, projects outward on its own.
 - **P4** 3 -> 4 -> 9 -> D: the shared world, through one's part, then the body's form, projects outward on its own.
 
-### 9T6-1-3-2-2-1 Corporeal Body, Held in Thought, Facing the Senses, Drawing on Emotion, Drawing on Routines, Within the Body
+### 9T6-1-3-2-2-1 Corporeal Body, Held in Thought, Facing the Senses Round Emotion Round Routines, Within the Body
 
 ![9T6-1-3-2-2-1](../figures/system9/9T6-1-3-2-2-1.svg)
 
 `((((1)(2)(3)4)5)(((8)7)6)9)`: 8T6-1-3-2-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-1-3-2-2. In orbit 551, a caterpillar with leaves 3, 0, 1, 0, 1, two flips from its lowest term, 9T6-3-2-4-2-2. 56 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3))) faces Somatic Knowledge(6) (holding Emotional Knowledge(7) (holding Routines(8))), and the two are partly coalesced.
 
@@ -284,11 +314,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P3** 2 -> 4 -> 5 -> 9 -> D: what is being made, through one's part, then concepts, then the body's form, projects outward on its own.
 - **P4** 3 -> 4 -> 5 -> 9 -> D: the shared world, through one's part, then concepts, then the body's form, projects outward on its own.
 
-### 9T6-1-1-3-2-1 Corporeal Body, Held in Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Within the Body
+### 9T6-1-1-3-2-1 Corporeal Body, Held in Thought and the Senses, Facing Emotion Round Routines, Within the Body
 
 ![9T6-1-1-3-2-1](../figures/system9/9T6-1-1-3-2-1.svg)
 
 `(((((1)(2)(3)4)5)6)((8)7)9)`: 8T6-1-1-3-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-1-1-3-2. In orbit 779, a caterpillar with leaves 3, 0, 0, 1, 1, three flips from its lowest term, 9T6-3-2-2-4-2. 28 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)))) faces Emotional Knowledge(7) (holding Routines(8)).
 
@@ -301,11 +333,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P3** 2 -> 4 -> 5 -> 6 -> 9 -> D: what is being made, through one's part, then concepts, then the sense of the body, then the body's form, projects outward on its own.
 - **P4** 3 -> 4 -> 5 -> 6 -> 9 -> D: the shared world, through one's part, then concepts, then the sense of the body, then the body's form, projects outward on its own.
 
-### 9T6-3-1-3-2-1 Corporeal Body, Facing Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Within the Body
+### 9T6-3-1-3-2-1 Corporeal Body, Facing Thought, Held in the Senses, Facing Emotion Round Routines, Within the Body
 
 ![9T6-3-1-3-2-1](../figures/system9/9T6-3-1-3-2-1.svg)
 
 `((((1)(2)(3)4)(5)6)((8)7)9)`: 8T6-3-1-3-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-1-3-2. In orbit 494, a caterpillar with leaves 3, 1, 1, 1, two flips from its lowest term, 9T6-3-2-4-2-3. 140 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Somatic Knowledge(6), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5). Within Behavioral Form(9), Somatic Knowledge(6) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) and Conceptual Knowledge(5)) faces Emotional Knowledge(7) (holding Routines(8)).
 
@@ -324,11 +358,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 6 -> 9 -> D: the shared world, through one's part, then the sense of the body, then the body's form, projects outward on its own.
 - **P5** 5 -> 6 -> 9 -> D: what is conceived, through the sense of the body, then the body's form, projects outward on its own.
 
-### 9T6-1-3-3-2-1 Corporeal Body, Held in Thought, Facing the Senses, Facing Emotion, Drawing on Routines, Within the Body
+### 9T6-1-3-3-2-1 Corporeal Body, Held in Thought, Facing the Senses, and Emotion Round Routines, Within the Body
 
 ![9T6-1-3-3-2-1](../figures/system9/9T6-1-3-3-2-1.svg)
 
 `((((1)(2)(3)4)5)((8)7)(6)9)`: 8T6-1-3-3-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-1-3-3-2. In orbit 703, a caterpillar with leaves 3, 0, 2, 1, two flips from its lowest term, 9T2-1-3-2-4-4. 168 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3))), Somatic Knowledge(6) and Emotional Knowledge(7) (holding Routines(8)) are mutually closed, and linked in pairs both ways.
 
@@ -342,11 +378,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 5 -> 9 -> D: the shared world, through one's part, then concepts, then the body's form, projects outward on its own.
 - **P5** 6 -> 9 -> D: what the body senses, through the body's form, projects outward on its own.
 
-### 9T6-3-3-3-2-1 Corporeal Body, Facing Thought, Facing the Senses, Facing Emotion, Drawing on Routines, Within the Body
+### 9T6-3-3-3-2-1 Corporeal Body, Facing Thought and the Senses, and Emotion Round Routines, Within the Body
 
 ![9T6-3-3-3-2-1](../figures/system9/9T6-3-3-3-2-1.svg)
 
 `(((1)(2)(3)4)((8)7)(5)(6)9)`: 8T6-3-3-3-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-3-3-2. In orbit 456, a caterpillar with leaves 3, 3, 1, one flip from its lowest term, 9T6-3-3-3-3-2. 420 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5). Within Behavioral Form(9), Somatic Knowledge(6) faces Emotional Knowledge(7) (holding Routines(8)).
 
@@ -363,11 +401,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P5** 5 -> 9 -> D: what is conceived, through the body's form, projects outward on its own.
 - **P6** 6 -> 9 -> D: what the body senses, through the body's form, projects outward on its own.
 
-### 9T6-3-2-4-2-1 Corporeal Body, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, Drawing on Routines, Within the Body
+### 9T6-3-2-4-2-1 Corporeal Body, Facing Thought Round the Senses and Emotion Round Routines, Within the Body
 
 ![9T6-3-2-4-2-1](../figures/system9/9T6-3-2-4-2-1.svg)
 
 `((((8)7)(6)5)((1)(2)(3)4)9)`: 8T6-3-2-4-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-2-4-2. In orbit 494, a caterpillar with leaves 3, 1, 1, 1, one flip from its lowest term, 9T6-3-2-4-2-3. 210 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Conceptual Knowledge(5), Somatic Knowledge(6) faces Emotional Knowledge(7) (holding Routines(8)). Within Behavioral Form(9), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5) (holding Somatic Knowledge(6) and Emotional Knowledge(7) (holding Routines(8))).
 
@@ -384,11 +424,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 9 -> D: the shared world, through one's part, then the body's form, projects outward on its own.
 - **P5** 6 -> 5 -> 9 -> D: what the body senses, through concepts, then the body's form, projects outward on its own.
 
-### 9T6-1-1-1-3-1 Corporeal Body, Held in Thought, Held in the Senses, Held in Emotion, Facing Routines, Within the Body
+### 9T6-1-1-1-3-1 Corporeal Body, Held from Thought to Emotion, Facing Routines, Within the Body
 
 ![9T6-1-1-1-3-1](../figures/system9/9T6-1-1-1-3-1.svg)
 
 `((((((1)(2)(3)4)5)6)7)(8)9)`: 8T6-1-1-1-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-1-1-1-3. In orbit 1121, a caterpillar with leaves 3, 0, 0, 0, 2, four flips from its lowest term, 9T6-3-2-2-2-4. 8 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Emotional Knowledge(7) (holding Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3))))) faces Routines(8).
 
@@ -401,11 +443,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P3** 2 -> 4 -> 5 -> 6 -> 7 -> 9 -> D: what is being made, through one's part, then concepts, then the sense of the body, then emotion, then the body's form, projects outward on its own.
 - **P4** 3 -> 4 -> 5 -> 6 -> 7 -> 9 -> D: the shared world, through one's part, then concepts, then the sense of the body, then emotion, then the body's form, projects outward on its own.
 
-### 9T6-3-1-1-3-1 Corporeal Body, Facing Thought, Held in the Senses, Held in Emotion, Facing Routines, Within the Body
+### 9T6-3-1-1-3-1 Corporeal Body, Facing Thought, Held in the Senses and Emotion, Facing Routines, Within the Body
 
 ![9T6-3-1-1-3-1](../figures/system9/9T6-3-1-1-3-1.svg)
 
 `(((((1)(2)(3)4)(5)6)7)(8)9)`: 8T6-3-1-1-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-1-1-3. In orbit 646, a caterpillar with leaves 3, 1, 0, 2, three flips from its lowest term, 9T6-3-2-2-4-3. 40 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Somatic Knowledge(6), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5). Within Behavioral Form(9), Emotional Knowledge(7) (holding Somatic Knowledge(6) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) and Conceptual Knowledge(5))) faces Routines(8).
 
@@ -424,11 +468,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 6 -> 7 -> 9 -> D: the shared world, through one's part, then the sense of the body, then emotion, then the body's form, projects outward on its own.
 - **P5** 5 -> 6 -> 7 -> 9 -> D: what is conceived, through the sense of the body, then emotion, then the body's form, projects outward on its own.
 
-### 9T6-3-2-1-3-1 Corporeal Body, Facing Thought, Drawing on the Senses, Held in Emotion, Facing Routines, Within the Body
+### 9T6-3-2-1-3-1 Corporeal Body, Facing Thought Round the Senses, Held in Emotion, Facing Routines, Within the Body
 
 ![9T6-3-2-1-3-1](../figures/system9/9T6-3-2-1-3-1.svg)
 
 `((((1)(2)(3)4)((6)5)7)(8)9)`: 8T6-3-2-1-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-2-1-3. In orbit 399, a lobster, two flips from its lowest term, 9T6-3-2-4-3-2. 120 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(7), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5) (holding Somatic Knowledge(6)), and the two are partly coalesced. Within Behavioral Form(9), Emotional Knowledge(7) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) and Conceptual Knowledge(5) (holding Somatic Knowledge(6))) faces Routines(8).
 
@@ -458,6 +504,8 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 
 `(((((1)(2)(3)4)5)(6)7)(8)9)`: 8T6-1-3-1-3 with Form(9) round everything.
 
+**9.** Behavioral Form(9) holds 8T6-1-3-1-3. In orbit 817, a caterpillar with leaves 3, 0, 1, 2, three flips from its lowest term, 9T6-3-2-4-2-4. 48 of 362,880 histories lead to it.
+
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(7), Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3))) faces Somatic Knowledge(6). Within Behavioral Form(9), Emotional Knowledge(7) (holding Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3))) and Somatic Knowledge(6)) faces Routines(8).
 
 - **R1** 6 -> 5 -> 4 -> 1: what the body senses, through concepts, then one's part, becomes the Host's idea.
@@ -475,11 +523,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 5 -> 7 -> 9 -> D: the shared world, through one's part, then concepts, then emotion, then the body's form, projects outward on its own.
 - **P5** 6 -> 7 -> 9 -> D: what the body senses, through emotion, then the body's form, projects outward on its own.
 
-### 9T6-3-3-1-3-1 Corporeal Body, Facing Thought, Facing the Senses, Held in Emotion, Facing Routines, Within the Body
+### 9T6-3-3-1-3-1 Corporeal Body, Facing Thought and the Senses, Held in Emotion, Facing Routines, Within the Body
 
 ![9T6-3-3-1-3-1](../figures/system9/9T6-3-3-1-3-1.svg)
 
 `((((1)(2)(3)4)(5)(6)7)(8)9)`: 8T6-3-3-1-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-3-1-3. In orbit 532, a caterpillar with leaves 3, 2, 2, two flips from its lowest term, 9T6-3-2-4-3-3. 120 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(7), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)), Conceptual Knowledge(5) and Somatic Knowledge(6) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Emotional Knowledge(7) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)), Conceptual Knowledge(5) and Somatic Knowledge(6)) faces Routines(8).
 
@@ -499,11 +549,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P5** 5 -> 7 -> 9 -> D: what is conceived, through emotion, then the body's form, projects outward on its own.
 - **P6** 6 -> 7 -> 9 -> D: what the body senses, through emotion, then the body's form, projects outward on its own.
 
-### 9T6-3-2-2-3-1 Corporeal Body, Facing Thought, Drawing on the Senses, Drawing on Emotion, Facing Routines, Within the Body
+### 9T6-3-2-2-3-1 Corporeal Body, Facing Thought Round the Senses Round Emotion, and Routines, Within the Body
 
 ![9T6-3-2-2-3-1](../figures/system9/9T6-3-2-2-3-1.svg)
 
 `((((7)6)5)((1)(2)(3)4)(8)9)`: 8T6-3-2-2-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-2-2-3. In orbit 380, a caterpillar with leaves 3, 2, 0, 1, one flip from its lowest term, 9T6-3-2-2-3-3. 280 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)), Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7))) and Routines(8) are mutually closed, and linked in pairs both ways.
 
@@ -517,11 +569,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 9 -> D: the shared world, through one's part, then the body's form, projects outward on its own.
 - **P5** 7 -> 6 -> 5 -> 9 -> D: felt need, through the sense of the body, then concepts, then the body's form, projects outward on its own.
 
-### 9T6-1-1-3-3-1 Corporeal Body, Held in Thought, Held in the Senses, Facing Emotion, Facing Routines, Within the Body
+### 9T6-1-1-3-3-1 Corporeal Body, Held in Thought and the Senses, Facing Emotion and Routines, Within the Body
 
 ![9T6-1-1-3-3-1](../figures/system9/9T6-1-1-3-3-1.svg)
 
 `(((((1)(2)(3)4)5)6)(7)(8)9)`: 8T6-1-1-3-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-1-1-3-3. In orbit 1273, a caterpillar with leaves 3, 0, 0, 3, two flips from its lowest term, 9T6-3-2-2-4-4. 28 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)))), Emotional Knowledge(7) and Routines(8) are mutually closed, and linked in pairs both ways.
 
@@ -534,11 +588,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 5 -> 6 -> 9 -> D: the shared world, through one's part, then concepts, then the sense of the body, then the body's form, projects outward on its own.
 - **P5** 7 -> 9 -> D: felt need, through the body's form, projects outward on its own.
 
-### 9T6-3-1-3-3-1 Corporeal Body, Facing Thought, Held in the Senses, Facing Emotion, Facing Routines, Within the Body
+### 9T6-3-1-3-3-1 Corporeal Body, Facing Thought, Held in the Senses, Facing Emotion and Routines, Within the Body
 
 ![9T6-3-1-3-3-1](../figures/system9/9T6-3-1-3-3-1.svg)
 
 `((((1)(2)(3)4)(5)6)(7)(8)9)`: 8T6-3-1-3-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-1-3-3. In orbit 722, a caterpillar with leaves 3, 1, 3, two flips from its lowest term, 9T6-3-2-4-4-3. 140 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Somatic Knowledge(6), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5). Within Behavioral Form(9), Somatic Knowledge(6) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) and Conceptual Knowledge(5)), Emotional Knowledge(7) and Routines(8) are mutually closed, and linked in pairs both ways.
 
@@ -557,11 +613,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P5** 5 -> 6 -> 9 -> D: what is conceived, through the sense of the body, then the body's form, projects outward on its own.
 - **P6** 7 -> 9 -> D: felt need, through the body's form, projects outward on its own.
 
-### 9T6-1-3-3-3-1 Corporeal Body, Held in Thought, Facing the Senses, Facing Emotion, Facing Routines, Within the Body
+### 9T6-1-3-3-3-1 Corporeal Body, Held in Thought, Facing All from the Senses to Routines, Within the Body
 
 ![9T6-1-3-3-3-1](../figures/system9/9T6-1-3-3-3-1.svg)
 
 `((((1)(2)(3)4)5)(6)(7)(8)9)`: 8T6-1-3-3-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-1-3-3-3. In orbit 1007, a caterpillar with leaves 4, 0, 3, two flips from its lowest term, 9T1-1-3-2-4-4. 56 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3))) faces Somatic Knowledge(6). Within Behavioral Form(9), Emotional Knowledge(7) is coalesced with Routines(8), so the two share one inside and one outside.
 
@@ -579,11 +637,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 
 A virtual image stands between Somatic Knowledge(6) and Host Idea(1), beside Conceptual Knowledge(5).
 
-### 9T6-3-3-3-3-1 Corporeal Body, Facing Thought, Facing the Senses, Facing Emotion, Facing Routines, Within the Body
+### 9T6-3-3-3-3-1 Corporeal Body, Facing All from Thought to Routines, Within the Body
 
 ![9T6-3-3-3-3-1](../figures/system9/9T6-3-3-3-3-1.svg)
 
 `(((1)(2)(3)4)(5)(6)(7)(8)9)`: 8T6-3-3-3-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-3-3-3. In orbit 608, a double star with leaves 5, 3, one flip from its lowest term, 9T6-3-3-3-3-3. 70 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5). Within Behavioral Form(9), Somatic Knowledge(6), Emotional Knowledge(7) and Routines(8) are mutually closed, and linked in pairs both ways.
 
@@ -599,11 +659,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P6** 6 -> 9 -> D: what the body senses, through the body's form, projects outward on its own.
 - **P7** 7 -> 9 -> D: felt need, through the body's form, projects outward on its own.
 
-### 9T6-3-2-4-3-1 Corporeal Body, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, Facing Routines, Within the Body
+### 9T6-3-2-4-3-1 Corporeal Body, Facing Thought Round the Senses and Emotion, and Routines, Within the Body
 
 ![9T6-3-2-4-3-1](../figures/system9/9T6-3-2-4-3-1.svg)
 
 `(((1)(2)(3)4)((6)(7)5)(8)9)`: 8T6-3-2-4-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-2-4-3. In orbit 532, a caterpillar with leaves 3, 2, 2, one flip from its lowest term, 9T6-3-2-4-3-3. 280 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Conceptual Knowledge(5), Somatic Knowledge(6) is coalesced with Emotional Knowledge(7), so the two share one inside and one outside. Within Behavioral Form(9), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)), Conceptual Knowledge(5) (holding Somatic Knowledge(6) and Emotional Knowledge(7)) and Routines(8) are mutually closed, and linked in pairs both ways.
 
@@ -621,11 +683,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 
 A virtual image may stand between Conceptual Knowledge(5), which holds the pair, and Role Knowledge(4) with Routines(8).
 
-### 9T6-3-2-2-4-1 Corporeal Body, Facing Thought, Drawing on the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Within the Body
+### 9T6-3-2-2-4-1 Corporeal Body, Facing Thought Round the Senses Round Emotion and Routines, Within the Body
 
 ![9T6-3-2-2-4-1](../figures/system9/9T6-3-2-2-4-1.svg)
 
 `((((7)(8)6)5)((1)(2)(3)4)9)`: 8T6-3-2-2-4 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-2-2-4. In orbit 646, a caterpillar with leaves 3, 1, 0, 2, one flip from its lowest term, 9T6-3-2-2-4-3. 70 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Somatic Knowledge(6), Emotional Knowledge(7) is coalesced with Routines(8), so the two share one inside and one outside. Within Behavioral Form(9), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7) and Routines(8))).
 
@@ -640,11 +704,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 9 -> D: the shared world, through one's part, then the body's form, projects outward on its own.
 - **P5** 7 -> 6 -> 5 -> 9 -> D: felt need, through the sense of the body, then concepts, then the body's form, projects outward on its own.
 
-### 9T6-1-3-2-4-1 Corporeal Body, Held in Thought, Facing the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Within the Body
+### 9T6-1-3-2-4-1 Corporeal Body, Held in Thought, Facing the Senses Round Emotion and Routines, Within the Body
 
 ![9T6-1-3-2-4-1](../figures/system9/9T6-1-3-2-4-1.svg)
 
 `((((1)(2)(3)4)5)((7)(8)6)9)`: 8T6-1-3-2-4 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-1-3-2-4. In orbit 817, a caterpillar with leaves 3, 0, 1, 2, two flips from its lowest term, 9T6-3-2-4-2-4. 56 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Somatic Knowledge(6), Emotional Knowledge(7) is coalesced with Routines(8), so the two share one inside and one outside. Within Behavioral Form(9), Conceptual Knowledge(5) (holding Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3))) faces Somatic Knowledge(6) (holding Emotional Knowledge(7) and Routines(8)).
 
@@ -659,11 +725,13 @@ Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledg
 - **P4** 3 -> 4 -> 5 -> 9 -> D: the shared world, through one's part, then concepts, then the body's form, projects outward on its own.
 - **P5** 7 -> 6 -> 9 -> D: felt need, through the sense of the body, then the body's form, projects outward on its own.
 
-### 9T6-3-2-4-4-1 Corporeal Body, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, Emotion and Routines Side by Side, Within the Body
+### 9T6-3-2-4-4-1 Corporeal Body, Facing Thought Round the Senses and Emotion and Routines, Within the Body
 
 ![9T6-3-2-4-4-1](../figures/system9/9T6-3-2-4-4-1.svg)
 
 `(((1)(2)(3)4)((6)(7)(8)5)9)`: 8T6-3-2-4-4 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T6-3-2-4-4. In orbit 722, a caterpillar with leaves 3, 1, 3, one flip from its lowest term, 9T6-3-2-4-4-3. 35 of 362,880 histories lead to it.
 
 Within Role Knowledge(4), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Conceptual Knowledge(5), Somatic Knowledge(6), Emotional Knowledge(7) and Routines(8) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Role Knowledge(4) (holding Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3)) faces Conceptual Knowledge(5) (holding Somatic Knowledge(6), Emotional Knowledge(7) and Routines(8)), and the two are partly coalesced.
 

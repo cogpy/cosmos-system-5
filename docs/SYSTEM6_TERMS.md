@@ -36,19 +36,19 @@ As in System 5, a placing that repeats a nesting is left out. Putting (6) apart 
 
 The eight bridges are 6T4-2-2, 6T5-2-2, 6T3-3-2, 6T6-3-2, 6T7-3-2, 6T8-3-2, 6T9-3-2 and 6T4-2-4. All of them have Routines(5) or (4) holding Form(6).
 
-A name has three parts: the System 4 term, where Routines(5) is, and where Form(6) is.
+A name is the System 4 term, then where Routines(5) and Form(6) are.
 
 | Code | Name | Nesting | Kind | Matula number | R | P |
 |---|---|---|---|---|---|---|
-| [6T9-1-1](#6t9-1-1-universal-hierarchy-held-in-routines-within-the-body) | Universal Hierarchy, Held in Routines, Within the Body | `((((((1)2)3)4)5)6)` | closed | 127 | 0 | 0 |
-| [6T8-1-1](#6t8-1-1-balanced-response-held-in-routines-within-the-body) | Balanced Response, Held in Routines, Within the Body | `(((((4)3)(1)2)5)6)` | closed | 179 | 2 | 2 |
-| [6T7-1-1](#6t7-1-1-quantized-memory-held-in-routines-within-the-body) | Quantized Memory, Held in Routines, Within the Body | `(((((3)(4)2)1)5)6)` | closed | 277 | 0 | 2 |
-| [6T6-1-1](#6t6-1-1-corporeal-body-held-in-routines-within-the-body) | Corporeal Body, Held in Routines, Within the Body | `((((1)(2)(3)4)5)6)` | closed | 331 | 0 | 3 |
-| [6T5-1-1](#6t5-1-1-physical-action-held-in-routines-within-the-body) | Physical Action, Held in Routines, Within the Body | `(((((1)2)3)(4)5)6)` | closed | 109 | 2 | 2 |
-| [6T4-1-1](#6t4-1-1-organized-input-held-in-routines-within-the-body) | Organized Input, Held in Routines, Within the Body | `((((1)(2)3)(4)5)6)` | closed | 191 | 3 | 3 |
-| [6T3-1-1](#6t3-1-1-idea-transference-held-in-routines-within-the-body) | Idea Transference, Held in Routines, Within the Body | `((((1)2)((4)3)5)6)` | closed | 83 | 6 | 2 |
-| [6T2-1-1](#6t2-1-1-idea-creation-held-in-routines-within-the-body) | Idea Creation, Held in Routines, Within the Body | `((((4)3)(1)(2)5)6)` | closed | 157 | 1 | 3 |
-| [6T1-1-1](#6t1-1-1-perception-of-need-held-in-routines-within-the-body) | Perception of Need, Held in Routines, Within the Body | `(((1)(2)(3)(4)5)6)` | closed | 241 | 0 | 4 |
+| [6T9-1-1](#6t9-1-1-universal-hierarchy-held-in-routines-and-the-body) | Universal Hierarchy, Held in Routines and the Body | `((((((1)2)3)4)5)6)` | closed | 127 | 0 | 0 |
+| [6T8-1-1](#6t8-1-1-balanced-response-held-in-routines-and-the-body) | Balanced Response, Held in Routines and the Body | `(((((4)3)(1)2)5)6)` | closed | 179 | 2 | 2 |
+| [6T7-1-1](#6t7-1-1-quantized-memory-held-in-routines-and-the-body) | Quantized Memory, Held in Routines and the Body | `(((((3)(4)2)1)5)6)` | closed | 277 | 0 | 2 |
+| [6T6-1-1](#6t6-1-1-corporeal-body-held-in-routines-and-the-body) | Corporeal Body, Held in Routines and the Body | `((((1)(2)(3)4)5)6)` | closed | 331 | 0 | 3 |
+| [6T5-1-1](#6t5-1-1-physical-action-held-in-routines-and-the-body) | Physical Action, Held in Routines and the Body | `(((((1)2)3)(4)5)6)` | closed | 109 | 2 | 2 |
+| [6T4-1-1](#6t4-1-1-organized-input-held-in-routines-and-the-body) | Organized Input, Held in Routines and the Body | `((((1)(2)3)(4)5)6)` | closed | 191 | 3 | 3 |
+| [6T3-1-1](#6t3-1-1-idea-transference-held-in-routines-and-the-body) | Idea Transference, Held in Routines and the Body | `((((1)2)((4)3)5)6)` | closed | 83 | 6 | 2 |
+| [6T2-1-1](#6t2-1-1-idea-creation-held-in-routines-and-the-body) | Idea Creation, Held in Routines and the Body | `((((4)3)(1)(2)5)6)` | closed | 157 | 1 | 3 |
+| [6T1-1-1](#6t1-1-1-perception-of-need-held-in-routines-and-the-body) | Perception of Need, Held in Routines and the Body | `(((1)(2)(3)(4)5)6)` | closed | 241 | 0 | 4 |
 | [6T1-2-1](#6t1-2-1-perception-of-need-drawing-on-routines-within-the-body) | Perception of Need, Drawing on Routines, Within the Body | `(((5)4)(1)(2)(3)6)` | closed | 89 | 3 | 4 |
 | [6T4-2-1](#6t4-2-1-organized-input-drawing-on-routines-within-the-body) | Organized Input, Drawing on Routines, Within the Body | `(((1)(2)3)((5)4)6)` | closed | 73 | 8 | 3 |
 | [6T5-2-1](#6t5-2-1-physical-action-drawing-on-routines-within-the-body) | Physical Action, Drawing on Routines, Within the Body | `((((1)2)3)((5)4)6)` | closed | 47 | 2 | 2 |
@@ -60,16 +60,16 @@ A name has three parts: the System 4 term, where Routines(5) is, and where Form(
 | [6T7-3-1](#6t7-3-1-quantized-memory-facing-routines-within-the-body) | Quantized Memory, Facing Routines, Within the Body | `((((3)(4)2)1)(5)6)` | closed | 139 | 3 | 3 |
 | [6T8-3-1](#6t8-3-1-balanced-response-facing-routines-within-the-body) | Balanced Response, Facing Routines, Within the Body | `((((4)3)(1)2)(5)6)` | closed | 101 | 5 | 3 |
 | [6T9-3-1](#6t9-3-1-universal-hierarchy-facing-routines-within-the-body) | Universal Hierarchy, Facing Routines, Within the Body | `(((((1)2)3)4)(5)6)` | closed | 79 | 2 | 2 |
-| [6T4-2-2](#6t4-2-2-organized-input-drawing-on-routines-routines-filled-by-form) | Organized Input, Drawing on Routines, Routines Filled by Form | `(((6)5)4)((1)(2)3)` | bridge | 35 | 3 | 0 |
-| [6T5-2-2](#6t5-2-2-physical-action-drawing-on-routines-routines-filled-by-form) | Physical Action, Drawing on Routines, Routines Filled by Form | `(((1)2)3)(((6)5)4)` | bridge | 25 | 6 | 0 |
-| [6T1-3-2](#6t1-3-2-perception-of-need-facing-routines-routines-filled-by-form) | Perception of Need, Facing Routines, Routines Filled by Form | `((6)5)(1)(2)(3)(4)` | open | 48 | 1 | 0 |
-| [6T3-3-2](#6t3-3-2-idea-transference-facing-routines-routines-filled-by-form) | Idea Transference, Facing Routines, Routines Filled by Form | `((1)2)((4)3)((6)5)` | bridge | 27 | 6 | 0 |
-| [6T4-3-2](#6t4-3-2-organized-input-facing-routines-routines-filled-by-form) | Organized Input, Facing Routines, Routines Filled by Form | `((1)(2)3)((6)5)(4)` | open | 42 | 3 | 0 |
-| [6T5-3-2](#6t5-3-2-physical-action-facing-routines-routines-filled-by-form) | Physical Action, Facing Routines, Routines Filled by Form | `(((1)2)3)((6)5)(4)` | open | 30 | 2 | 0 |
-| [6T6-3-2](#6t6-3-2-corporeal-body-facing-routines-routines-filled-by-form) | Corporeal Body, Facing Routines, Routines Filled by Form | `((1)(2)(3)4)((6)5)` | bridge | 57 | 10 | 0 |
-| [6T7-3-2](#6t7-3-2-quantized-memory-facing-routines-routines-filled-by-form) | Quantized Memory, Facing Routines, Routines Filled by Form | `(((3)(4)2)1)((6)5)` | bridge | 51 | 3 | 0 |
-| [6T8-3-2](#6t8-3-2-balanced-response-facing-routines-routines-filled-by-form) | Balanced Response, Facing Routines, Routines Filled by Form | `(((4)3)(1)2)((6)5)` | bridge | 39 | 5 | 0 |
-| [6T9-3-2](#6t9-3-2-universal-hierarchy-facing-routines-routines-filled-by-form) | Universal Hierarchy, Facing Routines, Routines Filled by Form | `((((1)2)3)4)((6)5)` | bridge | 33 | 2 | 0 |
+| [6T4-2-2](#6t4-2-2-organized-input-drawing-on-routines-round-form) | Organized Input, Drawing on Routines Round Form | `(((6)5)4)((1)(2)3)` | bridge | 35 | 3 | 0 |
+| [6T5-2-2](#6t5-2-2-physical-action-drawing-on-routines-round-form) | Physical Action, Drawing on Routines Round Form | `(((1)2)3)(((6)5)4)` | bridge | 25 | 6 | 0 |
+| [6T1-3-2](#6t1-3-2-perception-of-need-facing-routines-round-form) | Perception of Need, Facing Routines Round Form | `((6)5)(1)(2)(3)(4)` | open | 48 | 1 | 0 |
+| [6T3-3-2](#6t3-3-2-idea-transference-facing-routines-round-form) | Idea Transference, Facing Routines Round Form | `((1)2)((4)3)((6)5)` | bridge | 27 | 6 | 0 |
+| [6T4-3-2](#6t4-3-2-organized-input-facing-routines-round-form) | Organized Input, Facing Routines Round Form | `((1)(2)3)((6)5)(4)` | open | 42 | 3 | 0 |
+| [6T5-3-2](#6t5-3-2-physical-action-facing-routines-round-form) | Physical Action, Facing Routines Round Form | `(((1)2)3)((6)5)(4)` | open | 30 | 2 | 0 |
+| [6T6-3-2](#6t6-3-2-corporeal-body-facing-routines-round-form) | Corporeal Body, Facing Routines Round Form | `((1)(2)(3)4)((6)5)` | bridge | 57 | 10 | 0 |
+| [6T7-3-2](#6t7-3-2-quantized-memory-facing-routines-round-form) | Quantized Memory, Facing Routines Round Form | `(((3)(4)2)1)((6)5)` | bridge | 51 | 3 | 0 |
+| [6T8-3-2](#6t8-3-2-balanced-response-facing-routines-round-form) | Balanced Response, Facing Routines Round Form | `(((4)3)(1)2)((6)5)` | bridge | 39 | 5 | 0 |
+| [6T9-3-2](#6t9-3-2-universal-hierarchy-facing-routines-round-form) | Universal Hierarchy, Facing Routines Round Form | `((((1)2)3)4)((6)5)` | bridge | 33 | 2 | 0 |
 | [6T9-1-3](#6t9-1-3-universal-hierarchy-held-in-routines-answered-by-form) | Universal Hierarchy, Held in Routines, Answered by Form | `(((((1)2)3)4)5)(6)` | open | 62 | 2 | 0 |
 | [6T8-1-3](#6t8-1-3-balanced-response-held-in-routines-answered-by-form) | Balanced Response, Held in Routines, Answered by Form | `((((4)3)(1)2)5)(6)` | open | 82 | 5 | 0 |
 | [6T7-1-3](#6t7-1-3-quantized-memory-held-in-routines-answered-by-form) | Quantized Memory, Held in Routines, Answered by Form | `((((3)(4)2)1)5)(6)` | open | 118 | 3 | 0 |
@@ -79,15 +79,15 @@ A name has three parts: the System 4 term, where Routines(5) is, and where Form(
 | [6T3-1-3](#6t3-1-3-idea-transference-held-in-routines-answered-by-form) | Idea Transference, Held in Routines, Answered by Form | `(((1)2)((4)3)5)(6)` | open | 46 | 9 | 0 |
 | [6T2-1-3](#6t2-1-3-idea-creation-held-in-routines-answered-by-form) | Idea Creation, Held in Routines, Answered by Form | `(((4)3)(1)(2)5)(6)` | open | 74 | 5 | 0 |
 | [6T1-1-3](#6t1-1-3-perception-of-need-held-in-routines-answered-by-form) | Perception of Need, Held in Routines, Answered by Form | `((1)(2)(3)(4)5)(6)` | open | 106 | 5 | 0 |
-| [6T1-3-3](#6t1-3-3-perception-of-need-facing-routines-answered-by-form) | Perception of Need, Facing Routines, Answered by Form | `(1)(2)(3)(4)(5)(6)` | open | 64 | 0 | 0 |
-| [6T3-3-3](#6t3-3-3-idea-transference-facing-routines-answered-by-form) | Idea Transference, Facing Routines, Answered by Form | `((1)2)((4)3)(5)(6)` | open | 36 | 7 | 0 |
-| [6T4-3-3](#6t4-3-3-organized-input-facing-routines-answered-by-form) | Organized Input, Facing Routines, Answered by Form | `((1)(2)3)(4)(5)(6)` | open | 56 | 4 | 0 |
-| [6T5-3-3](#6t5-3-3-physical-action-facing-routines-answered-by-form) | Physical Action, Facing Routines, Answered by Form | `(((1)2)3)(4)(5)(6)` | open | 40 | 3 | 0 |
-| [6T6-3-3](#6t6-3-3-corporeal-body-facing-routines-answered-by-form) | Corporeal Body, Facing Routines, Answered by Form | `((1)(2)(3)4)(5)(6)` | open | 76 | 3 | 0 |
-| [6T7-3-3](#6t7-3-3-quantized-memory-facing-routines-answered-by-form) | Quantized Memory, Facing Routines, Answered by Form | `(((3)(4)2)1)(5)(6)` | open | 68 | 2 | 0 |
-| [6T8-3-3](#6t8-3-3-balanced-response-facing-routines-answered-by-form) | Balanced Response, Facing Routines, Answered by Form | `(((4)3)(1)2)(5)(6)` | open | 52 | 4 | 0 |
-| [6T9-3-3](#6t9-3-3-universal-hierarchy-facing-routines-answered-by-form) | Universal Hierarchy, Facing Routines, Answered by Form | `((((1)2)3)4)(5)(6)` | open | 44 | 1 | 0 |
-| [6T4-2-4](#6t4-2-4-organized-input-drawing-on-routines-routines-and-form-side-by-side) | Organized Input, Drawing on Routines, Routines and Form Side by Side | `((1)(2)3)((5)(6)4)` | bridge | 49 | 10 | 0 |
+| [6T1-3-3](#6t1-3-3-perception-of-need-facing-routines-and-form) | Perception of Need, Facing Routines and Form | `(1)(2)(3)(4)(5)(6)` | open | 64 | 0 | 0 |
+| [6T3-3-3](#6t3-3-3-idea-transference-facing-routines-and-form) | Idea Transference, Facing Routines and Form | `((1)2)((4)3)(5)(6)` | open | 36 | 7 | 0 |
+| [6T4-3-3](#6t4-3-3-organized-input-facing-routines-and-form) | Organized Input, Facing Routines and Form | `((1)(2)3)(4)(5)(6)` | open | 56 | 4 | 0 |
+| [6T5-3-3](#6t5-3-3-physical-action-facing-routines-and-form) | Physical Action, Facing Routines and Form | `(((1)2)3)(4)(5)(6)` | open | 40 | 3 | 0 |
+| [6T6-3-3](#6t6-3-3-corporeal-body-facing-routines-and-form) | Corporeal Body, Facing Routines and Form | `((1)(2)(3)4)(5)(6)` | open | 76 | 3 | 0 |
+| [6T7-3-3](#6t7-3-3-quantized-memory-facing-routines-and-form) | Quantized Memory, Facing Routines and Form | `(((3)(4)2)1)(5)(6)` | open | 68 | 2 | 0 |
+| [6T8-3-3](#6t8-3-3-balanced-response-facing-routines-and-form) | Balanced Response, Facing Routines and Form | `(((4)3)(1)2)(5)(6)` | open | 52 | 4 | 0 |
+| [6T9-3-3](#6t9-3-3-universal-hierarchy-facing-routines-and-form) | Universal Hierarchy, Facing Routines and Form | `((((1)2)3)4)(5)(6)` | open | 44 | 1 | 0 |
+| [6T4-2-4](#6t4-2-4-organized-input-drawing-on-routines-and-form) | Organized Input, Drawing on Routines and Form | `((1)(2)3)((5)(6)4)` | bridge | 49 | 10 | 0 |
 
 The Matula number is the one the services and the atoms use, so 6T4-2-2 runs as `bridge-35`.
 
@@ -120,19 +120,23 @@ python3 -m torch_nnn.system6_terms --page > docs/SYSTEM6_TERMS.md
 
 ## The terms
 
-### 6T9-1-1 Universal Hierarchy, Held in Routines, Within the Body
+### 6T9-1-1 Universal Hierarchy, Held in Routines and the Body
 
 ![6T9-1-1](figures/system6/6T9-1-1.svg)
 
 `((((((1)2)3)4)5)6)`: 5T9-1 with Form(6) round everything.
 
+**6.** Behavioral Form(6) holds 5T9-1. In orbit 25, a chain of 7, three flips from its lowest term, 6T5-2-2. 1 of 720 histories leads to it.
+
 Host Idea(1) directs Conceptual Knowledge(2), which directs Somatic Knowledge(3), which directs Emotional Knowledge(4), which directs Routines(5), which directs Behavioral Form(6).
 
-### 6T8-1-1 Balanced Response, Held in Routines, Within the Body
+### 6T8-1-1 Balanced Response, Held in Routines and the Body
 
 ![6T8-1-1](figures/system6/6T8-1-1.svg)
 
 `(((((4)3)(1)2)5)6)`: 5T8-1 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T8-1. In orbit 30, a spider with legs 3, 2, 1, three flips from its lowest term, 6T5-3-2. 3 of 720 histories lead to it.
 
 Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)). All of this is within Routines(5), within Behavioral Form(6).
 
@@ -143,11 +147,13 @@ Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
-### 6T7-1-1 Quantized Memory, Held in Routines, Within the Body
+### 6T7-1-1 Quantized Memory, Held in Routines and the Body
 
 ![6T7-1-1](figures/system6/6T7-1-1.svg)
 
 `(((((3)(4)2)1)5)6)`: 5T7-1 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T7-1. In orbit 35, a spider with legs 4, 1, 1, three flips from its lowest term, 6T4-2-2. 1 of 720 histories leads to it.
 
 Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. All of this is within Host Idea(1), within Routines(5), within Behavioral Form(6).
 
@@ -156,11 +162,13 @@ Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional
 
 In the regenerative mode (1) and (2) change places.
 
-### 6T6-1-1 Corporeal Body, Held in Routines, Within the Body
+### 6T6-1-1 Corporeal Body, Held in Routines and the Body
 
 ![6T6-1-1](figures/system6/6T6-1-1.svg)
 
 `((((1)(2)(3)4)5)6)`: 5T6-1 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T6-1. In orbit 40, a spider with legs 3, 1, 1, 1, three flips from its lowest term, 6T5-3-3. 1 of 720 histories leads to it.
 
 Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) are mutually closed, and linked in pairs both ways. All of this is within Routines(5), within Behavioral Form(6).
 
@@ -168,11 +176,13 @@ Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic
 - **P2** 2 -> 4 -> 5 -> 6 -> D: what is conceived, through emotion, then routines, then the body's form, projects outward on its own.
 - **P3** 3 -> 4 -> 5 -> 6 -> D: what the body senses, through emotion, then routines, then the body's form, projects outward on its own.
 
-### 6T5-1-1 Physical Action, Held in Routines, Within the Body
+### 6T5-1-1 Physical Action, Held in Routines and the Body
 
 ![6T5-1-1](figures/system6/6T5-1-1.svg)
 
 `(((((1)2)3)(4)5)6)`: 5T5-1 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T5-1. In orbit 30, a spider with legs 3, 2, 1, two flips from its lowest term, 6T5-3-2. 4 of 720 histories lead to it.
 
 Within Routines(5), Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Emotional Knowledge(4). All of this is within Behavioral Form(6).
 
@@ -183,11 +193,13 @@ Within Routines(5), Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holdi
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
-### 6T4-1-1 Organized Input, Held in Routines, Within the Body
+### 6T4-1-1 Organized Input, Held in Routines and the Body
 
 ![6T4-1-1](figures/system6/6T4-1-1.svg)
 
 `((((1)(2)3)(4)5)6)`: 5T4-1 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T4-1. In orbit 42, a caterpillar with leaves 2, 1, 1, two flips from its lowest term, 6T4-3-2. 4 of 720 histories lead to it.
 
 Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Routines(5), Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4). All of this is within Behavioral Form(6).
 
@@ -200,11 +212,13 @@ Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
-### 6T3-1-1 Idea Transference, Held in Routines, Within the Body
+### 6T3-1-1 Idea Transference, Held in Routines and the Body
 
 ![6T3-1-1](figures/system6/6T3-1-1.svg)
 
 `((((1)2)((4)3)5)6)`: 5T3-1 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T3-1. In orbit 27, a spider with legs 2, 2, 2, two flips from its lowest term, 6T3-3-2. 3 of 720 histories lead to it.
 
 Within Routines(5), Conceptual Knowledge(2) (holding Host Idea(1)) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)), and the two are partly coalesced. All of this is within Behavioral Form(6).
 
@@ -216,11 +230,13 @@ Within Routines(5), Conceptual Knowledge(2) (holding Host Idea(1)) faces Somatic
 - **P1** 4 -> 3 -> 5 -> 6 -> D: felt need, through the sense of the body, then routines, then the body's form, projects outward on its own.
 - **P2** 1 -> 2 -> 5 -> 6 -> D: the Host person, through concepts, then routines, then the body's form, projects outward on its own.
 
-### 6T2-1-1 Idea Creation, Held in Routines, Within the Body
+### 6T2-1-1 Idea Creation, Held in Routines and the Body
 
 ![6T2-1-1](figures/system6/6T2-1-1.svg)
 
 `((((4)3)(1)(2)5)6)`: 5T2-1 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T2-1. In orbit 36, a spider with legs 2, 2, 1, 1, two flips from its lowest term, 6T3-3-3. 6 of 720 histories lead to it.
 
 Within Routines(5), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) (holding Emotional Knowledge(4)) are mutually closed, and linked in pairs both ways. All of this is within Behavioral Form(6).
 
@@ -231,11 +247,13 @@ Within Routines(5), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
-### 6T1-1-1 Perception of Need, Held in Routines, Within the Body
+### 6T1-1-1 Perception of Need, Held in Routines and the Body
 
 ![6T1-1-1](figures/system6/6T1-1-1.svg)
 
 `(((1)(2)(3)(4)5)6)`: 5T1-1 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T1-1. In orbit 48, a spider with legs 2, 1, 1, 1, 1, two flips from its lowest term, 6T1-3-2. 1 of 720 histories leads to it.
 
 Within Routines(5), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Routines(5), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Conceptual Knowledge(2) lines up with Somatic Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Emotional Knowledge(4) on the objective side. All of this is within Behavioral Form(6).
 
@@ -251,6 +269,8 @@ In the regenerative mode (1) and (2) change places.
 ![6T1-2-1](figures/system6/6T1-2-1.svg)
 
 `(((5)4)(1)(2)(3)6)`: 5T1-2 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T1-2. In orbit 48, a spider with legs 2, 1, 1, 1, 1, one flip from its lowest term, 6T1-3-2. 10 of 720 histories lead to it.
 
 Within Behavioral Form(6), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(6), Somatic Knowledge(3) faces Emotional Knowledge(4) (holding Routines(5)).
 
@@ -269,6 +289,8 @@ A virtual image stands between Somatic Knowledge(3) and Routines(5), beside Emot
 ![6T4-2-1](figures/system6/6T4-2-1.svg)
 
 `(((1)(2)3)((5)4)6)`: 5T4-2 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T4-2. In orbit 42, a caterpillar with leaves 2, 1, 1, one flip from its lowest term, 6T4-3-2. 10 of 720 histories lead to it.
 
 Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(6), Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4) (holding Routines(5)), and the two are partly coalesced.
 
@@ -291,6 +313,8 @@ In the regenerative mode (1) and (2) change places, so R8 completes in Conceptua
 
 `((((1)2)3)((5)4)6)`: 5T5-2 with Form(6) round everything.
 
+**6.** Behavioral Form(6) holds 5T5-2. In orbit 30, a spider with legs 3, 2, 1, one flip from its lowest term, 6T5-3-2. 10 of 720 histories lead to it.
+
 Within Behavioral Form(6), Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Emotional Knowledge(4) (holding Routines(5)).
 
 - **R1** 5 -> 4 -> 3 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, becomes the Host's idea.
@@ -305,6 +329,8 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conceptua
 ![6T1-3-1](figures/system6/6T1-3-1.svg)
 
 `((1)(2)(3)(4)(5)6)`: 5T1-3 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T1-3. In orbit 64, a star of 6, one flip from its lowest term, 6T1-3-3. 1 of 720 histories leads to it.
 
 Within Behavioral Form(6), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(6), Somatic Knowledge(3), Emotional Knowledge(4) and Routines(5) are mutually closed, and linked in pairs both ways.
 
@@ -328,6 +354,8 @@ Host Idea(1) and Conceptual Knowledge(2), as one, relate from within each of the
 
 `(((1)2)((4)3)(5)6)`: 5T3-3 with Form(6) round everything.
 
+**6.** Behavioral Form(6) holds 5T3-3. In orbit 36, a spider with legs 2, 2, 1, 1, one flip from its lowest term, 6T3-3-3. 15 of 720 histories lead to it.
+
 Within Behavioral Form(6), Conceptual Knowledge(2) (holding Host Idea(1)), Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Routines(5) are mutually closed, and linked in pairs both ways.
 
 - **R1** 4 -> 3 -> 2 -> 1: felt need, through the sense of the body, then concepts, becomes the Host's idea.
@@ -341,6 +369,8 @@ Within Behavioral Form(6), Conceptual Knowledge(2) (holding Host Idea(1)), Somat
 ![6T4-3-1](figures/system6/6T4-3-1.svg)
 
 `(((1)(2)3)(4)(5)6)`: 5T4-3 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T4-3. In orbit 56, a double star with leaves 3, 2, one flip from its lowest term, 6T4-3-3. 10 of 720 histories lead to it.
 
 Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(6), Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)), Emotional Knowledge(4) and Routines(5) are mutually closed, and linked in pairs both ways.
 
@@ -359,6 +389,8 @@ A virtual image may stand between Somatic Knowledge(3), which holds the pair, an
 
 `((((1)2)3)(4)(5)6)`: 5T5-3 with Form(6) round everything.
 
+**6.** Behavioral Form(6) holds 5T5-3. In orbit 40, a spider with legs 3, 1, 1, 1, one flip from its lowest term, 6T5-3-3. 10 of 720 histories lead to it.
+
 Within Behavioral Form(6), Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))), Emotional Knowledge(4) and Routines(5) are mutually closed, and linked in pairs both ways.
 
 - **R1** 1 -> 2 -> 3 -> 5: the Host person, through concepts, then the sense of the body, is directed to a routine.
@@ -373,6 +405,8 @@ In the regenerative mode (1) and (2) change places.
 ![6T6-3-1](figures/system6/6T6-3-1.svg)
 
 `(((1)(2)(3)4)(5)6)`: 5T6-3 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T6-3. In orbit 56, a double star with leaves 3, 2, two flips from its lowest term, 6T4-3-3. 5 of 720 histories lead to it.
 
 Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Behavioral Form(6), Emotional Knowledge(4) (holding Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3)) faces Routines(5).
 
@@ -391,6 +425,8 @@ Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic
 
 `((((3)(4)2)1)(5)6)`: 5T7-3 with Form(6) round everything.
 
+**6.** Behavioral Form(6) holds 5T7-3. In orbit 49, a caterpillar with leaves 2, 0, 2, two flips from its lowest term, 6T4-2-4. 5 of 720 histories lead to it.
+
 Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Within Behavioral Form(6), Host Idea(1) (holding Conceptual Knowledge(2) (holding Somatic Knowledge(3) and Emotional Knowledge(4))) faces Routines(5).
 
 - **R1** 5 -> 1 -> 2 -> 3: the patterned routine, through the Host's idea, then concepts, is bodily sensed.
@@ -407,6 +443,8 @@ In the regenerative mode (1) and (2) change places.
 ![6T8-3-1](figures/system6/6T8-3-1.svg)
 
 `((((4)3)(1)2)(5)6)`: 5T8-3 with Form(6) round everything.
+
+**6.** Behavioral Form(6) holds 5T8-3. In orbit 42, a caterpillar with leaves 2, 1, 1, two flips from its lowest term, 6T4-3-2. 15 of 720 histories lead to it.
 
 Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)). Within Behavioral Form(6), Conceptual Knowledge(2) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Host Idea(1)) faces Routines(5).
 
@@ -427,6 +465,8 @@ In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Con
 
 `(((((1)2)3)4)(5)6)`: 5T9-3 with Form(6) round everything.
 
+**6.** Behavioral Form(6) holds 5T9-3. In orbit 35, a spider with legs 4, 1, 1, two flips from its lowest term, 6T4-2-2. 5 of 720 histories lead to it.
+
 Within Behavioral Form(6), Emotional Knowledge(4) (holding Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1)))) faces Routines(5).
 
 - **R1** 5 -> 4 -> 3 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, becomes the Host's idea.
@@ -434,11 +474,13 @@ Within Behavioral Form(6), Emotional Knowledge(4) (holding Somatic Knowledge(3) 
 - **P1** 5 -> 6 -> D: the patterned routine, through the body's form, projects outward on its own.
 - **P2** 1 -> 2 -> 3 -> 4 -> 6 -> D: the Host person, through concepts, then the sense of the body, then emotion, then the body's form, projects outward on its own.
 
-### 6T4-2-2 Organized Input, Drawing on Routines, Routines Filled by Form
+### 6T4-2-2 Organized Input, Drawing on Routines Round Form
 
 ![6T4-2-2](figures/system6/6T4-2-2.svg)
 
 `(((6)5)4)((1)(2)3)`: 5T4-2 with Form(6) inside Routines(5).
+
+**3 + 3.** Somatic Knowledge(3) holds two centres side by side; Emotional Knowledge(4) holds one centre inside another. In orbit 35, a spider with legs 4, 1, 1, of which it is the lowest term. 20 of 720 histories lead to it.
 
 Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4) (holding Routines(5) (holding Behavioral Form(6))).
 
@@ -448,11 +490,13 @@ Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
-### 6T5-2-2 Physical Action, Drawing on Routines, Routines Filled by Form
+### 6T5-2-2 Physical Action, Drawing on Routines Round Form
 
 ![6T5-2-2](figures/system6/6T5-2-2.svg)
 
 `(((1)2)3)(((6)5)4)`: 5T5-2 with Form(6) inside Routines(5).
+
+**3 + 3.** Somatic Knowledge(3) and Emotional Knowledge(4) each hold one centre inside another. In orbit 25, a chain of 7, of which it is the lowest term. 10 of 720 histories lead to it.
 
 Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Emotional Knowledge(4) (holding Routines(5) (holding Behavioral Form(6))), and the two are partly coalesced.
 
@@ -464,11 +508,13 @@ Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) fa
 
 In the regenerative mode (1) and (2) change places, so R6 completes in Conceptual Knowledge(2) instead.
 
-### 6T1-3-2 Perception of Need, Facing Routines, Routines Filled by Form
+### 6T1-3-2 Perception of Need, Facing Routines Round Form
 
 ![6T1-3-2](figures/system6/6T1-3-2.svg)
 
 `((6)5)(1)(2)(3)(4)`: 5T1-3 with Form(6) inside Routines(5).
+
+**2 + 1 + 1 + 1 + 1.** Routines(5) holds one centre; Host Idea(1), Conceptual Knowledge(2), Somatic Knowledge(3) and Emotional Knowledge(4) stand alone. In orbit 48, a spider with legs 2, 1, 1, 1, 1, of which it is the lowest term. 15 of 720 histories lead to it.
 
 Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Somatic Knowledge(3), Emotional Knowledge(4) and Routines(5) (holding Behavioral Form(6)) are mutually closed, and linked in pairs both ways.
 
@@ -482,11 +528,13 @@ Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one ins
 
 Host Idea(1) and Conceptual Knowledge(2), as one, relate from within each of the three closed centres. A virtual image stands between each two of them: Somatic Knowledge(3) and Emotional Knowledge(4); Somatic Knowledge(3) and Routines(5); Emotional Knowledge(4) and Routines(5). In the regenerative mode (1) and (2) change places.
 
-### 6T3-3-2 Idea Transference, Facing Routines, Routines Filled by Form
+### 6T3-3-2 Idea Transference, Facing Routines Round Form
 
 ![6T3-3-2](figures/system6/6T3-3-2.svg)
 
 `((1)2)((4)3)((6)5)`: 5T3-3 with Form(6) inside Routines(5).
+
+**2 + 2 + 2.** Conceptual Knowledge(2), Somatic Knowledge(3) and Routines(5) each hold one centre. In orbit 27, a spider with legs 2, 2, 2, of which it is the lowest term. 15 of 720 histories lead to it.
 
 Conceptual Knowledge(2) (holding Host Idea(1)), Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Routines(5) (holding Behavioral Form(6)) are mutually closed, and linked in pairs both ways.
 
@@ -497,11 +545,13 @@ Conceptual Knowledge(2) (holding Host Idea(1)), Somatic Knowledge(3) (holding Em
 - **R5** 4 -> 3 -> 2 -> 1: felt need, through the sense of the body, then concepts, becomes the Host's idea.
 - **R6** 4 -> 3 -> 5 -> 6: felt need, through the sense of the body, then routines, is directed toward behaviour.
 
-### 6T4-3-2 Organized Input, Facing Routines, Routines Filled by Form
+### 6T4-3-2 Organized Input, Facing Routines Round Form
 
 ![6T4-3-2](figures/system6/6T4-3-2.svg)
 
 `((1)(2)3)((6)5)(4)`: 5T4-3 with Form(6) inside Routines(5).
+
+**3 + 2 + 1.** Somatic Knowledge(3) holds two centres side by side; Routines(5) holds one centre; Emotional Knowledge(4) stands alone. In orbit 42, a caterpillar with leaves 2, 1, 1, of which it is the lowest term. 60 of 720 histories lead to it.
 
 Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)), Emotional Knowledge(4) and Routines(5) (holding Behavioral Form(6)) are mutually closed, and linked in pairs both ways.
 
@@ -511,11 +561,13 @@ Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge
 
 A virtual image may stand between Somatic Knowledge(3), which holds the pair, and Emotional Knowledge(4) with Routines(5). In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
-### 6T5-3-2 Physical Action, Facing Routines, Routines Filled by Form
+### 6T5-3-2 Physical Action, Facing Routines Round Form
 
 ![6T5-3-2](figures/system6/6T5-3-2.svg)
 
 `(((1)2)3)((6)5)(4)`: 5T5-3 with Form(6) inside Routines(5).
+
+**3 + 2 + 1.** Somatic Knowledge(3) holds one centre inside another; Routines(5) holds one centre; Emotional Knowledge(4) stands alone. In orbit 30, a spider with legs 3, 2, 1, of which it is the lowest term. 60 of 720 histories lead to it.
 
 Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))), Emotional Knowledge(4) and Routines(5) (holding Behavioral Form(6)) are mutually closed, and linked in pairs both ways.
 
@@ -524,11 +576,13 @@ Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))), E
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
-### 6T6-3-2 Corporeal Body, Facing Routines, Routines Filled by Form
+### 6T6-3-2 Corporeal Body, Facing Routines Round Form
 
 ![6T6-3-2](figures/system6/6T6-3-2.svg)
 
 `((1)(2)(3)4)((6)5)`: 5T6-3 with Form(6) inside Routines(5).
+
+**4 + 2.** Emotional Knowledge(4) holds S3-4, Consequence; Routines(5) holds one centre. In orbit 40, a spider with legs 3, 1, 1, 1, one flip from its lowest term, 6T5-3-3. 15 of 720 histories lead to it.
 
 Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) are mutually closed, and linked in pairs both ways. Emotional Knowledge(4) (holding Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3)) faces Routines(5) (holding Behavioral Form(6)), and the two are partly coalesced.
 
@@ -542,11 +596,13 @@ Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic
 - **R9** 1 -> 4 -> 5 -> 6: the Host person, through emotion, then routines, is directed toward behaviour.
 - **R10** 6 -> 5 -> 4 -> 1: the body's physical capacity, through routines, then emotion, becomes the Host's idea.
 
-### 6T7-3-2 Quantized Memory, Facing Routines, Routines Filled by Form
+### 6T7-3-2 Quantized Memory, Facing Routines Round Form
 
 ![6T7-3-2](figures/system6/6T7-3-2.svg)
 
 `(((3)(4)2)1)((6)5)`: 5T7-3 with Form(6) inside Routines(5).
+
+**4 + 2.** Host Idea(1) holds S3-3, Goal; Routines(5) holds one centre. In orbit 35, a spider with legs 4, 1, 1, one flip from its lowest term, 6T4-2-2. 15 of 720 histories lead to it.
 
 Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Host Idea(1) (holding Conceptual Knowledge(2) (holding Somatic Knowledge(3) and Emotional Knowledge(4))) faces Routines(5) (holding Behavioral Form(6)).
 
@@ -556,11 +612,13 @@ Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional
 
 In the regenerative mode (1) and (2) change places.
 
-### 6T8-3-2 Balanced Response, Facing Routines, Routines Filled by Form
+### 6T8-3-2 Balanced Response, Facing Routines Round Form
 
 ![6T8-3-2](figures/system6/6T8-3-2.svg)
 
 `(((4)3)(1)2)((6)5)`: 5T8-3 with Form(6) inside Routines(5).
+
+**4 + 2.** Conceptual Knowledge(2) holds S3-2, Means; Routines(5) holds one centre. In orbit 30, a spider with legs 3, 2, 1, one flip from its lowest term, 6T5-3-2. 45 of 720 histories lead to it.
 
 Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)). Conceptual Knowledge(2) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Host Idea(1)) faces Routines(5) (holding Behavioral Form(6)).
 
@@ -572,11 +630,13 @@ Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding
 
 In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Conceptual Knowledge(2) instead.
 
-### 6T9-3-2 Universal Hierarchy, Facing Routines, Routines Filled by Form
+### 6T9-3-2 Universal Hierarchy, Facing Routines Round Form
 
 ![6T9-3-2](figures/system6/6T9-3-2.svg)
 
 `((((1)2)3)4)((6)5)`: 5T9-3 with Form(6) inside Routines(5).
+
+**4 + 2.** Emotional Knowledge(4) holds S3-1, Discretion; Routines(5) holds one centre. In orbit 25, a chain of 7, one flip from its lowest term, 6T5-2-2. 15 of 720 histories lead to it.
 
 Emotional Knowledge(4) (holding Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1)))) faces Routines(5) (holding Behavioral Form(6)).
 
@@ -589,6 +649,8 @@ Emotional Knowledge(4) (holding Somatic Knowledge(3) (holding Conceptual Knowled
 
 `(((((1)2)3)4)5)(6)`: 5T9-1 with Form(6) apart.
 
+**5 + 1.** Routines(5) holds T9, Universal Hierarchy; Behavioral Form(6) stands alone. In orbit 25, a chain of 7, two flips from its lowest term, 6T5-2-2. 6 of 720 histories lead to it.
+
 Routines(5) (holding Emotional Knowledge(4) (holding Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))))) faces Behavioral Form(6).
 
 - **R1** 6 -> 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then the sense of the body, then concepts, becomes the Host's idea.
@@ -599,6 +661,8 @@ Routines(5) (holding Emotional Knowledge(4) (holding Somatic Knowledge(3) (holdi
 ![6T8-1-3](figures/system6/6T8-1-3.svg)
 
 `((((4)3)(1)2)5)(6)`: 5T8-1 with Form(6) apart.
+
+**5 + 1.** Routines(5) holds T8, Balanced Response; Behavioral Form(6) stands alone. In orbit 30, a spider with legs 3, 2, 1, two flips from its lowest term, 6T5-3-2. 18 of 720 histories lead to it.
 
 Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)). Routines(5) (holding Conceptual Knowledge(2) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Host Idea(1))) faces Behavioral Form(6).
 
@@ -616,6 +680,8 @@ In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Con
 
 `((((3)(4)2)1)5)(6)`: 5T7-1 with Form(6) apart.
 
+**5 + 1.** Routines(5) holds T7, Quantized Memory; Behavioral Form(6) stands alone. In orbit 35, a spider with legs 4, 1, 1, two flips from its lowest term, 6T4-2-2. 6 of 720 histories lead to it.
+
 Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Routines(5) (holding Host Idea(1) (holding Conceptual Knowledge(2) (holding Somatic Knowledge(3) and Emotional Knowledge(4)))) faces Behavioral Form(6).
 
 - **R1** 6 -> 5 -> 1 -> 2 -> 3: the body's physical capacity, through routines, then the Host's idea, then concepts, is bodily sensed.
@@ -630,6 +696,8 @@ In the regenerative mode (1) and (2) change places.
 
 `(((1)(2)(3)4)5)(6)`: 5T6-1 with Form(6) apart.
 
+**5 + 1.** Routines(5) holds T6, Corporeal Body; Behavioral Form(6) stands alone. In orbit 40, a spider with legs 3, 1, 1, 1, two flips from its lowest term, 6T5-3-3. 6 of 720 histories lead to it.
+
 Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) are mutually closed, and linked in pairs both ways. Routines(5) (holding Emotional Knowledge(4) (holding Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3))) faces Behavioral Form(6).
 
 - **R1** 6 -> 5 -> 4 -> 1: the body's physical capacity, through routines, then emotion, becomes the Host's idea.
@@ -642,6 +710,8 @@ Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic
 ![6T5-1-3](figures/system6/6T5-1-3.svg)
 
 `((((1)2)3)(4)5)(6)`: 5T5-1 with Form(6) apart.
+
+**5 + 1.** Routines(5) holds T5, Physical Action; Behavioral Form(6) stands alone. In orbit 30, a spider with legs 3, 2, 1, one flip from its lowest term, 6T5-3-2. 24 of 720 histories lead to it.
 
 Within Routines(5), Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Emotional Knowledge(4). Routines(5) (holding Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) and Emotional Knowledge(4)) faces Behavioral Form(6).
 
@@ -658,6 +728,8 @@ In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Con
 ![6T4-1-3](figures/system6/6T4-1-3.svg)
 
 `(((1)(2)3)(4)5)(6)`: 5T4-1 with Form(6) apart.
+
+**5 + 1.** Routines(5) holds T4, Organized Input; Behavioral Form(6) stands alone. In orbit 42, a caterpillar with leaves 2, 1, 1, one flip from its lowest term, 6T4-3-2. 24 of 720 histories lead to it.
 
 Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Routines(5), Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4). Routines(5) (holding Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) and Emotional Knowledge(4)) faces Behavioral Form(6).
 
@@ -677,6 +749,8 @@ In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Con
 
 `(((1)2)((4)3)5)(6)`: 5T3-1 with Form(6) apart.
 
+**5 + 1.** Routines(5) holds T3, Idea Transference; Behavioral Form(6) stands alone. In orbit 27, a spider with legs 2, 2, 2, one flip from its lowest term, 6T3-3-2. 18 of 720 histories lead to it.
+
 Within Routines(5), Conceptual Knowledge(2) (holding Host Idea(1)) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)), and the two are partly coalesced. Routines(5) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Conceptual Knowledge(2) (holding Host Idea(1))) faces Behavioral Form(6).
 
 - **R1, R2** 3 <-> 2: Somatic Knowledge(3) and Conceptual Knowledge(2) balance each other where they join. No direction is drawn.
@@ -694,6 +768,8 @@ Within Routines(5), Conceptual Knowledge(2) (holding Host Idea(1)) faces Somatic
 
 `(((4)3)(1)(2)5)(6)`: 5T2-1 with Form(6) apart.
 
+**5 + 1.** Routines(5) holds T2, Idea Creation; Behavioral Form(6) stands alone. In orbit 36, a spider with legs 2, 2, 1, 1, one flip from its lowest term, 6T3-3-3. 36 of 720 histories lead to it.
+
 Within Routines(5), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) (holding Emotional Knowledge(4)) are mutually closed, and linked in pairs both ways. Routines(5) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)), Host Idea(1) and Conceptual Knowledge(2)) faces Behavioral Form(6).
 
 - **R1** 4 -> 3 -> 1: felt need, through the sense of the body, becomes the Host's idea.
@@ -710,6 +786,8 @@ In the regenerative mode (1) and (2) change places, so R1 and R2 complete in Con
 
 `((1)(2)(3)(4)5)(6)`: 5T1-1 with Form(6) apart.
 
+**5 + 1.** Routines(5) holds T1, Perception of Need; Behavioral Form(6) stands alone. In orbit 48, a spider with legs 2, 1, 1, 1, 1, one flip from its lowest term, 6T1-3-2. 6 of 720 histories lead to it.
+
 Within Routines(5), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Routines(5), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Routines(5) (holding Host Idea(1), Conceptual Knowledge(2), Somatic Knowledge(3) and Emotional Knowledge(4)) faces Behavioral Form(6). Conceptual Knowledge(2) lines up with Somatic Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Emotional Knowledge(4) on the objective side.
 
 - **R1** 6 -> 5 -> 1: the body's physical capacity, through routines, becomes the Host's idea.
@@ -720,21 +798,25 @@ Within Routines(5), Host Idea(1) is coalesced with Conceptual Knowledge(2), so t
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
-### 6T1-3-3 Perception of Need, Facing Routines, Answered by Form
+### 6T1-3-3 Perception of Need, Facing Routines and Form
 
 ![6T1-3-3](figures/system6/6T1-3-3.svg)
 
 `(1)(2)(3)(4)(5)(6)`: 5T1-3 with Form(6) apart.
 
+**1 + 1 + 1 + 1 + 1 + 1.** Host Idea(1), Conceptual Knowledge(2), Somatic Knowledge(3), Emotional Knowledge(4), Routines(5) and Behavioral Form(6) stand alone. In orbit 64, a star of 6, of which it is the lowest term. 1 of 720 histories leads to it.
+
 Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) are mutually closed, and linked in pairs both ways. Emotional Knowledge(4), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
 
 In the regenerative mode (1) and (2) change places.
 
-### 6T3-3-3 Idea Transference, Facing Routines, Answered by Form
+### 6T3-3-3 Idea Transference, Facing Routines and Form
 
 ![6T3-3-3](figures/system6/6T3-3-3.svg)
 
 `((1)2)((4)3)(5)(6)`: 5T3-3 with Form(6) apart.
+
+**2 + 2 + 1 + 1.** Conceptual Knowledge(2) and Somatic Knowledge(3) each hold one centre; Routines(5) and Behavioral Form(6) stand alone. In orbit 36, a spider with legs 2, 2, 1, 1, of which it is the lowest term. 45 of 720 histories lead to it.
 
 Conceptual Knowledge(2) (holding Host Idea(1)) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)), and the two are partly coalesced. Routines(5) is coalesced with Behavioral Form(6), so the two share one inside and one outside.
 
@@ -747,11 +829,13 @@ Conceptual Knowledge(2) (holding Host Idea(1)) faces Somatic Knowledge(3) (holdi
 
 A virtual image stands between Host Idea(1) and Emotional Knowledge(4).
 
-### 6T4-3-3 Organized Input, Facing Routines, Answered by Form
+### 6T4-3-3 Organized Input, Facing Routines and Form
 
 ![6T4-3-3](figures/system6/6T4-3-3.svg)
 
 `((1)(2)3)(4)(5)(6)`: 5T4-3 with Form(6) apart.
+
+**3 + 1 + 1 + 1.** Somatic Knowledge(3) holds two centres side by side; Emotional Knowledge(4), Routines(5) and Behavioral Form(6) stand alone. In orbit 56, a double star with leaves 3, 2, of which it is the lowest term. 20 of 720 histories lead to it.
 
 Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4). Routines(5) is coalesced with Behavioral Form(6), so the two share one inside and one outside.
 
@@ -762,11 +846,13 @@ Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge
 
 A virtual image stands between Emotional Knowledge(4) and Host Idea(1), beside Somatic Knowledge(3). In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
-### 6T5-3-3 Physical Action, Facing Routines, Answered by Form
+### 6T5-3-3 Physical Action, Facing Routines and Form
 
 ![6T5-3-3](figures/system6/6T5-3-3.svg)
 
 `(((1)2)3)(4)(5)(6)`: 5T5-3 with Form(6) apart.
+
+**3 + 1 + 1 + 1.** Somatic Knowledge(3) holds one centre inside another; Emotional Knowledge(4), Routines(5) and Behavioral Form(6) stand alone. In orbit 40, a spider with legs 3, 1, 1, 1, of which it is the lowest term. 20 of 720 histories lead to it.
 
 Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Emotional Knowledge(4). Routines(5) is coalesced with Behavioral Form(6), so the two share one inside and one outside.
 
@@ -776,11 +862,13 @@ Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) fa
 
 A virtual image stands between Emotional Knowledge(4) and Host Idea(1), beside Somatic Knowledge(3). In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
-### 6T6-3-3 Corporeal Body, Facing Routines, Answered by Form
+### 6T6-3-3 Corporeal Body, Facing Routines and Form
 
 ![6T6-3-3](figures/system6/6T6-3-3.svg)
 
 `((1)(2)(3)4)(5)(6)`: 5T6-3 with Form(6) apart.
+
+**4 + 1 + 1.** Emotional Knowledge(4) holds S3-4, Consequence; Routines(5) and Behavioral Form(6) stand alone. In orbit 56, a double star with leaves 3, 2, one flip from its lowest term, 6T4-3-3. 15 of 720 histories lead to it.
 
 Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3) are mutually closed, and linked in pairs both ways. Emotional Knowledge(4) (holding Host Idea(1), Conceptual Knowledge(2) and Somatic Knowledge(3)), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
 
@@ -788,11 +876,13 @@ Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic
 - **R2** 1 -> 4 -> 6: the Host person, through emotion, is directed toward behaviour.
 - **R3** 2 -> 4 -> 5: what is conceived, through emotion, is directed to a routine.
 
-### 6T7-3-3 Quantized Memory, Facing Routines, Answered by Form
+### 6T7-3-3 Quantized Memory, Facing Routines and Form
 
 ![6T7-3-3](figures/system6/6T7-3-3.svg)
 
 `(((3)(4)2)1)(5)(6)`: 5T7-3 with Form(6) apart.
+
+**4 + 1 + 1.** Host Idea(1) holds S3-3, Goal; Routines(5) and Behavioral Form(6) stand alone. In orbit 49, a caterpillar with leaves 2, 0, 2, one flip from its lowest term, 6T4-2-4. 15 of 720 histories lead to it.
 
 Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Host Idea(1) (holding Conceptual Knowledge(2) (holding Somatic Knowledge(3) and Emotional Knowledge(4))), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
 
@@ -801,11 +891,13 @@ Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional
 
 In the regenerative mode (1) and (2) change places.
 
-### 6T8-3-3 Balanced Response, Facing Routines, Answered by Form
+### 6T8-3-3 Balanced Response, Facing Routines and Form
 
 ![6T8-3-3](figures/system6/6T8-3-3.svg)
 
 `(((4)3)(1)2)(5)(6)`: 5T8-3 with Form(6) apart.
+
+**4 + 1 + 1.** Conceptual Knowledge(2) holds S3-2, Means; Routines(5) and Behavioral Form(6) stand alone. In orbit 42, a caterpillar with leaves 2, 1, 1, one flip from its lowest term, 6T4-3-2. 45 of 720 histories lead to it.
 
 Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)). Conceptual Knowledge(2) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Host Idea(1)), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
 
@@ -816,21 +908,25 @@ Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
 
-### 6T9-3-3 Universal Hierarchy, Facing Routines, Answered by Form
+### 6T9-3-3 Universal Hierarchy, Facing Routines and Form
 
 ![6T9-3-3](figures/system6/6T9-3-3.svg)
 
 `((((1)2)3)4)(5)(6)`: 5T9-3 with Form(6) apart.
 
+**4 + 1 + 1.** Emotional Knowledge(4) holds S3-1, Discretion; Routines(5) and Behavioral Form(6) stand alone. In orbit 35, a spider with legs 4, 1, 1, one flip from its lowest term, 6T4-2-2. 15 of 720 histories lead to it.
+
 Emotional Knowledge(4) (holding Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1)))), Routines(5) and Behavioral Form(6) are mutually closed, and linked in pairs both ways.
 
 - **R1** 1 -> 2 -> 3 -> 4 -> 6: the Host person, through concepts, then the sense of the body, then emotion, is directed toward behaviour.
 
-### 6T4-2-4 Organized Input, Drawing on Routines, Routines and Form Side by Side
+### 6T4-2-4 Organized Input, Drawing on Routines and Form
 
 ![6T4-2-4](figures/system6/6T4-2-4.svg)
 
 `((1)(2)3)((5)(6)4)`: 5T4-2 with Form(6) beside Routines(5).
+
+**3 + 3.** Somatic Knowledge(3) and Emotional Knowledge(4) each hold two centres side by side. In orbit 49, a caterpillar with leaves 2, 0, 2, of which it is the lowest term. 10 of 720 histories lead to it.
 
 Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Within Emotional Knowledge(4), Routines(5) is coalesced with Behavioral Form(6), so the two share one inside and one outside. Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4) (holding Routines(5) and Behavioral Form(6)), and the two are partly coalesced.
 

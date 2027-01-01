@@ -55,7 +55,7 @@ class TestSystem9(unittest.TestCase):
     def test_every_term_has_a_name_of_its_own(self):
         self.assertEqual(len({title(e) for e in ENTRIES}), 719)
         self.assertEqual(title(TERMS_9['9T3-1-3-3-2-5']),
-                         'Idea Transference, Held in Thought, Facing the Senses, Facing Emotion, Drawing on Routines, Senses Filled by Form')
+                         'Idea Transference, Held in Thought, Facing the Senses, and Emotion Round Routines, Senses Round Form')
         self.assertEqual(title(TERMS_9['9T5-2-2-2-6-1']).split(', ')[-2:], ['Idea and Routines Side by Side', 'Within the Body'])
 
     def test_nine_in_one_space(self):

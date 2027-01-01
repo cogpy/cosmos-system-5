@@ -55,7 +55,7 @@ class TestTerms(unittest.TestCase):
         found = {g.number: CODES[matula(term(g.patterns))] for g in GROUPS if len(g.patterns) == 7}
         self.assertEqual({n: code for n, (code, _) in found.items()}, {
             6: '7T3-3-3-3', 7: '7T7-1-1-3', 14: '7T3-1-3-3', 22: '7T7-3-2-1', 27: '7T8-1-3-3', 31: '7T5-1-3-1', 33: '7T3-3-3-3'})
-        self.assertEqual(found[22][1], 'Quantized Memory, Facing Emotion, Drawing on Routines, Within the Body')
+        self.assertEqual(found[22][1], 'Quantized Memory, Facing Emotion Round Routines, Within the Body')
         self.assertEqual([len(shapes(GROUPS[n - 1].patterns)) for n in (6, 33)], [1, 1])      # the links allow no other
 
     def test_the_seven_with_eight_patterns(self):

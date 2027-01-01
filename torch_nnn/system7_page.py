@@ -8,6 +8,7 @@ from .algebra import kind
 from .faces import CODES, LETTERS, SYSTEM_3, Face, define, held, signature, smaller, ties, without
 from .flips import flips, terms
 from .interfaces import NAMES, Term, Words, matula, parse, relabel, write
+from .polygraph import lowest, partition, placed, plus
 from .system5_terms import FUNCTION, SYSTEM_4, TERMS_5
 from .system7_terms import ENTRIES, PLACE, Entry, carry_on, title
 
@@ -130,7 +131,7 @@ def describe(e: Entry, name: str, where: str) -> str:
     w = Words(e.term, 1, e.function)
     system = e.code.split('T')[0]
     lines = [f'### {e.code} {name}', '', f'![{e.code}](../figures/system{system}/{e.code}.svg)', '',
-             f'`{write(e.term)}`: {e.before} with Form({system}) {where}.', '', ' '.join(w.arrangement()), '']
+             f'`{write(e.term)}`: {e.before} with Form({system}) {where}.', '', placed(e.term), '', ' '.join(w.arrangement()), '']
     said = w.relations()
     lines += [f'- **{label}** {path}: {text}.' for label, path, text in said] + ([''] if said else [])
     end = ' '.join(w.notes())
@@ -163,7 +164,7 @@ def family_pages(entries: Sequence[Entry], name: Callable[[Entry], str], where: 
 def pages() -> Dict[str, str]:
     """Each page by its path in docs."""
     return {'SYSTEM7_TERMS.md': page(), **family_pages(
-        ENTRIES, title, PLACE, 'A name has four parts: the System 4 term, then where Emotional Knowledge(5), Routines(6) and Form(7) are.')}
+        ENTRIES, title, PLACE, 'A name is the System 4 term, then where Emotional Knowledge(5), Routines(6) and Form(7) are.')}
 
 
 def write_pages(docs: Path, found: Dict[str, str]) -> None:
@@ -181,13 +182,13 @@ def places(entries: Sequence[Entry], where: Dict[int, str], form: int) -> str:
 def table(entries: Sequence[Entry], system: int, extra: str = '', say: Callable[[int], str] = str) -> str:
     """One row a term. With extra, a last column of that name, filled by say from the Matula number."""
     letters = ' | '.join(LETTERS[:system])
-    out = [f'| Code | Family | Nesting | Kind | Matula | {letters} | System {system - 1} terms on its faces | One flip away |' + (f' {extra} |' if extra else ''),
-           '|---|---|---|---|---:|' + '---:|' * system + '---|---|' + ('---|' if extra else '')]
+    out = [f'| Code | Family | Nesting | Kind | Partition | Matula | Orbit | {letters} | System {system - 1} terms on its faces | One flip away |' + (f' {extra} |' if extra else ''),
+           '|---|---|---|---|---|---:|---:|' + '---:|' * system + '---|---|' + ('---|' if extra else '')]
     for e in entries:
         m = matula(e.term)
         near = [CODES[x] for x in dict.fromkeys(flips(m).values()) if x != m]
         counts = ' | '.join(map(str, signature(e.term)))
-        out.append(f"| **{e.code}** | {e.name} | `{write(e.term)}` | {kind(m)} | {m} | {counts} | {smaller(e.term)} | {', '.join(near)} |" + (f' {say(m)} |' if extra else ''))
+        out.append(f"| **{e.code}** | {e.name} | `{write(e.term)}` | {kind(m)} | {plus(partition(m))} | {m} | {lowest(m)} | {counts} | {smaller(e.term)} | {', '.join(near)} |" + (f' {say(m)} |' if extra else ''))
     return '\n'.join(out)
 
 

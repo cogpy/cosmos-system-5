@@ -120,7 +120,7 @@ def sums(n: int, most: int) -> int:
 def pages() -> Dict[str, str]:
     """Each page by its path in docs."""
     return {'SYSTEM8_TERMS.md': page(), **family_pages(
-        ENTRIES, title, PLACE, 'A name has five parts: the System 4 term, then where Somatic Knowledge(5), Emotional Knowledge(6), Routines(7) and Form(8) are.')}
+        ENTRIES, title, PLACE, 'A name is the System 4 term, then where Somatic Knowledge(5), Emotional Knowledge(6), Routines(7) and Form(8) are.')}
 
 
 def page() -> str:

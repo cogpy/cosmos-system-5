@@ -99,6 +99,8 @@ python3 -m torch_nnn.system5_terms --page > docs/SYSTEM5_TERMS.md
 
 `(((((1)2)3)4)5)`: System 4's Term 9, Universal Hierarchy, with Form(5) round everything. T9O in the draft. Nesting and drawing are Campbell's, title his too.
 
+**5.** Behavioral Form(5) holds T9, Universal Hierarchy. In orbit 15, a chain of 6, two flips from its lowest term, 5T5-2. 1 of 120 histories leads to it.
+
 Host Idea(1) directs Conscious Knowledge(2), which directs Emotional Knowledge(3), which directs Routines(4), which directs Behavioral Form(5).
 
 The one path, through all five and out to D, has no label, as in his drawing.
@@ -108,6 +110,8 @@ The one path, through all five and out to D, has no label, as in his drawing.
 ![5T8-1](figures/system5/5T8-1.svg)
 
 `((((4)3)(1)2)5)`: System 4's Term 8, Balanced Response, with Form(5) round everything. T8O in the draft. Nesting from the placing of (5), name proposed.
+
+**5.** Behavioral Form(5) holds T8, Balanced Response. In orbit 18, a spider with legs 2, 2, 1, two flips from its lowest term, 5T3-3. 3 of 120 histories lead to it.
 
 Within Conscious Knowledge(2), Host Idea(1) faces Emotional Knowledge(3) (holding Routines(4)). All of this is within Behavioral Form(5).
 
@@ -124,6 +128,8 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conscious
 
 `((((3)(4)2)1)5)`: System 4's Term 7, Quantized Memory, with Form(5) round everything. T7O in the draft. Nesting from the placing of (5), name proposed.
 
+**5.** Behavioral Form(5) holds T7, Quantized Memory. In orbit 20, a spider with legs 3, 1, 1, three flips from its lowest term, 5T5-3. 1 of 120 histories leads to it.
+
 Within Conscious Knowledge(2), Emotional Knowledge(3) is coalesced with Routines(4), so the two share one inside and one outside. All of this is within Host Idea(1), within Behavioral Form(5).
 
 - **P1** 3 -> 2 -> 1 -> 5 -> D: felt need, through conscious knowledge, then the Host's idea, then the body's form, projects outward on its own.
@@ -137,6 +143,8 @@ In the regenerative mode (1) and (2) change places.
 
 `(((1)(2)(3)4)5)`: System 4's Term 6, Corporeal Body, with Form(5) round everything. T6O in the draft. Nesting from the placing of (5), name proposed.
 
+**5.** Behavioral Form(5) holds T6, Corporeal Body. In orbit 24, a spider with legs 2, 1, 1, 1, two flips from its lowest term, 5T1-2. 1 of 120 histories leads to it.
+
 Within Routines(4), Host Idea(1), Conscious Knowledge(2) and Emotional Knowledge(3) are mutually closed, and linked in pairs both ways. All of this is within Behavioral Form(5).
 
 - **P1** 1 -> 4 -> 5 -> D: the Host person, through routines, then the body's form, projects outward on its own.
@@ -148,6 +156,8 @@ Within Routines(4), Host Idea(1), Conscious Knowledge(2) and Emotional Knowledge
 ![5T5-1](figures/system5/5T5-1.svg)
 
 `((((1)2)3)(4)5)`: System 4's Term 5, Physical Action, with Form(5) round everything. T5O in the draft. Nesting from the placing of (5), name proposed.
+
+**5.** Behavioral Form(5) holds T5, Physical Action. In orbit 20, a spider with legs 3, 1, 1, one flip from its lowest term, 5T5-3. 4 of 120 histories lead to it.
 
 Within Behavioral Form(5), Emotional Knowledge(3) (holding Conscious Knowledge(2) (holding Host Idea(1))) faces Routines(4).
 
@@ -163,6 +173,8 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conscious
 ![5T4-1](figures/system5/5T4-1.svg)
 
 `(((1)(2)3)(4)5)`: System 4's Term 4, Organized Input, with Form(5) round everything. T4O in the draft. Nesting from the placing of (5), name proposed.
+
+**5.** Behavioral Form(5) holds T4, Organized Input. In orbit 28, a double star with leaves 2, 2, one flip from its lowest term, 5T4-3. 4 of 120 histories lead to it.
 
 Within Emotional Knowledge(3), Host Idea(1) is coalesced with Conscious Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(5), Emotional Knowledge(3) (holding Host Idea(1) and Conscious Knowledge(2)) faces Routines(4).
 
@@ -181,6 +193,8 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conscious
 
 `(((1)2)((4)3)5)`: System 4's Term 3, Idea Transference, with Form(5) round everything. T3O in the draft. Nesting from the placing of (5), name proposed.
 
+**5.** Behavioral Form(5) holds T3, Idea Transference. In orbit 18, a spider with legs 2, 2, 1, one flip from its lowest term, 5T3-3. 3 of 120 histories lead to it.
+
 Within Behavioral Form(5), Conscious Knowledge(2) (holding Host Idea(1)) faces Emotional Knowledge(3) (holding Routines(4)), and the two are partly coalesced.
 
 - **R1, R2** 3 <-> 2: Emotional Knowledge(3) and Conscious Knowledge(2) balance each other where they join. No direction is drawn.
@@ -197,6 +211,8 @@ Within Behavioral Form(5), Conscious Knowledge(2) (holding Host Idea(1)) faces E
 
 `(((4)3)(1)(2)5)`: System 4's Term 2, Idea Creation, with Form(5) round everything. T2O in the draft. Nesting from the placing of (5), name proposed.
 
+**5.** Behavioral Form(5) holds T2, Idea Creation. In orbit 24, a spider with legs 2, 1, 1, 1, one flip from its lowest term, 5T1-2. 6 of 120 histories lead to it.
+
 Within Behavioral Form(5), Host Idea(1), Conscious Knowledge(2) and Emotional Knowledge(3) (holding Routines(4)) are mutually closed, and linked in pairs both ways.
 
 - **R1** 4 -> 3 -> 1: the patterned routine, through emotion, becomes the Host's idea.
@@ -211,6 +227,8 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conscious
 ![5T1-1](figures/system5/5T1-1.svg)
 
 `((1)(2)(3)(4)5)`: System 4's Term 1, Perception of Need, with Form(5) round everything. T1O in the draft. Nesting and drawing are Campbell's, title his too.
+
+**5.** Behavioral Form(5) holds T1, Perception of Need. In orbit 32, a star of 5, one flip from its lowest term, 5T1-3. 1 of 120 histories leads to it.
 
 Within Behavioral Form(5), Host Idea(1) is coalesced with Conscious Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(5), Emotional Knowledge(3) is coalesced with Routines(4), so the two share one inside and one outside. Conscious Knowledge(2) lines up with Emotional Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Routines(4) on the objective side.
 
@@ -227,6 +245,8 @@ In the regenerative mode (1) and (2) change places. Campbell letters the four ar
 
 `((5)4)(1)(2)(3)`: System 4's Term 1, Perception of Need, with Form(5) inside Routines(4). T2S in the draft. Nesting and drawing are Campbell's, title his too.
 
+**2 + 1 + 1 + 1.** Routines(4) holds one centre; Host Idea(1), Conscious Knowledge(2) and Emotional Knowledge(3) stand alone. In orbit 24, a spider with legs 2, 1, 1, 1, of which it is the lowest term. 10 of 120 histories lead to it.
+
 Host Idea(1) is coalesced with Conscious Knowledge(2), so the two share one inside and one outside. Emotional Knowledge(3) faces Routines(4) (holding Behavioral Form(5)).
 
 - **R1** 5 -> 4 -> 3: the body's physical capacity, through routines, is emotionally known.
@@ -240,6 +260,8 @@ A virtual image stands between Emotional Knowledge(3) and Behavioral Form(5), be
 ![5T4-2](figures/system5/5T4-2.svg)
 
 `((1)(2)3)((5)4)`: System 4's Term 4, Organized Input, with Form(5) inside Routines(4). T0S in the draft. Nesting from the placing of (5), first part of the name from the draft.
+
+**3 + 2.** Emotional Knowledge(3) holds two centres side by side; Routines(4) holds one centre. In orbit 20, a spider with legs 3, 1, 1, one flip from its lowest term, 5T5-3. 10 of 120 histories lead to it.
 
 Within Emotional Knowledge(3), Host Idea(1) is coalesced with Conscious Knowledge(2), so the two share one inside and one outside. Emotional Knowledge(3) (holding Host Idea(1) and Conscious Knowledge(2)) faces Routines(4) (holding Behavioral Form(5)), and the two are partly coalesced.
 
@@ -259,6 +281,8 @@ In the regenerative mode (1) and (2) change places, so R8 completes in Conscious
 
 `(((1)2)3)((5)4)`: System 4's Term 5, Physical Action, with Form(5) inside Routines(4). T0O in the draft. Nesting from the placing of (5), first part of the name from the draft.
 
+**3 + 2.** Emotional Knowledge(3) holds one centre inside another; Routines(4) holds one centre. In orbit 15, a chain of 6, of which it is the lowest term. One of its flips gives the same term back. 10 of 120 histories lead to it.
+
 Emotional Knowledge(3) (holding Conscious Knowledge(2) (holding Host Idea(1))) faces Routines(4) (holding Behavioral Form(5)).
 
 - **R1** 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then conscious knowledge, becomes the Host's idea.
@@ -271,6 +295,8 @@ In the regenerative mode (1) and (2) change places, so R1 completes in Conscious
 ![5T1-3](figures/system5/5T1-3.svg)
 
 `(1)(2)(3)(4)(5)`: System 4's Term 1, Perception of Need, with Form(5) apart. T1S in the draft. Nesting and drawing are Campbell's, name from the file it came in.
+
+**1 + 1 + 1 + 1 + 1.** Host Idea(1), Conscious Knowledge(2), Emotional Knowledge(3), Routines(4) and Behavioral Form(5) stand alone. In orbit 32, a star of 5, of which it is the lowest term. 1 of 120 histories leads to it.
 
 Host Idea(1) is coalesced with Conscious Knowledge(2), so the two share one inside and one outside. Emotional Knowledge(3), Routines(4) and Behavioral Form(5) are mutually closed, and linked in pairs both ways.
 
@@ -289,6 +315,8 @@ Host Idea(1) and Conscious Knowledge(2), as one, relate from within each of the 
 
 `((1)2)((4)3)(5)`: System 4's Term 3, Idea Transference, with Form(5) apart. T3S in the draft. Nesting from the placing of (5), name proposed.
 
+**2 + 2 + 1.** Conscious Knowledge(2) and Emotional Knowledge(3) each hold one centre; Behavioral Form(5) stands alone. In orbit 18, a spider with legs 2, 2, 1, of which it is the lowest term. 15 of 120 histories lead to it.
+
 Conscious Knowledge(2) (holding Host Idea(1)), Emotional Knowledge(3) (holding Routines(4)) and Behavioral Form(5) are mutually closed, and linked in pairs both ways.
 
 - **R1** 4 -> 3 -> 2 -> 1: the patterned routine, through emotion, then conscious knowledge, becomes the Host's idea.
@@ -301,6 +329,8 @@ That the two circuits run between (3) and (2), and not to (5), is inferred. The 
 ![5T4-3](figures/system5/5T4-3.svg)
 
 `((1)(2)3)(4)(5)`: System 4's Term 4, Organized Input, with Form(5) apart. T4S in the draft. Nesting from the placing of (5), name proposed.
+
+**3 + 1 + 1.** Emotional Knowledge(3) holds two centres side by side; Routines(4) and Behavioral Form(5) stand alone. In orbit 28, a double star with leaves 2, 2, of which it is the lowest term. One of its flips gives the same term back. 10 of 120 histories lead to it.
 
 Within Emotional Knowledge(3), Host Idea(1) is coalesced with Conscious Knowledge(2), so the two share one inside and one outside. Emotional Knowledge(3) (holding Host Idea(1) and Conscious Knowledge(2)), Routines(4) and Behavioral Form(5) are mutually closed, and linked in pairs both ways.
 
@@ -315,6 +345,8 @@ A virtual image may stand between Emotional Knowledge(3), which holds the pair, 
 
 `(((1)2)3)(4)(5)`: System 4's Term 5, Physical Action, with Form(5) apart. T5S in the draft. Nesting from the placing of (5), name proposed.
 
+**3 + 1 + 1.** Emotional Knowledge(3) holds one centre inside another; Routines(4) and Behavioral Form(5) stand alone. In orbit 20, a spider with legs 3, 1, 1, of which it is the lowest term. 10 of 120 histories lead to it.
+
 Emotional Knowledge(3) (holding Conscious Knowledge(2) (holding Host Idea(1))), Routines(4) and Behavioral Form(5) are mutually closed, and linked in pairs both ways.
 
 - **R1** 1 -> 2 -> 3 -> 5: the Host person, through conscious knowledge, then emotion, takes form in behaviour.
@@ -326,6 +358,8 @@ In the regenerative mode (1) and (2) change places.
 ![5T6-3](figures/system5/5T6-3.svg)
 
 `((1)(2)(3)4)(5)`: System 4's Term 6, Corporeal Body, with Form(5) apart. T6S in the draft. Nesting from the placing of (5), name proposed.
+
+**4 + 1.** Routines(4) holds S3-4, Consequence; Behavioral Form(5) stands alone. In orbit 24, a spider with legs 2, 1, 1, 1, one flip from its lowest term, 5T1-2. 5 of 120 histories lead to it.
 
 Within Routines(4), Host Idea(1), Conscious Knowledge(2) and Emotional Knowledge(3) are mutually closed, and linked in pairs both ways. Routines(4) (holding Host Idea(1), Conscious Knowledge(2) and Emotional Knowledge(3)) faces Behavioral Form(5).
 
@@ -340,6 +374,8 @@ Within Routines(4), Host Idea(1), Conscious Knowledge(2) and Emotional Knowledge
 
 `(((3)(4)2)1)(5)`: System 4's Term 7, Quantized Memory, with Form(5) apart. T7S in the draft. Nesting from the placing of (5), name proposed.
 
+**4 + 1.** Host Idea(1) holds S3-3, Goal; Behavioral Form(5) stands alone. In orbit 20, a spider with legs 3, 1, 1, two flips from its lowest term, 5T5-3. 5 of 120 histories lead to it.
+
 Within Conscious Knowledge(2), Emotional Knowledge(3) is coalesced with Routines(4), so the two share one inside and one outside. Host Idea(1) (holding Conscious Knowledge(2) (holding Emotional Knowledge(3) and Routines(4))) faces Behavioral Form(5).
 
 - **R1** 5 -> 1 -> 2 -> 3: the body's physical capacity, through the Host's idea, then conscious knowledge, is emotionally known.
@@ -353,6 +389,8 @@ In the regenerative mode (1) and (2) change places.
 ![5T8-3](figures/system5/5T8-3.svg)
 
 `(((4)3)(1)2)(5)`: System 4's Term 8, Balanced Response, with Form(5) apart. T8S in the draft. Nesting from the placing of (5), name proposed.
+
+**4 + 1.** Conscious Knowledge(2) holds S3-2, Means; Behavioral Form(5) stands alone. In orbit 18, a spider with legs 2, 2, 1, one flip from its lowest term, 5T3-3. 15 of 120 histories lead to it.
 
 Within Conscious Knowledge(2), Host Idea(1) faces Emotional Knowledge(3) (holding Routines(4)). Conscious Knowledge(2) (holding Emotional Knowledge(3) (holding Routines(4)) and Host Idea(1)) faces Behavioral Form(5).
 
@@ -369,6 +407,8 @@ In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Con
 ![5T9-3](figures/system5/5T9-3.svg)
 
 `((((1)2)3)4)(5)`: System 4's Term 9, Universal Hierarchy, with Form(5) apart. T9S in the draft. Nesting from the placing of (5), name proposed.
+
+**4 + 1.** Routines(4) holds S3-1, Discretion; Behavioral Form(5) stands alone. In orbit 15, a chain of 6, one flip from its lowest term, 5T5-2. 5 of 120 histories lead to it.
 
 Routines(4) (holding Emotional Knowledge(3) (holding Conscious Knowledge(2) (holding Host Idea(1)))) faces Behavioral Form(5).
 

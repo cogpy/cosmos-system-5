@@ -80,7 +80,7 @@ describe('System 6 signals', () => {
     expect(said.size).toBe(36);
     expect(said.get(36)).toEqual({
       path: '/term',
-      body: { term: 36, code: '6T3-3-3', name: 'Idea Transference, Facing Routines, Answered by Form', label: '3S', copy: 'open' }
+      body: { term: 36, code: '6T3-3-3', name: 'Idea Transference, Facing Routines and Form', label: '3S', copy: 'open' }
     });
   });
 

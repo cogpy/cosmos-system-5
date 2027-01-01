@@ -2,24 +2,28 @@
 
 24 of [the 131 terms of this family](T9.md), each with a passive and an active drawing and what it relates. One centre stands alone, with nothing in it and nothing round it. Without it, what is left is closed: one centre is round all the rest.
 
-The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name has seven parts: the System 4 term, then where Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Form(10) are. Campbell drew none of these.
+The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name is the System 4 term, then where Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Form(10) are. Campbell drew none of these.
 
-### 10T9-1-1-1-1-1-3 Universal Hierarchy, Held in a Role, Held in Thought, Held in the Senses, Held in Emotion, Held in Routines, Answered by Form
+### 10T9-1-1-1-1-1-3 Universal Hierarchy, Held from a Role to Routines, Answered by Form
 
 ![10T9-1-1-1-1-1-3](../figures/system10/10T9-1-1-1-1-1-3.svg)
 
 `(((((((((1)2)3)4)5)6)7)8)9)(10)`: 9T9-1-1-1-1-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-1-1-1-1; Behavioral Form(10) stands alone. In orbit 961, a chain of 11, four flips from its lowest term, 10T5-2-2-2-5-2-5. 10 of 3,628,800 histories lead to it.
 
 Routines(9) (holding Emotional Knowledge(8) (holding Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))))))) faces Behavioral Form(10).
 
 - **R1** 10 -> 9 -> 8 -> 7 -> 6 -> 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then the sense of the body, then concepts, then one's part, then the shared world, then the making, then the archetype, becomes the Host's idea.
 - **R2** 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10: the Host person, through the archetype, then the making, then the shared world, then one's part, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T9-3-1-1-1-1-3 Universal Hierarchy, Facing a Role, Held in Thought, Held in the Senses, Held in Emotion, Held in Routines, Answered by Form
+### 10T9-3-1-1-1-1-3 Universal Hierarchy, Facing a Role, Held from Thought to Routines, Answered by Form
 
 ![10T9-3-1-1-1-1-3](../figures/system10/10T9-3-1-1-1-1-3.svg)
 
 `((((((((1)2)3)4)(5)6)7)8)9)(10)`: 9T9-3-1-1-1-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-1-1-1; Behavioral Form(10) stands alone. In orbit 682, a spider with legs 5, 4, 1, four flips from its lowest term, 10T5-2-2-2-5-2-3. 50 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) faces Role Knowledge(5). Routines(9) (holding Emotional Knowledge(8) (holding Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) and Role Knowledge(5))))) faces Behavioral Form(10).
 
@@ -29,11 +33,13 @@ Within Conceptual Knowledge(6), Civic Knowledge(4) (holding Creative Knowledge(3
 - **R4** 1 -> 2 -> 3 -> 4 -> 6 -> 7 -> 8 -> 9 -> 10: the Host person, through the archetype, then the making, then the shared world, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R5** 5 -> 6 -> 7 -> 8 -> 9 -> 10: the part one would play, through concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T9-3-2-1-1-1-3 Universal Hierarchy, Facing a Role, Drawing on Thought, Held in the Senses, Held in Emotion, Held in Routines, Answered by Form
+### 10T9-3-2-1-1-1-3 Universal Hierarchy, Facing a Role Round Thought, Held from the Senses to Routines, Answered by Form
 
 ![10T9-3-2-1-1-1-3](../figures/system10/10T9-3-2-1-1-1-3.svg)
 
 `(((((((1)2)3)4)((6)5)7)8)9)(10)`: 9T9-3-2-1-1-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-2-1-1; Behavioral Form(10) stands alone. In orbit 363, a spider with legs 4, 4, 2, three flips from its lowest term, 10T5-2-2-2-5-3-2. 150 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) faces Role Knowledge(5) (holding Conceptual Knowledge(6)). Routines(9) (holding Emotional Knowledge(8) (holding Somatic Knowledge(7) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) and Role Knowledge(5) (holding Conceptual Knowledge(6))))) faces Behavioral Form(10).
 
@@ -43,11 +49,13 @@ Within Somatic Knowledge(7), Civic Knowledge(4) (holding Creative Knowledge(3) (
 - **R4** 1 -> 2 -> 3 -> 4 -> 7 -> 8 -> 9 -> 10: the Host person, through the archetype, then the making, then the shared world, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R5** 6 -> 5 -> 7 -> 8 -> 9 -> 10: what is conceived, through one's part, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T9-1-3-1-1-1-3 Universal Hierarchy, Held in a Role, Facing Thought, Held in the Senses, Held in Emotion, Held in Routines, Answered by Form
+### 10T9-1-3-1-1-1-3 Universal Hierarchy, Held in a Role, Facing Thought, Held from the Senses to Routines, Answered by Form
 
 ![10T9-1-3-1-1-1-3](../figures/system10/10T9-1-3-1-1-1-3.svg)
 
 `((((((((1)2)3)4)5)(6)7)8)9)(10)`: 9T9-1-3-1-1-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-1-3-1-1; Behavioral Form(10) stands alone. In orbit 682, a spider with legs 5, 4, 1, three flips from its lowest term, 10T5-2-2-2-5-2-3. 60 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))) faces Conceptual Knowledge(6). Routines(9) (holding Emotional Knowledge(8) (holding Somatic Knowledge(7) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))) and Conceptual Knowledge(6)))) faces Behavioral Form(10).
 
@@ -57,11 +65,13 @@ Within Somatic Knowledge(7), Role Knowledge(5) (holding Civic Knowledge(4) (hold
 - **R4** 1 -> 2 -> 3 -> 4 -> 5 -> 7 -> 8 -> 9 -> 10: the Host person, through the archetype, then the making, then the shared world, then one's part, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R5** 6 -> 7 -> 8 -> 9 -> 10: what is conceived, through the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T9-3-3-1-1-1-3 Universal Hierarchy, Facing a Role, Facing Thought, Held in the Senses, Held in Emotion, Held in Routines, Answered by Form
+### 10T9-3-3-1-1-1-3 Universal Hierarchy, Facing a Role and Thought, Held from the Senses to Routines, Answered by Form
 
 ![10T9-3-3-1-1-1-3](../figures/system10/10T9-3-3-1-1-1-3.svg)
 
 `(((((((1)2)3)4)(5)(6)7)8)9)(10)`: 9T9-3-3-1-1-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-3-1-1; Behavioral Form(10) stands alone. In orbit 484, a spider with legs 4, 4, 1, 1, three flips from its lowest term, 10T5-2-2-2-5-3-3. 150 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))), Role Knowledge(5) and Conceptual Knowledge(6) are mutually closed, and linked in pairs both ways. Routines(9) (holding Emotional Knowledge(8) (holding Somatic Knowledge(7) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))), Role Knowledge(5) and Conceptual Knowledge(6)))) faces Behavioral Form(10).
 
@@ -71,11 +81,13 @@ Within Somatic Knowledge(7), Civic Knowledge(4) (holding Creative Knowledge(3) (
 - **R4** 5 -> 7 -> 8 -> 9 -> 10: the part one would play, through the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R5** 6 -> 7 -> 8 -> 9 -> 10: what is conceived, through the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T9-1-3-2-1-1-3 Universal Hierarchy, Held in a Role, Facing Thought, Drawing on the Senses, Held in Emotion, Held in Routines, Answered by Form
+### 10T9-1-3-2-1-1-3 Universal Hierarchy, Held in a Role, Facing Thought Round the Senses, Held in Emotion and Routines, Answered by Form
 
 ![10T9-1-3-2-1-1-3](../figures/system10/10T9-1-3-2-1-1-3.svg)
 
 `(((((((1)2)3)4)5)((7)6)8)9)(10)`: 9T9-1-3-2-1-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-1-3-2-1; Behavioral Form(10) stands alone. In orbit 465, a spider with legs 5, 3, 2, two flips from its lowest term, 10T5-2-2-2-2-3-2. 210 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7)). Routines(9) (holding Emotional Knowledge(8) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))) and Conceptual Knowledge(6) (holding Somatic Knowledge(7)))) faces Behavioral Form(10).
 
@@ -85,11 +97,13 @@ Within Emotional Knowledge(8), Role Knowledge(5) (holding Civic Knowledge(4) (ho
 - **R4** 1 -> 2 -> 3 -> 4 -> 5 -> 8 -> 9 -> 10: the Host person, through the archetype, then the making, then the shared world, then one's part, then emotion, then routines, is directed toward behaviour.
 - **R5** 7 -> 6 -> 8 -> 9 -> 10: what the body senses, through concepts, then emotion, then routines, is directed toward behaviour.
 
-### 10T9-3-3-2-1-1-3 Universal Hierarchy, Facing a Role, Facing Thought, Drawing on the Senses, Held in Emotion, Held in Routines, Answered by Form
+### 10T9-3-3-2-1-1-3 Universal Hierarchy, Facing a Role, and Thought Round the Senses, Held in Emotion and Routines, Answered by Form
 
 ![10T9-3-3-2-1-1-3](../figures/system10/10T9-3-3-2-1-1-3.svg)
 
 `((((((1)2)3)4)((7)6)(5)8)9)(10)`: 9T9-3-3-2-1-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-3-2-1; Behavioral Form(10) stands alone. In orbit 330, a spider with legs 4, 3, 2, 1, two flips from its lowest term, 10T5-2-2-2-3-3-2. 1,050 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))), Role Knowledge(5) and Conceptual Knowledge(6) (holding Somatic Knowledge(7)) are mutually closed, and linked in pairs both ways. Routines(9) (holding Emotional Knowledge(8) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))), Role Knowledge(5) and Conceptual Knowledge(6) (holding Somatic Knowledge(7)))) faces Behavioral Form(10).
 
@@ -100,11 +114,13 @@ Within Emotional Knowledge(8), Civic Knowledge(4) (holding Creative Knowledge(3)
 - **R5** 5 -> 8 -> 9 -> 10: the part one would play, through emotion, then routines, is directed toward behaviour.
 - **R6** 7 -> 6 -> 8 -> 9 -> 10: what the body senses, through concepts, then emotion, then routines, is directed toward behaviour.
 
-### 10T9-1-1-3-1-1-3 Universal Hierarchy, Held in a Role, Held in Thought, Facing the Senses, Held in Emotion, Held in Routines, Answered by Form
+### 10T9-1-1-3-1-1-3 Universal Hierarchy, Held in a Role and Thought, Facing the Senses, Held in Emotion and Routines, Answered by Form
 
 ![10T9-1-1-3-1-1-3](../figures/system10/10T9-1-1-3-1-1-3.svg)
 
 `((((((((1)2)3)4)5)6)(7)8)9)(10)`: 9T9-1-1-3-1-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-1-1-3-1; Behavioral Form(10) stands alone. In orbit 899, a spider with legs 6, 3, 1, three flips from its lowest term, 10T5-1-3-2-2-2-2. 70 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))))) faces Somatic Knowledge(7). Routines(9) (holding Emotional Knowledge(8) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))))) and Somatic Knowledge(7))) faces Behavioral Form(10).
 
@@ -114,11 +130,13 @@ Within Emotional Knowledge(8), Conceptual Knowledge(6) (holding Role Knowledge(5
 - **R4** 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 8 -> 9 -> 10: the Host person, through the archetype, then the making, then the shared world, then one's part, then concepts, then emotion, then routines, is directed toward behaviour.
 - **R5** 7 -> 8 -> 9 -> 10: what the body senses, through emotion, then routines, is directed toward behaviour.
 
-### 10T9-3-1-3-1-1-3 Universal Hierarchy, Facing a Role, Held in Thought, Facing the Senses, Held in Emotion, Held in Routines, Answered by Form
+### 10T9-3-1-3-1-1-3 Universal Hierarchy, Facing a Role, Held in Thought, Facing the Senses, Held in Emotion and Routines, Answered by Form
 
 ![10T9-3-1-3-1-1-3](../figures/system10/10T9-3-1-3-1-1-3.svg)
 
 `(((((((1)2)3)4)(5)6)(7)8)9)(10)`: 9T9-3-1-3-1-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-1-3-1; Behavioral Form(10) stands alone. In orbit 638, a caterpillar with leaves 1, 0, 1, 1, 0, 0, 1, three flips from its lowest term, 10T5-1-3-2-2-2-3. 350 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) faces Role Knowledge(5). Within Emotional Knowledge(8), Conceptual Knowledge(6) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) and Role Knowledge(5)) faces Somatic Knowledge(7). Routines(9) (holding Emotional Knowledge(8) (holding Conceptual Knowledge(6) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) and Role Knowledge(5)) and Somatic Knowledge(7))) faces Behavioral Form(10).
 
@@ -132,11 +150,13 @@ Within Conceptual Knowledge(6), Civic Knowledge(4) (holding Creative Knowledge(3
 - **R8** 5 -> 6 -> 8 -> 9 -> 10: the part one would play, through concepts, then emotion, then routines, is directed toward behaviour.
 - **R9** 7 -> 8 -> 9 -> 10: what the body senses, through emotion, then routines, is directed toward behaviour.
 
-### 10T9-1-3-3-1-1-3 Universal Hierarchy, Held in a Role, Facing Thought, Facing the Senses, Held in Emotion, Held in Routines, Answered by Form
+### 10T9-1-3-3-1-1-3 Universal Hierarchy, Held in a Role, Facing Thought and the Senses, Held in Emotion and Routines, Answered by Form
 
 ![10T9-1-3-3-1-1-3](../figures/system10/10T9-1-3-3-1-1-3.svg)
 
 `(((((((1)2)3)4)5)(6)(7)8)9)(10)`: 9T9-1-3-3-1-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-1-3-3-1; Behavioral Form(10) stands alone. In orbit 620, a spider with legs 5, 3, 1, 1, two flips from its lowest term, 10T5-2-2-2-2-3-3. 210 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))), Conceptual Knowledge(6) and Somatic Knowledge(7) are mutually closed, and linked in pairs both ways. Routines(9) (holding Emotional Knowledge(8) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))), Conceptual Knowledge(6) and Somatic Knowledge(7))) faces Behavioral Form(10).
 
@@ -146,11 +166,13 @@ Within Emotional Knowledge(8), Role Knowledge(5) (holding Civic Knowledge(4) (ho
 - **R4** 6 -> 8 -> 9 -> 10: what is conceived, through emotion, then routines, is directed toward behaviour.
 - **R5** 7 -> 8 -> 9 -> 10: what the body senses, through emotion, then routines, is directed toward behaviour.
 
-### 10T9-3-3-3-1-1-3 Universal Hierarchy, Facing a Role, Facing Thought, Facing the Senses, Held in Emotion, Held in Routines, Answered by Form
+### 10T9-3-3-3-1-1-3 Universal Hierarchy, Facing All from a Role to the Senses, Held in Emotion and Routines, Answered by Form
 
 ![10T9-3-3-3-1-1-3](../figures/system10/10T9-3-3-3-1-1-3.svg)
 
 `((((((1)2)3)4)(5)(6)(7)8)9)(10)`: 9T9-3-3-3-1-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-3-3-1; Behavioral Form(10) stands alone. In orbit 440, a spider with legs 4, 3, 1, 1, 1, two flips from its lowest term, 10T5-2-2-2-3-3-3. 350 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) faces Role Knowledge(5). Within Emotional Knowledge(8), Conceptual Knowledge(6) is coalesced with Somatic Knowledge(7), so the two share one inside and one outside. Routines(9) (holding Emotional Knowledge(8) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))), Role Knowledge(5), Conceptual Knowledge(6) and Somatic Knowledge(7))) faces Behavioral Form(10).
 
@@ -165,11 +187,13 @@ Within Emotional Knowledge(8), Civic Knowledge(4) (holding Creative Knowledge(3)
 
 A virtual image stands between Role Knowledge(5) and Host Idea(1), beside Civic Knowledge(4).
 
-### 10T9-1-1-3-2-1-3 Universal Hierarchy, Held in a Role, Held in Thought, Facing the Senses, Drawing on Emotion, Held in Routines, Answered by Form
+### 10T9-1-1-3-2-1-3 Universal Hierarchy, Held in a Role and Thought, Facing the Senses Round Emotion, Held in Routines, Answered by Form
 
 ![10T9-1-1-3-2-1-3](../figures/system10/10T9-1-1-3-2-1-3.svg)
 
 `(((((((1)2)3)4)5)6)((8)7)9)(10)`: 9T9-1-1-3-2-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-1-1-3-2; Behavioral Form(10) stands alone. In orbit 713, a spider with legs 6, 2, 2, two flips from its lowest term, 10T3-1-3-2-2-2-2. 280 of 3,628,800 histories lead to it.
 
 Within Routines(9), Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))))) faces Somatic Knowledge(7) (holding Emotional Knowledge(8)). Routines(9) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))))) and Somatic Knowledge(7) (holding Emotional Knowledge(8))) faces Behavioral Form(10).
 
@@ -179,11 +203,13 @@ Within Routines(9), Conceptual Knowledge(6) (holding Role Knowledge(5) (holding 
 - **R4** 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 9 -> 10: the Host person, through the archetype, then the making, then the shared world, then one's part, then concepts, then routines, is directed toward behaviour.
 - **R5** 8 -> 7 -> 9 -> 10: felt need, through the sense of the body, then routines, is directed toward behaviour.
 
-### 10T9-3-1-3-2-1-3 Universal Hierarchy, Facing a Role, Held in Thought, Facing the Senses, Drawing on Emotion, Held in Routines, Answered by Form
+### 10T9-3-1-3-2-1-3 Universal Hierarchy, Facing a Role, Held in Thought, Facing the Senses Round Emotion, Held in Routines, Answered by Form
 
 ![10T9-3-1-3-2-1-3](../figures/system10/10T9-3-1-3-2-1-3.svg)
 
 `((((((1)2)3)4)(5)6)((8)7)9)(10)`: 9T9-3-1-3-2-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-1-3-2; Behavioral Form(10) stands alone. In orbit 506, a lobster, two flips from its lowest term, 10T3-1-3-2-2-2-3. 1,400 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) faces Role Knowledge(5). Within Routines(9), Conceptual Knowledge(6) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) and Role Knowledge(5)) faces Somatic Knowledge(7) (holding Emotional Knowledge(8)). Routines(9) (holding Conceptual Knowledge(6) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) and Role Knowledge(5)) and Somatic Knowledge(7) (holding Emotional Knowledge(8))) faces Behavioral Form(10).
 
@@ -197,11 +223,13 @@ Within Conceptual Knowledge(6), Civic Knowledge(4) (holding Creative Knowledge(3
 - **R8** 5 -> 6 -> 9 -> 10: the part one would play, through concepts, then routines, is directed toward behaviour.
 - **R9** 8 -> 7 -> 9 -> 10: felt need, through the sense of the body, then routines, is directed toward behaviour.
 
-### 10T9-1-3-3-2-1-3 Universal Hierarchy, Held in a Role, Facing Thought, Facing the Senses, Drawing on Emotion, Held in Routines, Answered by Form
+### 10T9-1-3-3-2-1-3 Universal Hierarchy, Held in a Role, Facing Thought, and the Senses Round Emotion, Held in Routines, Answered by Form
 
 ![10T9-1-3-3-2-1-3](../figures/system10/10T9-1-3-3-2-1-3.svg)
 
 `((((((1)2)3)4)5)((8)7)(6)9)(10)`: 9T9-1-3-3-2-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-1-3-3-2; Behavioral Form(10) stands alone. In orbit 558, a spider with legs 5, 2, 2, 1, one flip from its lowest term, 10T3-3-2-2-2-2-3. 1,680 of 3,628,800 histories lead to it.
 
 Within Routines(9), Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))), Conceptual Knowledge(6) and Somatic Knowledge(7) (holding Emotional Knowledge(8)) are mutually closed, and linked in pairs both ways. Routines(9) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))), Conceptual Knowledge(6) and Somatic Knowledge(7) (holding Emotional Knowledge(8))) faces Behavioral Form(10).
 
@@ -212,11 +240,13 @@ Within Routines(9), Role Knowledge(5) (holding Civic Knowledge(4) (holding Creat
 - **R5** 6 -> 9 -> 10: what is conceived, through routines, is directed toward behaviour.
 - **R6** 8 -> 7 -> 9 -> 10: felt need, through the sense of the body, then routines, is directed toward behaviour.
 
-### 10T9-3-3-3-2-1-3 Universal Hierarchy, Facing a Role, Facing Thought, Facing the Senses, Drawing on Emotion, Held in Routines, Answered by Form
+### 10T9-3-3-3-2-1-3 Universal Hierarchy, Facing a Role and Thought, and the Senses Round Emotion, Held in Routines, Answered by Form
 
 ![10T9-3-3-3-2-1-3](../figures/system10/10T9-3-3-3-2-1-3.svg)
 
 `(((((1)2)3)4)((8)7)(5)(6)9)(10)`: 9T9-3-3-3-2-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-3-3-2; Behavioral Form(10) stands alone. In orbit 396, a spider with legs 4, 2, 2, 1, 1, one flip from its lowest term, 10T3-3-2-2-2-3-3. 4,200 of 3,628,800 histories lead to it.
 
 Within Routines(9), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) faces Role Knowledge(5). Within Routines(9), Conceptual Knowledge(6) faces Somatic Knowledge(7) (holding Emotional Knowledge(8)). Routines(9) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))), Role Knowledge(5), Conceptual Knowledge(6) and Somatic Knowledge(7) (holding Emotional Knowledge(8))) faces Behavioral Form(10).
 
@@ -230,11 +260,13 @@ Within Routines(9), Civic Knowledge(4) (holding Creative Knowledge(3) (holding A
 - **R8** 6 -> 9 -> 10: what is conceived, through routines, is directed toward behaviour.
 - **R9** 8 -> 7 -> 9 -> 10: felt need, through the sense of the body, then routines, is directed toward behaviour.
 
-### 10T9-1-1-1-3-1-3 Universal Hierarchy, Held in a Role, Held in Thought, Held in the Senses, Facing Emotion, Held in Routines, Answered by Form
+### 10T9-1-1-1-3-1-3 Universal Hierarchy, Held from a Role to the Senses, Facing Emotion, Held in Routines, Answered by Form
 
 ![10T9-1-1-1-3-1-3](../figures/system10/10T9-1-1-1-3-1-3.svg)
 
 `((((((((1)2)3)4)5)6)7)(8)9)(10)`: 9T9-1-1-1-3-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-1-1-1-3; Behavioral Form(10) stands alone. In orbit 1271, a spider with legs 7, 2, 1, three flips from its lowest term, 10T8-1-3-2-2-2-2. 80 of 3,628,800 histories lead to it.
 
 Within Routines(9), Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))))) faces Emotional Knowledge(8). Routines(9) (holding Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))))) and Emotional Knowledge(8)) faces Behavioral Form(10).
 
@@ -244,11 +276,13 @@ Within Routines(9), Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holdi
 - **R4** 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 9 -> 10: the Host person, through the archetype, then the making, then the shared world, then one's part, then concepts, then the sense of the body, then routines, is directed toward behaviour.
 - **R5** 8 -> 9 -> 10: felt need, through routines, is directed toward behaviour.
 
-### 10T9-3-1-1-3-1-3 Universal Hierarchy, Facing a Role, Held in Thought, Held in the Senses, Facing Emotion, Held in Routines, Answered by Form
+### 10T9-3-1-1-3-1-3 Universal Hierarchy, Facing a Role, Held in Thought and the Senses, Facing Emotion, Held in Routines, Answered by Form
 
 ![10T9-3-1-1-3-1-3](../figures/system10/10T9-3-1-1-3-1-3.svg)
 
 `(((((((1)2)3)4)(5)6)7)(8)9)(10)`: 9T9-3-1-1-3-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-1-1-3; Behavioral Form(10) stands alone. In orbit 902, a caterpillar with leaves 1, 1, 0, 1, 0, 0, 1, three flips from its lowest term, 10T8-1-3-2-2-2-3. 400 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) faces Role Knowledge(5). Within Routines(9), Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) and Role Knowledge(5))) faces Emotional Knowledge(8). Routines(9) (holding Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) and Role Knowledge(5))) and Emotional Knowledge(8)) faces Behavioral Form(10).
 
@@ -262,11 +296,13 @@ Within Conceptual Knowledge(6), Civic Knowledge(4) (holding Creative Knowledge(3
 - **R8** 5 -> 6 -> 7 -> 9 -> 10: the part one would play, through concepts, then the sense of the body, then routines, is directed toward behaviour.
 - **R9** 8 -> 9 -> 10: felt need, through routines, is directed toward behaviour.
 
-### 10T9-3-2-1-3-1-3 Universal Hierarchy, Facing a Role, Drawing on Thought, Held in the Senses, Facing Emotion, Held in Routines, Answered by Form
+### 10T9-3-2-1-3-1-3 Universal Hierarchy, Facing a Role Round Thought, Held in the Senses, Facing Emotion, Held in Routines, Answered by Form
 
 ![10T9-3-2-1-3-1-3](../figures/system10/10T9-3-2-1-3-1-3.svg)
 
 `((((((1)2)3)4)((6)5)7)(8)9)(10)`: 9T9-3-2-1-3-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-2-1-3; Behavioral Form(10) stands alone. In orbit 429, a lobster, two flips from its lowest term, 10T8-3-2-2-2-3-2. 1,200 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) faces Role Knowledge(5) (holding Conceptual Knowledge(6)). Within Routines(9), Somatic Knowledge(7) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) and Role Knowledge(5) (holding Conceptual Knowledge(6))) faces Emotional Knowledge(8). Routines(9) (holding Somatic Knowledge(7) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) and Role Knowledge(5) (holding Conceptual Knowledge(6))) and Emotional Knowledge(8)) faces Behavioral Form(10).
 
@@ -286,6 +322,8 @@ Within Somatic Knowledge(7), Civic Knowledge(4) (holding Creative Knowledge(3) (
 
 `(((((((1)2)3)4)5)(6)7)(8)9)(10)`: 9T9-1-3-1-3-1 with Form(10) apart.
 
+**9 + 1.** Routines(9) holds 8T9-1-3-1-3; Behavioral Form(10) stands alone. In orbit 806, a caterpillar with leaves 1, 1, 1, 0, 0, 0, 1, two flips from its lowest term, 10T8-3-2-2-2-2-3. 480 of 3,628,800 histories lead to it.
+
 Within Somatic Knowledge(7), Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))) faces Conceptual Knowledge(6). Within Routines(9), Somatic Knowledge(7) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))) and Conceptual Knowledge(6)) faces Emotional Knowledge(8). Routines(9) (holding Somatic Knowledge(7) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))) and Conceptual Knowledge(6)) and Emotional Knowledge(8)) faces Behavioral Form(10).
 
 - **R1** 6 -> 5 -> 4 -> 3 -> 2 -> 1: what is conceived, through one's part, then the shared world, then the making, then the archetype, becomes the Host's idea.
@@ -298,11 +336,13 @@ Within Somatic Knowledge(7), Role Knowledge(5) (holding Civic Knowledge(4) (hold
 - **R8** 6 -> 7 -> 9 -> 10: what is conceived, through the sense of the body, then routines, is directed toward behaviour.
 - **R9** 8 -> 9 -> 10: felt need, through routines, is directed toward behaviour.
 
-### 10T9-3-3-1-3-1-3 Universal Hierarchy, Facing a Role, Facing Thought, Held in the Senses, Facing Emotion, Held in Routines, Answered by Form
+### 10T9-3-3-1-3-1-3 Universal Hierarchy, Facing a Role and Thought, Held in the Senses, Facing Emotion, Held in Routines, Answered by Form
 
 ![10T9-3-3-1-3-1-3](../figures/system10/10T9-3-3-1-3-1-3.svg)
 
 `((((((1)2)3)4)(5)(6)7)(8)9)(10)`: 9T9-3-3-1-3-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-3-1-3; Behavioral Form(10) stands alone. In orbit 572, a caterpillar with leaves 1, 1, 2, 0, 0, 1, two flips from its lowest term, 10T8-3-2-2-2-3-3. 1,200 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))), Role Knowledge(5) and Conceptual Knowledge(6) are mutually closed, and linked in pairs both ways. Within Routines(9), Somatic Knowledge(7) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))), Role Knowledge(5) and Conceptual Knowledge(6)) faces Emotional Knowledge(8). Routines(9) (holding Somatic Knowledge(7) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))), Role Knowledge(5) and Conceptual Knowledge(6)) and Emotional Knowledge(8)) faces Behavioral Form(10).
 
@@ -317,11 +357,13 @@ Within Somatic Knowledge(7), Civic Knowledge(4) (holding Creative Knowledge(3) (
 - **R9** 6 -> 7 -> 9 -> 10: what is conceived, through the sense of the body, then routines, is directed toward behaviour.
 - **R10** 8 -> 9 -> 10: felt need, through routines, is directed toward behaviour.
 
-### 10T9-1-1-3-3-1-3 Universal Hierarchy, Held in a Role, Held in Thought, Facing the Senses, Facing Emotion, Held in Routines, Answered by Form
+### 10T9-1-1-3-3-1-3 Universal Hierarchy, Held in a Role and Thought, Facing the Senses and Emotion, Held in Routines, Answered by Form
 
 ![10T9-1-1-3-3-1-3](../figures/system10/10T9-1-1-3-3-1-3.svg)
 
 `(((((((1)2)3)4)5)6)(7)(8)9)(10)`: 9T9-1-1-3-3-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-1-1-3-3; Behavioral Form(10) stands alone. In orbit 1147, a spider with legs 6, 2, 1, 1, two flips from its lowest term, 10T2-1-3-2-2-2-2. 280 of 3,628,800 histories lead to it.
 
 Within Routines(9), Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))))), Somatic Knowledge(7) and Emotional Knowledge(8) are mutually closed, and linked in pairs both ways. Routines(9) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))))), Somatic Knowledge(7) and Emotional Knowledge(8)) faces Behavioral Form(10).
 
@@ -331,11 +373,13 @@ Within Routines(9), Conceptual Knowledge(6) (holding Role Knowledge(5) (holding 
 - **R4** 7 -> 9 -> 10: what the body senses, through routines, is directed toward behaviour.
 - **R5** 8 -> 9 -> 10: felt need, through routines, is directed toward behaviour.
 
-### 10T9-3-1-3-3-1-3 Universal Hierarchy, Facing a Role, Held in Thought, Facing the Senses, Facing Emotion, Held in Routines, Answered by Form
+### 10T9-3-1-3-3-1-3 Universal Hierarchy, Facing a Role, Held in Thought, Facing the Senses and Emotion, Held in Routines, Answered by Form
 
 ![10T9-3-1-3-3-1-3](../figures/system10/10T9-3-1-3-3-1-3.svg)
 
 `((((((1)2)3)4)(5)6)(7)(8)9)(10)`: 9T9-3-1-3-3-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-1-3-3; Behavioral Form(10) stands alone. In orbit 814, a caterpillar with leaves 1, 2, 1, 0, 0, 1, two flips from its lowest term, 10T2-1-3-2-2-2-3. 1,400 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) faces Role Knowledge(5). Within Routines(9), Conceptual Knowledge(6) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) and Role Knowledge(5)), Somatic Knowledge(7) and Emotional Knowledge(8) are mutually closed, and linked in pairs both ways. Routines(9) (holding Conceptual Knowledge(6) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) and Role Knowledge(5)), Somatic Knowledge(7) and Emotional Knowledge(8)) faces Behavioral Form(10).
 
@@ -349,11 +393,13 @@ Within Conceptual Knowledge(6), Civic Knowledge(4) (holding Creative Knowledge(3
 - **R8** 7 -> 9 -> 10: what the body senses, through routines, is directed toward behaviour.
 - **R9** 8 -> 9 -> 10: felt need, through routines, is directed toward behaviour.
 
-### 10T9-1-3-3-3-1-3 Universal Hierarchy, Held in a Role, Facing Thought, Facing the Senses, Facing Emotion, Held in Routines, Answered by Form
+### 10T9-1-3-3-3-1-3 Universal Hierarchy, Held in a Role, Facing All from Thought to Emotion, Held in Routines, Answered by Form
 
 ![10T9-1-3-3-3-1-3](../figures/system10/10T9-1-3-3-3-1-3.svg)
 
 `((((((1)2)3)4)5)(6)(7)(8)9)(10)`: 9T9-1-3-3-3-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-1-3-3-3; Behavioral Form(10) stands alone. In orbit 744, a spider with legs 5, 2, 1, 1, 1, one flip from its lowest term, 10T9-1-3-3-3-3-2. 560 of 3,628,800 histories lead to it.
 
 Within Routines(9), Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))) faces Conceptual Knowledge(6). Within Routines(9), Somatic Knowledge(7) is coalesced with Emotional Knowledge(8), so the two share one inside and one outside. Routines(9) (holding Role Knowledge(5) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1))))), Conceptual Knowledge(6), Somatic Knowledge(7) and Emotional Knowledge(8)) faces Behavioral Form(10).
 
@@ -368,11 +414,13 @@ Within Routines(9), Role Knowledge(5) (holding Civic Knowledge(4) (holding Creat
 
 A virtual image stands between Conceptual Knowledge(6) and Host Idea(1), beside Role Knowledge(5).
 
-### 10T9-3-3-3-3-1-3 Universal Hierarchy, Facing a Role, Facing Thought, Facing the Senses, Facing Emotion, Held in Routines, Answered by Form
+### 10T9-3-3-3-3-1-3 Universal Hierarchy, Facing All from a Role to Emotion, Held in Routines, Answered by Form
 
 ![10T9-3-3-3-3-1-3](../figures/system10/10T9-3-3-3-3-1-3.svg)
 
 `(((((1)2)3)4)(5)(6)(7)(8)9)(10)`: 9T9-3-3-3-3-1 with Form(10) apart.
+
+**9 + 1.** Routines(9) holds 8T9-3-3-3-3; Behavioral Form(10) stands alone. In orbit 528, a spider with legs 4, 2, 1, 1, 1, 1, one flip from its lowest term, 10T9-3-3-3-3-3-2. 700 of 3,628,800 histories lead to it.
 
 Within Routines(9), Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))) faces Role Knowledge(5). Within Routines(9), Conceptual Knowledge(6), Somatic Knowledge(7) and Emotional Knowledge(8) are mutually closed, and linked in pairs both ways. Routines(9) (holding Civic Knowledge(4) (holding Creative Knowledge(3) (holding Archetypal Knowledge(2) (holding Host Idea(1)))), Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7) and Emotional Knowledge(8)) faces Behavioral Form(10).
 

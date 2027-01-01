@@ -2,13 +2,15 @@
 
 47 of [the 117 terms of this family](T4.md), each with a passive and an active drawing and what it relates. A closed term has one centre round all the others. Here it is always Form(9).
 
-The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name has six parts: the System 4 term, then where Conceptual Knowledge(5), Somatic Knowledge(6), Emotional Knowledge(7), Routines(8) and Form(9) are. Campbell drew none of these.
+The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name is the System 4 term, then where Conceptual Knowledge(5), Somatic Knowledge(6), Emotional Knowledge(7), Routines(8) and Form(9) are. Campbell drew none of these.
 
-### 9T4-1-1-1-1-1 Organized Input, Held in Thought, Held in the Senses, Held in Emotion, Held in Routines, Within the Body
+### 9T4-1-1-1-1-1 Organized Input, Held from Thought to the Body
 
 ![9T4-1-1-1-1-1](../figures/system9/9T4-1-1-1-1-1.svg)
 
 `(((((((1)(2)3)(4)5)6)7)8)9)`: 8T4-1-1-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-1-1-1-1. In orbit 434, a caterpillar with leaves 2, 1, 0, 0, 0, 1, five flips from its lowest term, 9T4-2-2-2-2-3. 4 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). All of this is within Somatic Knowledge(6), within Emotional Knowledge(7), within Routines(8), within Behavioral Form(9).
 
@@ -21,11 +23,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-2-1-1-1-1 Organized Input, Drawing on Thought, Held in the Senses, Held in Emotion, Held in Routines, Within the Body
+### 9T4-2-1-1-1-1 Organized Input, Drawing on Thought, Held from the Senses to the Body
 
 ![9T4-2-1-1-1-1](../figures/system9/9T4-2-1-1-1-1.svg)
 
 `((((((1)(2)3)((5)4)6)7)8)9)`: 8T4-2-1-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-1-1-1. In orbit 231, a lobster, four flips from its lowest term, 9T4-2-2-2-3-2. 10 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5)), and the two are partly coalesced. All of this is within Emotional Knowledge(7), within Routines(8), within Behavioral Form(9).
 
@@ -42,11 +46,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R8 completes in Creative Knowledge(2) instead.
 
-### 9T4-3-1-1-1-1 Organized Input, Facing Thought, Held in the Senses, Held in Emotion, Held in Routines, Within the Body
+### 9T4-3-1-1-1-1 Organized Input, Facing Thought, Held from the Senses to the Body
 
 ![9T4-3-1-1-1-1](../figures/system9/9T4-3-1-1-1-1.svg)
 
 `((((((1)(2)3)(4)(5)6)7)8)9)`: 8T4-3-1-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-1-1-1. In orbit 308, a caterpillar with leaves 2, 2, 0, 0, 1, four flips from its lowest term, 9T4-2-2-2-3-3. 10 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. All of this is within Emotional Knowledge(7), within Routines(8), within Behavioral Form(9).
 
@@ -59,11 +65,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places.
 
-### 9T4-2-2-1-1-1 Organized Input, Drawing on Thought, Drawing on the Senses, Held in Emotion, Held in Routines, Within the Body
+### 9T4-2-2-1-1-1 Organized Input, Drawing on Thought Round the Senses, Held from Emotion to the Body
 
 ![9T4-2-2-1-1-1](../figures/system9/9T4-2-2-1-1-1.svg)
 
 `((((((6)5)4)((1)(2)3)7)8)9)`: 8T4-2-2-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-2-1-1. In orbit 175, a lobster, three flips from its lowest term, 9T4-2-2-3-2-2. 20 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Emotional Knowledge(7), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6))). All of this is within Routines(8), within Behavioral Form(9).
 
@@ -76,11 +84,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-3-2-1-1-1 Organized Input, Facing Thought, Drawing on the Senses, Held in Emotion, Held in Routines, Within the Body
+### 9T4-3-2-1-1-1 Organized Input, Facing Thought Round the Senses, Held from Emotion to the Body
 
 ![9T4-3-2-1-1-1](../figures/system9/9T4-3-2-1-1-1.svg)
 
 `(((((1)(2)3)((6)5)(4)7)8)9)`: 8T4-3-2-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-2-1-1. In orbit 210, a lobster, three flips from its lowest term, 9T4-2-2-3-3-2. 60 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Emotional Knowledge(7), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5) (holding Somatic Knowledge(6)) are mutually closed, and linked in pairs both ways. All of this is within Routines(8), within Behavioral Form(9).
 
@@ -94,11 +104,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-1-3-1-1-1 Organized Input, Held in Thought, Facing the Senses, Held in Emotion, Held in Routines, Within the Body
+### 9T4-1-3-1-1-1 Organized Input, Held in Thought, Facing the Senses, Held from Emotion to the Body
 
 ![9T4-1-3-1-1-1](../figures/system9/9T4-1-3-1-1-1.svg)
 
 `((((((1)(2)3)(4)5)(6)7)8)9)`: 8T4-1-3-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-1-3-1-1. In orbit 406, a caterpillar with leaves 2, 1, 1, 0, 1, four flips from its lowest term, 9T5-1-3-2-4-3. 24 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Emotional Knowledge(7), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4)) faces Somatic Knowledge(6). All of this is within Routines(8), within Behavioral Form(9).
 
@@ -116,11 +128,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-3-3-1-1-1 Organized Input, Facing Thought, Facing the Senses, Held in Emotion, Held in Routines, Within the Body
+### 9T4-3-3-1-1-1 Organized Input, Facing Thought and the Senses, Held from Emotion to the Body
 
 ![9T4-3-3-1-1-1](../figures/system9/9T4-3-3-1-1-1.svg)
 
 `(((((1)(2)3)(4)(5)(6)7)8)9)`: 8T4-3-3-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-3-1-1. In orbit 280, a caterpillar with leaves 2, 3, 0, 1, three flips from its lowest term, 9T4-2-2-3-3-3. 20 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Emotional Knowledge(7), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Emotional Knowledge(7), Conceptual Knowledge(5) is coalesced with Somatic Knowledge(6), so the two share one inside and one outside. All of this is within Routines(8), within Behavioral Form(9).
 
@@ -136,11 +150,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image stands between Role Knowledge(4) and Host Idea(1), beside Civic Knowledge(3). In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-2-4-1-1-1 Organized Input, Drawing on Thought, Thought and Senses Side by Side, Held in Emotion, Held in Routines, Within the Body
+### 9T4-2-4-1-1-1 Organized Input, Drawing on Thought and the Senses, Held from Emotion to the Body
 
 ![9T4-2-4-1-1-1](../figures/system9/9T4-2-4-1-1-1.svg)
 
 `(((((1)(2)3)((5)(6)4)7)8)9)`: 8T4-2-4-1-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-4-1-1. In orbit 245, a lobster, three flips from its lowest term, 9T4-2-2-3-2-4. 10 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Role Knowledge(4), Conceptual Knowledge(5) is coalesced with Somatic Knowledge(6), so the two share one inside and one outside. Within Emotional Knowledge(7), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5) and Somatic Knowledge(6)), and the two are partly coalesced. All of this is within Routines(8), within Behavioral Form(9).
 
@@ -160,11 +176,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R7 and R10 complete in Creative Knowledge(2) instead.
 
-### 9T4-2-2-2-1-1 Organized Input, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Held in Routines, Within the Body
+### 9T4-2-2-2-1-1 Organized Input, Drawing on Thought Round the Senses Round Emotion, Held in Routines and the Body
 
 ![9T4-2-2-2-1-1](../figures/system9/9T4-2-2-2-1-1.svg)
 
 `((((((7)6)5)4)((1)(2)3)8)9)`: 8T4-2-2-2-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-2-2-1. In orbit 231, a lobster, two flips from its lowest term, 9T4-2-2-2-3-2. 35 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Routines(8), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7)))). All of this is within Behavioral Form(9).
 
@@ -177,11 +195,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-1-3-2-1-1 Organized Input, Held in Thought, Facing the Senses, Drawing on Emotion, Held in Routines, Within the Body
+### 9T4-1-3-2-1-1 Organized Input, Held in Thought, Facing the Senses Round Emotion, Held in Routines and the Body
 
 ![9T4-1-3-2-1-1](../figures/system9/9T4-1-3-2-1-1.svg)
 
 `(((((1)(2)3)(4)5)((7)6)8)9)`: 8T4-1-3-2-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-1-3-2-1. In orbit 322, a lobster, three flips from its lowest term, 9T3-1-3-2-4-3. 84 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Routines(8), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4)) faces Somatic Knowledge(6) (holding Emotional Knowledge(7)). All of this is within Behavioral Form(9).
 
@@ -199,11 +219,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-3-3-2-1-1 Organized Input, Facing Thought, Facing the Senses, Drawing on Emotion, Held in Routines, Within the Body
+### 9T4-3-3-2-1-1 Organized Input, Facing Thought, and the Senses Round Emotion, Held in Routines and the Body
 
 ![9T4-3-3-2-1-1](../figures/system9/9T4-3-3-2-1-1.svg)
 
 `((((1)(2)3)((7)6)(4)(5)8)9)`: 8T4-3-3-2-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-3-2-1. In orbit 252, a lobster, two flips from its lowest term, 9T3-3-2-4-3-3. 210 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Routines(8), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Routines(8), Conceptual Knowledge(5) faces Somatic Knowledge(6) (holding Emotional Knowledge(7)). All of this is within Behavioral Form(9).
 
@@ -220,11 +242,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-1-1-3-1-1 Organized Input, Held in Thought, Held in the Senses, Facing Emotion, Held in Routines, Within the Body
+### 9T4-1-1-3-1-1 Organized Input, Held in Thought and the Senses, Facing Emotion, Held in Routines and the Body
 
 ![9T4-1-1-3-1-1](../figures/system9/9T4-1-1-3-1-1.svg)
 
 `((((((1)(2)3)(4)5)6)(7)8)9)`: 8T4-1-1-3-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-1-1-3-1. In orbit 559, a caterpillar with leaves 2, 1, 0, 1, 1, three flips from its lowest term, 9T8-3-2-4-2-4. 28 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Routines(8), Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4))) faces Emotional Knowledge(7). All of this is within Behavioral Form(9).
 
@@ -242,11 +266,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-2-1-3-1-1 Organized Input, Drawing on Thought, Held in the Senses, Facing Emotion, Held in Routines, Within the Body
+### 9T4-2-1-3-1-1 Organized Input, Drawing on Thought, Held in the Senses, Facing Emotion, Held in Routines and the Body
 
 ![9T4-2-1-3-1-1](../figures/system9/9T4-2-1-3-1-1.svg)
 
 `(((((1)(2)3)((5)4)6)(7)8)9)`: 8T4-2-1-3-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-1-3-1. In orbit 273, a lobster, three flips from its lowest term, 9T8-3-2-4-3-2. 70 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5)), and the two are partly coalesced. Within Routines(8), Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4) (holding Conceptual Knowledge(5))) faces Emotional Knowledge(7). All of this is within Behavioral Form(9).
 
@@ -268,11 +294,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R8 and R9 complete in Creative Knowledge(2) instead.
 
-### 9T4-3-1-3-1-1 Organized Input, Facing Thought, Held in the Senses, Facing Emotion, Held in Routines, Within the Body
+### 9T4-3-1-3-1-1 Organized Input, Facing Thought, Held in the Senses, Facing Emotion, Held in Routines and the Body
 
 ![9T4-3-1-3-1-1](../figures/system9/9T4-3-1-3-1-1.svg)
 
 `(((((1)(2)3)(4)(5)6)(7)8)9)`: 8T4-3-1-3-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-1-3-1. In orbit 364, a caterpillar with leaves 2, 2, 1, 1, three flips from its lowest term, 9T8-3-2-4-3-3. 70 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Within Routines(8), Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5)) faces Emotional Knowledge(7). All of this is within Behavioral Form(9).
 
@@ -291,11 +319,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places, so R3 completes in Creative Knowledge(2) instead.
 
-### 9T4-2-2-3-1-1 Organized Input, Drawing on Thought, Drawing on the Senses, Facing Emotion, Held in Routines, Within the Body
+### 9T4-2-2-3-1-1 Organized Input, Drawing on Thought Round the Senses, Facing Emotion, Held in Routines and the Body
 
 ![9T4-2-2-3-1-1](../figures/system9/9T4-2-2-3-1-1.svg)
 
 `(((((6)5)4)((1)(2)3)(7)8)9)`: 8T4-2-2-3-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-2-3-1. In orbit 210, a lobster, two flips from its lowest term, 9T4-2-2-3-3-2. 140 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Routines(8), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6))) and Emotional Knowledge(7) are mutually closed, and linked in pairs both ways. All of this is within Behavioral Form(9).
 
@@ -309,11 +339,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Emotional Knowledge(7). In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-1-3-3-1-1 Organized Input, Held in Thought, Facing the Senses, Facing Emotion, Held in Routines, Within the Body
+### 9T4-1-3-3-1-1 Organized Input, Held in Thought, Facing the Senses and Emotion, Held in Routines and the Body
 
 ![9T4-1-3-3-1-1](../figures/system9/9T4-1-3-3-1-1.svg)
 
 `(((((1)(2)3)(4)5)(6)(7)8)9)`: 8T4-1-3-3-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-1-3-3-1. In orbit 516, a caterpillar with leaves 2, 1, 2, 1, two flips from its lowest term, 9T4-1-3-3-3-2. 84 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Routines(8), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4)), Somatic Knowledge(6) and Emotional Knowledge(7) are mutually closed, and linked in pairs both ways. All of this is within Behavioral Form(9).
 
@@ -331,11 +363,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-3-3-3-1-1 Organized Input, Facing Thought, Facing the Senses, Facing Emotion, Held in Routines, Within the Body
+### 9T4-3-3-3-1-1 Organized Input, Facing All from Thought to Emotion, Held in Routines and the Body
 
 ![9T4-3-3-3-1-1](../figures/system9/9T4-3-3-3-1-1.svg)
 
 `((((1)(2)3)(4)(5)(6)(7)8)9)`: 8T4-3-3-3-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-3-3-1. In orbit 336, a caterpillar with leaves 2, 4, 1, two flips from its lowest term, 9T4-3-3-3-3-2. 35 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Routines(8), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Routines(8), Conceptual Knowledge(5), Somatic Knowledge(6) and Emotional Knowledge(7) are mutually closed, and linked in pairs both ways. All of this is within Behavioral Form(9).
 
@@ -351,11 +385,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-2-4-3-1-1 Organized Input, Drawing on Thought, Thought and Senses Side by Side, Facing Emotion, Held in Routines, Within the Body
+### 9T4-2-4-3-1-1 Organized Input, Drawing on Thought and the Senses, Facing Emotion, Held in Routines and the Body
 
 ![9T4-2-4-3-1-1](../figures/system9/9T4-2-4-3-1-1.svg)
 
 `((((1)(2)3)((5)(6)4)(7)8)9)`: 8T4-2-4-3-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-4-3-1. In orbit 294, a lobster, two flips from its lowest term, 9T4-2-4-3-3-2. 70 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Role Knowledge(4), Conceptual Knowledge(5) is coalesced with Somatic Knowledge(6), so the two share one inside and one outside. Within Routines(8), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) (holding Conceptual Knowledge(5) and Somatic Knowledge(6)) and Emotional Knowledge(7) are mutually closed, and linked in pairs both ways. All of this is within Behavioral Form(9).
 
@@ -371,11 +407,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Emotional Knowledge(7). In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-2-2-4-1-1 Organized Input, Drawing on Thought, Drawing on the Senses, Senses and Emotion Side by Side, Held in Routines, Within the Body
+### 9T4-2-2-4-1-1 Organized Input, Drawing on Thought Round the Senses and Emotion, Held in Routines and the Body
 
 ![9T4-2-2-4-1-1](../figures/system9/9T4-2-2-4-1-1.svg)
 
 `(((((6)(7)5)4)((1)(2)3)8)9)`: 8T4-2-2-4-1 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-2-4-1. In orbit 357, a lobster, two flips from its lowest term, 9T4-2-2-4-3-2. 35 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Somatic Knowledge(6) is coalesced with Emotional Knowledge(7), so the two share one inside and one outside. Within Routines(8), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) and Emotional Knowledge(7))). All of this is within Behavioral Form(9).
 
@@ -390,11 +428,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-2-2-2-2-1 Organized Input, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Drawing on Routines, Within the Body
+### 9T4-2-2-2-2-1 Organized Input, Drawing on Thought Round the Senses Round Emotion Round Routines, Within the Body
 
 ![9T4-2-2-2-2-1](../figures/system9/9T4-2-2-2-2-1.svg)
 
 `((((((8)7)6)5)4)((1)(2)3)9)`: 8T4-2-2-2-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-2-2-2. In orbit 434, a caterpillar with leaves 2, 1, 0, 0, 0, 1, one flip from its lowest term, 9T4-2-2-2-2-3. 56 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(9), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7) (holding Routines(8))))).
 
@@ -407,11 +447,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-1-3-2-2-1 Organized Input, Held in Thought, Facing the Senses, Drawing on Emotion, Drawing on Routines, Within the Body
+### 9T4-1-3-2-2-1 Organized Input, Held in Thought, Facing the Senses Round Emotion Round Routines, Within the Body
 
 ![9T4-1-3-2-2-1](../figures/system9/9T4-1-3-2-2-1.svg)
 
 `((((1)(2)3)(4)5)(((8)7)6)9)`: 8T4-1-3-2-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-1-3-2-2. In orbit 406, a caterpillar with leaves 2, 1, 1, 0, 1, two flips from its lowest term, 9T5-1-3-2-4-3. 224 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Behavioral Form(9), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4)) faces Somatic Knowledge(6) (holding Emotional Knowledge(7) (holding Routines(8))), and the two are partly coalesced.
 
@@ -434,11 +476,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 and R13 complete in Creative Knowledge(2) instead.
 
-### 9T4-1-1-3-2-1 Organized Input, Held in Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Within the Body
+### 9T4-1-1-3-2-1 Organized Input, Held in Thought and the Senses, Facing Emotion Round Routines, Within the Body
 
 ![9T4-1-1-3-2-1](../figures/system9/9T4-1-1-3-2-1.svg)
 
 `(((((1)(2)3)(4)5)6)((8)7)9)`: 8T4-1-1-3-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-1-1-3-2. In orbit 559, a caterpillar with leaves 2, 1, 0, 1, 1, two flips from its lowest term, 9T8-3-2-4-2-4. 112 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Behavioral Form(9), Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4))) faces Emotional Knowledge(7) (holding Routines(8)).
 
@@ -456,11 +500,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-2-1-3-2-1 Organized Input, Drawing on Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Within the Body
+### 9T4-2-1-3-2-1 Organized Input, Drawing on Thought, Held in the Senses, Facing Emotion Round Routines, Within the Body
 
 ![9T4-2-1-3-2-1](../figures/system9/9T4-2-1-3-2-1.svg)
 
 `((((1)(2)3)((5)4)6)((8)7)9)`: 8T4-2-1-3-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-1-3-2. In orbit 273, a lobster, two flips from its lowest term, 9T8-3-2-4-3-2. 280 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5)), and the two are partly coalesced. Within Behavioral Form(9), Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4) (holding Conceptual Knowledge(5))) faces Emotional Knowledge(7) (holding Routines(8)).
 
@@ -482,11 +528,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R8 and R9 complete in Creative Knowledge(2) instead.
 
-### 9T4-3-1-3-2-1 Organized Input, Facing Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Within the Body
+### 9T4-3-1-3-2-1 Organized Input, Facing Thought, Held in the Senses, Facing Emotion Round Routines, Within the Body
 
 ![9T4-3-1-3-2-1](../figures/system9/9T4-3-1-3-2-1.svg)
 
 `((((1)(2)3)(4)(5)6)((8)7)9)`: 8T4-3-1-3-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-1-3-2. In orbit 364, a caterpillar with leaves 2, 2, 1, 1, two flips from its lowest term, 9T8-3-2-4-3-3. 280 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5)) faces Emotional Knowledge(7) (holding Routines(8)).
 
@@ -505,11 +553,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places, so R3 completes in Creative Knowledge(2) instead.
 
-### 9T4-2-2-3-2-1 Organized Input, Drawing on Thought, Drawing on the Senses, Facing Emotion, Drawing on Routines, Within the Body
+### 9T4-2-2-3-2-1 Organized Input, Drawing on Thought Round the Senses, Facing Emotion Round Routines, Within the Body
 
 ![9T4-2-2-3-2-1](../figures/system9/9T4-2-2-3-2-1.svg)
 
 `((((6)5)4)((1)(2)3)((8)7)9)`: 8T4-2-2-3-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-2-3-2. In orbit 210, a lobster, one flip from its lowest term, 9T4-2-2-3-3-2. 560 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(9), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6))) and Emotional Knowledge(7) (holding Routines(8)) are mutually closed, and linked in pairs both ways.
 
@@ -528,11 +578,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Emotional Knowledge(7). In the regenerative mode (1) and (2) change places, so R1 and R7 complete in Creative Knowledge(2) instead.
 
-### 9T4-1-3-3-2-1 Organized Input, Held in Thought, Facing the Senses, Facing Emotion, Drawing on Routines, Within the Body
+### 9T4-1-3-3-2-1 Organized Input, Held in Thought, Facing the Senses, and Emotion Round Routines, Within the Body
 
 ![9T4-1-3-3-2-1](../figures/system9/9T4-1-3-3-2-1.svg)
 
 `((((1)(2)3)(4)5)((8)7)(6)9)`: 8T4-1-3-3-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-1-3-3-2. In orbit 516, a caterpillar with leaves 2, 1, 2, 1, one flip from its lowest term, 9T4-1-3-3-3-2. 672 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Behavioral Form(9), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4)), Somatic Knowledge(6) and Emotional Knowledge(7) (holding Routines(8)) are mutually closed, and linked in pairs both ways.
 
@@ -551,11 +603,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-3-3-3-2-1 Organized Input, Facing Thought, Facing the Senses, Facing Emotion, Drawing on Routines, Within the Body
+### 9T4-3-3-3-2-1 Organized Input, Facing Thought and the Senses, and Emotion Round Routines, Within the Body
 
 ![9T4-3-3-3-2-1](../figures/system9/9T4-3-3-3-2-1.svg)
 
 `(((1)(2)3)((8)7)(4)(5)(6)9)`: 8T4-3-3-3-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-3-3-2. In orbit 336, a caterpillar with leaves 2, 4, 1, one flip from its lowest term, 9T4-3-3-3-3-2. 560 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(9), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Behavioral Form(9), Conceptual Knowledge(5), Somatic Knowledge(6) and Emotional Knowledge(7) (holding Routines(8)) are mutually closed, and linked in pairs both ways.
 
@@ -572,11 +626,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-2-4-3-2-1 Organized Input, Drawing on Thought, Thought and Senses Side by Side, Facing Emotion, Drawing on Routines, Within the Body
+### 9T4-2-4-3-2-1 Organized Input, Drawing on Thought and the Senses, Facing Emotion Round Routines, Within the Body
 
 ![9T4-2-4-3-2-1](../figures/system9/9T4-2-4-3-2-1.svg)
 
 `(((1)(2)3)((5)(6)4)((8)7)9)`: 8T4-2-4-3-2 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-4-3-2. In orbit 294, a lobster, one flip from its lowest term, 9T4-2-4-3-3-2. 280 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Role Knowledge(4), Conceptual Knowledge(5) is coalesced with Somatic Knowledge(6), so the two share one inside and one outside. Within Behavioral Form(9), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) (holding Conceptual Knowledge(5) and Somatic Knowledge(6)) and Emotional Knowledge(7) (holding Routines(8)) are mutually closed, and linked in pairs both ways.
 
@@ -598,11 +654,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Emotional Knowledge(7). In the regenerative mode (1) and (2) change places, so R1, R7 and R9 complete in Creative Knowledge(2) instead.
 
-### 9T4-1-1-1-3-1 Organized Input, Held in Thought, Held in the Senses, Held in Emotion, Facing Routines, Within the Body
+### 9T4-1-1-1-3-1 Organized Input, Held from Thought to Emotion, Facing Routines, Within the Body
 
 ![9T4-1-1-1-3-1](../figures/system9/9T4-1-1-1-3-1.svg)
 
 `((((((1)(2)3)(4)5)6)7)(8)9)`: 8T4-1-1-1-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-1-1-1-3. In orbit 731, a caterpillar with leaves 2, 1, 0, 0, 2, three flips from its lowest term, 9T4-1-3-2-2-4. 32 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Behavioral Form(9), Emotional Knowledge(7) (holding Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4)))) faces Routines(8).
 
@@ -620,11 +678,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-2-1-1-3-1 Organized Input, Drawing on Thought, Held in the Senses, Held in Emotion, Facing Routines, Within the Body
+### 9T4-2-1-1-3-1 Organized Input, Drawing on Thought, Held in the Senses and Emotion, Facing Routines, Within the Body
 
 ![9T4-2-1-1-3-1](../figures/system9/9T4-2-1-1-3-1.svg)
 
 `(((((1)(2)3)((5)4)6)7)(8)9)`: 8T4-2-1-1-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-1-1-3. In orbit 357, a lobster, three flips from its lowest term, 9T4-2-2-4-3-2. 80 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5)), and the two are partly coalesced. Within Behavioral Form(9), Emotional Knowledge(7) (holding Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4) (holding Conceptual Knowledge(5)))) faces Routines(8).
 
@@ -646,11 +706,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R8 and R9 complete in Creative Knowledge(2) instead.
 
-### 9T4-3-1-1-3-1 Organized Input, Facing Thought, Held in the Senses, Held in Emotion, Facing Routines, Within the Body
+### 9T4-3-1-1-3-1 Organized Input, Facing Thought, Held in the Senses and Emotion, Facing Routines, Within the Body
 
 ![9T4-3-1-1-3-1](../figures/system9/9T4-3-1-1-3-1.svg)
 
 `(((((1)(2)3)(4)(5)6)7)(8)9)`: 8T4-3-1-1-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-1-1-3. In orbit 476, a caterpillar with leaves 2, 2, 0, 2, three flips from its lowest term, 9T4-2-2-4-3-3. 80 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Emotional Knowledge(7) (holding Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5))) faces Routines(8).
 
@@ -669,11 +731,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places, so R3 completes in Creative Knowledge(2) instead.
 
-### 9T4-2-2-1-3-1 Organized Input, Drawing on Thought, Drawing on the Senses, Held in Emotion, Facing Routines, Within the Body
+### 9T4-2-2-1-3-1 Organized Input, Drawing on Thought Round the Senses, Held in Emotion, Facing Routines, Within the Body
 
 ![9T4-2-2-1-3-1](../figures/system9/9T4-2-2-1-3-1.svg)
 
 `(((((6)5)4)((1)(2)3)7)(8)9)`: 8T4-2-2-1-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-2-1-3. In orbit 245, a lobster, two flips from its lowest term, 9T4-2-2-3-2-4. 160 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Emotional Knowledge(7), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6))). Within Behavioral Form(9), Emotional Knowledge(7) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6)))) faces Routines(8).
 
@@ -691,11 +755,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-3-2-1-3-1 Organized Input, Facing Thought, Drawing on the Senses, Held in Emotion, Facing Routines, Within the Body
+### 9T4-3-2-1-3-1 Organized Input, Facing Thought Round the Senses, Held in Emotion, Facing Routines, Within the Body
 
 ![9T4-3-2-1-3-1](../figures/system9/9T4-3-2-1-3-1.svg)
 
 `((((1)(2)3)((6)5)(4)7)(8)9)`: 8T4-3-2-1-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-2-1-3. In orbit 294, a lobster, two flips from its lowest term, 9T4-2-4-3-3-2. 480 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Emotional Knowledge(7), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5) (holding Somatic Knowledge(6)) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Emotional Knowledge(7) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5) (holding Somatic Knowledge(6))) faces Routines(8).
 
@@ -721,6 +787,8 @@ A virtual image may stand between Civic Knowledge(3), which holds the pair, and 
 
 `(((((1)(2)3)(4)5)(6)7)(8)9)`: 8T4-1-3-1-3 with Form(9) round everything.
 
+**9.** Behavioral Form(9) holds 8T4-1-3-1-3. In orbit 602, a caterpillar with leaves 2, 1, 1, 2, two flips from its lowest term, 9T4-1-3-2-4-3. 192 of 362,880 histories lead to it.
+
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Emotional Knowledge(7), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4)) faces Somatic Knowledge(6). Within Behavioral Form(9), Emotional Knowledge(7) (holding Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4)) and Somatic Knowledge(6)) faces Routines(8).
 
 - **R1** 4 -> 3 -> 1: the part one would play, through the shared world, becomes the Host's idea.
@@ -743,11 +811,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1, R4 and R8 complete in Creative Knowledge(2) instead.
 
-### 9T4-3-3-1-3-1 Organized Input, Facing Thought, Facing the Senses, Held in Emotion, Facing Routines, Within the Body
+### 9T4-3-3-1-3-1 Organized Input, Facing Thought and the Senses, Held in Emotion, Facing Routines, Within the Body
 
 ![9T4-3-3-1-3-1](../figures/system9/9T4-3-3-1-3-1.svg)
 
 `((((1)(2)3)(4)(5)(6)7)(8)9)`: 8T4-3-3-1-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-3-1-3. In orbit 392, a caterpillar with leaves 2, 3, 2, two flips from its lowest term, 9T4-2-4-3-3-3. 160 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Emotional Knowledge(7), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Emotional Knowledge(7), Conceptual Knowledge(5) is coalesced with Somatic Knowledge(6), so the two share one inside and one outside. Within Behavioral Form(9), Emotional Knowledge(7) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4), Conceptual Knowledge(5) and Somatic Knowledge(6)) faces Routines(8).
 
@@ -770,11 +840,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image stands between Role Knowledge(4) and Host Idea(1), beside Civic Knowledge(3). In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-2-4-1-3-1 Organized Input, Drawing on Thought, Thought and Senses Side by Side, Held in Emotion, Facing Routines, Within the Body
+### 9T4-2-4-1-3-1 Organized Input, Drawing on Thought and the Senses, Held in Emotion, Facing Routines, Within the Body
 
 ![9T4-2-4-1-3-1](../figures/system9/9T4-2-4-1-3-1.svg)
 
 `((((1)(2)3)((5)(6)4)7)(8)9)`: 8T4-2-4-1-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-4-1-3. In orbit 343, a lobster, two flips from its lowest term, 9T4-2-4-3-2-4. 80 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Role Knowledge(4), Conceptual Knowledge(5) is coalesced with Somatic Knowledge(6), so the two share one inside and one outside. Within Emotional Knowledge(7), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5) and Somatic Knowledge(6)), and the two are partly coalesced. Within Behavioral Form(9), Emotional Knowledge(7) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4) (holding Conceptual Knowledge(5) and Somatic Knowledge(6))) faces Routines(8).
 
@@ -800,11 +872,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R7, R10 and R11 complete in Creative Knowledge(2) instead.
 
-### 9T4-2-2-2-3-1 Organized Input, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Facing Routines, Within the Body
+### 9T4-2-2-2-3-1 Organized Input, Drawing on Thought Round the Senses Round Emotion, Facing Routines, Within the Body
 
 ![9T4-2-2-2-3-1](../figures/system9/9T4-2-2-2-3-1.svg)
 
 `(((((7)6)5)4)((1)(2)3)(8)9)`: 8T4-2-2-2-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-2-2-3. In orbit 308, a caterpillar with leaves 2, 2, 0, 0, 1, one flip from its lowest term, 9T4-2-2-2-3-3. 280 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(9), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7)))) and Routines(8) are mutually closed, and linked in pairs both ways.
 
@@ -818,11 +892,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Routines(8). In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-1-1-3-3-1 Organized Input, Held in Thought, Held in the Senses, Facing Emotion, Facing Routines, Within the Body
+### 9T4-1-1-3-3-1 Organized Input, Held in Thought and the Senses, Facing Emotion and Routines, Within the Body
 
 ![9T4-1-1-3-3-1](../figures/system9/9T4-1-1-3-3-1.svg)
 
 `(((((1)(2)3)(4)5)6)(7)(8)9)`: 8T4-1-1-3-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-1-1-3-3. In orbit 817, a caterpillar with leaves 3, 0, 1, 2, two flips from its lowest term, 9T6-3-2-4-2-4. 112 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Behavioral Form(9), Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4))), Emotional Knowledge(7) and Routines(8) are mutually closed, and linked in pairs both ways.
 
@@ -840,11 +916,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-2-1-3-3-1 Organized Input, Drawing on Thought, Held in the Senses, Facing Emotion, Facing Routines, Within the Body
+### 9T4-2-1-3-3-1 Organized Input, Drawing on Thought, Held in the Senses, Facing Emotion and Routines, Within the Body
 
 ![9T4-2-1-3-3-1](../figures/system9/9T4-2-1-3-3-1.svg)
 
 `((((1)(2)3)((5)4)6)(7)(8)9)`: 8T4-2-1-3-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-1-3-3. In orbit 399, a lobster, two flips from its lowest term, 9T6-3-2-4-3-2. 280 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5)), and the two are partly coalesced. Within Behavioral Form(9), Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4) (holding Conceptual Knowledge(5))), Emotional Knowledge(7) and Routines(8) are mutually closed, and linked in pairs both ways.
 
@@ -866,11 +944,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R8 completes in Creative Knowledge(2) instead.
 
-### 9T4-3-1-3-3-1 Organized Input, Facing Thought, Held in the Senses, Facing Emotion, Facing Routines, Within the Body
+### 9T4-3-1-3-3-1 Organized Input, Facing Thought, Held in the Senses, Facing Emotion and Routines, Within the Body
 
 ![9T4-3-1-3-3-1](../figures/system9/9T4-3-1-3-3-1.svg)
 
 `((((1)(2)3)(4)(5)6)(7)(8)9)`: 8T4-3-1-3-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-1-3-3. In orbit 532, a caterpillar with leaves 3, 2, 2, two flips from its lowest term, 9T6-3-2-4-3-3. 280 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Somatic Knowledge(6) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5)), Emotional Knowledge(7) and Routines(8) are mutually closed, and linked in pairs both ways.
 
@@ -889,11 +969,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places.
 
-### 9T4-2-2-3-3-1 Organized Input, Drawing on Thought, Drawing on the Senses, Facing Emotion, Facing Routines, Within the Body
+### 9T4-2-2-3-3-1 Organized Input, Drawing on Thought Round the Senses, Facing Emotion and Routines, Within the Body
 
 ![9T4-2-2-3-3-1](../figures/system9/9T4-2-2-3-3-1.svg)
 
 `((((6)5)4)((1)(2)3)(7)(8)9)`: 8T4-2-2-3-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-2-3-3. In orbit 280, a caterpillar with leaves 2, 3, 0, 1, one flip from its lowest term, 9T4-2-2-3-3-3. 560 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(9), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6))). Within Behavioral Form(9), Emotional Knowledge(7) is coalesced with Routines(8), so the two share one inside and one outside.
 
@@ -909,11 +991,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image stands between Host Idea(1) and Somatic Knowledge(6). In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T4-1-3-3-3-1 Organized Input, Held in Thought, Facing the Senses, Facing Emotion, Facing Routines, Within the Body
+### 9T4-1-3-3-3-1 Organized Input, Held in Thought, Facing All from the Senses to Routines, Within the Body
 
 ![9T4-1-3-3-3-1](../figures/system9/9T4-1-3-3-3-1.svg)
 
 `((((1)(2)3)(4)5)(6)(7)(8)9)`: 8T4-1-3-3-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-1-3-3-3. In orbit 688, a caterpillar with leaves 4, 1, 2, one flip from its lowest term, 9T4-1-3-3-3-3. 224 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Behavioral Form(9), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4)) faces Somatic Knowledge(6). Within Behavioral Form(9), Emotional Knowledge(7) is coalesced with Routines(8), so the two share one inside and one outside.
 
@@ -934,11 +1018,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image stands between Somatic Knowledge(6) and Host Idea(1), beside Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-3-3-3-3-1 Organized Input, Facing Thought, Facing the Senses, Facing Emotion, Facing Routines, Within the Body
+### 9T4-3-3-3-3-1 Organized Input, Facing All from Thought to Routines, Within the Body
 
 ![9T4-3-3-3-3-1](../figures/system9/9T4-3-3-3-3-1.svg)
 
 `(((1)(2)3)(4)(5)(6)(7)(8)9)`: 8T4-3-3-3-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-3-3-3-3. In orbit 448, a double star with leaves 6, 2, one flip from its lowest term, 9T4-3-3-3-3-3. 56 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Behavioral Form(9), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Within Behavioral Form(9), Somatic Knowledge(6), Emotional Knowledge(7) and Routines(8) are mutually closed, and linked in pairs both ways.
 
@@ -954,11 +1040,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places.
 
-### 9T4-2-4-3-3-1 Organized Input, Drawing on Thought, Thought and Senses Side by Side, Facing Emotion, Facing Routines, Within the Body
+### 9T4-2-4-3-3-1 Organized Input, Drawing on Thought and the Senses, Facing Emotion and Routines, Within the Body
 
 ![9T4-2-4-3-3-1](../figures/system9/9T4-2-4-3-3-1.svg)
 
 `(((1)(2)3)((5)(6)4)(7)(8)9)`: 8T4-2-4-3-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-4-3-3. In orbit 392, a caterpillar with leaves 2, 3, 2, one flip from its lowest term, 9T4-2-4-3-3-3. 280 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Role Knowledge(4), Conceptual Knowledge(5) is coalesced with Somatic Knowledge(6), so the two share one inside and one outside. Within Behavioral Form(9), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5) and Somatic Knowledge(6)), and the two are partly coalesced. Within Behavioral Form(9), Emotional Knowledge(7) is coalesced with Routines(8), so the two share one inside and one outside.
 
@@ -981,11 +1069,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image stands between Host Idea(1) and Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places, so R7 and R10 complete in Creative Knowledge(2) instead.
 
-### 9T4-2-2-4-3-1 Organized Input, Drawing on Thought, Drawing on the Senses, Senses and Emotion Side by Side, Facing Routines, Within the Body
+### 9T4-2-2-4-3-1 Organized Input, Drawing on Thought Round the Senses and Emotion, Facing Routines, Within the Body
 
 ![9T4-2-2-4-3-1](../figures/system9/9T4-2-2-4-3-1.svg)
 
 `((((6)(7)5)4)((1)(2)3)(8)9)`: 8T4-2-2-4-3 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-2-4-3. In orbit 476, a caterpillar with leaves 2, 2, 0, 2, one flip from its lowest term, 9T4-2-2-4-3-3. 280 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Somatic Knowledge(6) is coalesced with Emotional Knowledge(7), so the two share one inside and one outside. Within Behavioral Form(9), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)), Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) and Emotional Knowledge(7))) and Routines(8) are mutually closed, and linked in pairs both ways.
 
@@ -1001,11 +1091,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 A virtual image may stand between Civic Knowledge(3), which holds the pair, and Role Knowledge(4) with Routines(8). In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-2-2-2-4-1 Organized Input, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Within the Body
+### 9T4-2-2-2-4-1 Organized Input, Drawing on Thought Round the Senses Round Emotion and Routines, Within the Body
 
 ![9T4-2-2-2-4-1](../figures/system9/9T4-2-2-2-4-1.svg)
 
 `(((((7)(8)6)5)4)((1)(2)3)9)`: 8T4-2-2-2-4 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-2-2-2-4. In orbit 731, a caterpillar with leaves 2, 1, 0, 0, 2, two flips from its lowest term, 9T4-1-3-2-2-4. 56 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Emotional Knowledge(7) is coalesced with Routines(8), so the two share one inside and one outside. Within Behavioral Form(9), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4) (holding Conceptual Knowledge(5) (holding Somatic Knowledge(6) (holding Emotional Knowledge(7) and Routines(8)))).
 
@@ -1020,11 +1112,13 @@ Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2),
 
 In the regenerative mode (1) and (2) change places, so R1 and R4 complete in Creative Knowledge(2) instead.
 
-### 9T4-1-3-2-4-1 Organized Input, Held in Thought, Facing the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Within the Body
+### 9T4-1-3-2-4-1 Organized Input, Held in Thought, Facing the Senses Round Emotion and Routines, Within the Body
 
 ![9T4-1-3-2-4-1](../figures/system9/9T4-1-3-2-4-1.svg)
 
 `((((1)(2)3)(4)5)((7)(8)6)9)`: 8T4-1-3-2-4 with Form(9) round everything.
+
+**9.** Behavioral Form(9) holds 8T4-1-3-2-4. In orbit 602, a caterpillar with leaves 2, 1, 1, 2, one flip from its lowest term, 9T4-1-3-2-4-3. 224 of 362,880 histories lead to it.
 
 Within Civic Knowledge(3), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) faces Role Knowledge(4). Within Somatic Knowledge(6), Emotional Knowledge(7) is coalesced with Routines(8), so the two share one inside and one outside. Within Behavioral Form(9), Conceptual Knowledge(5) (holding Civic Knowledge(3) (holding Host Idea(1) and Creative Knowledge(2)) and Role Knowledge(4)) faces Somatic Knowledge(6) (holding Emotional Knowledge(7) and Routines(8)).
 

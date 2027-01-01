@@ -47,6 +47,7 @@ button,input,select{font:inherit;color:inherit;border-radius:0}
 #name{font-size:19px;line-height:1.35;margin:0 0 14px;max-width:44em}
 #facts{display:flex;flex-wrap:wrap;gap:4px 24px;margin:0;padding:0;list-style:none;color:var(--soft)}
 #facts b,#facts code{color:var(--ink)}
+#term #made{margin:14px 0 0}
 code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
 #sheet{margin:18px 0 0;background:#fff;border:1px solid var(--line);overflow:auto;display:grid}
 #sheet img{display:block;max-width:100%;height:auto;margin:auto}
@@ -88,8 +89,8 @@ code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
 <nav id="find" aria-label="Find a term">
  <header>
   <h1>Atlas of nested terms</h1>
-  <label class="hide" for="q">Find by code, number, words or brackets</label>
-  <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="8T3-3, 209, facing emotion, ((())())">
+  <label class="hide" for="q">Find by code, Matula number, partition, orbit, words or brackets</label>
+  <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="8T3-3, 209, 4+4, facing emotion">
   <div class="pick" role="radiogroup" aria-label="System" id="systems"></div>
   <div class="two">
    <label><span class="hide">Family</span><select id="family"><option value="">All families</option></select></label>
@@ -105,6 +106,7 @@ code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
   <h2 id="code"></h2>
   <p id="name"></p>
   <ul id="facts"></ul>
+  <p id="made"></p>
   <div id="sheet"><img id="look" alt=""></div>
   <div id="under"><span id="seen">Passive view on the left, active on the right.</span><button id="size" type="button">Full size</button></div>
   <h3>What faces what</h3>
@@ -129,6 +131,7 @@ code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
   <div id="apl"><h3>In A Pattern Language</h3><p id="sequence"></p></div>
   <h3>About these terms</h3>
   <p>A term is a way of nesting centres, and there are 9, 20, 48, 115, 286, 719 and 1,842 of them for four to ten centres. Systems 4 and 5 are Robert Campbell's, who drew all of System 4 and four terms of System 5. The rest carry his rules on. The nestings are certain. The numbers, names, relations and drawings from System 6 up are this project's.</p>
+  <p>A partition is the sizes of the outermost circles. An orbit is all the terms that flips turn into one another, called by its lowest Matula number. A history is an order of adding the circles one at a time. Type <code>4+4</code> or <code>orbit 209</code> to list one.</p>
   <p>To look one up by its shape, type brackets in any order, with or without numbers: <code>((())())</code> and <code>((1)(3(2)))</code> are the same term.</p>
  </div>
 </main>
@@ -172,10 +175,10 @@ T.forEach((t, i) => {
 const texts = new Map()
 window.TEXT = (system, rows) => {
   const mine = T.filter(t => t.s === system)
-  rows.forEach(([a, r, x, f], i) => {
+  rows.forEach(([a, r, x, f, w], i) => {
     const t = mine[i]
-    Object.assign(t, {a, r, x, f})
-    t.deep = plain(`${t.deep} ${a} ${r.map(r => r[2]).join(' ')} ${x} ${f}`)
+    Object.assign(t, {a, r, x, f, w})
+    t.deep = plain(`${t.deep} ${a} ${r.map(r => r[2]).join(' ')} ${x} ${f} ${w}`)
   })
 }
 const text = system => {
@@ -212,6 +215,14 @@ const search = () => {
   if (/^\d+$/.test(q) && q.length > 1) {
     const hit = kept.filter(i => T[i].m == q)
     return [hit, hit.length ? 'The term with this Matula number' : `No term here has the Matula number ${q}.`]
+  }
+  if (/^[\d\s]+\+[\d\s+]*\d$/.test(q)) {
+    const p = q.split('+').map(Number).sort((a, b) => b - a).join(' + '), hit = kept.filter(i => T[i].i === p)
+    return [hit, hit.length ? `${say(hit.length)} with the partition ${p}` : 'No term here has that partition.']
+  }
+  if (/^orbit \d+$/.test(q)) {
+    const o = T.find(t => t.m === +q.slice(6))?.l, hit = kept.filter(i => T[i].l === o)
+    return [hit, hit.length ? `${say(hit.length)} in orbit ${o}` : 'No orbit here has that number.']
   }
   if (/^\d{0,2}t\d?[\d-]*$/.test(q)) {
     const hit = kept.filter(i => { const c = T[i].c.toLowerCase(); return c.startsWith(q) || (q[0] === 't' && c.replace(/^\d+/, '').startsWith(q)) })
@@ -264,6 +275,7 @@ const drawing = async t => {
 const card = (i, times) => `<li><a href="#${T[i].c}">${disc(T[i])}<b>${T[i].c}${times > 1 ? ` ×${times}` : ''}</b>${esc(T[i].n.split(', ')[0])}</a></li>`
 const tell = x => {
   const here = x.a !== undefined
+  $('made').textContent = here ? x.w : ''
   $('faces').textContent = here ? x.a : 'Reading the description'
   $('says').hidden = !here || !x.r.length
   $('says').innerHTML = here ? x.r.map(([l, p, s]) => `<li><b>${esc(l)}</b><code>${esc(p)}</code><span>${esc(s)}</span></li>`).join('') : ''
@@ -278,7 +290,9 @@ const show = async i => {
   $('facts').innerHTML = [
     `<b>${KIND[x.o][0]}</b>: ${KIND[x.o][1]}`,
     `Nesting <code>${esc(x.t)}</code>`,
+    `Partition <b>${x.i}</b>`,
     `Matula number <b>${x.m}</b>`,
+    `Orbit <b>${x.l}</b>`,
     x.p ? `Made from <a href="#${T[x.p[0]].c}">${T[x.p[0]].c}</a> ${esc(x.p[1])}` : '',
     x.y ? esc(x.y) : ''].filter(Boolean).map(s => `<li>${s}</li>`).join('')
   tell(x)

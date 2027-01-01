@@ -2,13 +2,15 @@
 
 16 of [the 78 terms of this family](T1.md), each with a passive and an active drawing and what it relates. A bridge is neither closed nor open: it has more than one part, and each part holds something.
 
-The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name has six parts: the System 4 term, then where Conceptual Knowledge(5), Somatic Knowledge(6), Emotional Knowledge(7), Routines(8) and Form(9) are. Campbell drew none of these.
+The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name is the System 4 term, then where Conceptual Knowledge(5), Somatic Knowledge(6), Emotional Knowledge(7), Routines(8) and Form(9) are. Campbell drew none of these.
 
-### 9T1-1-3-2-2-2 Perception of Need, Held in Thought, Facing the Senses, Drawing on Emotion, Drawing on Routines, Routines Filled by Form
+### 9T1-1-3-2-2-2 Perception of Need, Held in Thought, Facing the Senses Round Emotion Round Routines Round Form
 
 ![9T1-1-3-2-2-2](../figures/system9/9T1-1-3-2-2-2.svg)
 
 `((((9)8)7)6)((1)(2)(3)(4)5)`: 8T1-1-3-2-2 with Form(9) inside Routines(8).
+
+**5 + 4.** Conceptual Knowledge(5) holds T1, Perception of Need; Somatic Knowledge(6) holds S3-1, Discretion. In orbit 496, a spider with legs 5, 1, 1, 1, 1, one flip from its lowest term, 9T9-1-3-3-3-3. 126 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) is coalesced with Role Knowledge(4), so the two share one inside and one outside. Conceptual Knowledge(5) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3) and Role Knowledge(4)) faces Somatic Knowledge(6) (holding Emotional Knowledge(7) (holding Routines(8) (holding Behavioral Form(9)))). Creative Knowledge(2) lines up with Civic Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Role Knowledge(4) on the objective side.
 
@@ -20,11 +22,13 @@ Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledg
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T1-1-1-3-2-2 Perception of Need, Held in Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 9T1-1-1-3-2-2 Perception of Need, Held in Thought and the Senses, Facing Emotion Round Routines Round Form
 
 ![9T1-1-1-3-2-2](../figures/system9/9T1-1-1-3-2-2.svg)
 
 `(((1)(2)(3)(4)5)6)(((9)8)7)`: 8T1-1-1-3-2 with Form(9) inside Routines(8).
+
+**6 + 3.** Somatic Knowledge(6) holds 5T1-1; Emotional Knowledge(7) holds one centre inside another. In orbit 496, a spider with legs 5, 1, 1, 1, 1, two flips from its lowest term, 9T9-1-3-3-3-3. 84 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) is coalesced with Role Knowledge(4), so the two share one inside and one outside. Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3) and Role Knowledge(4))) faces Emotional Knowledge(7) (holding Routines(8) (holding Behavioral Form(9))), and the two are partly coalesced. Creative Knowledge(2) lines up with Civic Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Role Knowledge(4) on the objective side.
 
@@ -42,11 +46,13 @@ Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledg
 
 In the regenerative mode (1) and (2) change places, so R12 completes in Creative Knowledge(2) instead.
 
-### 9T1-2-1-3-2-2 Perception of Need, Drawing on Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 9T1-2-1-3-2-2 Perception of Need, Drawing on Thought, Held in the Senses, Facing Emotion Round Routines Round Form
 
 ![9T1-2-1-3-2-2](../figures/system9/9T1-2-1-3-2-2.svg)
 
 `(((5)4)(1)(2)(3)6)(((9)8)7)`: 8T1-2-1-3-2 with Form(9) inside Routines(8).
+
+**6 + 3.** Somatic Knowledge(6) holds 5T1-2; Emotional Knowledge(7) holds one centre inside another. In orbit 264, a spider with legs 4, 2, 1, 1, 1, one flip from its lowest term, 9T9-3-3-3-3-2. 840 of 362,880 histories lead to it.
 
 Within Somatic Knowledge(6), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) faces Role Knowledge(4) (holding Conceptual Knowledge(5)). Somatic Knowledge(6) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3) and Role Knowledge(4) (holding Conceptual Knowledge(5))) faces Emotional Knowledge(7) (holding Routines(8) (holding Behavioral Form(9))), and the two are partly coalesced.
 
@@ -67,11 +73,13 @@ Within Somatic Knowledge(6), Host Idea(1) is coalesced with Creative Knowledge(2
 
 A virtual image stands between Civic Knowledge(3) and Conceptual Knowledge(5), beside Role Knowledge(4). In the regenerative mode (1) and (2) change places, so R14 completes in Creative Knowledge(2) instead.
 
-### 9T1-3-1-3-2-2 Perception of Need, Facing Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 9T1-3-1-3-2-2 Perception of Need, Facing Thought, Held in the Senses, Facing Emotion Round Routines Round Form
 
 ![9T1-3-1-3-2-2](../figures/system9/9T1-3-1-3-2-2.svg)
 
 `(((9)8)7)((1)(2)(3)(4)(5)6)`: 8T1-3-1-3-2 with Form(9) inside Routines(8).
+
+**6 + 3.** Somatic Knowledge(6) holds 5T1-3; Emotional Knowledge(7) holds one centre inside another. In orbit 352, a spider with legs 4, 1, 1, 1, 1, 1, one flip from its lowest term, 9T9-3-3-3-3-3. 84 of 362,880 histories lead to it.
 
 Within Somatic Knowledge(6), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3), Role Knowledge(4) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Somatic Knowledge(6) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3), Role Knowledge(4) and Conceptual Knowledge(5)) faces Emotional Knowledge(7) (holding Routines(8) (holding Behavioral Form(9))).
 
@@ -90,11 +98,13 @@ Within Somatic Knowledge(6), Host Idea(1) is coalesced with Creative Knowledge(2
 
 Host Idea(1) and Creative Knowledge(2), as one, relate from within each of the three closed centres. A virtual image stands between each two of them: Civic Knowledge(3) and Role Knowledge(4); Civic Knowledge(3) and Conceptual Knowledge(5); Role Knowledge(4) and Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T1-1-1-1-3-2 Perception of Need, Held in Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T1-1-1-1-3-2 Perception of Need, Held from Thought to Emotion, Facing Routines Round Form
 
 ![9T1-1-1-1-3-2](../figures/system9/9T1-1-1-1-3-2.svg)
 
 `((((1)(2)(3)(4)5)6)7)((9)8)`: 8T1-1-1-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T1-1-1; Routines(8) holds one centre. In orbit 496, a spider with legs 5, 1, 1, 1, 1, three flips from its lowest term, 9T9-1-3-3-3-3. 36 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) is coalesced with Role Knowledge(4), so the two share one inside and one outside. Emotional Knowledge(7) (holding Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3) and Role Knowledge(4)))) faces Routines(8) (holding Behavioral Form(9)). Creative Knowledge(2) lines up with Civic Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Role Knowledge(4) on the objective side.
 
@@ -106,11 +116,13 @@ Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledg
 
 In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T1-2-1-1-3-2 Perception of Need, Drawing on Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T1-2-1-1-3-2 Perception of Need, Drawing on Thought, Held in the Senses and Emotion, Facing Routines Round Form
 
 ![9T1-2-1-1-3-2](../figures/system9/9T1-2-1-1-3-2.svg)
 
 `((((5)4)(1)(2)(3)6)7)((9)8)`: 8T1-2-1-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T1-2-1; Routines(8) holds one centre. In orbit 264, a spider with legs 4, 2, 1, 1, 1, two flips from its lowest term, 9T9-3-3-3-3-2. 360 of 362,880 histories lead to it.
 
 Within Somatic Knowledge(6), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) faces Role Knowledge(4) (holding Conceptual Knowledge(5)). Emotional Knowledge(7) (holding Somatic Knowledge(6) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3) and Role Knowledge(4) (holding Conceptual Knowledge(5)))) faces Routines(8) (holding Behavioral Form(9)).
 
@@ -125,11 +137,13 @@ Within Somatic Knowledge(6), Host Idea(1) is coalesced with Creative Knowledge(2
 
 A virtual image stands between Civic Knowledge(3) and Conceptual Knowledge(5), beside Role Knowledge(4). In the regenerative mode (1) and (2) change places, so R3 completes in Creative Knowledge(2) instead.
 
-### 9T1-3-1-1-3-2 Perception of Need, Facing Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T1-3-1-1-3-2 Perception of Need, Facing Thought, Held in the Senses and Emotion, Facing Routines Round Form
 
 ![9T1-3-1-1-3-2](../figures/system9/9T1-3-1-1-3-2.svg)
 
 `(((1)(2)(3)(4)(5)6)7)((9)8)`: 8T1-3-1-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T1-3-1; Routines(8) holds one centre. In orbit 352, a spider with legs 4, 1, 1, 1, 1, 1, two flips from its lowest term, 9T9-3-3-3-3-3. 36 of 362,880 histories lead to it.
 
 Within Somatic Knowledge(6), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3), Role Knowledge(4) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Emotional Knowledge(7) (holding Somatic Knowledge(6) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3), Role Knowledge(4) and Conceptual Knowledge(5))) faces Routines(8) (holding Behavioral Form(9)).
 
@@ -148,11 +162,13 @@ Within Somatic Knowledge(6), Host Idea(1) is coalesced with Creative Knowledge(2
 
 Host Idea(1) and Creative Knowledge(2), as one, relate from within each of the three closed centres. A virtual image stands between each two of them: Civic Knowledge(3) and Role Knowledge(4); Civic Knowledge(3) and Conceptual Knowledge(5); Role Knowledge(4) and Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places, so R1 completes in Creative Knowledge(2) instead.
 
-### 9T1-3-2-1-3-2 Perception of Need, Facing Thought, Drawing on the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T1-3-2-1-3-2 Perception of Need, Facing Thought Round the Senses, Held in Emotion, Facing Routines Round Form
 
 ![9T1-3-2-1-3-2](../figures/system9/9T1-3-2-1-3-2.svg)
 
 `(((6)5)(1)(2)(3)(4)7)((9)8)`: 8T1-3-2-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T1-3-2; Routines(8) holds one centre. In orbit 240, a spider with legs 3, 2, 1, 1, 1, 1, one flip from its lowest term, 9T5-3-3-3-3-2. 540 of 362,880 histories lead to it.
 
 Within Emotional Knowledge(7), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Emotional Knowledge(7), Civic Knowledge(3), Role Knowledge(4) and Conceptual Knowledge(5) (holding Somatic Knowledge(6)) are mutually closed, and linked in pairs both ways. Emotional Knowledge(7) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3), Role Knowledge(4) and Conceptual Knowledge(5) (holding Somatic Knowledge(6))) faces Routines(8) (holding Behavioral Form(9)).
 
@@ -172,11 +188,13 @@ Within Emotional Knowledge(7), Host Idea(1) is coalesced with Creative Knowledge
 
 Host Idea(1) and Creative Knowledge(2), as one, relate from within each of the three closed centres. A virtual image stands between each two of them: Civic Knowledge(3) and Role Knowledge(4); Civic Knowledge(3) and Conceptual Knowledge(5); Role Knowledge(4) and Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places, so R2 completes in Creative Knowledge(2) instead.
 
-### 9T1-1-3-1-3-2 Perception of Need, Held in Thought, Facing the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T1-1-3-1-3-2 Perception of Need, Held in Thought, Facing the Senses, Held in Emotion, Facing Routines Round Form
 
 ![9T1-1-3-1-3-2](../figures/system9/9T1-1-3-1-3-2.svg)
 
 `(((1)(2)(3)(4)5)(6)7)((9)8)`: 8T1-1-3-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T1-1-3; Routines(8) holds one centre. In orbit 464, a caterpillar with leaves 4, 1, 0, 1, two flips from its lowest term, 9T5-1-3-3-3-3. 216 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) is coalesced with Role Knowledge(4), so the two share one inside and one outside. Within Emotional Knowledge(7), Conceptual Knowledge(5) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3) and Role Knowledge(4)) faces Somatic Knowledge(6). Emotional Knowledge(7) (holding Conceptual Knowledge(5) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3) and Role Knowledge(4)) and Somatic Knowledge(6)) faces Routines(8) (holding Behavioral Form(9)). Creative Knowledge(2) lines up with Civic Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Role Knowledge(4) on the objective side.
 
@@ -194,11 +212,13 @@ Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledg
 
 In the regenerative mode (1) and (2) change places, so R1 and R6 complete in Creative Knowledge(2) instead.
 
-### 9T1-3-3-1-3-2 Perception of Need, Facing Thought, Facing the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 9T1-3-3-1-3-2 Perception of Need, Facing Thought and the Senses, Held in Emotion, Facing Routines Round Form
 
 ![9T1-3-3-1-3-2](../figures/system9/9T1-3-3-1-3-2.svg)
 
 `((1)(2)(3)(4)(5)(6)7)((9)8)`: 8T1-3-3-1-3 with Form(9) inside Routines(8).
+
+**7 + 2.** Emotional Knowledge(7) holds 6T1-3-3; Routines(8) holds one centre. In orbit 320, a spider with legs 3, 1, 1, 1, 1, 1, 1, one flip from its lowest term, 9T5-3-3-3-3-3. 36 of 362,880 histories lead to it.
 
 Within Emotional Knowledge(7), Host Idea(1), Creative Knowledge(2) and Civic Knowledge(3) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(7), Role Knowledge(4), Conceptual Knowledge(5) and Somatic Knowledge(6) are mutually closed, and linked in pairs both ways. Emotional Knowledge(7) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3), Role Knowledge(4), Conceptual Knowledge(5) and Somatic Knowledge(6)) faces Routines(8) (holding Behavioral Form(9)), and the two are partly coalesced.
 
@@ -220,11 +240,13 @@ Within Emotional Knowledge(7), Host Idea(1), Creative Knowledge(2) and Civic Kno
 
 In the regenerative mode (1) and (2) change places, so R16 completes in Creative Knowledge(2) instead.
 
-### 9T1-1-3-2-4-2 Perception of Need, Held in Thought, Facing the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Routines Filled by Form
+### 9T1-1-3-2-4-2 Perception of Need, Held in Thought, Facing the Senses Round Emotion and Routines Round Form
 
 ![9T1-1-3-2-4-2](../figures/system9/9T1-1-3-2-4-2.svg)
 
 `(((9)8)(7)6)((1)(2)(3)(4)5)`: 8T1-1-3-2-4 with Form(9) inside Routines(8).
+
+**5 + 4.** Conceptual Knowledge(5) holds T1, Perception of Need; Somatic Knowledge(6) holds S3-2, Means. In orbit 656, a caterpillar with leaves 4, 0, 1, 1, one flip from its lowest term, 9T8-1-3-3-3-3. 378 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) is coalesced with Role Knowledge(4), so the two share one inside and one outside. Within Somatic Knowledge(6), Emotional Knowledge(7) faces Routines(8) (holding Behavioral Form(9)). Conceptual Knowledge(5) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3) and Role Knowledge(4)) faces Somatic Knowledge(6) (holding Emotional Knowledge(7) and Routines(8) (holding Behavioral Form(9))). Creative Knowledge(2) lines up with Civic Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Role Knowledge(4) on the objective side.
 
@@ -239,11 +261,13 @@ Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledg
 
 In the regenerative mode (1) and (2) change places, so R3 and R8 complete in Creative Knowledge(2) instead.
 
-### 9T1-1-3-2-2-4 Perception of Need, Held in Thought, Facing the Senses, Drawing on Emotion, Drawing on Routines, Routines and Form Side by Side
+### 9T1-1-3-2-2-4 Perception of Need, Held in Thought, Facing the Senses Round Emotion Round Routines and Form
 
 ![9T1-1-3-2-2-4](../figures/system9/9T1-1-3-2-2-4.svg)
 
 `(((8)(9)7)6)((1)(2)(3)(4)5)`: 8T1-1-3-2-2 with Form(9) beside Routines(8), inside what holds it.
+
+**5 + 4.** Conceptual Knowledge(5) holds T1, Perception of Need; Somatic Knowledge(6) holds S3-3, Goal. In orbit 901, a caterpillar with leaves 4, 0, 0, 2, of which it is the lowest term. 126 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) is coalesced with Role Knowledge(4), so the two share one inside and one outside. Within Emotional Knowledge(7), Routines(8) is coalesced with Behavioral Form(9), so the two share one inside and one outside. Conceptual Knowledge(5) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3) and Role Knowledge(4)) faces Somatic Knowledge(6) (holding Emotional Knowledge(7) (holding Routines(8) and Behavioral Form(9))). Creative Knowledge(2) lines up with Civic Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Role Knowledge(4) on the objective side.
 
@@ -256,11 +280,13 @@ Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledg
 
 In the regenerative mode (1) and (2) change places, so R1 and R6 complete in Creative Knowledge(2) instead.
 
-### 9T1-1-1-3-2-4 Perception of Need, Held in Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 9T1-1-1-3-2-4 Perception of Need, Held in Thought and the Senses, Facing Emotion Round Routines and Form
 
 ![9T1-1-1-3-2-4](../figures/system9/9T1-1-1-3-2-4.svg)
 
 `(((1)(2)(3)(4)5)6)((8)(9)7)`: 8T1-1-1-3-2 with Form(9) beside Routines(8), inside what holds it.
+
+**6 + 3.** Somatic Knowledge(6) holds 5T1-1; Emotional Knowledge(7) holds two centres side by side. In orbit 901, a caterpillar with leaves 4, 0, 0, 2, one flip from its lowest term, 9T1-1-3-2-2-4. 84 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) is coalesced with Role Knowledge(4), so the two share one inside and one outside. Within Emotional Knowledge(7), Routines(8) is coalesced with Behavioral Form(9), so the two share one inside and one outside. Somatic Knowledge(6) (holding Conceptual Knowledge(5) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3) and Role Knowledge(4))) faces Emotional Knowledge(7) (holding Routines(8) and Behavioral Form(9)). Creative Knowledge(2) lines up with Civic Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Role Knowledge(4) on the objective side.
 
@@ -273,11 +299,13 @@ Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledg
 
 In the regenerative mode (1) and (2) change places, so R1 and R6 complete in Creative Knowledge(2) instead.
 
-### 9T1-2-1-3-2-4 Perception of Need, Drawing on Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 9T1-2-1-3-2-4 Perception of Need, Drawing on Thought, Held in the Senses, Facing Emotion Round Routines and Form
 
 ![9T1-2-1-3-2-4](../figures/system9/9T1-2-1-3-2-4.svg)
 
 `(((5)4)(1)(2)(3)6)((8)(9)7)`: 8T1-2-1-3-2 with Form(9) beside Routines(8), inside what holds it.
+
+**6 + 3.** Somatic Knowledge(6) holds 5T1-2; Emotional Knowledge(7) holds two centres side by side. In orbit 408, a caterpillar with leaves 2, 0, 3, 1, one flip from its lowest term, 9T7-3-3-3-3-2. 840 of 362,880 histories lead to it.
 
 Within Somatic Knowledge(6), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3) faces Role Knowledge(4) (holding Conceptual Knowledge(5)). Within Emotional Knowledge(7), Routines(8) is coalesced with Behavioral Form(9), so the two share one inside and one outside. Somatic Knowledge(6) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3) and Role Knowledge(4) (holding Conceptual Knowledge(5))) faces Emotional Knowledge(7) (holding Routines(8) and Behavioral Form(9)).
 
@@ -293,11 +321,13 @@ Within Somatic Knowledge(6), Host Idea(1) is coalesced with Creative Knowledge(2
 
 A virtual image stands between Civic Knowledge(3) and Conceptual Knowledge(5), beside Role Knowledge(4). In the regenerative mode (1) and (2) change places, so R3 and R8 complete in Creative Knowledge(2) instead.
 
-### 9T1-3-1-3-2-4 Perception of Need, Facing Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 9T1-3-1-3-2-4 Perception of Need, Facing Thought, Held in the Senses, Facing Emotion Round Routines and Form
 
 ![9T1-3-1-3-2-4](../figures/system9/9T1-3-1-3-2-4.svg)
 
 `((1)(2)(3)(4)(5)6)((8)(9)7)`: 8T1-3-1-3-2 with Form(9) beside Routines(8), inside what holds it.
+
+**6 + 3.** Somatic Knowledge(6) holds 5T1-3; Emotional Knowledge(7) holds two centres side by side. In orbit 544, a caterpillar with leaves 5, 0, 2, one flip from its lowest term, 9T7-3-3-3-3-3. 84 of 362,880 histories lead to it.
 
 Within Somatic Knowledge(6), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Somatic Knowledge(6), Civic Knowledge(3), Role Knowledge(4) and Conceptual Knowledge(5) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(7), Routines(8) is coalesced with Behavioral Form(9), so the two share one inside and one outside. Somatic Knowledge(6) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3), Role Knowledge(4) and Conceptual Knowledge(5)) faces Emotional Knowledge(7) (holding Routines(8) and Behavioral Form(9)), and the two are partly coalesced.
 
@@ -325,11 +355,13 @@ Within Somatic Knowledge(6), Host Idea(1) is coalesced with Creative Knowledge(2
 
 Host Idea(1) and Creative Knowledge(2), as one, relate from within each of the three closed centres. A virtual image stands between each two of them: Civic Knowledge(3) and Role Knowledge(4); Civic Knowledge(3) and Conceptual Knowledge(5); Role Knowledge(4) and Conceptual Knowledge(5). In the regenerative mode (1) and (2) change places, so R10 and R16 complete in Creative Knowledge(2) instead.
 
-### 9T1-1-3-2-4-4 Perception of Need, Held in Thought, Facing the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Routines and Form Side by Side
+### 9T1-1-3-2-4-4 Perception of Need, Held in Thought, Facing the Senses Round Emotion and Routines and Form
 
 ![9T1-1-3-2-4-4](../figures/system9/9T1-1-3-2-4-4.svg)
 
 `((1)(2)(3)(4)5)((7)(8)(9)6)`: 8T1-1-3-2-4 with Form(9) beside Routines(8), inside what holds it.
+
+**5 + 4.** Conceptual Knowledge(5) holds T1, Perception of Need; Somatic Knowledge(6) holds S3-4, Consequence. In orbit 1007, a caterpillar with leaves 4, 0, 3, of which it is the lowest term. 126 of 362,880 histories lead to it.
 
 Within Conceptual Knowledge(5), Host Idea(1) is coalesced with Creative Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(5), Civic Knowledge(3) is coalesced with Role Knowledge(4), so the two share one inside and one outside. Within Somatic Knowledge(6), Emotional Knowledge(7), Routines(8) and Behavioral Form(9) are mutually closed, and linked in pairs both ways. Conceptual Knowledge(5) (holding Host Idea(1), Creative Knowledge(2), Civic Knowledge(3) and Role Knowledge(4)) faces Somatic Knowledge(6) (holding Emotional Knowledge(7), Routines(8) and Behavioral Form(9)), and the two are partly coalesced. Creative Knowledge(2) lines up with Civic Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Role Knowledge(4) on the objective side.
 

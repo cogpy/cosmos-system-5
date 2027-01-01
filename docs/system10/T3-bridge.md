@@ -2,13 +2,15 @@
 
 68 of [the 256 terms of this family](T3.md), each with a passive and an active drawing and what it relates. A bridge is neither closed nor open: it has more than one part, and each part holds something.
 
-The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name has seven parts: the System 4 term, then where Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Form(10) are. Campbell drew none of these.
+The notation is that of [System 5](../SYSTEM5_TERMS.md). A path such as `6 -> 5 -> 1` runs from the light behind centre 6 through 5 to the light behind 1. R is a circuit between two centres, and P goes out to D on its own. A name is the System 4 term, then where Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Form(10) are. Campbell drew none of these.
 
-### 10T3-3-2-2-2-2-2 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Drawing on Routines, Routines Filled by Form
+### 10T3-3-2-2-2-2-2 Idea Transference, Facing a Role Round Thought Round the Senses Round Emotion Round Routines Round Form
 
 ![10T3-3-2-2-2-2-2](../figures/system10/10T3-3-2-2-2-2-2.svg)
 
 `((((((10)9)8)7)6)5)((1)2)((4)3)`: 9T3-3-2-2-2-2 with Form(10) inside Routines(9).
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T9-1. In orbit 713, a spider with legs 6, 2, 2, one flip from its lowest term, 10T3-1-3-2-2-2-2. 630 of 3,628,800 histories lead to it.
 
 Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10)))))) are mutually closed, and linked in pairs both ways.
 
@@ -19,11 +21,13 @@ Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding C
 - **R5** 4 -> 3 -> 2 -> 1: the shared world, through the making, then the archetype, becomes the Host's idea.
 - **R6** 4 -> 3 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10: the shared world, through the making, then one's part, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-1-3-2-2-2-2 Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Drawing on Emotion, Drawing on Routines, Routines Filled by Form
+### 10T3-1-3-2-2-2-2 Idea Transference, Held in a Role, Facing Thought Round the Senses Round Emotion Round Routines Round Form
 
 ![10T3-1-3-2-2-2-2](../figures/system10/10T3-1-3-2-2-2-2.svg)
 
 `(((((10)9)8)7)6)(((1)2)((4)3)5)`: 9T3-1-3-2-2-2 with Form(10) inside Routines(9).
+
+**5 + 5.** Role Knowledge(5) holds T3, Idea Transference; Conceptual Knowledge(6) holds T9, Universal Hierarchy. In orbit 713, a spider with legs 6, 2, 2, of which it is the lowest term. 756 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10))))).
 
@@ -36,11 +40,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R8** 1 -> 2 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10: the Host person, through the archetype, then one's part, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R9** 4 -> 3 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10: the shared world, through the making, then one's part, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-1-1-3-2-2-2 Idea Transference, Held in a Role, Held in Thought, Facing the Senses, Drawing on Emotion, Drawing on Routines, Routines Filled by Form
+### 10T3-1-1-3-2-2-2 Idea Transference, Held in a Role and Thought, Facing the Senses Round Emotion Round Routines Round Form
 
 ![10T3-1-1-3-2-2-2](../figures/system10/10T3-1-1-3-2-2-2.svg)
 
 `((((1)2)((4)3)5)6)((((10)9)8)7)`: 9T3-1-1-3-2-2 with Form(10) inside Routines(9).
+
+**6 + 4.** Conceptual Knowledge(6) holds 5T3-1; Somatic Knowledge(7) holds S3-1, Discretion. In orbit 713, a spider with legs 6, 2, 2, one flip from its lowest term, 10T3-1-3-2-2-2-2. 630 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1)))) faces Somatic Knowledge(7) (holding Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10)))), and the two are partly coalesced.
 
@@ -57,11 +63,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R13** 1 -> 2 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10: the Host person, through the archetype, then one's part, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R14** 10 -> 9 -> 8 -> 7 -> 6 -> 5 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-3-1-3-2-2-2 Idea Transference, Facing a Role, Held in Thought, Facing the Senses, Drawing on Emotion, Drawing on Routines, Routines Filled by Form
+### 10T3-3-1-3-2-2-2 Idea Transference, Facing a Role, Held in Thought, Facing the Senses Round Emotion Round Routines Round Form
 
 ![10T3-3-1-3-2-2-2](../figures/system10/10T3-3-1-3-2-2-2.svg)
 
 `((((10)9)8)7)(((1)2)((4)3)(5)6)`: 9T3-3-1-3-2-2 with Form(10) inside Routines(9).
+
+**6 + 4.** Conceptual Knowledge(6) holds 5T3-3; Somatic Knowledge(7) holds S3-1, Discretion. In orbit 558, a spider with legs 5, 2, 2, 1, one flip from its lowest term, 10T3-3-2-2-2-2-3. 3,150 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) are mutually closed, and linked in pairs both ways. Conceptual Knowledge(6) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5)) faces Somatic Knowledge(7) (holding Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10)))).
 
@@ -72,11 +80,13 @@ Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), 
 - **R5** 4 -> 3 -> 6 -> 7 -> 8 -> 9 -> 10: the shared world, through the making, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R6** 5 -> 6 -> 7 -> 8 -> 9 -> 10: the part one would play, through concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-3-2-4-2-2-2 Idea Transference, Facing a Role, Drawing on Thought, Thought and Senses Side by Side, Drawing on Emotion, Drawing on Routines, Routines Filled by Form
+### 10T3-3-2-4-2-2-2 Idea Transference, Facing a Role Round Thought and the Senses Round Emotion Round Routines Round Form
 
 ![10T3-3-2-4-2-2-2](../figures/system10/10T3-3-2-4-2-2-2.svg)
 
 `(((((10)9)8)7)(6)5)((1)2)((4)3)`: 9T3-3-2-4-2-2 with Form(10) inside Routines(9).
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T9-3. In orbit 506, a lobster, one flip from its lowest term, 10T3-1-3-2-2-2-3. 3,150 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Conceptual Knowledge(6) faces Somatic Knowledge(7) (holding Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10)))). Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) and Somatic Knowledge(7) (holding Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10))))) are mutually closed, and linked in pairs both ways.
 
@@ -91,11 +101,13 @@ Within Role Knowledge(5), Conceptual Knowledge(6) faces Somatic Knowledge(7) (ho
 - **R9** 6 -> 5 -> 2 -> 1: what is conceived, through one's part, then the archetype, becomes the Host's idea.
 - **R10** 6 -> 5 -> 3 -> 4: what is conceived, through one's part, then the making, becomes part of the shared world.
 
-### 10T3-1-1-1-3-2-2 Idea Transference, Held in a Role, Held in Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 10T3-1-1-1-3-2-2 Idea Transference, Held from a Role to the Senses, Facing Emotion Round Routines Round Form
 
 ![10T3-1-1-1-3-2-2](../figures/system10/10T3-1-1-1-3-2-2.svg)
 
 `(((((1)2)((4)3)5)6)7)(((10)9)8)`: 9T3-1-1-1-3-2 with Form(10) inside Routines(9).
+
+**7 + 3.** Somatic Knowledge(7) holds 6T3-1-1; Emotional Knowledge(8) holds one centre inside another. In orbit 713, a spider with legs 6, 2, 2, two flips from its lowest term, 10T3-1-3-2-2-2-2. 360 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))))) faces Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10))).
 
@@ -108,11 +120,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R8** 1 -> 2 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10: the Host person, through the archetype, then one's part, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R9** 4 -> 3 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10: the shared world, through the making, then one's part, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-3-1-1-3-2-2 Idea Transference, Facing a Role, Held in Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 10T3-3-1-1-3-2-2 Idea Transference, Facing a Role, Held in Thought and the Senses, Facing Emotion Round Routines Round Form
 
 ![10T3-3-1-1-3-2-2](../figures/system10/10T3-3-1-1-3-2-2.svg)
 
 `((((1)2)((4)3)(5)6)7)(((10)9)8)`: 9T3-3-1-1-3-2 with Form(10) inside Routines(9).
+
+**7 + 3.** Somatic Knowledge(7) holds 6T3-3-1; Emotional Knowledge(8) holds one centre inside another. In orbit 558, a spider with legs 5, 2, 2, 1, two flips from its lowest term, 10T3-3-2-2-2-2-3. 1,800 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) are mutually closed, and linked in pairs both ways. Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5))) faces Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10))).
 
@@ -123,11 +137,13 @@ Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), 
 - **R5** 4 -> 3 -> 6 -> 7 -> 8 -> 9 -> 10: the shared world, through the making, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R6** 5 -> 6 -> 7 -> 8 -> 9 -> 10: the part one would play, through concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-3-2-1-3-2-2 Idea Transference, Facing a Role, Drawing on Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 10T3-3-2-1-3-2-2 Idea Transference, Facing a Role Round Thought, Held in the Senses, Facing Emotion Round Routines Round Form
 
 ![10T3-3-2-1-3-2-2](../figures/system10/10T3-3-2-1-3-2-2.svg)
 
 `(((1)2)((4)3)((6)5)7)(((10)9)8)`: 9T3-3-2-1-3-2 with Form(10) inside Routines(9).
+
+**7 + 3.** Somatic Knowledge(7) holds 6T3-3-2; Emotional Knowledge(8) holds one centre inside another. In orbit 297, a spider with legs 4, 2, 2, 2, one flip from its lowest term, 10T3-3-2-2-2-3-2. 1,800 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6)) are mutually closed, and linked in pairs both ways. Somatic Knowledge(7) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5) (holding Conceptual Knowledge(6))) faces Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10))), and the two are partly coalesced.
 
@@ -147,11 +163,13 @@ Within Somatic Knowledge(7), Archetypal Knowledge(2) (holding Host Idea(1)), Cre
 - **R15** 1 -> 2 -> 7 -> 8 -> 9 -> 10: the Host person, through the archetype, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R16** 10 -> 9 -> 8 -> 7 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then the sense of the body, then the archetype, becomes the Host's idea.
 
-### 10T3-1-3-1-3-2-2 Idea Transference, Held in a Role, Facing Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 10T3-1-3-1-3-2-2 Idea Transference, Held in a Role, Facing Thought, Held in the Senses, Facing Emotion Round Routines Round Form
 
 ![10T3-1-3-1-3-2-2](../figures/system10/10T3-1-3-1-3-2-2.svg)
 
 `((((1)2)((4)3)5)(6)7)(((10)9)8)`: 9T3-1-3-1-3-2 with Form(10) inside Routines(9).
+
+**7 + 3.** Somatic Knowledge(7) holds 6T3-1-3; Emotional Knowledge(8) holds one centre inside another. In orbit 506, a lobster, one flip from its lowest term, 10T3-1-3-2-2-2-3. 2,160 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Somatic Knowledge(7), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6). Somatic Knowledge(7) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) and Conceptual Knowledge(6)) faces Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10))).
 
@@ -168,11 +186,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R12** 4 -> 3 -> 5 -> 7 -> 8 -> 9 -> 10: the shared world, through the making, then one's part, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R13** 6 -> 7 -> 8 -> 9 -> 10: what is conceived, through the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-3-3-1-3-2-2 Idea Transference, Facing a Role, Facing Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 10T3-3-3-1-3-2-2 Idea Transference, Facing a Role and Thought, Held in the Senses, Facing Emotion Round Routines Round Form
 
 ![10T3-3-3-1-3-2-2](../figures/system10/10T3-3-3-1-3-2-2.svg)
 
 `(((1)2)((4)3)(5)(6)7)(((10)9)8)`: 9T3-3-3-1-3-2 with Form(10) inside Routines(9).
+
+**7 + 3.** Somatic Knowledge(7) holds 6T3-3-3; Emotional Knowledge(8) holds one centre inside another. In orbit 396, a spider with legs 4, 2, 2, 1, 1, one flip from its lowest term, 10T3-3-2-2-2-3-3. 5,400 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Somatic Knowledge(7), Role Knowledge(5) is coalesced with Conceptual Knowledge(6), so the two share one inside and one outside. Somatic Knowledge(7) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)), Role Knowledge(5) and Conceptual Knowledge(6)) faces Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10))), and the two are partly coalesced.
 
@@ -196,11 +216,13 @@ Within Somatic Knowledge(7), Archetypal Knowledge(2) (holding Host Idea(1)) face
 
 A virtual image stands between Host Idea(1) and Civic Knowledge(4).
 
-### 10T3-3-2-2-3-2-2 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Facing Emotion, Drawing on Routines, Routines Filled by Form
+### 10T3-3-2-2-3-2-2 Idea Transference, Facing a Role Round Thought Round the Senses, and Emotion Round Routines Round Form
 
 ![10T3-3-2-2-3-2-2](../figures/system10/10T3-3-2-2-3-2-2.svg)
 
 `(((7)6)5)(((10)9)8)((1)2)((4)3)`: 9T3-3-2-2-3-2 with Form(10) inside Routines(9).
+
+**3 + 3 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) and Emotional Knowledge(8) each hold one centre inside another. In orbit 225, a spider with legs 3, 3, 2, 2, of which it is the lowest term. 6,300 of 3,628,800 histories lead to it.
 
 Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7))) faces Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10))), and the two are partly coalesced.
 
@@ -215,11 +237,13 @@ Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (hold
 - **R11** 7 -> 6 -> 5 -> 8 -> 9 -> 10: what the body senses, through concepts, then one's part, then emotion, then routines, is directed toward behaviour.
 - **R12** 10 -> 9 -> 8 -> 5 -> 6 -> 7: the body's physical capacity, through routines, then emotion, then one's part, then concepts, is bodily sensed.
 
-### 10T3-3-2-2-4-2-2 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Senses and Emotion Side by Side, Drawing on Routines, Routines Filled by Form
+### 10T3-3-2-2-4-2-2 Idea Transference, Facing a Role Round Thought Round the Senses and Emotion Round Routines Round Form
 
 ![10T3-3-2-2-4-2-2](../figures/system10/10T3-3-2-2-4-2-2.svg)
 
 `(((((10)9)8)(7)6)5)((1)2)((4)3)`: 9T3-3-2-2-4-2 with Form(10) inside Routines(9).
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T5-1. In orbit 667, a lobster, one flip from its lowest term, 10T3-1-3-2-4-2-2. 2,520 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Somatic Knowledge(7) faces Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10))). Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7) and Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10))))) are mutually closed, and linked in pairs both ways.
 
@@ -234,11 +258,13 @@ Within Conceptual Knowledge(6), Somatic Knowledge(7) faces Emotional Knowledge(8
 - **R9** 7 -> 6 -> 5 -> 2 -> 1: what the body senses, through concepts, then one's part, then the archetype, becomes the Host's idea.
 - **R10** 7 -> 6 -> 5 -> 3 -> 4: what the body senses, through concepts, then one's part, then the making, becomes part of the shared world.
 
-### 10T3-1-3-2-4-2-2 Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, Drawing on Routines, Routines Filled by Form
+### 10T3-1-3-2-4-2-2 Idea Transference, Held in a Role, Facing Thought Round the Senses and Emotion Round Routines Round Form
 
 ![10T3-1-3-2-4-2-2](../figures/system10/10T3-1-3-2-4-2-2.svg)
 
 `((((10)9)8)(7)6)(((1)2)((4)3)5)`: 9T3-1-3-2-4-2 with Form(10) inside Routines(9).
+
+**5 + 5.** Role Knowledge(5) holds T3, Idea Transference; Conceptual Knowledge(6) holds T5, Physical Action. In orbit 667, a lobster, of which it is the lowest term. 3,024 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Conceptual Knowledge(6), Somatic Knowledge(7) faces Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10))). Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7) and Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10)))).
 
@@ -254,11 +280,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R11** 4 -> 3 -> 5 -> 6 -> 7: the shared world, through the making, then one's part, then concepts, is bodily sensed.
 - **R12** 7 -> 6 -> 5 -> 2 -> 1: what the body senses, through concepts, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-3-2-4-4-2-2 Idea Transference, Facing a Role, Drawing on Thought, Thought and Senses Side by Side, Senses and Emotion Side by Side, Drawing on Routines, Routines Filled by Form
+### 10T3-3-2-4-4-2-2 Idea Transference, Facing a Role Round Thought and the Senses and Emotion Round Routines Round Form
 
 ![10T3-3-2-4-4-2-2](../figures/system10/10T3-3-2-4-4-2-2.svg)
 
 `((((10)9)8)(6)(7)5)((1)2)((4)3)`: 9T3-3-2-4-4-2 with Form(10) inside Routines(9).
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T5-3. In orbit 460, a lobster, one flip from its lowest term, 10T3-1-3-2-2-3-3. 6,300 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7) and Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10))) are mutually closed, and linked in pairs both ways. Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6), Somatic Knowledge(7) and Emotional Knowledge(8) (holding Routines(9) (holding Behavioral Form(10)))) are mutually closed, and linked in pairs both ways.
 
@@ -274,11 +302,13 @@ Within Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7) and Emot
 - **R10** 7 -> 5 -> 2 -> 1: what the body senses, through one's part, then the archetype, becomes the Host's idea.
 - **R11** 7 -> 5 -> 3 -> 4: what the body senses, through one's part, then the making, becomes part of the shared world.
 
-### 10T3-1-1-1-1-3-2 Idea Transference, Held in a Role, Held in Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-1-1-1-1-3-2 Idea Transference, Held from a Role to Emotion, Facing Routines Round Form
 
 ![10T3-1-1-1-1-3-2](../figures/system10/10T3-1-1-1-1-3-2.svg)
 
 `((((((1)2)((4)3)5)6)7)8)((10)9)`: 9T3-1-1-1-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-1-1-1; Routines(9) holds one centre. In orbit 713, a spider with legs 6, 2, 2, three flips from its lowest term, 10T3-1-3-2-2-2-2. 135 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Emotional Knowledge(8) (holding Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1)))))) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -291,11 +321,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R8** 1 -> 2 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10: the Host person, through the archetype, then one's part, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R9** 4 -> 3 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10: the shared world, through the making, then one's part, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-3-1-1-1-3-2 Idea Transference, Facing a Role, Held in Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-3-1-1-1-3-2 Idea Transference, Facing a Role, Held from Thought to Emotion, Facing Routines Round Form
 
 ![10T3-3-1-1-1-3-2](../figures/system10/10T3-3-1-1-1-3-2.svg)
 
 `(((((1)2)((4)3)(5)6)7)8)((10)9)`: 9T3-3-1-1-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-3-1-1; Routines(9) holds one centre. In orbit 558, a spider with legs 5, 2, 2, 1, three flips from its lowest term, 10T3-3-2-2-2-2-3. 675 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) are mutually closed, and linked in pairs both ways. Emotional Knowledge(8) (holding Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5)))) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -306,11 +338,13 @@ Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), 
 - **R5** 4 -> 3 -> 6 -> 7 -> 8 -> 9 -> 10: the shared world, through the making, then concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R6** 5 -> 6 -> 7 -> 8 -> 9 -> 10: the part one would play, through concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-3-2-1-1-3-2 Idea Transference, Facing a Role, Drawing on Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-3-2-1-1-3-2 Idea Transference, Facing a Role Round Thought, Held in the Senses and Emotion, Facing Routines Round Form
 
 ![10T3-3-2-1-1-3-2](../figures/system10/10T3-3-2-1-1-3-2.svg)
 
 `((((1)2)((4)3)((6)5)7)8)((10)9)`: 9T3-3-2-1-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-3-2-1; Routines(9) holds one centre. In orbit 297, a spider with legs 4, 2, 2, 2, two flips from its lowest term, 10T3-3-2-2-2-3-2. 675 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6)) are mutually closed, and linked in pairs both ways. Emotional Knowledge(8) (holding Somatic Knowledge(7) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5) (holding Conceptual Knowledge(6)))) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -325,11 +359,13 @@ Within Somatic Knowledge(7), Archetypal Knowledge(2) (holding Host Idea(1)), Cre
 - **R9** 4 -> 3 -> 7 -> 8 -> 9 -> 10: the shared world, through the making, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R10** 6 -> 5 -> 7 -> 8 -> 9 -> 10: what is conceived, through one's part, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-1-3-1-1-3-2 Idea Transference, Held in a Role, Facing Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-1-3-1-1-3-2 Idea Transference, Held in a Role, Facing Thought, Held in the Senses and Emotion, Facing Routines Round Form
 
 ![10T3-1-3-1-1-3-2](../figures/system10/10T3-1-3-1-1-3-2.svg)
 
 `(((((1)2)((4)3)5)(6)7)8)((10)9)`: 9T3-1-3-1-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-1-3-1; Routines(9) holds one centre. In orbit 506, a lobster, two flips from its lowest term, 10T3-1-3-2-2-2-3. 810 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Somatic Knowledge(7), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6). Emotional Knowledge(8) (holding Somatic Knowledge(7) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) and Conceptual Knowledge(6))) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -346,11 +382,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R12** 4 -> 3 -> 5 -> 7 -> 8 -> 9 -> 10: the shared world, through the making, then one's part, then the sense of the body, then emotion, then routines, is directed toward behaviour.
 - **R13** 6 -> 7 -> 8 -> 9 -> 10: what is conceived, through the sense of the body, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-3-3-1-1-3-2 Idea Transference, Facing a Role, Facing Thought, Held in the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-3-3-1-1-3-2 Idea Transference, Facing a Role and Thought, Held in the Senses and Emotion, Facing Routines Round Form
 
 ![10T3-3-3-1-1-3-2](../figures/system10/10T3-3-3-1-1-3-2.svg)
 
 `((((1)2)((4)3)(5)(6)7)8)((10)9)`: 9T3-3-3-1-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-3-3-1; Routines(9) holds one centre. In orbit 396, a spider with legs 4, 2, 2, 1, 1, two flips from its lowest term, 10T3-3-2-2-2-3-3. 2,025 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Somatic Knowledge(7), Role Knowledge(5) is coalesced with Conceptual Knowledge(6), so the two share one inside and one outside. Emotional Knowledge(8) (holding Somatic Knowledge(7) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)), Role Knowledge(5) and Conceptual Knowledge(6))) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -368,11 +406,13 @@ Within Somatic Knowledge(7), Archetypal Knowledge(2) (holding Host Idea(1)) face
 
 A virtual image stands between Host Idea(1) and Civic Knowledge(4).
 
-### 10T3-3-2-2-1-3-2 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-3-2-2-1-3-2 Idea Transference, Facing a Role Round Thought Round the Senses, Held in Emotion, Facing Routines Round Form
 
 ![10T3-3-2-2-1-3-2](../figures/system10/10T3-3-2-2-1-3-2.svg)
 
 `((((7)6)5)((1)2)((4)3)8)((10)9)`: 9T3-3-2-2-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-3-2-2; Routines(9) holds one centre. In orbit 225, a spider with legs 3, 3, 2, 2, one flip from its lowest term, 10T3-3-2-2-3-2-2. 4,725 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7))) are mutually closed, and linked in pairs both ways. Emotional Knowledge(8) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7)))) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -387,11 +427,13 @@ Within Emotional Knowledge(8), Archetypal Knowledge(2) (holding Host Idea(1)), C
 - **R9** 4 -> 3 -> 8 -> 9 -> 10: the shared world, through the making, then emotion, then routines, is directed toward behaviour.
 - **R10** 7 -> 6 -> 5 -> 8 -> 9 -> 10: what the body senses, through concepts, then one's part, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-1-3-2-1-3-2 Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-1-3-2-1-3-2 Idea Transference, Held in a Role, Facing Thought Round the Senses, Held in Emotion, Facing Routines Round Form
 
 ![10T3-1-3-2-1-3-2](../figures/system10/10T3-1-3-2-1-3-2.svg)
 
 `((((1)2)((4)3)5)((7)6)8)((10)9)`: 9T3-1-3-2-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-1-3-2; Routines(9) holds one centre. In orbit 345, a lobster, one flip from its lowest term, 10T3-1-3-2-2-3-2. 2,835 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Emotional Knowledge(8), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7)). Emotional Knowledge(8) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) and Conceptual Knowledge(6) (holding Somatic Knowledge(7))) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -408,11 +450,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R12** 4 -> 3 -> 5 -> 8 -> 9 -> 10: the shared world, through the making, then one's part, then emotion, then routines, is directed toward behaviour.
 - **R13** 7 -> 6 -> 8 -> 9 -> 10: what the body senses, through concepts, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-3-3-2-1-3-2 Idea Transference, Facing a Role, Facing Thought, Drawing on the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-3-3-2-1-3-2 Idea Transference, Facing a Role, and Thought Round the Senses, Held in Emotion, Facing Routines Round Form
 
 ![10T3-3-3-2-1-3-2](../figures/system10/10T3-3-3-2-1-3-2.svg)
 
 `(((1)2)((4)3)((7)6)(5)8)((10)9)`: 9T3-3-3-2-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-3-3-2; Routines(9) holds one centre. In orbit 270, a spider with legs 3, 2, 2, 2, 1, one flip from its lowest term, 10T3-3-2-2-3-3-2. 4,725 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Emotional Knowledge(8), Role Knowledge(5) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7)). Emotional Knowledge(8) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)), Role Knowledge(5) and Conceptual Knowledge(6) (holding Somatic Knowledge(7))) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -429,11 +473,13 @@ Within Emotional Knowledge(8), Archetypal Knowledge(2) (holding Host Idea(1)) fa
 - **R12** 5 -> 8 -> 9 -> 10: the part one would play, through emotion, then routines, is directed toward behaviour.
 - **R13** 7 -> 6 -> 8 -> 9 -> 10: what the body senses, through concepts, then emotion, then routines, is directed toward behaviour.
 
-### 10T3-1-1-3-1-3-2 Idea Transference, Held in a Role, Held in Thought, Facing the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-1-1-3-1-3-2 Idea Transference, Held in a Role and Thought, Facing the Senses, Held in Emotion, Facing Routines Round Form
 
 ![10T3-1-1-3-1-3-2](../figures/system10/10T3-1-1-3-1-3-2.svg)
 
 `(((((1)2)((4)3)5)6)(7)8)((10)9)`: 9T3-1-1-3-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-1-1-3; Routines(9) holds one centre. In orbit 667, a lobster, two flips from its lowest term, 10T3-1-3-2-4-2-2. 945 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Emotional Knowledge(8), Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1)))) faces Somatic Knowledge(7). Emotional Knowledge(8) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1)))) and Somatic Knowledge(7)) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -450,11 +496,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R12** 4 -> 3 -> 5 -> 6 -> 8 -> 9 -> 10: the shared world, through the making, then one's part, then concepts, then emotion, then routines, is directed toward behaviour.
 - **R13** 7 -> 8 -> 9 -> 10: what the body senses, through emotion, then routines, is directed toward behaviour.
 
-### 10T3-3-1-3-1-3-2 Idea Transference, Facing a Role, Held in Thought, Facing the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-3-1-3-1-3-2 Idea Transference, Facing a Role, Held in Thought, Facing the Senses, Held in Emotion, Facing Routines Round Form
 
 ![10T3-3-1-3-1-3-2](../figures/system10/10T3-3-1-3-1-3-2.svg)
 
 `((((1)2)((4)3)(5)6)(7)8)((10)9)`: 9T3-3-1-3-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-3-1-3; Routines(9) holds one centre. In orbit 522, a lobster, two flips from its lowest term, 10T3-3-2-4-2-2-3. 4,725 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(8), Conceptual Knowledge(6) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5)) faces Somatic Knowledge(7). Emotional Knowledge(8) (holding Conceptual Knowledge(6) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5)) and Somatic Knowledge(7)) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -470,11 +518,13 @@ Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), 
 - **R10** 5 -> 6 -> 8 -> 9 -> 10: the part one would play, through concepts, then emotion, then routines, is directed toward behaviour.
 - **R11** 7 -> 8 -> 9 -> 10: what the body senses, through emotion, then routines, is directed toward behaviour.
 
-### 10T3-1-3-3-1-3-2 Idea Transference, Held in a Role, Facing Thought, Facing the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-1-3-3-1-3-2 Idea Transference, Held in a Role, Facing Thought and the Senses, Held in Emotion, Facing Routines Round Form
 
 ![10T3-1-3-3-1-3-2](../figures/system10/10T3-1-3-3-1-3-2.svg)
 
 `((((1)2)((4)3)5)(6)(7)8)((10)9)`: 9T3-1-3-3-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-1-3-3; Routines(9) holds one centre. In orbit 460, a lobster, one flip from its lowest term, 10T3-1-3-2-2-3-3. 2,835 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Emotional Knowledge(8), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))), Conceptual Knowledge(6) and Somatic Knowledge(7) are mutually closed, and linked in pairs both ways. Emotional Knowledge(8) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))), Conceptual Knowledge(6) and Somatic Knowledge(7)) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -491,11 +541,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R12** 6 -> 8 -> 9 -> 10: what is conceived, through emotion, then routines, is directed toward behaviour.
 - **R13** 7 -> 8 -> 9 -> 10: what the body senses, through emotion, then routines, is directed toward behaviour.
 
-### 10T3-3-3-3-1-3-2 Idea Transference, Facing a Role, Facing Thought, Facing the Senses, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-3-3-3-1-3-2 Idea Transference, Facing All from a Role to the Senses, Held in Emotion, Facing Routines Round Form
 
 ![10T3-3-3-3-1-3-2](../figures/system10/10T3-3-3-3-1-3-2.svg)
 
 `(((1)2)((4)3)(5)(6)(7)8)((10)9)`: 9T3-3-3-3-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-3-3-3; Routines(9) holds one centre. In orbit 360, a spider with legs 3, 2, 2, 1, 1, 1, one flip from its lowest term, 10T3-3-2-2-3-3-3. 4,725 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Emotional Knowledge(8), Role Knowledge(5), Conceptual Knowledge(6) and Somatic Knowledge(7) are mutually closed, and linked in pairs both ways. Emotional Knowledge(8) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)), Role Knowledge(5), Conceptual Knowledge(6) and Somatic Knowledge(7)) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -511,11 +563,13 @@ Within Emotional Knowledge(8), Archetypal Knowledge(2) (holding Host Idea(1)) fa
 - **R11** 6 -> 8 -> 9 -> 10: what is conceived, through emotion, then routines, is directed toward behaviour.
 - **R12** 7 -> 8 -> 9 -> 10: what the body senses, through emotion, then routines, is directed toward behaviour.
 
-### 10T3-3-2-4-1-3-2 Idea Transference, Facing a Role, Drawing on Thought, Thought and Senses Side by Side, Held in Emotion, Facing Routines, Routines Filled by Form
+### 10T3-3-2-4-1-3-2 Idea Transference, Facing a Role Round Thought and the Senses, Held in Emotion, Facing Routines Round Form
 
 ![10T3-3-2-4-1-3-2](../figures/system10/10T3-3-2-4-1-3-2.svg)
 
 `(((1)2)((4)3)((6)(7)5)8)((10)9)`: 9T3-3-2-4-1-3 with Form(10) inside Routines(9).
+
+**8 + 2.** Emotional Knowledge(8) holds 7T3-3-2-4; Routines(9) holds one centre. In orbit 315, a lobster, one flip from its lowest term, 10T3-3-2-2-3-2-4. 4,725 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Conceptual Knowledge(6) is coalesced with Somatic Knowledge(7), so the two share one inside and one outside. Within Emotional Knowledge(8), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) and Somatic Knowledge(7)) are mutually closed, and linked in pairs both ways. Emotional Knowledge(8) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5) (holding Conceptual Knowledge(6) and Somatic Knowledge(7))) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -535,11 +589,13 @@ Within Role Knowledge(5), Conceptual Knowledge(6) is coalesced with Somatic Know
 
 A virtual image may stand between Role Knowledge(5), which holds the pair, and Archetypal Knowledge(2) with Creative Knowledge(3).
 
-### 10T3-3-2-2-2-3-2 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Facing Routines, Routines Filled by Form
+### 10T3-3-2-2-2-3-2 Idea Transference, Facing a Role Round Thought Round the Senses Round Emotion, and Routines Round Form
 
 ![10T3-3-2-2-2-3-2](../figures/system10/10T3-3-2-2-2-3-2.svg)
 
 `((((8)7)6)5)((1)2)((4)3)((10)9)`: 9T3-3-2-2-2-3 with Form(10) inside Routines(9).
+
+**4 + 2 + 2 + 2.** Archetypal Knowledge(2), Creative Knowledge(3) and Routines(9) each hold one centre; Role Knowledge(5) holds S3-1, Discretion. In orbit 297, a spider with legs 4, 2, 2, 2, of which it is the lowest term. 3,150 of 3,628,800 histories lead to it.
 
 Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8)))) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -551,11 +607,13 @@ Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (hold
 - **R7** 10 -> 9 -> 5 -> 6 -> 7 -> 8: the body's physical capacity, through routines, then one's part, then concepts, then the sense of the body, is emotionally known.
 - **R8** 8 -> 7 -> 6 -> 5 -> 9 -> 10: felt need, through the sense of the body, then concepts, then one's part, then routines, is directed toward behaviour.
 
-### 10T3-1-3-2-2-3-2 Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Drawing on Emotion, Facing Routines, Routines Filled by Form
+### 10T3-1-3-2-2-3-2 Idea Transference, Held in a Role, Facing Thought Round the Senses Round Emotion, and Routines Round Form
 
 ![10T3-1-3-2-2-3-2](../figures/system10/10T3-1-3-2-2-3-2.svg)
 
 `(((1)2)((4)3)5)(((8)7)6)((10)9)`: 9T3-1-3-2-2-3 with Form(10) inside Routines(9).
+
+**5 + 3 + 2.** Role Knowledge(5) holds T3, Idea Transference; Conceptual Knowledge(6) holds one centre inside another; Routines(9) holds one centre. In orbit 345, a lobster, of which it is the lowest term. 7,560 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))), Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8))) and Routines(9) (holding Behavioral Form(10)) are mutually closed, and linked in pairs both ways.
 
@@ -573,11 +631,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R13** 8 -> 7 -> 6 -> 5 -> 2 -> 1: felt need, through the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 - **R14** 8 -> 7 -> 6 -> 9 -> 10: felt need, through the sense of the body, then concepts, then routines, is directed toward behaviour.
 
-### 10T3-3-2-4-2-3-2 Idea Transference, Facing a Role, Drawing on Thought, Thought and Senses Side by Side, Drawing on Emotion, Facing Routines, Routines Filled by Form
+### 10T3-3-2-4-2-3-2 Idea Transference, Facing a Role Round Thought and the Senses Round Emotion, and Routines Round Form
 
 ![10T3-3-2-4-2-3-2](../figures/system10/10T3-3-2-4-2-3-2.svg)
 
 `(((8)7)(6)5)((1)2)((4)3)((10)9)`: 9T3-3-2-4-2-3 with Form(10) inside Routines(9).
+
+**4 + 2 + 2 + 2.** Archetypal Knowledge(2), Creative Knowledge(3) and Routines(9) each hold one centre; Role Knowledge(5) holds S3-2, Means. In orbit 351, a lobster, of which it is the lowest term. 9,450 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Conceptual Knowledge(6) faces Somatic Knowledge(7) (holding Emotional Knowledge(8)). Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Role Knowledge(5) (holding Conceptual Knowledge(6) and Somatic Knowledge(7) (holding Emotional Knowledge(8))) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -592,11 +652,13 @@ Within Role Knowledge(5), Conceptual Knowledge(6) faces Somatic Knowledge(7) (ho
 - **R10** 6 -> 5 -> 9 -> 10: what is conceived, through one's part, then routines, is directed toward behaviour.
 - **R11** 8 -> 7 -> 5 -> 9 -> 10: felt need, through the sense of the body, then one's part, then routines, is directed toward behaviour.
 
-### 10T3-3-2-2-4-3-2 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Senses and Emotion Side by Side, Facing Routines, Routines Filled by Form
+### 10T3-3-2-2-4-3-2 Idea Transference, Facing a Role Round Thought Round the Senses and Emotion, and Routines Round Form
 
 ![10T3-3-2-2-4-3-2](../figures/system10/10T3-3-2-2-4-3-2.svg)
 
 `(((7)(8)6)5)((1)2)((4)3)((10)9)`: 9T3-3-2-2-4-3 with Form(10) inside Routines(9).
+
+**4 + 2 + 2 + 2.** Archetypal Knowledge(2), Creative Knowledge(3) and Routines(9) each hold one centre; Role Knowledge(5) holds S3-3, Goal. In orbit 459, a lobster, of which it is the lowest term. 3,150 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Somatic Knowledge(7) is coalesced with Emotional Knowledge(8), so the two share one inside and one outside. Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7) and Emotional Knowledge(8))) faces Routines(9) (holding Behavioral Form(10)).
 
@@ -609,11 +671,13 @@ Within Conceptual Knowledge(6), Somatic Knowledge(7) is coalesced with Emotional
 - **R8** 7 -> 6 -> 5 -> 9 -> 10: what the body senses, through concepts, then one's part, then routines, is directed toward behaviour.
 - **R9** 8 -> 6 -> 5 -> 9 -> 10: felt need, through concepts, then one's part, then routines, is directed toward behaviour.
 
-### 10T3-1-3-2-4-3-2 Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, Facing Routines, Routines Filled by Form
+### 10T3-1-3-2-4-3-2 Idea Transference, Held in a Role, Facing Thought Round the Senses and Emotion, and Routines Round Form
 
 ![10T3-1-3-2-4-3-2](../figures/system10/10T3-1-3-2-4-3-2.svg)
 
 `(((1)2)((4)3)5)((7)(8)6)((10)9)`: 9T3-1-3-2-4-3 with Form(10) inside Routines(9).
+
+**5 + 3 + 2.** Role Knowledge(5) holds T3, Idea Transference; Conceptual Knowledge(6) holds two centres side by side; Routines(9) holds one centre. In orbit 483, a lobster, of which it is the lowest term. 7,560 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Conceptual Knowledge(6), Somatic Knowledge(7) is coalesced with Emotional Knowledge(8), so the two share one inside and one outside. Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))), Conceptual Knowledge(6) (holding Somatic Knowledge(7) and Emotional Knowledge(8)) and Routines(9) (holding Behavioral Form(10)) are mutually closed, and linked in pairs both ways.
 
@@ -635,11 +699,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 
 A virtual image may stand between Conceptual Knowledge(6), which holds the pair, and Role Knowledge(5) with Routines(9).
 
-### 10T3-3-2-4-4-3-2 Idea Transference, Facing a Role, Drawing on Thought, Thought and Senses Side by Side, Senses and Emotion Side by Side, Facing Routines, Routines Filled by Form
+### 10T3-3-2-4-4-3-2 Idea Transference, Facing a Role Round Thought and the Senses and Emotion, and Routines Round Form
 
 ![10T3-3-2-4-4-3-2](../figures/system10/10T3-3-2-4-4-3-2.svg)
 
 `((1)2)((4)3)((6)(7)(8)5)((10)9)`: 9T3-3-2-4-4-3 with Form(10) inside Routines(9).
+
+**4 + 2 + 2 + 2.** Archetypal Knowledge(2), Creative Knowledge(3) and Routines(9) each hold one centre; Role Knowledge(5) holds S3-4, Consequence. In orbit 513, a lobster, of which it is the lowest term. 3,150 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7) and Emotional Knowledge(8) are mutually closed, and linked in pairs both ways. Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Role Knowledge(5) (holding Conceptual Knowledge(6), Somatic Knowledge(7) and Emotional Knowledge(8)) faces Routines(9) (holding Behavioral Form(10)), and the two are partly coalesced.
 
@@ -658,11 +724,13 @@ Within Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7) and Emot
 - **R15** 6 -> 5 -> 9 -> 10: what is conceived, through one's part, then routines, is directed toward behaviour.
 - **R16** 10 -> 9 -> 5 -> 6: the body's physical capacity, through routines, then one's part, registers in conceptual knowledge.
 
-### 10T3-3-3-2-5-3-2 Idea Transference, Facing a Role, Facing Thought, Drawing on the Senses, Role Drawing on Emotion, Facing Routines, Routines Filled by Form
+### 10T3-3-3-2-5-3-2 Idea Transference, Facing a Role, and Thought Round the Senses, Role Round Emotion, Facing Routines Round Form
 
 ![10T3-3-3-2-5-3-2](../figures/system10/10T3-3-3-2-5-3-2.svg)
 
 `((1)2)((4)3)((8)5)((7)6)((10)9)`: 9T3-3-3-2-5-3 with Form(10) inside Routines(9).
+
+**2 + 2 + 2 + 2 + 2.** Archetypal Knowledge(2), Creative Knowledge(3), Role Knowledge(5), Conceptual Knowledge(6) and Routines(9) each hold one centre. In orbit 243, a spider with legs 2, 2, 2, 2, 2, of which it is the lowest term. 945 of 3,628,800 histories lead to it.
 
 Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Role Knowledge(5) (holding Emotional Knowledge(8)), Conceptual Knowledge(6) (holding Somatic Knowledge(7)) and Routines(9) (holding Behavioral Form(10)) are mutually closed, and linked in pairs both ways.
 
@@ -678,11 +746,13 @@ Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (hold
 - **R11** 8 -> 5 -> 6 -> 7: felt need, through one's part, then concepts, is bodily sensed.
 - **R12** 8 -> 5 -> 9 -> 10: felt need, through one's part, then routines, is directed toward behaviour.
 
-### 10T3-3-2-2-2-4-2 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Routines Filled by Form
+### 10T3-3-2-2-2-4-2 Idea Transference, Facing a Role Round Thought Round the Senses Round Emotion and Routines Round Form
 
 ![10T3-3-2-2-2-4-2](../figures/system10/10T3-3-2-2-2-4-2.svg)
 
 `(((((10)9)(8)7)6)5)((1)2)((4)3)`: 9T3-3-2-2-2-4 with Form(10) inside Routines(9).
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T8-1. In orbit 943, a lobster, one flip from its lowest term, 10T3-1-3-2-2-4-2. 1,890 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Emotional Knowledge(8) faces Routines(9) (holding Behavioral Form(10)). Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10))))) are mutually closed, and linked in pairs both ways.
 
@@ -697,11 +767,13 @@ Within Somatic Knowledge(7), Emotional Knowledge(8) faces Routines(9) (holding B
 - **R9** 8 -> 7 -> 6 -> 5 -> 2 -> 1: felt need, through the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 - **R10** 8 -> 7 -> 6 -> 5 -> 3 -> 4: felt need, through the sense of the body, then concepts, then one's part, then the making, becomes part of the shared world.
 
-### 10T3-1-3-2-2-4-2 Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Routines Filled by Form
+### 10T3-1-3-2-2-4-2 Idea Transference, Held in a Role, Facing Thought Round the Senses Round Emotion and Routines Round Form
 
 ![10T3-1-3-2-2-4-2](../figures/system10/10T3-1-3-2-2-4-2.svg)
 
 `((((10)9)(8)7)6)(((1)2)((4)3)5)`: 9T3-1-3-2-2-4 with Form(10) inside Routines(9).
+
+**5 + 5.** Role Knowledge(5) holds T3, Idea Transference; Conceptual Knowledge(6) holds T8, Balanced Response. In orbit 943, a lobster, of which it is the lowest term. 2,268 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Somatic Knowledge(7), Emotional Knowledge(8) faces Routines(9) (holding Behavioral Form(10)). Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10)))).
 
@@ -717,11 +789,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R11** 4 -> 3 -> 5 -> 6 -> 7 -> 8: the shared world, through the making, then one's part, then concepts, then the sense of the body, is emotionally known.
 - **R12** 8 -> 7 -> 6 -> 5 -> 2 -> 1: felt need, through the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-1-1-3-2-4-2 Idea Transference, Held in a Role, Held in Thought, Facing the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Routines Filled by Form
+### 10T3-1-1-3-2-4-2 Idea Transference, Held in a Role and Thought, Facing the Senses Round Emotion and Routines Round Form
 
 ![10T3-1-1-3-2-4-2](../figures/system10/10T3-1-1-3-2-4-2.svg)
 
 `((((1)2)((4)3)5)6)(((10)9)(8)7)`: 9T3-1-1-3-2-4 with Form(10) inside Routines(9).
+
+**6 + 4.** Conceptual Knowledge(6) holds 5T3-1; Somatic Knowledge(7) holds S3-2, Means. In orbit 943, a lobster, one flip from its lowest term, 10T3-1-3-2-2-4-2. 1,890 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Somatic Knowledge(7), Emotional Knowledge(8) faces Routines(9) (holding Behavioral Form(10)). Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1)))) faces Somatic Knowledge(7) (holding Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10))).
 
@@ -737,11 +811,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R11** 4 -> 3 -> 5 -> 6 -> 7 -> 8: the shared world, through the making, then one's part, then concepts, then the sense of the body, is emotionally known.
 - **R12** 8 -> 7 -> 6 -> 5 -> 2 -> 1: felt need, through the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-3-1-3-2-4-2 Idea Transference, Facing a Role, Held in Thought, Facing the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Routines Filled by Form
+### 10T3-3-1-3-2-4-2 Idea Transference, Facing a Role, Held in Thought, Facing the Senses Round Emotion and Routines Round Form
 
 ![10T3-3-1-3-2-4-2](../figures/system10/10T3-3-1-3-2-4-2.svg)
 
 `(((1)2)((4)3)(5)6)(((10)9)(8)7)`: 9T3-3-1-3-2-4 with Form(10) inside Routines(9).
+
+**6 + 4.** Conceptual Knowledge(6) holds 5T3-3; Somatic Knowledge(7) holds S3-2, Means. In orbit 738, a lobster, one flip from its lowest term, 10T3-3-2-2-4-2-3. 9,450 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) are mutually closed, and linked in pairs both ways. Within Somatic Knowledge(7), Emotional Knowledge(8) faces Routines(9) (holding Behavioral Form(10)). Conceptual Knowledge(6) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5)) faces Somatic Knowledge(7) (holding Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10))), and the two are partly coalesced.
 
@@ -761,11 +837,13 @@ Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), 
 - **R15** 1 -> 2 -> 6 -> 7 -> 9 -> 10: the Host person, through the archetype, then concepts, then the sense of the body, then routines, is directed toward behaviour.
 - **R16** 10 -> 9 -> 7 -> 6 -> 2 -> 1: the body's physical capacity, through routines, then the sense of the body, then concepts, then the archetype, becomes the Host's idea.
 
-### 10T3-3-2-4-2-4-2 Idea Transference, Facing a Role, Drawing on Thought, Thought and Senses Side by Side, Drawing on Emotion, Emotion and Routines Side by Side, Routines Filled by Form
+### 10T3-3-2-4-2-4-2 Idea Transference, Facing a Role Round Thought and the Senses Round Emotion and Routines Round Form
 
 ![10T3-3-2-4-2-4-2](../figures/system10/10T3-3-2-4-2-4-2.svg)
 
 `((((10)9)(8)7)(6)5)((1)2)((4)3)`: 9T3-3-2-4-2-4 with Form(10) inside Routines(9).
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T8-3. In orbit 598, a lobster, one flip from its lowest term, 10T3-1-3-2-4-2-3. 9,450 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Emotional Knowledge(8) faces Routines(9) (holding Behavioral Form(10)). Within Role Knowledge(5), Conceptual Knowledge(6) faces Somatic Knowledge(7) (holding Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10))). Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) and Somatic Knowledge(7) (holding Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10)))) are mutually closed, and linked in pairs both ways.
 
@@ -785,11 +863,13 @@ Within Somatic Knowledge(7), Emotional Knowledge(8) faces Routines(9) (holding B
 - **R14** 8 -> 7 -> 5 -> 2 -> 1: felt need, through the sense of the body, then one's part, then the archetype, becomes the Host's idea.
 - **R15** 8 -> 7 -> 5 -> 3 -> 4: felt need, through the sense of the body, then one's part, then the making, becomes part of the shared world.
 
-### 10T3-3-2-2-4-4-2 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Senses and Emotion Side by Side, Emotion and Routines Side by Side, Routines Filled by Form
+### 10T3-3-2-2-4-4-2 Idea Transference, Facing a Role Round Thought Round the Senses and Emotion and Routines Round Form
 
 ![10T3-3-2-2-4-4-2](../figures/system10/10T3-3-2-2-4-4-2.svg)
 
 `((((10)9)(7)(8)6)5)((1)2)((4)3)`: 9T3-3-2-2-4-4 with Form(10) inside Routines(9).
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T2-1. In orbit 851, a lobster, one flip from its lowest term, 10T3-1-3-2-4-4-2. 3,780 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10)) are mutually closed, and linked in pairs both ways. Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7), Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10)))) are mutually closed, and linked in pairs both ways.
 
@@ -805,11 +885,13 @@ Within Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8) and
 - **R10** 8 -> 6 -> 5 -> 2 -> 1: felt need, through concepts, then one's part, then the archetype, becomes the Host's idea.
 - **R11** 8 -> 6 -> 5 -> 3 -> 4: felt need, through concepts, then one's part, then the making, becomes part of the shared world.
 
-### 10T3-1-3-2-4-4-2 Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, Emotion and Routines Side by Side, Routines Filled by Form
+### 10T3-1-3-2-4-4-2 Idea Transference, Held in a Role, Facing Thought Round the Senses and Emotion and Routines Round Form
 
 ![10T3-1-3-2-4-4-2](../figures/system10/10T3-1-3-2-4-4-2.svg)
 
 `(((1)2)((4)3)5)(((10)9)(7)(8)6)`: 9T3-1-3-2-4-4 with Form(10) inside Routines(9).
+
+**5 + 5.** Role Knowledge(5) holds T3, Idea Transference; Conceptual Knowledge(6) holds T2, Idea Creation. In orbit 851, a lobster, of which it is the lowest term. 4,536 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10)) are mutually closed, and linked in pairs both ways. Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7), Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10))), and the two are partly coalesced.
 
@@ -831,11 +913,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R18** 1 -> 2 -> 5 -> 6 -> 9 -> 10: the Host person, through the archetype, then one's part, then concepts, then routines, is directed toward behaviour.
 - **R19** 10 -> 9 -> 6 -> 5 -> 2 -> 1: the body's physical capacity, through routines, then concepts, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-3-2-4-4-4-2 Idea Transference, Facing a Role, Drawing on Thought, Thought and Senses Side by Side, Senses and Emotion Side by Side, Emotion and Routines Side by Side, Routines Filled by Form
+### 10T3-3-2-4-4-4-2 Idea Transference, Facing a Role Round Thought and the Senses and Emotion and Routines Round Form
 
 ![10T3-3-2-4-4-4-2](../figures/system10/10T3-3-2-4-4-4-2.svg)
 
 `(((10)9)(6)(7)(8)5)((1)2)((4)3)`: 9T3-3-2-4-4-4 with Form(10) inside Routines(9).
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T1-2. In orbit 552, a lobster, one flip from its lowest term, 10T3-1-3-3-3-3-2. 6,300 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Conceptual Knowledge(6) is coalesced with Somatic Knowledge(7), so the two share one inside and one outside. Within Role Knowledge(5), Emotional Knowledge(8) faces Routines(9) (holding Behavioral Form(10)). Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8) and Routines(9) (holding Behavioral Form(10))) are mutually closed, and linked in pairs both ways.
 
@@ -857,11 +941,13 @@ Within Role Knowledge(5), Conceptual Knowledge(6) is coalesced with Somatic Know
 
 A virtual image stands between Emotional Knowledge(8) and Behavioral Form(10), beside Routines(9).
 
-### 10T3-3-2-2-2-2-4 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Drawing on Routines, Routines and Form Side by Side
+### 10T3-3-2-2-2-2-4 Idea Transference, Facing a Role Round Thought Round the Senses Round Emotion Round Routines and Form
 
 ![10T3-3-2-2-2-2-4](../figures/system10/10T3-3-2-2-2-2-4.svg)
 
 `(((((9)(10)8)7)6)5)((1)2)((4)3)`: 9T3-3-2-2-2-2 with Form(10) beside Routines(9), inside what holds it.
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T7-1. In orbit 1357, a lobster, one flip from its lowest term, 10T3-1-3-2-2-2-4. 630 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10))))) are mutually closed, and linked in pairs both ways.
 
@@ -874,11 +960,13 @@ Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10)
 - **R7** 9 -> 8 -> 7 -> 6 -> 5 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 - **R8** 9 -> 8 -> 7 -> 6 -> 5 -> 3 -> 4: the patterned routine, through emotion, then the sense of the body, then concepts, then one's part, then the making, becomes part of the shared world.
 
-### 10T3-1-3-2-2-2-4 Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Drawing on Emotion, Drawing on Routines, Routines and Form Side by Side
+### 10T3-1-3-2-2-2-4 Idea Transference, Held in a Role, Facing Thought Round the Senses Round Emotion Round Routines and Form
 
 ![10T3-1-3-2-2-2-4](../figures/system10/10T3-1-3-2-2-2-4.svg)
 
 `((((9)(10)8)7)6)(((1)2)((4)3)5)`: 9T3-1-3-2-2-2 with Form(10) beside Routines(9), inside what holds it.
+
+**5 + 5.** Role Knowledge(5) holds T3, Idea Transference; Conceptual Knowledge(6) holds T7, Quantized Memory. In orbit 1357, a lobster, of which it is the lowest term. 756 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)))).
 
@@ -892,11 +980,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R9** 4 -> 3 -> 5 -> 6 -> 7 -> 8 -> 9: the shared world, through the making, then one's part, then concepts, then the sense of the body, then emotion, is directed to a routine.
 - **R10** 9 -> 8 -> 7 -> 6 -> 5 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-1-1-3-2-2-4 Idea Transference, Held in a Role, Held in Thought, Facing the Senses, Drawing on Emotion, Drawing on Routines, Routines and Form Side by Side
+### 10T3-1-1-3-2-2-4 Idea Transference, Held in a Role and Thought, Facing the Senses Round Emotion Round Routines and Form
 
 ![10T3-1-1-3-2-2-4](../figures/system10/10T3-1-1-3-2-2-4.svg)
 
 `((((1)2)((4)3)5)6)(((9)(10)8)7)`: 9T3-1-1-3-2-2 with Form(10) beside Routines(9), inside what holds it.
+
+**6 + 4.** Conceptual Knowledge(6) holds 5T3-1; Somatic Knowledge(7) holds S3-3, Goal. In orbit 1357, a lobster, one flip from its lowest term, 10T3-1-3-2-2-2-4. 630 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1)))) faces Somatic Knowledge(7) (holding Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10))).
 
@@ -910,11 +1000,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R9** 4 -> 3 -> 5 -> 6 -> 7 -> 8 -> 9: the shared world, through the making, then one's part, then concepts, then the sense of the body, then emotion, is directed to a routine.
 - **R10** 9 -> 8 -> 7 -> 6 -> 5 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-3-1-3-2-2-4 Idea Transference, Facing a Role, Held in Thought, Facing the Senses, Drawing on Emotion, Drawing on Routines, Routines and Form Side by Side
+### 10T3-3-1-3-2-2-4 Idea Transference, Facing a Role, Held in Thought, Facing the Senses Round Emotion Round Routines and Form
 
 ![10T3-3-1-3-2-2-4](../figures/system10/10T3-3-1-3-2-2-4.svg)
 
 `(((1)2)((4)3)(5)6)(((9)(10)8)7)`: 9T3-3-1-3-2-2 with Form(10) beside Routines(9), inside what holds it.
+
+**6 + 4.** Conceptual Knowledge(6) holds 5T3-3; Somatic Knowledge(7) holds S3-3, Goal. In orbit 1037, a lobster, of which it is the lowest term. 3,150 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Conceptual Knowledge(6) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5)) faces Somatic Knowledge(7) (holding Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10))), and the two are partly coalesced.
 
@@ -932,11 +1024,13 @@ Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), 
 - **R13** 1 -> 2 -> 6 -> 7 -> 8 -> 10: the Host person, through the archetype, then concepts, then the sense of the body, then emotion, is directed toward behaviour.
 - **R14** 10 -> 8 -> 7 -> 6 -> 2 -> 1: the body's physical capacity, through emotion, then the sense of the body, then concepts, then the archetype, becomes the Host's idea.
 
-### 10T3-3-2-4-2-2-4 Idea Transference, Facing a Role, Drawing on Thought, Thought and Senses Side by Side, Drawing on Emotion, Drawing on Routines, Routines and Form Side by Side
+### 10T3-3-2-4-2-2-4 Idea Transference, Facing a Role Round Thought and the Senses Round Emotion Round Routines and Form
 
 ![10T3-3-2-4-2-2-4](../figures/system10/10T3-3-2-4-2-2-4.svg)
 
 `((((9)(10)8)7)(6)5)((1)2)((4)3)`: 9T3-3-2-4-2-2 with Form(10) beside Routines(9), inside what holds it.
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T7-3. In orbit 782, a lobster, one flip from its lowest term, 10T3-1-3-2-2-4-3. 3,150 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Within Role Knowledge(5), Conceptual Knowledge(6) faces Somatic Knowledge(7) (holding Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10))). Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) and Somatic Knowledge(7) (holding Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)))) are mutually closed, and linked in pairs both ways.
 
@@ -954,11 +1048,13 @@ Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10)
 - **R12** 9 -> 8 -> 7 -> 5 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then one's part, then the archetype, becomes the Host's idea.
 - **R13** 9 -> 8 -> 7 -> 5 -> 3 -> 4: the patterned routine, through emotion, then the sense of the body, then one's part, then the making, becomes part of the shared world.
 
-### 10T3-1-1-1-3-2-4 Idea Transference, Held in a Role, Held in Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 10T3-1-1-1-3-2-4 Idea Transference, Held from a Role to the Senses, Facing Emotion Round Routines and Form
 
 ![10T3-1-1-1-3-2-4](../figures/system10/10T3-1-1-1-3-2-4.svg)
 
 `(((((1)2)((4)3)5)6)7)((9)(10)8)`: 9T3-1-1-1-3-2 with Form(10) beside Routines(9), inside what holds it.
+
+**7 + 3.** Somatic Knowledge(7) holds 6T3-1-1; Emotional Knowledge(8) holds two centres side by side. In orbit 1357, a lobster, two flips from its lowest term, 10T3-1-3-2-2-2-4. 360 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))))) faces Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)).
 
@@ -972,11 +1068,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R9** 4 -> 3 -> 5 -> 6 -> 7 -> 8 -> 9: the shared world, through the making, then one's part, then concepts, then the sense of the body, then emotion, is directed to a routine.
 - **R10** 9 -> 8 -> 7 -> 6 -> 5 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-3-1-1-3-2-4 Idea Transference, Facing a Role, Held in Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 10T3-3-1-1-3-2-4 Idea Transference, Facing a Role, Held in Thought and the Senses, Facing Emotion Round Routines and Form
 
 ![10T3-3-1-1-3-2-4](../figures/system10/10T3-3-1-1-3-2-4.svg)
 
 `((((1)2)((4)3)(5)6)7)((9)(10)8)`: 9T3-3-1-1-3-2 with Form(10) beside Routines(9), inside what holds it.
+
+**7 + 3.** Somatic Knowledge(7) holds 6T3-3-1; Emotional Knowledge(8) holds two centres side by side. In orbit 1037, a lobster, one flip from its lowest term, 10T3-3-1-3-2-2-4. 1,800 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Somatic Knowledge(7) (holding Conceptual Knowledge(6) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5))) faces Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)).
 
@@ -988,11 +1086,13 @@ Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), 
 - **R6** 5 -> 6 -> 7 -> 8 -> 9: the part one would play, through concepts, then the sense of the body, then emotion, is directed to a routine.
 - **R7** 9 -> 8 -> 7 -> 6 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, then the archetype, becomes the Host's idea.
 
-### 10T3-3-2-1-3-2-4 Idea Transference, Facing a Role, Drawing on Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 10T3-3-2-1-3-2-4 Idea Transference, Facing a Role Round Thought, Held in the Senses, Facing Emotion Round Routines and Form
 
 ![10T3-3-2-1-3-2-4](../figures/system10/10T3-3-2-1-3-2-4.svg)
 
 `(((1)2)((4)3)((6)5)7)((9)(10)8)`: 9T3-3-2-1-3-2 with Form(10) beside Routines(9), inside what holds it.
+
+**7 + 3.** Somatic Knowledge(7) holds 6T3-3-2; Emotional Knowledge(8) holds two centres side by side. In orbit 459, a lobster, one flip from its lowest term, 10T3-3-2-2-4-3-2. 1,800 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6)) are mutually closed, and linked in pairs both ways. Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Somatic Knowledge(7) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5) (holding Conceptual Knowledge(6))) faces Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)).
 
@@ -1008,11 +1108,13 @@ Within Somatic Knowledge(7), Archetypal Knowledge(2) (holding Host Idea(1)), Cre
 - **R10** 6 -> 5 -> 7 -> 8 -> 9: what is conceived, through one's part, then the sense of the body, then emotion, is directed to a routine.
 - **R11** 9 -> 8 -> 7 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then the archetype, becomes the Host's idea.
 
-### 10T3-1-3-1-3-2-4 Idea Transference, Held in a Role, Facing Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 10T3-1-3-1-3-2-4 Idea Transference, Held in a Role, Facing Thought, Held in the Senses, Facing Emotion Round Routines and Form
 
 ![10T3-1-3-1-3-2-4](../figures/system10/10T3-1-3-1-3-2-4.svg)
 
 `((((1)2)((4)3)5)(6)7)((9)(10)8)`: 9T3-1-3-1-3-2 with Form(10) beside Routines(9), inside what holds it.
+
+**7 + 3.** Somatic Knowledge(7) holds 6T3-1-3; Emotional Knowledge(8) holds two centres side by side. In orbit 782, a lobster, one flip from its lowest term, 10T3-1-3-2-2-4-3. 2,160 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Somatic Knowledge(7), Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6). Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Somatic Knowledge(7) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) and Conceptual Knowledge(6)) faces Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)).
 
@@ -1030,11 +1132,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R13** 6 -> 7 -> 8 -> 9: what is conceived, through the sense of the body, then emotion, is directed to a routine.
 - **R14** 9 -> 8 -> 7 -> 5 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-3-3-1-3-2-4 Idea Transference, Facing a Role, Facing Thought, Held in the Senses, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 10T3-3-3-1-3-2-4 Idea Transference, Facing a Role and Thought, Held in the Senses, Facing Emotion Round Routines and Form
 
 ![10T3-3-3-1-3-2-4](../figures/system10/10T3-3-3-1-3-2-4.svg)
 
 `(((1)2)((4)3)(5)(6)7)((9)(10)8)`: 9T3-3-3-1-3-2 with Form(10) beside Routines(9), inside what holds it.
+
+**7 + 3.** Somatic Knowledge(7) holds 6T3-3-3; Emotional Knowledge(8) holds two centres side by side. In orbit 612, a lobster, one flip from its lowest term, 10T3-3-2-2-4-3-3. 5,400 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Somatic Knowledge(7), Role Knowledge(5) is coalesced with Conceptual Knowledge(6), so the two share one inside and one outside. Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Somatic Knowledge(7) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)), Role Knowledge(5) and Conceptual Knowledge(6)) faces Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)).
 
@@ -1053,11 +1157,13 @@ Within Somatic Knowledge(7), Archetypal Knowledge(2) (holding Host Idea(1)) face
 
 A virtual image stands between Host Idea(1) and Civic Knowledge(4).
 
-### 10T3-3-2-2-3-2-4 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 10T3-3-2-2-3-2-4 Idea Transference, Facing a Role Round Thought Round the Senses, and Emotion Round Routines and Form
 
 ![10T3-3-2-2-3-2-4](../figures/system10/10T3-3-2-2-3-2-4.svg)
 
 `(((7)6)5)((1)2)((4)3)((9)(10)8)`: 9T3-3-2-2-3-2 with Form(10) beside Routines(9), inside what holds it.
+
+**3 + 3 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds one centre inside another; Emotional Knowledge(8) holds two centres side by side. In orbit 315, a lobster, of which it is the lowest term. 12,600 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7))) faces Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)).
 
@@ -1070,11 +1176,13 @@ Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10)
 - **R8** 7 -> 6 -> 5 -> 8 -> 9: what the body senses, through concepts, then one's part, then emotion, is directed to a routine.
 - **R9** 9 -> 8 -> 5 -> 6 -> 7: the patterned routine, through emotion, then one's part, then concepts, is bodily sensed.
 
-### 10T3-3-2-4-3-2-4 Idea Transference, Facing a Role, Drawing on Thought, Thought and Senses Side by Side, Facing Emotion, Drawing on Routines, Routines and Form Side by Side
+### 10T3-3-2-4-3-2-4 Idea Transference, Facing a Role Round Thought and the Senses, and Emotion Round Routines and Form
 
 ![10T3-3-2-4-3-2-4](../figures/system10/10T3-3-2-4-3-2-4.svg)
 
 `((1)2)((4)3)((6)(7)5)((9)(10)8)`: 9T3-3-2-4-3-2 with Form(10) beside Routines(9), inside what holds it.
+
+**3 + 3 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) and Emotional Knowledge(8) each hold two centres side by side. In orbit 441, a lobster, of which it is the lowest term. 6,300 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Conceptual Knowledge(6) is coalesced with Somatic Knowledge(7), so the two share one inside and one outside. Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Role Knowledge(5) (holding Conceptual Knowledge(6) and Somatic Knowledge(7)) faces Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)), and the two are partly coalesced.
 
@@ -1093,11 +1201,13 @@ Within Role Knowledge(5), Conceptual Knowledge(6) is coalesced with Somatic Know
 - **R15** 6 -> 5 -> 8 -> 9: what is conceived, through one's part, then emotion, is directed to a routine.
 - **R16** 10 -> 8 -> 5 -> 6: the body's physical capacity, through emotion, then one's part, registers in conceptual knowledge.
 
-### 10T3-3-2-2-4-2-4 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Senses and Emotion Side by Side, Drawing on Routines, Routines and Form Side by Side
+### 10T3-3-2-2-4-2-4 Idea Transference, Facing a Role Round Thought Round the Senses and Emotion Round Routines and Form
 
 ![10T3-3-2-2-4-2-4](../figures/system10/10T3-3-2-2-4-2-4.svg)
 
 `((((9)(10)8)(7)6)5)((1)2)((4)3)`: 9T3-3-2-2-4-2 with Form(10) beside Routines(9), inside what holds it.
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T4-1. In orbit 989, a lobster, one flip from its lowest term, 10T3-1-3-2-4-2-4. 2,520 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Within Conceptual Knowledge(6), Somatic Knowledge(7) faces Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)). Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7) and Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)))) are mutually closed, and linked in pairs both ways.
 
@@ -1115,11 +1225,13 @@ Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10)
 - **R12** 9 -> 8 -> 6 -> 5 -> 2 -> 1: the patterned routine, through emotion, then concepts, then one's part, then the archetype, becomes the Host's idea.
 - **R13** 9 -> 8 -> 6 -> 5 -> 3 -> 4: the patterned routine, through emotion, then concepts, then one's part, then the making, becomes part of the shared world.
 
-### 10T3-1-3-2-4-2-4 Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, Drawing on Routines, Routines and Form Side by Side
+### 10T3-1-3-2-4-2-4 Idea Transference, Held in a Role, Facing Thought Round the Senses and Emotion Round Routines and Form
 
 ![10T3-1-3-2-4-2-4](../figures/system10/10T3-1-3-2-4-2-4.svg)
 
 `(((1)2)((4)3)5)(((9)(10)8)(7)6)`: 9T3-1-3-2-4-2 with Form(10) beside Routines(9), inside what holds it.
+
+**5 + 5.** Role Knowledge(5) holds T3, Idea Transference; Conceptual Knowledge(6) holds T4, Organized Input. In orbit 989, a lobster, of which it is the lowest term. 3,024 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Within Conceptual Knowledge(6), Somatic Knowledge(7) faces Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)). Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7) and Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10))), and the two are partly coalesced.
 
@@ -1143,11 +1255,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R20** 1 -> 2 -> 5 -> 6 -> 8 -> 10: the Host person, through the archetype, then one's part, then concepts, then emotion, is directed toward behaviour.
 - **R21** 10 -> 8 -> 6 -> 5 -> 2 -> 1: the body's physical capacity, through emotion, then concepts, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-3-2-4-4-2-4 Idea Transference, Facing a Role, Drawing on Thought, Thought and Senses Side by Side, Senses and Emotion Side by Side, Drawing on Routines, Routines and Form Side by Side
+### 10T3-3-2-4-4-2-4 Idea Transference, Facing a Role Round Thought and the Senses and Emotion Round Routines and Form
 
 ![10T3-3-2-4-4-2-4](../figures/system10/10T3-3-2-4-4-2-4.svg)
 
 `(((9)(10)8)(6)(7)5)((1)2)((4)3)`: 9T3-3-2-4-4-2 with Form(10) beside Routines(9), inside what holds it.
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T4-3. In orbit 644, a lobster, one flip from its lowest term, 10T3-1-3-2-4-3-3. 6,300 of 3,628,800 histories lead to it.
 
 Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Within Role Knowledge(5), Conceptual Knowledge(6), Somatic Knowledge(7) and Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10)) are mutually closed, and linked in pairs both ways. Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6), Somatic Knowledge(7) and Emotional Knowledge(8) (holding Routines(9) and Behavioral Form(10))) are mutually closed, and linked in pairs both ways.
 
@@ -1168,11 +1282,13 @@ Within Emotional Knowledge(8), Routines(9) is coalesced with Behavioral Form(10)
 
 A virtual image may stand between Emotional Knowledge(8), which holds the pair, and Conceptual Knowledge(6) with Somatic Knowledge(7).
 
-### 10T3-3-2-2-2-4-4 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Routines and Form Side by Side
+### 10T3-3-2-2-2-4-4 Idea Transference, Facing a Role Round Thought Round the Senses Round Emotion and Routines and Form
 
 ![10T3-3-2-2-2-4-4](../figures/system10/10T3-3-2-2-2-4-4.svg)
 
 `((((8)(9)(10)7)6)5)((1)2)((4)3)`: 9T3-3-2-2-2-4 with Form(10) beside Routines(9), inside what holds it.
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T6-1. In orbit 1541, a lobster, one flip from its lowest term, 10T3-1-3-2-2-4-4. 630 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Behavioral Form(10) are mutually closed, and linked in pairs both ways. Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8), Routines(9) and Behavioral Form(10)))) are mutually closed, and linked in pairs both ways.
 
@@ -1187,11 +1303,13 @@ Within Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Behavioral 
 - **R9** 9 -> 7 -> 6 -> 5 -> 2 -> 1: the patterned routine, through the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 - **R10** 9 -> 7 -> 6 -> 5 -> 3 -> 4: the patterned routine, through the sense of the body, then concepts, then one's part, then the making, becomes part of the shared world.
 
-### 10T3-1-3-2-2-4-4 Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Routines and Form Side by Side
+### 10T3-1-3-2-2-4-4 Idea Transference, Held in a Role, Facing Thought Round the Senses Round Emotion and Routines and Form
 
 ![10T3-1-3-2-2-4-4](../figures/system10/10T3-1-3-2-2-4-4.svg)
 
 `(((1)2)((4)3)5)(((8)(9)(10)7)6)`: 9T3-1-3-2-2-4 with Form(10) beside Routines(9), inside what holds it.
+
+**5 + 5.** Role Knowledge(5) holds T3, Idea Transference; Conceptual Knowledge(6) holds T6, Corporeal Body. In orbit 1541, a lobster, of which it is the lowest term. 756 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Behavioral Form(10) are mutually closed, and linked in pairs both ways. Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8), Routines(9) and Behavioral Form(10))), and the two are partly coalesced.
 
@@ -1212,11 +1330,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R17** 1 -> 2 -> 5 -> 6 -> 7 -> 10: the Host person, through the archetype, then one's part, then concepts, then the sense of the body, is directed toward behaviour.
 - **R18** 10 -> 7 -> 6 -> 5 -> 2 -> 1: the body's physical capacity, through the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-1-1-3-2-4-4 Idea Transference, Held in a Role, Held in Thought, Facing the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Routines and Form Side by Side
+### 10T3-1-1-3-2-4-4 Idea Transference, Held in a Role and Thought, Facing the Senses Round Emotion and Routines and Form
 
 ![10T3-1-1-3-2-4-4](../figures/system10/10T3-1-1-3-2-4-4.svg)
 
 `((((1)2)((4)3)5)6)((8)(9)(10)7)`: 9T3-1-1-3-2-4 with Form(10) beside Routines(9), inside what holds it.
+
+**6 + 4.** Conceptual Knowledge(6) holds 5T3-1; Somatic Knowledge(7) holds S3-4, Consequence. In orbit 1541, a lobster, one flip from its lowest term, 10T3-1-3-2-2-4-4. 630 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Behavioral Form(10) are mutually closed, and linked in pairs both ways. Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1)))) faces Somatic Knowledge(7) (holding Emotional Knowledge(8), Routines(9) and Behavioral Form(10)).
 
@@ -1231,11 +1351,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R10** 8 -> 7 -> 6 -> 5 -> 2 -> 1: felt need, through the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 - **R11** 9 -> 7 -> 6 -> 5 -> 2 -> 1: the patterned routine, through the sense of the body, then concepts, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-3-1-3-2-4-4 Idea Transference, Facing a Role, Held in Thought, Facing the Senses, Drawing on Emotion, Emotion and Routines Side by Side, Routines and Form Side by Side
+### 10T3-3-1-3-2-4-4 Idea Transference, Facing a Role, Held in Thought, Facing the Senses Round Emotion and Routines and Form
 
 ![10T3-3-1-3-2-4-4](../figures/system10/10T3-3-1-3-2-4-4.svg)
 
 `(((1)2)((4)3)(5)6)((8)(9)(10)7)`: 9T3-3-1-3-2-4 with Form(10) beside Routines(9), inside what holds it.
+
+**6 + 4.** Conceptual Knowledge(6) holds 5T3-3; Somatic Knowledge(7) holds S3-4, Consequence. In orbit 1159, a lobster, of which it is the lowest term. 3,150 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) are mutually closed, and linked in pairs both ways. Within Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Behavioral Form(10) are mutually closed, and linked in pairs both ways. Conceptual Knowledge(6) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5)) faces Somatic Knowledge(7) (holding Emotional Knowledge(8), Routines(9) and Behavioral Form(10)).
 
@@ -1248,11 +1370,13 @@ Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), 
 - **R7** 8 -> 7 -> 6 -> 2 -> 1: felt need, through the sense of the body, then concepts, then the archetype, becomes the Host's idea.
 - **R8** 9 -> 7 -> 6 -> 2 -> 1: the patterned routine, through the sense of the body, then concepts, then the archetype, becomes the Host's idea.
 
-### 10T3-3-2-4-2-4-4 Idea Transference, Facing a Role, Drawing on Thought, Thought and Senses Side by Side, Drawing on Emotion, Emotion and Routines Side by Side, Routines and Form Side by Side
+### 10T3-3-2-4-2-4-4 Idea Transference, Facing a Role Round Thought and the Senses Round Emotion and Routines and Form
 
 ![10T3-3-2-4-2-4-4](../figures/system10/10T3-3-2-4-2-4-4.svg)
 
 `(((8)(9)(10)7)(6)5)((1)2)((4)3)`: 9T3-3-2-4-2-4 with Form(10) beside Routines(9), inside what holds it.
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T6-3. In orbit 874, a lobster, one flip from its lowest term, 10T3-1-3-2-4-4-3. 3,150 of 3,628,800 histories lead to it.
 
 Within Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Behavioral Form(10) are mutually closed, and linked in pairs both ways. Within Role Knowledge(5), Conceptual Knowledge(6) faces Somatic Knowledge(7) (holding Emotional Knowledge(8), Routines(9) and Behavioral Form(10)). Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) and Somatic Knowledge(7) (holding Emotional Knowledge(8), Routines(9) and Behavioral Form(10))) are mutually closed, and linked in pairs both ways.
 
@@ -1273,11 +1397,13 @@ Within Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Behavioral 
 - **R15** 9 -> 7 -> 5 -> 2 -> 1: the patterned routine, through the sense of the body, then one's part, then the archetype, becomes the Host's idea.
 - **R16** 9 -> 7 -> 5 -> 3 -> 4: the patterned routine, through the sense of the body, then one's part, then the making, becomes part of the shared world.
 
-### 10T3-3-2-2-4-4-4 Idea Transference, Facing a Role, Drawing on Thought, Drawing on the Senses, Senses and Emotion Side by Side, Emotion and Routines Side by Side, Routines and Form Side by Side
+### 10T3-3-2-2-4-4-4 Idea Transference, Facing a Role Round Thought Round the Senses and Emotion and Routines and Form
 
 ![10T3-3-2-2-4-4-4](../figures/system10/10T3-3-2-2-4-4-4.svg)
 
 `(((7)(8)(9)(10)6)5)((1)2)((4)3)`: 9T3-3-2-2-4-4 with Form(10) beside Routines(9), inside what holds it.
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T1-1. In orbit 1219, a lobster, one flip from its lowest term, 10T3-1-3-2-4-4-4. 630 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Somatic Knowledge(7) is coalesced with Emotional Knowledge(8), so the two share one inside and one outside. Within Conceptual Knowledge(6), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6) (holding Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Behavioral Form(10))) are mutually closed, and linked in pairs both ways. Emotional Knowledge(8) lines up with Routines(9) on the subjective side of the Perceptual Axis, and Somatic Knowledge(7) with Behavioral Form(10) on the objective side.
 
@@ -1294,11 +1420,13 @@ Within Conceptual Knowledge(6), Somatic Knowledge(7) is coalesced with Emotional
 - **R11** 9 -> 6 -> 5 -> 2 -> 1: the patterned routine, through concepts, then one's part, then the archetype, becomes the Host's idea.
 - **R12** 9 -> 6 -> 5 -> 3 -> 4: the patterned routine, through concepts, then one's part, then the making, becomes part of the shared world.
 
-### 10T3-1-3-2-4-4-4 Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, Emotion and Routines Side by Side, Routines and Form Side by Side
+### 10T3-1-3-2-4-4-4 Idea Transference, Held in a Role, Facing Thought Round the Senses and Emotion and Routines and Form
 
 ![10T3-1-3-2-4-4-4](../figures/system10/10T3-1-3-2-4-4-4.svg)
 
 `(((1)2)((4)3)5)((7)(8)(9)(10)6)`: 9T3-1-3-2-4-4 with Form(10) beside Routines(9), inside what holds it.
+
+**5 + 5.** Role Knowledge(5) holds T3, Idea Transference; Conceptual Knowledge(6) holds T1, Perception of Need. In orbit 1219, a lobster, of which it is the lowest term. 756 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Conceptual Knowledge(6), Somatic Knowledge(7) is coalesced with Emotional Knowledge(8), so the two share one inside and one outside. Within Conceptual Knowledge(6), Routines(9) is coalesced with Behavioral Form(10), so the two share one inside and one outside. Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Behavioral Form(10)). Emotional Knowledge(8) lines up with Routines(9) on the subjective side of the Perceptual Axis, and Somatic Knowledge(7) with Behavioral Form(10) on the objective side.
 
@@ -1314,11 +1442,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R11** 8 -> 6 -> 5 -> 2 -> 1: felt need, through concepts, then one's part, then the archetype, becomes the Host's idea.
 - **R12** 9 -> 6 -> 5 -> 2 -> 1: the patterned routine, through concepts, then one's part, then the archetype, becomes the Host's idea.
 
-### 10T3-3-2-4-4-4-4 Idea Transference, Facing a Role, Drawing on Thought, Thought and Senses Side by Side, Senses and Emotion Side by Side, Emotion and Routines Side by Side, Routines and Form Side by Side
+### 10T3-3-2-4-4-4-4 Idea Transference, Facing a Role Round Thought and the Senses and Emotion and Routines and Form
 
 ![10T3-3-2-4-4-4-4](../figures/system10/10T3-3-2-4-4-4-4.svg)
 
 `((1)2)((4)3)((6)(7)(8)(9)(10)5)`: 9T3-3-2-4-4-4 with Form(10) beside Routines(9), inside what holds it.
+
+**6 + 2 + 2.** Archetypal Knowledge(2) and Creative Knowledge(3) each hold one centre; Role Knowledge(5) holds 5T1-3. In orbit 736, a lobster, one flip from its lowest term, 10T3-1-3-3-3-3-3. 630 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Conceptual Knowledge(6) is coalesced with Somatic Knowledge(7), so the two share one inside and one outside. Within Role Knowledge(5), Emotional Knowledge(8), Routines(9) and Behavioral Form(10) are mutually closed, and linked in pairs both ways. Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) (holding Conceptual Knowledge(6), Somatic Knowledge(7), Emotional Knowledge(8), Routines(9) and Behavioral Form(10)) are mutually closed, and linked in pairs both ways.
 
@@ -1345,11 +1475,13 @@ Within Role Knowledge(5), Conceptual Knowledge(6) is coalesced with Somatic Know
 
 Conceptual Knowledge(6) and Somatic Knowledge(7), as one, relate from within each of Emotional Knowledge(8), Routines(9) and Behavioral Form(10). A virtual image stands between each two of them: Emotional Knowledge(8) and Routines(9); Emotional Knowledge(8) and Behavioral Form(10); Routines(9) and Behavioral Form(10).
 
-### 10T3-1-1-3-3-2-5 Idea Transference, Held in a Role, Held in Thought, Facing the Senses, Facing Emotion, Drawing on Routines, Senses Filled by Form
+### 10T3-1-1-3-3-2-5 Idea Transference, Held in a Role and Thought, Facing the Senses, and Emotion Round Routines, Senses Round Form
 
 ![10T3-1-1-3-3-2-5](../figures/system10/10T3-1-1-3-3-2-5.svg)
 
 `((((1)2)((4)3)5)6)((10)7)((9)8)`: 9T3-1-1-3-3-2 with Form(10) in another branch, inside an innermost centre.
+
+**6 + 2 + 2.** Conceptual Knowledge(6) holds 5T3-1; Somatic Knowledge(7) and Emotional Knowledge(8) each hold one centre. In orbit 529, a lobster, one flip from its lowest term, 10T3-1-3-2-4-2-7. 1,890 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1)))), Somatic Knowledge(7) (holding Behavioral Form(10)) and Emotional Knowledge(8) (holding Routines(9)) are mutually closed, and linked in pairs both ways.
 
@@ -1367,11 +1499,13 @@ Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces C
 - **R13** 9 -> 8 -> 6 -> 5 -> 2 -> 1: the patterned routine, through emotion, then concepts, then one's part, then the archetype, becomes the Host's idea.
 - **R14** 9 -> 8 -> 7 -> 10: the patterned routine, through emotion, then the sense of the body, is directed toward behaviour.
 
-### 10T3-3-1-3-3-2-5 Idea Transference, Facing a Role, Held in Thought, Facing the Senses, Facing Emotion, Drawing on Routines, Senses Filled by Form
+### 10T3-3-1-3-3-2-5 Idea Transference, Facing a Role, Held in Thought, Facing the Senses, and Emotion Round Routines, Senses Round Form
 
 ![10T3-3-1-3-3-2-5](../figures/system10/10T3-3-1-3-3-2-5.svg)
 
 `(((1)2)((4)3)(5)6)((10)7)((9)8)`: 9T3-3-1-3-3-2 with Form(10) in another branch, inside an innermost centre.
+
+**6 + 2 + 2.** Conceptual Knowledge(6) holds 5T3-3; Somatic Knowledge(7) and Emotional Knowledge(8) each hold one centre. In orbit 414, a lobster, one flip from its lowest term, 10T3-1-3-3-2-5-3. 9,450 of 3,628,800 histories lead to it.
 
 Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), Creative Knowledge(3) (holding Civic Knowledge(4)) and Role Knowledge(5) are mutually closed, and linked in pairs both ways. Conceptual Knowledge(6) (holding Creative Knowledge(3) (holding Civic Knowledge(4)), Archetypal Knowledge(2) (holding Host Idea(1)) and Role Knowledge(5)), Somatic Knowledge(7) (holding Behavioral Form(10)) and Emotional Knowledge(8) (holding Routines(9)) are mutually closed, and linked in pairs both ways.
 
@@ -1388,11 +1522,13 @@ Within Conceptual Knowledge(6), Archetypal Knowledge(2) (holding Host Idea(1)), 
 - **R11** 9 -> 8 -> 6 -> 2 -> 1: the patterned routine, through emotion, then concepts, then the archetype, becomes the Host's idea.
 - **R12** 9 -> 8 -> 7 -> 10: the patterned routine, through emotion, then the sense of the body, is directed toward behaviour.
 
-### 10T3-1-3-2-4-2-7 Idea Transference, Held in a Role, Facing Thought, Drawing on the Senses, Senses and Emotion Side by Side, Drawing on Routines, Senses Filled by Form
+### 10T3-1-3-2-4-2-7 Idea Transference, Held in a Role, Facing Thought Round the Senses and Emotion Round Routines, Senses Round Form
 
 ![10T3-1-3-2-4-2-7](../figures/system10/10T3-1-3-2-4-2-7.svg)
 
 `(((1)2)((4)3)5)(((10)7)((9)8)6)`: 9T3-1-3-2-4-2 with Form(10) in the branch of Routines(9), inside another innermost centre.
+
+**5 + 5.** Role Knowledge(5) and Conceptual Knowledge(6) each hold T3, Idea Transference. In orbit 529, a lobster, of which it is the lowest term. 1,134 of 3,628,800 histories lead to it.
 
 Within Role Knowledge(5), Archetypal Knowledge(2) (holding Host Idea(1)) faces Creative Knowledge(3) (holding Civic Knowledge(4)), and the two are partly coalesced. Within Conceptual Knowledge(6), Somatic Knowledge(7) (holding Behavioral Form(10)) faces Emotional Knowledge(8) (holding Routines(9)), and the two are partly coalesced. Role Knowledge(5) (holding Creative Knowledge(3) (holding Civic Knowledge(4)) and Archetypal Knowledge(2) (holding Host Idea(1))) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Behavioral Form(10)) and Emotional Knowledge(8) (holding Routines(9))), and the two are partly coalesced.
 
