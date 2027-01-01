@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 :root{color-scheme:light dark;--paper:light-dark(#fff,#191919);--ink:light-dark(#111,#f1f1f1);--soft:light-dark(#555,#b9b9b9);--line:light-dark(#d9d9d9,#3b3b3b);--dark:light-dark(#5a5a5a,#383838);--go:light-dark(#0b47e0,#8fb0ff);--tint:light-dark(#f1f1f1,#262626);
---closed:light-dark(#257de0,#338ced);--open:light-dark(#f47230,#e76624);--bridge:light-dark(#00b894,#00a888);--orbit:light-dark(#8a8a8a,#8c8c8c)}
+--closed:light-dark(#257de0,#338ced);--open:light-dark(#f47230,#e76624);--b2:light-dark(#00b894,#00a888);--b3:light-dark(#6a4ce2,#9887ef);--b4:light-dark(#f2a600,#d28e05);--b5:light-dark(#ee7fac,#e24d8b);--orbit:light-dark(#8a8a8a,#8c8c8c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,Helvetica,"Liberation Sans",sans-serif;overflow-x:clip}
@@ -44,7 +44,7 @@ h1,h2,h3{line-height:1.1;margin:0;font-weight:bold}
 #hits li{padding:0}#hits p{margin:0;padding:10px 12px;font-size:14px}
 .key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--soft);margin:12px 0 4px;min-height:21px}
 .key i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
-#clear{min-height:30px;padding:0 10px;border:1px solid var(--soft);background:none;font-size:14px}
+#clear{min-height:44px;padding:0 14px;border:1px solid var(--soft);background:none}
 .scroll{overflow-x:auto;position:relative}
 #flow{display:block;width:100%;min-width:760px;height:clamp(420px,62vh,640px);cursor:default}
 #tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--paper);padding:7px 10px;font-size:14px;line-height:1.35;max-width:300px;display:none}
@@ -122,6 +122,7 @@ h1,h2,h3{line-height:1.1;margin:0;font-weight:bold}
   <div id="find"><label class="hide" for="q">Find a code, a Matula number, a partition or words</label>
   <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="T8, 529, 5+5, orbit 12, idea creation">
   <ul id="hits"></ul></div>
+  <button type="button" id="clear" hidden>Show all chances</button>
  </div>
  <p class="key" id="key"></p>
  <div class="scroll"><canvas id="flow" role="img" aria-label="Flow of chances from System 1 to System 10. The same numbers are listed beside it for whatever is chosen."></canvas></div>
@@ -150,6 +151,8 @@ h1,h2,h3{line-height:1.1;margin:0;font-weight:bold}
   <div><h3>Closed terms are common but unlikely</h3>
   <p>In System 10 there are as many terms with one circle round everything as terms with a circle on its own. Yet few orders of adding circles lead to the first, and most lead to the second.</p>
   <div class="stack" id="stack"></div></div>
+  <div><h3>A new kind of bridge every second System</h3>
+  <p>Two circles of <i>k</i> first fit side by side in System 2<i>k</i>. So 2-bridges begin at 2+2 in System 4, 3-bridges at 3+3 in System 6, 4-bridges at 4+4 in System 8 and 5-bridges at 5+5 in System 10. One more circle leaves a bridge in its kind, moves it up by one, or stands alone and opens it. No kind is ever skipped.</p></div>
   <div><h3>A partition sets the odds of a flip</h3>
   <p>Turn a circle with <i>k</i> centres in it inside out, itself included, and the chance is multiplied by <i>k</i> over <i>n</i> + 1 − <i>k</i>. Nothing else about the term matters. A term that looks the same from several places has the chances of all of them.</p></div>
   <div><h3>Each orbit has one lowest number</h3>
@@ -168,11 +171,15 @@ const G = window.POLYGRAPH, LAST = 10, $ = id => document.getElementById(id)
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';')
 const num = x => x.toLocaleString('en')
 const pct = x => x >= 1e-5 || !x ? Number((x * 100).toPrecision(3)) + '%' : 'under 0.001%'
-const KIND = ['closed', 'bridge', 'open'], SAID = {closed: 'Closed: one circle round all the rest', open: 'Open: a circle stands on its own', bridge: 'Bridge: several circles, and each holds something'}
-const kindOf = p => p.length < 2 && p[0] > 1 ? 'closed' : p[p.length - 1] === 1 ? 'open' : 'bridge'
+// A bridge is known by its smallest circle. Down a column the kinds go as they grow: each feeds the next, or turns open.
+const KIND = ['closed', 'open', 'b2', 'b3', 'b4', 'b5'], CALLED = {closed: 'Closed', open: 'Open', b2: '2-bridge', b3: '3-bridge', b4: '4-bridge', b5: '5-bridge'}
+const SAID = {closed: 'Closed: one circle round all the rest', open: 'Open: a circle stands on its own'}
+for (const k of [2, 3, 4, 5]) SAID['b' + k] = `${k}-bridge: every circle holds something, and the smallest is ${k}`
+const kindOf = p => p.length < 2 && p[0] > 1 ? 'closed' : p[p.length - 1] === 1 ? 'open' : 'b' + p[p.length - 1]
+const born = o => o.sort === 'parts' && o.p.length === 2 && o.p[0] === o.p[1] && o.p[0] > 1
 const colour = name => { const e = document.createElement('i'); e.style.color = `var(--${name})`; document.body.append(e); const c = getComputedStyle(e).color; e.remove(); return c }
 let C = {}
-const colours = () => { for (const k of ['closed', 'open', 'bridge', 'orbit', 'ink', 'paper', 'soft', 'line', 'tint']) C[k] = colour(k) }
+const colours = () => { for (const k of [...KIND, 'orbit', 'ink', 'paper', 'soft', 'line', 'tint']) C[k] = colour(k) }
 
 // One shape for all three sorts: what it is called, its share of histories, what it grows to, and its colour.
 const N = {parts: [], terms: [], orbits: []}, byCode = new Map(), byNumber = new Map(), byPart = new Map(), byOrbit = new Map()
@@ -200,21 +207,21 @@ const flip = (m, k) => k * primes[m / primes[k]]
 
 // --- the flow
 let sort = 'parts', now = null, at = [], W = 0, H = 0
-const flow = $('flow'), TOP = 34, END = 14, BAR = 9
+const flow = $('flow'), TOP = 34, END = 14, BAR = 9, APART = 7
 const order = {
   parts: n => [...N.parts[n]].sort((a, b) => KIND.indexOf(a.kind) - KIND.indexOf(b.kind) || a.i - b.i),
   terms: n => order.parts(n).flatMap(p => p.has),
   orbits: n => N.orbits[n]}
 const fit = (c, w, h) => { const d = Math.min(devicePixelRatio || 1, 2); c.width = Math.round(w * d); c.height = Math.round(h * d); const g = c.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); return g }
 const layout = () => {
-  const gaps = n => sort === 'orbits' ? N.orbits[n].length - 1 : N.parts[n].length - 1
+  const gaps = n => sort === 'orbits' ? N.orbits[n].length - 1 : N.parts[n].length - 1, kinds = n => sort === 'orbits' ? 0 : new Set(N.parts[n].map(p => p.kind)).size - 1
   at = []
   for (let n = 1; n <= LAST; n++) {
-    const gap = Math.min(sort === 'orbits' ? 1 : 4, 110 / Math.max(gaps(n), 1)), use = H - TOP - END - gap * gaps(n), x = 22 + (n - 1) * (W - 92 - BAR) / (LAST - 1)
+    const gap = Math.min(sort === 'orbits' ? 1 : 4, 110 / Math.max(gaps(n), 1)), use = H - TOP - END - gap * gaps(n) - APART * kinds(n), x = 22 + (n - 1) * (W - 92 - BAR) / (LAST - 1)
     let y = TOP, before = null
     at[n] = []
     for (const o of order[sort](n)) {
-      if (before && (sort !== 'terms' || o.part !== before.part)) y += gap
+      if (before && (sort !== 'terms' || o.part !== before.part)) y += gap + (o.kind === before.kind ? 0 : APART)
       at[n][o.i] = {x, y, h: o.w * use, out: 0, in: 0, o}
       y += o.w * use
       before = o
@@ -238,7 +245,7 @@ const draw = () => {
   layout()
   g.textBaseline = 'alphabetic'
   for (let n = 1; n <= LAST; n++) { g.fillStyle = C.ink; g.font = 'bold 15px Arial,sans-serif'; g.textAlign = 'center'; g.fillText(n === 1 ? 'System 1' : n, n === 1 ? 32 : at[n][0].x + BAR / 2, 18) }
-  const layers = {closed: new Path2D(), open: new Path2D(), bridge: new Path2D(), orbit: new Path2D()}
+  const layers = Object.fromEntries([...KIND, 'orbit'].map(k => [k, new Path2D()]))
   for (let n = 1; n < LAST; n++) {
     const use = at[n + 1].map(q => q.h / q.o.w), rank = new Map(order[sort](n + 1).map((o, i) => [o.i, i]))
     for (const o of order[sort](n)) {
@@ -276,7 +283,7 @@ const draw = () => {
     let free = 0
     for (const o of order[sort](n)) {
       const q = at[n][o.i], y = q.y + q.h / 2, mine = o === chosen, text = sort === 'orbits' ? o.m : sort === 'parts' ? o.p.join('+') : o.label
-      if (!mine && (q.h < 15 || y - 8 < free || chosen)) continue
+      if (!mine && (q.h < 15 && !born(o) || y - 8 < free || chosen)) continue
       const w = g.measureText(text).width, x = q.x + BAR + 5 + w > W ? q.x - w - 8 : q.x + BAR + 5
       g.globalAlpha = .82; g.fillStyle = C.paper; g.fillRect(x - 2, y - 8, w + 4, 16); g.globalAlpha = 1
       g.fillStyle = C.ink; g.fillText(text, x, y + 4.5); free = y + 8
@@ -380,7 +387,7 @@ const intro = () => {
   $('lists').innerHTML = rows(`The likeliest ${what} in each System`, '', N[sort].map(l => l.reduce((a, b) => b.w > a.w ? b : a)).map(o => [o, o.w, `System ${o.n}: ${pct(o.w)}`]).filter(Boolean))
   document.title = 'Polygraph of ten Systems'
 }
-const none = () => { now = null; history.replaceState(null, '', location.pathname + location.search); intro(); draw(); mark(); key() }
+const none = () => { now = null; $('clear').hidden = true; history.replaceState(null, '', location.pathname + location.search); intro(); draw(); mark(); key() }
 const get = id => { const s = decodeURIComponent(id); return s.startsWith('p-') ? byPart.get(s.slice(2).split('-').join(' + ')) : s.startsWith('o-') ? byOrbit.get(+s.slice(2)) : byCode.get(s.toUpperCase()) }
 const choose = (o, quiet) => {
   now = o
@@ -389,9 +396,9 @@ const choose = (o, quiet) => {
   show(); draw()
   const s = flow.parentNode; if (s.scrollWidth > s.clientWidth) s.scrollTo({left: at[o.n][o.i].x - s.clientWidth * .6})
   if (o.n !== near) { near = o.n; $('system').value = near; close() } else mark()
-  $('clear')?.removeAttribute('hidden')
+  $('clear').hidden = false
 }
-const key = () => { $('key').innerHTML = (sort === 'orbits' ? '<span><i style="background:var(--orbit)"></i>An orbit: all the terms that flips turn into one another</span>' : ['closed', 'bridge', 'open'].map(k => `<span><i style="background:var(--${k})"></i>${SAID[k]}</span>`).join('')) + `<button type="button" id="clear"${now ? '' : ' hidden'}>Show all chances</button>` }
+const key = () => { $('key').innerHTML = (sort === 'orbits' ? '<span><i style="background:var(--orbit)"></i>An orbit: all the terms that flips turn into one another</span>' : KIND.map(k => `<span><i style="background:var(--${k})"></i>${CALLED[k]}</span>`).join('') + '<span>A bridge is named and coloured by its smallest circle.</span>') }
 
 // --- finding
 const find = text => {
@@ -412,7 +419,7 @@ const hits = () => {
 
 // --- starting
 $('sums').innerHTML = [['partitions', N.parts], ['terms', N.terms], ['orbits', N.orbits]].map(([t, l]) => `<div><dt>${t}</dt><dd>${num(l.flat().length)}</dd></div>`).join('') + `<div><dt>ways to grow</dt><dd>${num(N.terms.flat().reduce((a, t) => a + t.to.length, 0))}</dd></div>`
-$('stack').innerHTML = [['of terms', t => 1 / N.terms[10].length], ['of histories', t => t.w]].map(([name, f]) => `<span>${name}</span><div>${KIND.map(k => { const s = N.terms[10].filter(t => t.kind === k).reduce((a, t) => a + f(t), 0); return `<span style="width:${s * 100}%;background:var(--${k})" title="${k}">${Math.round(s * 100)}%</span>` }).join('')}</div>`).join('') + `<span></span><p class="key" style="margin:0">${KIND.map(k => `<span><i style="background:var(--${k})"></i>${k}</span>`).join('')}</p>`
+$('stack').innerHTML = [['of terms', t => 1 / N.terms[10].length], ['of histories', t => t.w]].map(([name, f]) => `<span>${name}</span><div>${KIND.map(k => { const s = N.terms[10].filter(t => t.kind === k).reduce((a, t) => a + f(t), 0); return `<span style="width:${s * 100}%;background:var(--${k})" title="${CALLED[k]} ${pct(s)}">${s > .09 ? Math.round(s * 100) + '%' : ''}</span>` }).join('')}</div>`).join('') + `<span></span><p class="key" style="margin:0">${KIND.map(k => `<span><i style="background:var(--${k})"></i>${CALLED[k]}</span>`).join('')}</p>`
 $('system').innerHTML = Array.from({length: LAST}, (_, i) => `<option value="${i + 1}">System ${i + 1}</option>`).join('')
 $('sorts').onchange = e => {
   sort = e.target.value
@@ -434,7 +441,7 @@ $('head').onclick = () => { const up = $('what').classList.toggle('up'); $('up')
 const tip = $('tip'), say = (e, o) => {
   tip.style.display = o ? 'block' : 'none'
   if (!o) return
-  tip.innerHTML = `<b>${esc(o.label)}</b>${o.sort === 'terms' ? ` ${esc(o.name)}<br>${o.part.label}, orbit ${o.orbit.m}` : o.sort === 'orbits' ? `<br>${esc(o.shape)}, ${o.has.length} terms` : `<br>${num(o.has.length)} term${o.has.length > 1 ? 's' : ''}`}<br>${pct(o.w)} of histories`
+  tip.innerHTML = `<b>${esc(o.label)}</b>${o.sort === 'terms' ? ` ${esc(o.name)}<br>${o.part.label}, orbit ${o.orbit.m}` : o.sort === 'orbits' ? `<br>${esc(o.shape)}, ${o.has.length} terms` : `<br>${num(o.has.length)} term${o.has.length > 1 ? 's' : ''}`}${o.kind === 'orbit' ? '' : `<br>${CALLED[o.kind]}`}<br>${pct(o.w)} of histories`
   tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + 'px'
   tip.style.top = (e.clientY + tip.offsetHeight + 24 > innerHeight ? e.clientY - tip.offsetHeight - 12 : e.clientY + 16) + 'px'
 }

@@ -6,7 +6,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 2
 
-1 term in 1 orbit. 1 in 2 histories.
+Closed. 1 term in 1 orbit. 1 in 2 histories.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -14,7 +14,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 1 + 1
 
-1 term in 1 orbit. 1 in 2 histories.
+Open. 1 term in 1 orbit. 1 in 2 histories.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
