@@ -59,7 +59,8 @@ h1,h2,h3{line-height:1.1;margin:0;font-weight:bold}
 .g>button:hover b{text-decoration:underline}
 .g.on>button b{background:var(--ink);color:var(--paper);padding:0 5px}
 .g small{color:var(--soft);font-size:13px}
-.g canvas{display:block;cursor:pointer}
+.g canvas,#web canvas{display:block;cursor:pointer}
+#web{overflow-x:auto;width:100%}
 
 #what{position:sticky;top:0;max-height:100vh;overflow-y:auto;overscroll-behavior:contain;padding:18px 20px 34px}
 #head{display:grid;grid-template-columns:112px minmax(0,1fr);gap:6px 16px;align-items:center;width:100%;padding:0;border:0;background:none;text-align:left}
@@ -133,6 +134,7 @@ h1,h2,h3{line-height:1.1;margin:0;font-weight:bold}
    <div class="pick" role="radiogroup" aria-label="Group by" id="by">
     <label><input type="radio" name="by" id="b-parts" value="parts" checked><span>By partition</span></label>
     <label><input type="radio" name="by" id="b-orbits" value="orbits"><span>By orbit</span></label>
+    <label><input type="radio" name="by" id="b-doors" value="doors"><span>By doors</span></label>
    </div>
   </div>
   <p id="told"></p>
@@ -153,6 +155,8 @@ h1,h2,h3{line-height:1.1;margin:0;font-weight:bold}
   <div class="stack" id="stack"></div></div>
   <div><h3>A new kind of bridge every second System</h3>
   <p>Two circles of <i>k</i> first fit side by side in System 2<i>k</i>. So 2-bridges begin at 2+2 in System 4, 3-bridges at 3+3 in System 6, 4-bridges at 4+4 in System 8 and 5-bridges at 5+5 in System 10. One more circle leaves a bridge in its kind, moves it up by one, or stands alone and opens it. No kind is ever skipped.</p></div>
+  <div><h3>A wall is a door</h3>
+  <p>Put an empty circle across a wall, half in and half out. It can go in or come out, and makes a different term each way. Such doors join every term of a System to every other, and each step in puts one more centre inside another. Choose “By doors” above to see them. In System 4 they run from T1 to T9, and T3 is a blind end.</p></div>
   <div><h3>A partition sets the odds of a flip</h3>
   <p>Turn a circle with <i>k</i> centres in it inside out, itself included, and the chance is multiplied by <i>k</i> over <i>n</i> + 1 − <i>k</i>. Nothing else about the term matters. A term that looks the same from several places has the chances of all of them.</p></div>
   <div><h3>Each orbit has one lowest number</h3>
@@ -200,10 +204,16 @@ for (const sort in N) {
   from[sort] = N[sort].map(row => row.map(() => []))
   for (let n = 1; n < LAST; n++) N[sort][n].forEach((x, i) => x.to.forEach(([j, ways]) => from[sort][n + 1][j].push([i, ways])))
 }
-const primes = (() => { const top = 700000, no = new Uint8Array(top), out = [0]; for (let i = 2; i < top; i++) if (!no[i]) { out.push(i); for (let j = i * i; j < top; j += i) no[j] = 1 } return out })()
+const primes = (() => { const top = 3050000, no = new Uint8Array(top), out = [0]; for (let i = 2; i < top; i++) if (!no[i]) { out.push(i); for (let j = i * i; j < top; j += i) no[j] = 1 } return out })()
 const index = new Map(primes.map((p, i) => [p, i]))
 const inside = m => { const out = []; for (let d = 2; d * d <= m; d++) while (m % d === 0) { out.push(index.get(d)); m /= d } if (m > 1) out.push(index.get(m)); return out }
 const flip = (m, k) => k * primes[m / primes[k]]
+// One more circle on each wall of a term: the term when it is pulled out, and the term when it is pushed in.
+const walls = m => [...new Set(inside(m))].flatMap(k => [[2 * m, m / primes[k] * primes[2 * k]], ...walls(k).map(([a, b]) => [m / primes[k] * primes[a], m / primes[k] * primes[b]])])
+// In how many pairs of centres one is inside the other. Every door changes it by one.
+const depth = m => inside(m).reduce((sum, k) => sum + (k > 1 ? byNumber.get(k).n + depth(k) : 0), 0)
+// The terms one door away, and whether the circle goes in to make them.
+const doors = t => from.terms[t.n][t.i].flatMap(([i]) => walls(N.terms[t.n - 1][i].m)).filter(pair => pair.includes(t.m)).map(([a, b]) => a === t.m ? [byNumber.get(b), true] : [byNumber.get(a), false]).sort((x, y) => x[1] - y[1] || x[0].m - y[0].m)
 
 // --- the flow
 let sort = 'parts', now = null, at = [], W = 0, H = 0
@@ -322,7 +332,53 @@ const paint = el => {
   })
   el.drawn = true
 }
+// A System by its doors: a column for each number of pairs nested, and in each the terms near those they are joined to.
+const webs = []
+const weave = n => webs[n] ||= (() => {
+  const lines = n > 1 ? N.terms[n - 1].flatMap(t => walls(t.m)).map(([a, b]) => [byNumber.get(a), byNumber.get(b)]) : [], next = new Map(N.terms[n].map(t => [t, []])), columns = []
+  for (const [a, b] of lines) { next.get(a).push(b); next.get(b).push(a) }
+  for (const t of order.terms(n)) (columns[depth(t.m)] ||= []).push(t)
+  const row = new Map(), seat = c => c.forEach((t, i) => row.set(t, i - (c.length - 1) / 2))
+  columns.forEach(seat)
+  for (let turn = 0; turn < 24; turn++) for (const c of turn % 2 ? [...columns].reverse() : columns) {
+    const pull = new Map(c.map(t => [t, next.get(t).length ? next.get(t).reduce((s, x) => s + row.get(x), 0) / next.get(t).length : 0]))
+    c.sort((a, b) => pull.get(a) - pull.get(b)); seat(c)
+  }
+  return {lines, next, columns, row}
+})()
+const spot = t => { const w = webs[near], s = w.wide; return [(depth(t.m) + .5) * s, (w.most / 2 + w.row.get(t)) * w.step] }
+const knit = () => {
+  const w = weave(near), c = $('web').firstChild, room = $('web').clientWidth
+  w.most = Math.max(...w.columns.map(c => c.length))
+  w.wide = Math.max(24, Math.min(room / w.columns.length, 130))
+  w.size = Math.min(w.wide * .78, 66)
+  w.step = w.size + Math.min(w.wide * .22, 20)
+  const W = w.wide * w.columns.length, H = w.step * w.most + 24
+  c.style.width = W + 'px'; c.style.height = H + 'px'
+  const g = fit(c, W, H), mine = now?.sort === 'terms' && now.n === near ? now : null
+  const line = (a, b) => { const [x, y] = spot(a), [u, v] = spot(b), m = (x + u) / 2; g.beginPath(); g.moveTo(x, y); g.bezierCurveTo(m, y, m, v, u, v); g.stroke() }
+  g.strokeStyle = C.soft; g.globalAlpha = mine ? .22 : .5; g.lineWidth = near < 7 ? 1.6 : near < 9 ? 1 : .6
+  for (const [a, b] of w.lines) line(a, b)
+  g.globalAlpha = 1
+  if (mine) { g.strokeStyle = C.ink; g.lineWidth = near < 7 ? 3.5 : 2.5; for (const x of w.next.get(mine)) line(mine, x) }
+  for (const c of w.columns) for (const t of c) {
+    const [x, y] = spot(t), mate = mine ? w.next.get(mine).includes(t) : t.part === now || t.orbit === now
+    g.fillStyle = C.paper; g.beginPath(); g.arc(x, y, w.size / 2, 0, 7); g.fill()
+    if (mate) { g.strokeStyle = C.ink; g.lineWidth = 1.5; g.strokeRect(x - w.size / 2, y - w.size / 2, w.size, w.size) }
+    picture(g, t, x, y, w.size / 2 - 3, now === t)
+  }
+  g.fillStyle = C.soft; g.font = '13px Arial,sans-serif'; g.textAlign = 'center'
+  w.columns.forEach((_, i) => { if (w.wide > 30 || i % 5 === 0) g.fillText(i, (i + .5) * w.wide, H - 6) })
+}
 const close = () => {
+  if (by === 'doors') {
+    watch?.disconnect()
+    $('groups').innerHTML = '<div id="web"><canvas role="img" aria-label="The terms of this System joined by doors. The doors of a chosen term are listed beside it."></canvas></div>'
+    knit()
+    const {lines} = webs[near]
+    $('told').textContent = `${num(N.terms[near].length)} term${near > 1 ? 's' : ''} and ${num(lines.length)} door${lines.length === 1 ? '' : 's'}. A door is a wall with an empty circle on it: it goes in and makes the term to the right, or comes out and makes the one to the left. The numbers count the pairs of centres with one inside the other.`
+    return
+  }
   const list = by === 'parts' ? order.parts(near) : [...N.orbits[near]].sort((a, b) => b.w - a.w), s = cell(near), room = $('groups').clientWidth || 600
   watch?.disconnect()
   watch = new IntersectionObserver(es => es.forEach(e => { e.target.seen = e.isIntersecting; if (e.isIntersecting && !e.target.drawn) paint(e.target) }), {rootMargin: '300px'})
@@ -335,7 +391,7 @@ const close = () => {
   ;[...$('groups').children].forEach((el, i) => { el.list = list[i].has; watch.observe(el) })
   mark()
 }
-const mark = () => { for (const el of $('groups').children) { el.classList.toggle('on', !!now && (el.dataset.id === now.id || el.dataset.id === now.part?.id || el.dataset.id === now.orbit?.id)); el.drawn = false; if (el.seen) paint(el) } }
+const mark = () => { if (by === 'doors') { knit(); return } for (const el of $('groups').children) { el.classList.toggle('on', !!now && (el.dataset.id === now.id || el.dataset.id === now.part?.id || el.dataset.id === now.orbit?.id)); el.drawn = false; if (el.seen) paint(el) } }
 
 // --- what is chosen
 const row = (o, share, note) => `<li><button type="button" data-go="${o.id}"><span><b>${esc(o.label)}</b> ${o.sort === 'terms' ? esc(o.name) : o.sort === 'orbits' ? esc(o.shape) : ''}</span><span class="n">${note || pct(share)}</span>${share === null ? '' : `<i style="--w:${Math.max(share * 100, .6)}%;--c:var(--${o.kind})"></i>`}</button></li>`
@@ -360,6 +416,7 @@ const show = () => {
     const fills = new Map()
     for (const x of k) if (x > 1) fills.set(x, (fills.get(x) || 0) + 1)
     lists += rows('What fills its circles', 'Each holds a term of a smaller System. The bar is the chance of that one, given the size.', [...fills].map(([x, v]) => { const t = byNumber.get(x); return [t, t.w, `${v > 1 ? `${v} × ` : ''}${pct(t.w)}`] }))
+    lists += o.n > 1 ? rows('One door away', 'An empty circle goes through one wall.', doors(o).map(([t, goes]) => [t, null, goes ? 'goes in' : 'comes out'])) : ''
     lists += rows('Flips to', 'The odds are for one place against another.', [...new Set(k)].map(x => { const s = x === 1 ? 1 : byNumber.get(x).n + 1, t = byNumber.get(flip(o.m, x)); return [t, s / (o.n + 1), t === o ? 'itself' : `${s} to ${o.n + 1 - s}`] }))
   } else if (o.sort === 'parts') {
     facts.push(`${num(o.has.length)} term${o.has.length > 1 ? 's' : ''} in ${num(new Set(o.has.map(t => t.orbit)).size)} orbit${new Set(o.has.map(t => t.orbit)).size > 1 ? 's' : ''}`, `As many as permutations of ${o.n} with cycles of these lengths`)
@@ -418,7 +475,7 @@ const hits = () => {
 }
 
 // --- starting
-$('sums').innerHTML = [['partitions', N.parts], ['terms', N.terms], ['orbits', N.orbits]].map(([t, l]) => `<div><dt>${t}</dt><dd>${num(l.flat().length)}</dd></div>`).join('') + `<div><dt>ways to grow</dt><dd>${num(N.terms.flat().reduce((a, t) => a + t.to.length, 0))}</dd></div>`
+$('sums').innerHTML = [['partitions', N.parts], ['terms', N.terms], ['orbits', N.orbits]].map(([t, l]) => `<div><dt>${t}</dt><dd>${num(l.flat().length)}</dd></div>`).join('') + `<div><dt>ways to grow</dt><dd>${num(N.terms.flat().reduce((a, t) => a + t.to.length, 0))}</dd></div><div><dt>doors</dt><dd>${num(N.terms.slice(0, LAST).flat().reduce((a, t) => a + walls(t.m).length, 0))}</dd></div>`
 $('stack').innerHTML = [['of terms', t => 1 / N.terms[10].length], ['of histories', t => t.w]].map(([name, f]) => `<span>${name}</span><div>${KIND.map(k => { const s = N.terms[10].filter(t => t.kind === k).reduce((a, t) => a + f(t), 0); return `<span style="width:${s * 100}%;background:var(--${k})" title="${CALLED[k]} ${pct(s)}">${s > .09 ? Math.round(s * 100) + '%' : ''}</span>` }).join('')}</div>`).join('') + `<span></span><p class="key" style="margin:0">${KIND.map(k => `<span><i style="background:var(--${k})"></i>${CALLED[k]}</span>`).join('')}</p>`
 $('system').innerHTML = Array.from({length: LAST}, (_, i) => `<option value="${i + 1}">System ${i + 1}</option>`).join('')
 $('sorts').onchange = e => {
@@ -448,7 +505,7 @@ const tip = $('tip'), say = (e, o) => {
 flow.onmousemove = e => { const o = under(e); flow.style.cursor = o ? 'pointer' : 'default'; say(e, o) }
 flow.onmouseleave = $('groups').onmouseleave = () => say()
 flow.onclick = e => { const o = under(e); if (o) choose(o) }
-const dot = e => { const c = e.target.closest('canvas'); if (!c) return null; const b = c.getBoundingClientRect(), s = cell(near); return c.parentNode.list[Math.floor((e.clientY - b.top) / s) * +c.dataset.cols + Math.floor((e.clientX - b.left) / s)] }
+const dot = e => { const c = e.target.closest('canvas'); if (!c) return null; const b = c.getBoundingClientRect(), s = cell(near); if (by === 'doors') { const w = webs[near], x = e.clientX - b.left, y = e.clientY - b.top; return w.columns[Math.floor(x / w.wide)]?.find(t => Math.hypot(spot(t)[0] - x, spot(t)[1] - y) < w.size / 2) } return c.parentNode.list[Math.floor((e.clientY - b.top) / s) * +c.dataset.cols + Math.floor((e.clientX - b.left) / s)] }
 $('groups').onmousemove = e => say(e, dot(e))
 $('groups').onclick = e => { const t = dot(e); if (t) choose(t) }
 const again = () => { colours(); draw(); mark(); if (now) show() }
