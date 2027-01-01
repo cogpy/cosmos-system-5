@@ -285,7 +285,8 @@ python3 tools/faces_figure.py                   # redraw the nine terms on tetra
 python3 tools/axis_figure.py                    # redraw the world-axis forms
 python3 tools/crossings_figure.py               # redraw the doors of System 4
 python3 tools/archetypes_figure.py              # redraw the images in the names
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_system8_terms torch_nnn.test_system9_terms torch_nnn.test_system10_terms torch_nnn.test_world_axis torch_nnn.test_archetypes torch_nnn.test_term_diagrams torch_nnn.test_system8_diagrams torch_nnn.test_system9_diagrams torch_nnn.test_system10_diagrams torch_nnn.test_atlas torch_nnn.test_polygraph torch_nnn.test_crossings   # checks against direct enumeration
+python3 tools/city_figure.py                    # redraw the city inside the world
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_system8_terms torch_nnn.test_system9_terms torch_nnn.test_system10_terms torch_nnn.test_world_axis torch_nnn.test_archetypes torch_nnn.test_term_diagrams torch_nnn.test_system8_diagrams torch_nnn.test_system9_diagrams torch_nnn.test_system10_diagrams torch_nnn.test_atlas torch_nnn.test_polygraph torch_nnn.test_crossings torch_nnn.test_city   # checks against direct enumeration
 ```
 
 ## Running it
