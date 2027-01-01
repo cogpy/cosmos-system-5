@@ -11,8 +11,8 @@ or a search needs the descriptions.
 The page opens straight from a checkout and takes its drawings from docs/figures. A web server
 gets them in 121 files of up to 30, instead of 3,039.
 
-A term is found by its code, its Matula number, its partition, its orbit, words, or a nesting written
-in any order and with or without numbers. From a term one can go to those a flip away, to the smaller ones on its faces,
+A term is found by its code, its Matula number, its partition, its orbit, its image from the myths (see
+archetypes), words, or a nesting written in any order and with or without numbers. From a term one can go to those a flip away, to the smaller ones on its faces,
 and to the larger ones it is a face of.
 """
 
@@ -26,6 +26,7 @@ from typing import Dict, List, NamedTuple, Sequence
 from .algebra import kind
 from .apl import GROUPS
 from .apl import term as apl_term
+from .archetypes import name as image
 from .faces import below, define
 from .flips import flips
 from .interfaces import Term, Words, matula, write
@@ -116,7 +117,7 @@ def rows(terms: Sequence[Listed], site: bool = False) -> List[Dict[str, object]]
         m = matula(t.term)
         row: Dict[str, object] = {
             'c': t.code, 'n': t.name, 's': t.system, 'k': t.function, 't': write(t.term), 'm': m, 'o': kind(m), 'd': discs(t.term),
-            'i': plus(partition(m)), 'l': lowest(m),
+            'i': plus(partition(m)), 'l': lowest(m), 'e': image(m),
             'u': [at[x] for x in dict.fromkeys(flips(m).values()) if x != m],
             'b': [[at[x], times] for x, times in below(m)] if t.system > 4 else []}
         if t.before:

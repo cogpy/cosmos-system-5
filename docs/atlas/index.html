@@ -44,7 +44,9 @@ button,input,select{font:inherit;color:inherit;border-radius:0}
 .in{max-width:1080px;padding:0 clamp(16px,3vw,40px)}
 #back{display:none}
 #term h2{font-size:clamp(30px,4vw,46px);line-height:1.05;margin:26px 0 6px;font-weight:bold}
-#name{font-size:19px;line-height:1.35;margin:0 0 14px;max-width:44em}
+#name{font-size:19px;line-height:1.35;margin:0 0 4px;max-width:44em}
+#term #image{color:var(--soft);margin:0 0 14px}
+#image b{color:var(--ink)}
 #facts{display:flex;flex-wrap:wrap;gap:4px 24px;margin:0;padding:0;list-style:none;color:var(--soft)}
 #facts b,#facts code{color:var(--ink)}
 #term #made{margin:14px 0 0}
@@ -89,8 +91,8 @@ code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
 <nav id="find" aria-label="Find a term">
  <header>
   <h1>Atlas of nested terms</h1>
-  <label class="hide" for="q">Find by code, Matula number, partition, orbit, words or brackets</label>
-  <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="8T3-3, 209, 4+4, facing emotion">
+  <label class="hide" for="q">Find by code, Matula number, partition, orbit, image, words or brackets</label>
+  <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="8T3-3, 4+4, three crescents">
   <div class="pick" role="radiogroup" aria-label="System" id="systems"></div>
   <div class="two">
    <label><span class="hide">Family</span><select id="family"><option value="">All families</option></select></label>
@@ -105,6 +107,7 @@ code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
   <a id="back" href="#">Back to the list</a>
   <h2 id="code"></h2>
   <p id="name"></p>
+  <p id="image"></p>
   <ul id="facts"></ul>
   <p id="made"></p>
   <div id="sheet"><img id="look" alt=""></div>
@@ -132,6 +135,7 @@ code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
   <h3>About these terms</h3>
   <p>A term is a way of nesting centres, and there are 9, 20, 48, 115, 286, 719 and 1,842 of them for four to ten centres. Systems 4 and 5 are Robert Campbell's, who drew all of System 4 and four terms of System 5. The rest carry his rules on. The nestings are certain. The numbers, names, relations and drawings from System 6 up are this project's.</p>
   <p>A partition is the sizes of the outermost circles. An orbit is all the terms that flips turn into one another, called by its lowest Matula number. A history is an order of adding the circles one at a time. Type <code>4+4</code> or <code>orbit 209</code> to list one.</p>
+  <p>Every term also has an image, as if it grew from the ground with the outermost circles at the bottom. A Seed is a centre with nothing in it. A Pillar has one in it, and a Ladder has more, each in the next. A Crescent, Trident, Cross, Hand and Wheel hold two to six. A Mountain is one centre round everything, or several, with a step for each. The images come from the myths of the world axis, as M. A. van der Sluijs has gathered them. Type <code>three crescents</code> to find one.</p>
   <p>To look one up by its shape, type brackets in any order, with or without numbers: <code>((())())</code> and <code>((1)(3(2)))</code> are the same term.</p>
  </div>
 </main>
@@ -162,11 +166,17 @@ const shape = text => {
 }
 // Words with single spaces between and one in front, so that ' ab' finds what begins with ab.
 const plain = s => ' ' + s.toLowerCase().replace(/[^a-z0-9-]+/g, ' ').trim()
+// The same for an image, where a hyphen is no more than a space. 3 is just this image, 2 has the words as
+// they were typed, 1 has them all somewhere.
+const spoken = s => plain(s).replace(/[ -]+/g, ' ')
+const pictured = (t, q) => t.pic === spoken(q) ? 3 : t.pic.includes(spoken(q)) ? 2
+  : spoken(q).trim().split(' ').every(w => t.pic.includes(' ' + w)) ? 1 : 0
 const at = new Map(), byShape = new Map(), ups = T.map(() => [])
 T.forEach((t, i) => {
   at.set(t.c, i)
   byShape.set(shape(t.t), i)
   for (const [j] of t.b) ups[j].push(i)
+  t.pic = spoken(t.e)
   t.hay = plain(`${t.c} ${t.n} ${t.o} system ${t.s}`)
   t.deep = plain(`${t.p ? t.p[1] : ''} ${(t.q || []).map(q => q[1]).join(' ')}`)
 })
@@ -199,9 +209,10 @@ const disc = t => {
 
 // --- finding
 const want = {q: '', s: '', k: '', o: ''}
-let found = [], shown = 0, now = -1
+let found = [], shown = 0, now = -1, pictures = new Set()       // those found by their image
 const search = () => {
   const q = want.q.trim().toLowerCase()
+  pictures = new Set()
   const kept = T.map((_, i) => i).filter(i => (!want.s || T[i].s == want.s) && (!want.k || T[i].k == want.k) && (!want.o || T[i].o === want.o))
   const say = n => `${n.toLocaleString('en')} ${n === 1 ? 'term' : 'terms'}`
   if (!q) return [kept, say(kept.length)]
@@ -229,24 +240,26 @@ const search = () => {
     const first = hit.filter(i => T[i].c.toLowerCase() === q)
     return [[...first, ...hit.filter(i => !first.includes(i))], say(hit.length)]
   }
-  // First the words as they were typed, in the name and then in the description, then all of them anywhere.
+  // First just this image, then the words as they were typed in the name, in the image and in the description, then all of them in the image, then anywhere.
   const typed = ' ' + plain(q).trim(), words = typed.trim().split(' ').map(w => ' ' + w)
-  const tiers = [[], [], []]
+  const tiers = [[], [], [], [], [], []]
   for (const i of kept) {
-    const {hay, deep} = T[i], k = hay.includes(typed) ? 0 : deep.includes(typed) ? 1 : words.every(w => hay.includes(w) || deep.includes(w)) ? 2 : 3
-    if (k < 3) tiers[k].push(i)
+    const {hay, deep} = T[i], p = pictured(T[i], q)
+    const k = p === 3 ? 0 : hay.includes(typed) ? 1 : p === 2 ? 2 : deep.includes(typed) ? 3 : p ? 4 : words.every(w => hay.includes(w) || deep.includes(w)) ? 5 : 6
+    if (k < 6) tiers[k].push(i)
+    if (p) pictures.add(i)
   }
-  const where = ['in the name', 'in the description', 'with the words apart']
+  const where = ['with just this image', 'in the name', 'in the image', 'in the description', 'with the words apart in the image', 'with the words apart']
   const told = tiers.map((t, k) => t.length ? `${t.length.toLocaleString('en')} ${where[k]}` : '').filter(Boolean).join(', then ')
   const unread = [4, 5, 6, 7, 8, 9, 10].filter(s => (!want.s || s == want.s) && T.find(t => t.s === s).a === undefined)
   if (unread.length) {
     Promise.all(unread.map(text)).then(() => { if (want.q.trim().toLowerCase() === q) list(true) },
-      () => { if (want.q.trim().toLowerCase() === q) $('told').textContent = `${told ? `Terms: ${told}. ` : ''}The descriptions did not load, so only names were searched.` })
+      () => { if (want.q.trim().toLowerCase() === q) $('told').textContent = `${told ? `Terms: ${told}. ` : ''}The descriptions did not load, so only names and images were searched.` })
     return [tiers.flat(), told ? `Terms: ${told}. Reading the descriptions` : 'Reading the descriptions']
   }
   return [tiers.flat(), told ? `Terms: ${told}` : 'Nothing has all of these words.']
 }
-const row = i => `<li><a href="#${T[i].c}"${i === now ? ' aria-current="true"' : ''}>${disc(T[i])}<span><b>${T[i].c}</b><small>${esc(T[i].n)}</small></span></a></li>`
+const row = i => `<li><a href="#${T[i].c}"${i === now ? ' aria-current="true"' : ''}>${disc(T[i])}<span><b>${T[i].c}</b>${pictures.has(i) ? `<small>${esc(T[i].e)}</small>` : ''}<small>${esc(T[i].n)}</small></span></a></li>`
 const more = () => {
   $('list').insertAdjacentHTML('beforeend', found.slice(shown, shown + 80).map(row).join(''))
   shown = Math.min(shown + 80, found.length)
@@ -287,6 +300,7 @@ const show = async i => {
   document.title = `${x.c} · Atlas of nested terms`
   $('code').textContent = x.c
   $('name').textContent = x.n
+  $('image').innerHTML = `As an image: <b>${esc(x.e)}</b>`
   $('facts').innerHTML = [
     `<b>${KIND[x.o][0]}</b>: ${KIND[x.o][1]}`,
     `Nesting <code>${esc(x.t)}</code>`,

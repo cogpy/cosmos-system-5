@@ -38,7 +38,7 @@ class TestNames(unittest.TestCase):
         self.assertEqual(max(found.values()), 1)
 
     def test_every_word_is_explained(self):
-        said = {w.strip(',') for m in NINE.values() for w in name(m).split()}
+        said = {w.strip(',') for n in range(1, 11) for m in terms(n) for w in name(m).split()}
         known = {w for word in WORDS for w in word.said.split()}
         self.assertEqual(said - known, set())
 
