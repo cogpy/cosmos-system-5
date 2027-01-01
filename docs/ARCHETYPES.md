@@ -1,0 +1,95 @@
+# Names from the myths for the terms of System 9
+
+A term is a rooted tree, and [the world axis](WORLD_AXIS.md) reads it as what stands on the ground: trees, pillars and ladders, with a light at every top. This page gives each of the 719 terms of System 9 a name in those images. The name says the whole shape, so a term can be drawn again from its name alone, and no two have the same one.
+
+![The images, and some terms made of them](figures/archetypes.svg)
+
+## Particular and universal
+
+Ask of a term whether one centre holds all the others.
+
+- **Particular:** none does. Several things stand side by side. There are 433 of these, [all listed here](archetypes/particular.md).
+- **Universal:** one does, and perhaps another inside it does too. That is a mountain under everything, with a step for each. There are 286, [all listed here](archetypes/universal.md).
+
+**147 are wholly new to System 9.** The other 286 particular terms have a Seed in their name, and each is one of the 286 terms of System 8 with one more centre beside it. The 286 universal ones are the same terms with one more centre round them. What is left can't be made from System 8 in either way: nothing holds everything, and nothing stands empty.
+
+The universal ones lie in layers, by how many steps the mountain has:
+
+| Steps | Terms | | On top is a particular term of |
+|---:|---:|---|---|
+| 0 | 433 | patterns | – |
+| 1 | 171 | groupings | System 8 |
+| 2 | 67 | phases | System 7 |
+| 3 | 28 | categories | System 6 |
+| 4 | 11 | divisions | System 5 |
+| 5 | 5 | of the nine families | System 4 |
+| 6 | 2 | of the nine families | System 3 |
+| 7 | 1 | of the nine families | System 2 |
+| 9 | 1 | of the nine families | nothing: this is the axis itself |
+
+**Each layer is a smaller System.** Take the mountain away and what stood on it is a particular term of the System that many steps down. So only particular terms need a name of their own, and a universal term has the name of what stands on top.
+
+## The images
+
+| Image | What it is | Motifs |
+|---|---|---|
+| Seed | a centre with nothing in it, standing by itself | 95 |
+| Pillar | a centre with one in it | 53 |
+| Ladder | three or more, each in the next: Ladder of Three, of Four, … | 188 |
+| Crescent | a centre that holds two | 249 |
+| Trident | a centre that holds three | 257 |
+| Cross | a centre that holds four | 224, 250 |
+| Hand | a centre that holds five | – |
+| Wheel | a centre that holds six | 92 |
+| Lampstand | a centre that holds seven | – |
+| Lotus | a centre that holds eight | – |
+| Sunburst | a centre that holds nine | – |
+| Raised | one or more centres round it, like a stem | – |
+| Bearing | has these on its tips. A tip that is not mentioned has an empty centre | – |
+| Beside | on the same ground | – |
+| Mountain of Two Steps | one or more centres round everything | 96, 194 |
+
+The numbers are of the motifs in van der Sluijs's *Traditional Cosmology* that an image comes from. Where there is none, the image is this project's. The same light is a Seed on the ground and is not mentioned on a tip.
+
+## What heads what
+
+A [code](SYSTEM9_TERMS.md#the-codes) says where each centre from (5) on is put, and 1 is round everything. **Change the last number that is not 1 to a 1, and a term becomes the one that heads it.** For example:
+
+| Code | Name | Steps |
+|---|---|---:|
+| 9T4-2-4-3-2-4 | Three Crescents | 0 |
+| 9T4-2-4-3-2-1 | Two Crescents and a Pillar, on a Mountain | 1 |
+| 9T4-2-4-3-1-1 | Two Crescents and a Seed, on a Mountain of Two Steps | 2 |
+| 9T4-2-4-1-1-1 | Two Crescents, on a Mountain of Three Steps | 3 |
+| 9T4-2-1-1-1-1 | Crescent and a Pillar, on a Mountain of Four Steps | 4 |
+| 9T4-1-1-1-1-1 | Crescent and a Seed, on a Mountain of Five Steps | 5 |
+
+Going on like this always leads up, and it ends at the nine families, the codes with only 1s. They are the nine terms of System 4, each held by five more centres.
+
+- Every particular term has a head. The 433 are under 268 of the 286 universal terms, from one to four under each.
+- The other 18 head no particular term. All of them are on a mountain of one step.
+
+## Equal ladders
+
+Rub out one centre of a term and a term of the System below is left. Most terms give several different ones. In each of Systems 3 to 10 the terms that always give the same one are **ladders of equal length, side by side**. So there are as many as the number of centres has divisors. Nine has three:
+
+- Ladder of Nine, 9T9-1-1-1-1-1
+- Three Ladders of Three, 9T5-2-2-3-2-2
+- Nine Seeds, 9T1-3-3-3-3-3
+
+## What this does not show
+
+- **It is not Campbell's division.** In System 4 he calls Terms 9, 6 and 3 universal. By shape, Terms 9, 8, 7 and 6 have a centre round everything and the other five do not. Carried through the families, his division would make 236 terms of System 9 universal and 483 particular.
+- **The names say shapes, not meanings.** What each centre stands for is in [the names and relations](SYSTEM9_TERMS.md) of the terms.
+- **The motifs do not pair off with the terms.** Van der Sluijs has 466 motifs, near the 433. They are in 28 groups, if his last two volumes count as one each, and one layer here has 28 terms. That may be chance: most of his motifs say what is on the column or what becomes of it, which a shape cannot.
+
+## Source
+
+The motifs are from M. A. van der Sluijs, *Traditional Cosmology: The Global Mythology of Cosmic Creation and Destruction*, All-Round Publications, 2011 and 2018. [`WORLD_AXIS.md`](WORLD_AXIS.md#source) has the details. The names are in this project's words, and he has no part in them.
+
+```bash
+python3 -m torch_nnn.archetypes 9T4-2-4-3-2-4     # the name of a term, and what it is under
+python3 -m torch_nnn.archetypes Three Crescents   # the term with a name, or all that have the words
+python3 -m torch_nnn.archetypes --page            # write these pages again
+python3 tools/archetypes_figure.py                # redraw the figure
+```

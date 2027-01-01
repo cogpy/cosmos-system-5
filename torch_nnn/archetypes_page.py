@@ -1,0 +1,177 @@
+"""Writes docs/ARCHETYPES.md and docs/archetypes/. Use python3 -m torch_nnn.archetypes --page."""
+
+from collections import Counter, defaultdict
+from typing import Dict, List
+
+from .algebra import kind
+from .archetypes import LAYERS, WORDS, head, name, patterns, steps
+from .interfaces import matula, write
+from .polygraph import partition
+from .system7_page import fill
+from .system7_terms import Entry
+from .system9_terms import ENTRIES
+from .world_axis import label
+
+INTRO = '''# Names from the myths for the terms of System 9
+
+A term is a rooted tree, and [the world axis](WORLD_AXIS.md) reads it as what stands on the ground: trees, pillars and ladders, with a light at every top. This page gives each of the 719 terms of System 9 a name in those images. The name says the whole shape, so a term can be drawn again from its name alone, and no two have the same one.
+
+![The images, and some terms made of them](figures/archetypes.svg)
+
+## Particular and universal
+
+Ask of a term whether one centre holds all the others.
+
+- **Particular:** none does. Several things stand side by side. There are <<PARTICULAR>> of these, [all listed here](archetypes/particular.md).
+- **Universal:** one does, and perhaps another inside it does too. That is a mountain under everything, with a step for each. There are <<UNIVERSAL>>, [all listed here](archetypes/universal.md).
+
+**<<NEW>> are wholly new to System 9.** The other <<SEED>> particular terms have a Seed in their name, and each is one of the <<SEED>> terms of System 8 with one more centre beside it. The <<UNIVERSAL>> universal ones are the same terms with one more centre round them. What is left can't be made from System 8 in either way: nothing holds everything, and nothing stands empty.
+
+The universal ones lie in layers, by how many steps the mountain has:
+
+<<LAYERS>>
+
+**Each layer is a smaller System.** Take the mountain away and what stood on it is a particular term of the System that many steps down. So only particular terms need a name of their own, and a universal term has the name of what stands on top.
+
+## The images
+
+<<WORDS>>
+
+The numbers are of the motifs in van der Sluijs's *Traditional Cosmology* that an image comes from. Where there is none, the image is this project's. The same light is a Seed on the ground and is not mentioned on a tip.
+
+## What heads what
+
+A [code](SYSTEM9_TERMS.md#the-codes) says where each centre from (5) on is put, and 1 is round everything. **Change the last number that is not 1 to a 1, and a term becomes the one that heads it.** For example:
+
+<<CHAIN>>
+
+Going on like this always leads up, and it ends at the nine families, the codes with only 1s. They are the nine terms of System 4, each held by five more centres.
+
+- Every particular term has a head. The <<PARTICULAR>> are under <<HEADS>> of the <<UNIVERSAL>> universal terms, from one to <<MOST>> under each.
+- The other <<IDLE>> head no particular term. All of them are on a mountain of one step.
+
+## Equal ladders
+
+Rub out one centre of a term and a term of the System below is left. Most terms give several different ones. In each of Systems 3 to 10 the terms that always give the same one are **ladders of equal length, side by side**. So there are as many as the number of centres has divisors. Nine has three:
+
+<<EQUAL>>
+
+## What this does not show
+
+- **It is not Campbell's division.** In System 4 he calls Terms 9, 6 and 3 universal. By shape, Terms 9, 8, 7 and 6 have a centre round everything and the other five do not. Carried through the families, his division would make <<HIS>> terms of System 9 universal and <<HISPART>> particular.
+- **The names say shapes, not meanings.** What each centre stands for is in [the names and relations](SYSTEM9_TERMS.md) of the terms.
+- **The motifs do not pair off with the terms.** Van der Sluijs has 466 motifs, near the <<PARTICULAR>>. They are in 28 groups, if his last two volumes count as one each, and one layer here has 28 terms. That may be chance: most of his motifs say what is on the column or what becomes of it, which a shape cannot.
+
+## Source
+
+The motifs are from M. A. van der Sluijs, *Traditional Cosmology: The Global Mythology of Cosmic Creation and Destruction*, All-Round Publications, 2011 and 2018. [`WORLD_AXIS.md`](WORLD_AXIS.md#source) has the details. The names are in this project's words, and he has no part in them.
+
+```bash
+python3 -m torch_nnn.archetypes 9T4-2-4-3-2-4     # the name of a term, and what it is under
+python3 -m torch_nnn.archetypes Three Crescents   # the term with a name, or all that have the words
+python3 -m torch_nnn.archetypes --page            # write these pages again
+python3 tools/archetypes_figure.py                # redraw the figure
+```
+'''
+
+PARTICULAR = '''# The <<COUNT>> particular terms of System 9
+
+Nothing holds all the rest: several things stand side by side. [How the names work](../ARCHETYPES.md).
+
+They are grouped by partition, the number of centres in each thing that stands on the ground. The motifs are those of [the world axis](../WORLD_AXIS.md) that the shape shows, by number. The last column is [the universal term over it](universal.md).
+
+<<PARTS>>
+
+<<TABLES>>
+'''
+
+UNIVERSAL = '''# The <<COUNT>> universal terms of System 9
+
+One centre or more holds everything: a mountain with a step for each. [How the names work](../ARCHETYPES.md).
+
+The fourth column has [the particular terms](particular.md) under each. The last is the universal term over it, and the nine families have none.
+
+<<TABLES>>
+'''
+
+
+def _nine() -> Dict[str, int]:
+    return {e.code: matula(e.term) for e in ENTRIES}
+
+
+def _layers() -> str:
+    found = Counter(steps(m)[0] for m in _nine().values())
+    out = ['| Steps | Terms | | On top is a particular term of |', '|---:|---:|---|---|']
+    for k, n in sorted(found.items()):
+        # nine steps is the axis alone, with nothing on top
+        below = '–' if k == 0 else 'nothing: this is the axis itself' if k == 9 else f'System {9 - k}'
+        out.append(f"| {k} | {n} | {LAYERS[k] if k < 5 else 'of the nine families'} | {below} |")
+    return '\n'.join(out)
+
+
+def _words() -> str:
+    out = ['| Image | What it is | Motifs |', '|---|---|---|']
+    for w in WORDS:
+        if w.shape:
+            first = w.said.split()[0]
+            out.append(f"| {'Mountain of Two Steps' if first == 'Mountain' else first} | {w.shape} | {w.motifs or '–'} |")
+    return '\n'.join(out)
+
+
+def _chain(code: str) -> str:
+    nine, out = _nine(), ['| Code | Name | Steps |', '|---|---|---:|']
+    while code:
+        out.append(f'| {code} | {name(nine[code])} | {steps(nine[code])[0]} |')
+        code = head(code) or ''
+    return '\n'.join(out)
+
+
+def _equal() -> str:
+    nine = _nine()
+    return '\n'.join(f'- {name(nine[code])}, {code}' for code in ('9T9-1-1-1-1-1', '9T5-2-2-3-2-2', '9T1-3-3-3-3-3'))
+
+
+def _particular() -> str:
+    groups: Dict[tuple, List[Entry]] = defaultdict(list)
+    for e in ENTRIES:
+        if steps(matula(e.term))[0] == 0:
+            groups[partition(matula(e.term))].append(e)
+    order = sorted(groups, key=lambda p: (len(p), [-x for x in p]))
+
+    def title(p: tuple) -> str:
+        return '+'.join(map(str, p))
+    parts = ', '.join(f"[{title(p)}](#{title(p).replace('+', '')}) {len(groups[p])}" for p in order)
+    tables = []
+    for p in order:
+        rows = [f"| **{name(matula(e.term))}** | {e.code} | `{write(e.term)}` | {label(matula(e.term))} | {head(e.code)} |" for e in groups[p]]
+        tables.append('\n'.join([f'## {title(p)}', '', '| Name | Code | Nesting | Motifs | Under |', '|---|---|---|---|---|', *rows]))
+    return fill(PARTICULAR, {'COUNT': sum(map(len, groups.values())), 'PARTS': parts, 'TABLES': '\n\n'.join(tables)})
+
+
+def _universal() -> str:
+    nine, under, tables, count = _nine(), patterns(), [], 0
+    for k in sorted({steps(m)[0] for m in nine.values()} - {0}):
+        these = [e for e in ENTRIES if steps(nine[e.code])[0] == k]
+        count += len(these)
+        what = LAYERS[k].capitalize() if k < 5 else 'Of the nine families'
+        rows = [f"| **{name(nine[e.code])}** | {e.code} | `{write(e.term)}` | {'; '.join(name(nine[c]) for c in under.get(e.code, [])) or '–'} | {head(e.code) or '–'} |" for e in these]
+        tables.append('\n'.join([f"## {k} step{'s' * (k > 1)}", '', f'{what}: {len(these)}.', '',
+                                 '| Name | Code | Nesting | Particular terms under it | Under |', '|---|---|---|---|---|', *rows]))
+    return fill(UNIVERSAL, {'COUNT': count, 'TABLES': '\n\n'.join(tables)})
+
+
+def pages() -> Dict[str, str]:
+    """Each page by its path in docs."""
+    nine, under = _nine(), patterns()
+    held = Counter(steps(m)[0] > 0 for m in nine.values())
+    idle = [c for c, m in nine.items() if steps(m)[0] and c not in under]
+    assert all(steps(nine[c])[0] == 1 for c in idle)
+    bridges = sum(kind(m) == 'bridge' for m in nine.values())
+    his = sum(e.function in (3, 6, 9) for e in ENTRIES)
+    return {
+        'ARCHETYPES.md': fill(INTRO, {
+            'PARTICULAR': held[False], 'UNIVERSAL': held[True], 'NEW': bridges, 'SEED': held[False] - bridges, 'LAYERS': _layers(), 'WORDS': _words(), 'CHAIN': _chain('9T4-2-4-3-2-4'),
+            'HEADS': len(under), 'MOST': {4: 'four'}[max(map(len, under.values()))], 'IDLE': len(idle), 'EQUAL': _equal(),
+            'HIS': his, 'HISPART': len(nine) - his}),
+        'archetypes/particular.md': _particular(),
+        'archetypes/universal.md': _universal()}
