@@ -62,17 +62,33 @@ All of this is checked exactly, with fractions, for every term of the ten System
 | 9 | 39.8% | 11.1% | 39.8% | 63.2% | 20.4% | 25.7% |
 | 10 | 39% | 10% | 39% | 63.2% | 21.9% | 26.8% |
 
-**2. Every orbit has one lowest number.** Every flip makes the Matula number larger or smaller, unless it gives the term back. In each of the 435 orbits just one term is lower than all its flips, so going down always ends at the same place, after 5 flips at most. In 425 of them that is the balanced view, in which no circle has more than half of everything in it. The others are one each in System 2 and, twice, System 3, which are too small for it, and 7 in System 10. So the number is a fair measure of how lopsided a view is. This is found by looking, not proved, and may fail further on. An orbit is called by its lowest number here.
+**2. Bridges come in kinds, and a new one begins in every second System.** A bridge is called by its smallest circle: 7 + 3 is a 3-bridge. Two circles of k first fit in System 2k, so 2-bridges begin at 2 + 2 in System 4, 3-bridges at 3 + 3 in System 6, 4-bridges at 4 + 4 in System 8 and 5-bridges at 5 + 5 in System 10. The first of a kind has 1 / (2k²) of the histories.
 
-**3. The balanced view is the likeliest single place to look from.** That follows from the odds of a flip: turning out a circle with more than half of everything in it always gains histories. But places that are alike add up to one term, and in 37 orbits such a term has more histories than the balanced one. The first is in System 4. T3, two pairs side by side, has 3, and T5, which looks out from inside either pair, has 4.
+One more circle does one of three things to a bridge. It leaves it in its kind, or moves it to the next, when the only smallest circle gets larger, or stands alone and makes the term open. No kind is skipped. In larger and larger Systems the shares settle, for the 2-, 3-, 4- and 5-bridges, at 14.5%, 6.3%, 3.5%, 2.3%.
 
-**4. A term is nearly settled by its partition and its orbit.** In System 10, 882 of the 1,842 terms are the only one with their partition in their orbit, and no more than 5 share both.
+| System | 2-bridges: terms | histories | 3-bridges: terms | histories | 4-bridges: terms | histories | 5-bridges: terms | histories |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 4 | 1 | 12.5% |  |  |  |  |  |  |
+| 5 | 2 | 16.7% |  |  |  |  |  |  |
+| 6 | 5 | 14.6% | 3 | 5.56% |  |  |  |  |
+| 7 | 11 | 14.2% | 8 | 8.33% |  |  |  |  |
+| 8 | 28 | 14.5% | 18 | 6.67% | 10 | 3.12% |  |  |
+| 9 | 67 | 14.5% | 44 | 6.17% | 36 | 5% |  |  |
+| 10 | 171 | 14.5% | 108 | 6.15% | 80 | 4.17% | 45 | 2% |
 
-**5. Places 1 and 3 in the codes are one step.** To put Form round everything is to put it on its own and then turn it inside out. That is why there are as many closed terms as open ones.
+The codes show the same. Every place for Form beyond the first three was first needed where a kind begins: 4 by 3 + 3, 5 and 6 by 4 + 4, and 7 by 5 + 5. Only 5 was needed by another at the same time, 2 + 2 + 2 + 2.
 
-**6. Some terms are their own flip.** They are k x p(k): a circle beside exactly what it holds. Only odd Systems have them: 1, 1, 2, 4, 9 in Systems 1, 3, 5, 7 and 9, as many as there are ways to fill one circle with half of everything.
+**3. Every orbit has one lowest number.** Every flip makes the Matula number larger or smaller, unless it gives the term back. In each of the 435 orbits just one term is lower than all its flips, so going down always ends at the same place, after 5 flips at most. In 425 of them that is the balanced view, in which no circle has more than half of everything in it. The others are one in System 2 and two in System 3, which are too small for it, and 7 in System 10. So the number is a fair measure of how lopsided a view is. This is found by looking, not proved, and may fail further on. An orbit is called by its lowest number here.
 
-**7. Campbell's System 4** falls into a chain, a spider and a star. T2, Idea Creation, is the likeliest of his terms.
+**4. The balanced view is the likeliest single place to look from.** That follows from the odds of a flip: turning out a circle with more than half of everything in it always gains histories. But places that are alike add up to one term, and in 37 orbits such a term has more histories than the balanced one. The first is in System 4. T3, two pairs side by side, has 3, and T5, which looks out from inside either pair, has 4.
+
+**5. A term is nearly settled by its partition and its orbit.** In System 10, 882 of the 1,842 terms are the only one with their partition in their orbit, and no more than 5 share both.
+
+**6. Places 1 and 3 in the codes are one step.** To put Form round everything is to put it on its own and then turn it inside out. That is why there are as many closed terms as open ones.
+
+**7. Some terms are their own flip.** They are k x p(k): a circle beside exactly what it holds. Only odd Systems have them: 1, 1, 2, 4, 9 in Systems 1, 3, 5, 7 and 9, as many as there are ways to fill one circle with half of everything.
+
+**8. Campbell's System 4** falls into a chain, a spider and a star. T2, Idea Creation, is the likeliest of his terms.
 
 | Orbit | Shape | His terms | Share of histories |
 |---:|---|---|---:|
@@ -80,7 +96,7 @@ All of this is checked exactly, with fractions, for every term of the ten System
 | 12 | spider with legs 2, 1, 1 | T2 Idea Creation (25%), T8 Balanced Response (12.5%), T4 Organized Input (16.7%), T7 Quantized Memory (4.17%) | 58.3% |
 | 16 | star of 4 | T1 Perception of Need (4.17%), T6 Corporeal Body (4.17%) | 8.33% |
 
-**8. The likeliest terms** have one circle of each size, or nearly.
+**9. The likeliest terms** have one circle of each size, or nearly.
 
 | System | Term | Name | Partition | Share of histories |
 |---:|---|---|---|---:|

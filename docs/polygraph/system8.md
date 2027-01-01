@@ -6,7 +6,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 8
 
-115 terms in 47 orbits. 1 in 8 histories.
+Closed. 115 terms in 47 orbits. 1 in 8 histories.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -128,7 +128,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 7 + 1
 
-48 terms in 37 orbits. 1 in 7 histories.
+Open. 48 terms in 37 orbits. 1 in 7 histories.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -183,7 +183,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 6 + 2
 
-20 terms in 19 orbits. 1 in 12 histories, or 8.33%.
+2-bridge. 20 terms in 19 orbits. 1 in 12 histories, or 8.33%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -210,7 +210,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 6 + 1 + 1
 
-20 terms in 19 orbits. 1 in 12 histories, or 8.33%.
+Open. 20 terms in 19 orbits. 1 in 12 histories, or 8.33%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -237,7 +237,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 5 + 3
 
-18 terms in 17 orbits. 1 in 15 histories, or 6.67%.
+3-bridge. 18 terms in 17 orbits. 1 in 15 histories, or 6.67%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -262,7 +262,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 5 + 2 + 1
 
-9 terms in 9 orbits. 1 in 10 histories, or 10%.
+Open. 9 terms in 9 orbits. 1 in 10 histories, or 10%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -278,7 +278,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 5 + 1 + 1 + 1
 
-9 terms in 9 orbits. 1 in 30 histories, or 3.33%.
+Open. 9 terms in 9 orbits. 1 in 30 histories, or 3.33%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -294,7 +294,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 4 + 4
 
-10 terms in 10 orbits. 1 in 32 histories, or 3.12%.
+4-bridge. 10 terms in 10 orbits. 1 in 32 histories, or 3.12%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -311,7 +311,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 4 + 3 + 1
 
-8 terms in 8 orbits. 1 in 12 histories, or 8.33%.
+Open. 8 terms in 8 orbits. 1 in 12 histories, or 8.33%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -326,7 +326,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 4 + 2 + 2
 
-4 terms in 4 orbits. 1 in 32 histories, or 3.12%.
+2-bridge. 4 terms in 4 orbits. 1 in 32 histories, or 3.12%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -337,7 +337,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 4 + 2 + 1 + 1
 
-4 terms in 4 orbits. 1 in 16 histories, or 6.25%.
+Open. 4 terms in 4 orbits. 1 in 16 histories, or 6.25%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -348,7 +348,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 4 + 1 + 1 + 1 + 1
 
-4 terms in 4 orbits. 1 in 96 histories, or 1.04%.
+Open. 4 terms in 4 orbits. 1 in 96 histories, or 1.04%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -359,7 +359,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 3 + 3 + 2
 
-3 terms in 3 orbits. 1 in 36 histories, or 2.78%.
+2-bridge. 3 terms in 3 orbits. 1 in 36 histories, or 2.78%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -369,7 +369,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 3 + 3 + 1 + 1
 
-3 terms in 3 orbits. 1 in 36 histories, or 2.78%.
+Open. 3 terms in 3 orbits. 1 in 36 histories, or 2.78%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -379,7 +379,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 3 + 2 + 2 + 1
 
-2 terms in 2 orbits. 1 in 24 histories, or 4.17%.
+Open. 2 terms in 2 orbits. 1 in 24 histories, or 4.17%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -388,7 +388,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 3 + 2 + 1 + 1 + 1
 
-2 terms in 2 orbits. 1 in 36 histories, or 2.78%.
+Open. 2 terms in 2 orbits. 1 in 36 histories, or 2.78%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -397,7 +397,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 3 + 1 + 1 + 1 + 1 + 1
 
-2 terms in 2 orbits. 1 in 360 histories, or 0.278%.
+Open. 2 terms in 2 orbits. 1 in 360 histories, or 0.278%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -406,7 +406,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 2 + 2 + 2 + 2
 
-1 term in 1 orbit. 1 in 384 histories, or 0.26%.
+2-bridge. 1 term in 1 orbit. 1 in 384 histories, or 0.26%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -414,7 +414,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 2 + 2 + 2 + 1 + 1
 
-1 term in 1 orbit. 1 in 96 histories, or 1.04%.
+Open. 1 term in 1 orbit. 1 in 96 histories, or 1.04%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -422,7 +422,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 2 + 2 + 1 + 1 + 1 + 1
 
-1 term in 1 orbit. 1 in 192 histories, or 0.521%.
+Open. 1 term in 1 orbit. 1 in 192 histories, or 0.521%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -430,7 +430,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 2 + 1 + 1 + 1 + 1 + 1 + 1
 
-1 term in 1 orbit. 1 in 1,440 histories, or 0.0694%.
+Open. 1 term in 1 orbit. 1 in 1,440 histories, or 0.0694%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|
@@ -438,7 +438,7 @@ Under each partition the terms of one orbit are together. The Matula number is t
 
 ### 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1
 
-1 term in 1 orbit. 1 in 40,320 histories, or 0.00248%.
+Open. 1 term in 1 orbit. 1 in 40,320 histories, or 0.00248%.
 
 | Matula | | Code | Name | Orbit | Histories |
 |---:|---|---|---|---:|---:|

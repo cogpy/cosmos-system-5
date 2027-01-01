@@ -13,7 +13,7 @@ from .interfaces import matula, parse
 from .matula import nth_prime, prime_index
 from .polygraph import (
     FIRST, LAST, balanced, called, down, filled, find, gamma, grow, grow_partition, histories, inside, lowest, made_of, orbits, partition, partitions,
-    place, projected, shape, share, size, spaces, weight,
+    place, projected, shape, share, size, sort_of, spaces, weight,
 )
 from .polygraph_page import data, facts, pages
 from .system6_terms import ENTRIES as SYSTEM_6
@@ -81,6 +81,35 @@ class TestGrowing(unittest.TestCase):
     def test_orbits_grow_by_themselves(self):
         for n in range(1, LAST):
             self.assertEqual(len(projected(n, lowest)), len(orbits(n)))
+
+    def test_bridges_grow_up_by_one_kind_at_most(self):
+        """Each stays in its kind, goes to the next, or opens. Closed terms never turn into a bridge."""
+        seen = {(sort_of(p), sort_of(q)) for n in range(1, LAST) for p, _ in partitions(n) for q in grow_partition(p)}
+        self.assertEqual(seen, {
+            ('open', 'closed'), ('open', 'open'), ('open', '2-bridge'), ('closed', 'closed'), ('closed', 'open'),
+            *((f'{k}-bridge', to) for k in (2, 3, 4) for to in ('open', f'{k}-bridge', f'{k + 1}-bridge'))})
+        self.assertEqual([p for p, _ in partitions(1)], [(1,)])
+
+    def test_a_new_kind_of_bridge_in_every_second_system(self):
+        for n in SYSTEMS:
+            kinds = {sort_of(p) for p, _ in partitions(n)} - {'closed', 'open'}
+            self.assertEqual(kinds, {f'{k}-bridge' for k in range(2, n // 2 + 1)})
+            for p, held in partitions(n):
+                self.assertEqual({kind(m) for m in held}, {'bridge' if sort_of(p).endswith('bridge') else sort_of(p)})
+        for k in range(2, 6):
+            self.assertEqual([p for p, _ in partitions(2 * k) if sort_of(p) == f'{k}-bridge'], [(k, k)])
+            self.assertEqual(share((k, k)), Fraction(1, 2 * k * k))
+
+    def test_new_places_for_form_come_with_new_kinds_of_bridge(self):
+        first = {}
+        for n, entries in ((6, SYSTEM_6), (7, SYSTEM_7), (8, SYSTEM_8), (9, SYSTEM_9), (10, SYSTEM_10)):
+            used = defaultdict(set)
+            for e in entries:
+                used[int(e.code.split('-')[-1])].add(partition(matula(e.term)))
+            for where, found in used.items():
+                first.setdefault(where, (n, found))
+        self.assertEqual({w: f for w, f in first.items() if w > 3}, {
+            4: (6, {(3, 3)}), 5: (8, {(4, 4), (2, 2, 2, 2)}), 6: (8, {(4, 4)}), 7: (10, {(5, 5)})})
 
     def test_not_everything_does(self):
         with self.assertRaises(ValueError):
@@ -168,7 +197,7 @@ class TestWords(unittest.TestCase):
                                    '3 of 6 histories lead to it.')
 
     def test_finding(self):
-        self.assertTrue(next(find('5+5')).startswith('5 + 5: 45 terms in 45 orbits'))
+        self.assertTrue(next(find('5+5')).startswith('5 + 5, 5-bridge: 45 terms in 45 orbits'))
         self.assertEqual(list(find('T8')), list(find('13')))
         self.assertIn('  flips to  T2                       12  odds 4 : 1', list(find('T8')))
 
@@ -208,6 +237,9 @@ class TestPages(unittest.TestCase):
         self.assertIn(f"in all {known['ORBITS']} orbits exactly one term", page)
         self.assertIn(f"Of the {known['TEN']} terms of System 10, {known['ALONE']} are the only one with their partition in their orbit", page)
         self.assertEqual(known['MOST'], 5)
+        for k in range(2, 6):
+            self.assertIn(f'{k}-bridges {"begin " if k == 2 else ""}at {k}+{k} in System {2 * k}', page)
+            self.assertIn(f'--b{k}:', page)
         self.assertEqual(inside(529), [9, 9])
         self.assertEqual(called(9).code, 'T3')
 

@@ -17,7 +17,7 @@ from .atlas import discs
 from .flips import flips, terms
 from .matula import nth_prime
 from .polygraph import (
-    LAST, Partition, balanced, called, down, gamma, grow, grow_partition, histories, inside, lowest, orbits, partition, partitions, plus, share, size, spaces,
+    LAST, Partition, balanced, called, down, gamma, grow, grow_partition, histories, inside, lowest, orbits, partition, partitions, plus, share, size, sort_of, spaces,
     weight,
 )
 from .system7_page import fill, write_pages as write_all
@@ -51,11 +51,23 @@ def kinds_table() -> str:
     out = ['| System | Closed: terms | histories | Open: terms | histories | Bridges: terms | histories |', '|---:|---:|---:|---:|---:|---:|---:|']
     for n in range(2, LAST + 1):
         number, of = Counter(kind(m) for m in terms(n)), Counter()
-        for m in terms(n):
-            of[kind(m)] += weight(m)
+        for p, _ in partitions(n):
+            of[sort_of(p).split('-')[-1]] += share(p)
         assert of['closed'] == Fraction(1, n) and (n < 6 or abs(float(of['open']) - (1 - 1 / E)) < .001)
         cells = ' | '.join(f'{percent(Fraction(number[k], len(terms(n))))} | {percent(of[k])}' for k in ('closed', 'open', 'bridge'))
         out.append(f'| {n} | {cells} |')
+    return '\n'.join(out)
+
+
+def bridges_table() -> str:
+    """The kinds of bridge, each from the System it begins in."""
+    sizes = range(2, LAST // 2 + 1)
+    out = ['| System | ' + ' | '.join(f'{k}-bridges: terms | histories' for k in sizes) + ' |', '|---:|' + '---:|---:|' * len(sizes)]
+    for n in range(4, LAST + 1):
+        held: Dict[int, List[Partition]] = {k: [p for p, _ in partitions(n) if sort_of(p) == f'{k}-bridge'] for k in sizes}
+        assert all(bool(ps) == (n >= 2 * k) for k, ps in held.items())
+        number = dict(partitions(n))
+        out.append(f'| {n} | ' + ' | '.join(f'{sum(len(number[p]) for p in ps)} | {percent(sum(map(share, ps), Fraction(0)))}' if ps else ' | ' for ps in held.values()) + ' |')
     return '\n'.join(out)
 
 
@@ -94,7 +106,8 @@ def facts() -> Dict[str, object]:
     assert all({gamma(m) for m in found} == {min(map(gamma, o.members))} for o, found in views)
     passed = sum(max(map(histories, o.members)) > max(map(histories, found)) for o, found in views)
     return {
-        'COUNTS': counts(), 'KINDS': kinds_table(), 'LIKELIEST': likeliest(), 'FOUR': system_4(),
+        'COUNTS': counts(), 'KINDS': kinds_table(), 'BRIDGES': bridges_table(),
+        'SETTLE': ', '.join(f'{100 * (E ** -sum(1 / i for i in range(1, k)) - E ** -sum(1 / i for i in range(1, k + 1))):.1f}%' for k in range(2, 6)), 'LIKELIEST': likeliest(), 'FOUR': system_4(),
         'ORBITS': sum(len(orbits(n)) for n in SYSTEMS), 'BALANCED': sum(len(orbits(n)) for n in SYSTEMS) - len(odd), 'LARGE': len(large),
         'PASSED': passed, 'FAR': max(len(down(m)) - 1 for m in every), 'ALONE': sum(v == 1 for v in same.values()), 'TEN': f'{len(terms(LAST)):,}', 'MOST': max(same.values()),
         'MIRRORED': ', '.join(str(len([m for m in mirrored if size(m) == n + 1])) for n in range(1, LAST + 1, 2))}
@@ -142,21 +155,29 @@ All of this is checked exactly, with fractions, for every term of the ten System
 
 <<KINDS>>
 
-**2. Every orbit has one lowest number.** Every flip makes the Matula number larger or smaller, unless it gives the term back. In each of the <<ORBITS>> orbits just one term is lower than all its flips, so going down always ends at the same place, after <<FAR>> flips at most. In <<BALANCED>> of them that is the balanced view, in which no circle has more than half of everything in it. The others are one each in System 2 and, twice, System 3, which are too small for it, and <<LARGE>> in System 10. So the number is a fair measure of how lopsided a view is. This is found by looking, not proved, and may fail further on. An orbit is called by its lowest number here.
+**2. Bridges come in kinds, and a new one begins in every second System.** A bridge is called by its smallest circle: 7 + 3 is a 3-bridge. Two circles of k first fit in System 2k, so 2-bridges begin at 2 + 2 in System 4, 3-bridges at 3 + 3 in System 6, 4-bridges at 4 + 4 in System 8 and 5-bridges at 5 + 5 in System 10. The first of a kind has 1 / (2k²) of the histories.
 
-**3. The balanced view is the likeliest single place to look from.** That follows from the odds of a flip: turning out a circle with more than half of everything in it always gains histories. But places that are alike add up to one term, and in <<PASSED>> orbits such a term has more histories than the balanced one. The first is in System 4. T3, two pairs side by side, has 3, and T5, which looks out from inside either pair, has 4.
+One more circle does one of three things to a bridge. It leaves it in its kind, or moves it to the next, when the only smallest circle gets larger, or stands alone and makes the term open. No kind is skipped. In larger and larger Systems the shares settle, for the 2-, 3-, 4- and 5-bridges, at <<SETTLE>>.
 
-**4. A term is nearly settled by its partition and its orbit.** In System 10, <<ALONE>> of the <<TEN>> terms are the only one with their partition in their orbit, and no more than <<MOST>> share both.
+<<BRIDGES>>
 
-**5. Places 1 and 3 in the codes are one step.** To put Form round everything is to put it on its own and then turn it inside out. That is why there are as many closed terms as open ones.
+The codes show the same. Every place for Form beyond the first three was first needed where a kind begins: 4 by 3 + 3, 5 and 6 by 4 + 4, and 7 by 5 + 5. Only 5 was needed by another at the same time, 2 + 2 + 2 + 2.
 
-**6. Some terms are their own flip.** They are k x p(k): a circle beside exactly what it holds. Only odd Systems have them: <<MIRRORED>> in Systems 1, 3, 5, 7 and 9, as many as there are ways to fill one circle with half of everything.
+**3. Every orbit has one lowest number.** Every flip makes the Matula number larger or smaller, unless it gives the term back. In each of the <<ORBITS>> orbits just one term is lower than all its flips, so going down always ends at the same place, after <<FAR>> flips at most. In <<BALANCED>> of them that is the balanced view, in which no circle has more than half of everything in it. The others are one in System 2 and two in System 3, which are too small for it, and <<LARGE>> in System 10. So the number is a fair measure of how lopsided a view is. This is found by looking, not proved, and may fail further on. An orbit is called by its lowest number here.
 
-**7. Campbell's System 4** falls into a chain, a spider and a star. T2, Idea Creation, is the likeliest of his terms.
+**4. The balanced view is the likeliest single place to look from.** That follows from the odds of a flip: turning out a circle with more than half of everything in it always gains histories. But places that are alike add up to one term, and in <<PASSED>> orbits such a term has more histories than the balanced one. The first is in System 4. T3, two pairs side by side, has 3, and T5, which looks out from inside either pair, has 4.
+
+**5. A term is nearly settled by its partition and its orbit.** In System 10, <<ALONE>> of the <<TEN>> terms are the only one with their partition in their orbit, and no more than <<MOST>> share both.
+
+**6. Places 1 and 3 in the codes are one step.** To put Form round everything is to put it on its own and then turn it inside out. That is why there are as many closed terms as open ones.
+
+**7. Some terms are their own flip.** They are k x p(k): a circle beside exactly what it holds. Only odd Systems have them: <<MIRRORED>> in Systems 1, 3, 5, 7 and 9, as many as there are ways to fill one circle with half of everything.
+
+**8. Campbell's System 4** falls into a chain, a spider and a star. T2, Idea Creation, is the likeliest of his terms.
 
 <<FOUR>>
 
-**8. The likeliest terms** have one circle of each size, or nearly.
+**9. The likeliest terms** have one circle of each size, or nearly.
 
 <<LIKELIEST>>
 
@@ -203,7 +224,8 @@ def some(n: int, one: str) -> str:
 def group(n: int, p: Partition, held: Sequence[int]) -> str:
     of = share(p)
     assert sum(map(weight, held)) == of
-    out = [f'### {plus(p)}', '', f'{some(len(held), "term")} in {some(len({lowest(m) for m in held}), "orbit")}. '
+    what = sort_of(p)
+    out = [f'### {plus(p)}', '', f'{what[0].upper()}{what[1:]}. {some(len(held), "term")} in {some(len({lowest(m) for m in held}), "orbit")}. '
            f'1 in {of.denominator:,} histories{"" if of.denominator < 10 else f", or {percent(of)}"}.', '',
            '| Matula | | Code | Name | Orbit | Histories |', '|---:|---|---|---|---:|---:|']
     return '\n'.join(out + [f'| {m} | {made(m)} | {called(m).code} | {called(m).name} | {lowest(m)} | {histories(m):,} |' for m in held])

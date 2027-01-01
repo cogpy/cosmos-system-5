@@ -46,7 +46,7 @@ from math import factorial, prod
 from pathlib import Path
 from typing import Callable, Dict, Hashable, Iterator, List, NamedTuple, Tuple
 
-from .algebra import automorphisms, kind
+from .algebra import automorphisms
 from .faces import SYSTEM_3, TERMS
 from .flips import flips, groups, terms
 from .interfaces import NAMES, Term, centres, matula, parse
@@ -149,6 +149,15 @@ def balanced(m: int) -> bool:
 
 
 # --- the two projections ----------------------------------------------------------------------
+
+def sort_of(p: Partition) -> str:
+    """
+    Closed is one circle round all the rest, and open has a circle on its own. A bridge is called by
+    its smallest circle: 7 + 3 is a 3-bridge. Two circles of k first fit in System 2k, so that is where
+    the k-bridges begin, and growing takes a bridge up by one kind at most, or makes it open.
+    """
+    return 'closed' if len(p) == 1 and p[0] > 1 else 'open' if p[-1] == 1 else f'{p[-1]}-bridge'
+
 
 def share(p: Partition) -> Fraction:
     """1 / z: the share of permutations whose cycles have these lengths."""
@@ -327,13 +336,13 @@ def find(text: str) -> Iterator[str]:
     if '+' in text:
         p = tuple(sorted(map(int, text.split('+')), reverse=True))
         held = dict(partitions(sum(p)))[p]
-        yield f'{plus(p)}: {len(held)} terms in {len({lowest(m) for m in held})} orbits, weight {share(p)}'
+        yield f'{plus(p)}, {sort_of(p)}: {len(held)} terms in {len({lowest(m) for m in held})} orbits, weight {share(p)}'
         for m in held:
             yield f'  {lowest(m):6} {m:7} {called(m).code:19} {called(m).name}'
         return
     m = by_code.get(text) or int(text)
     yield f'{called(m).code} {called(m).name}'
-    yield f'  {m} = {" x ".join(f"p({k})" for k in inside(m))}, {plus(partition(m))}, {kind(m)}, weight {weight(m)}'
+    yield f'  {m} = {" x ".join(f"p({k})" for k in inside(m))}, {plus(partition(m))}, {sort_of(partition(m))}, weight {weight(m)}'
     yield f'  {place(m)}'
     for p, x in flips(m).items():
         k = size(prime_index(p))
@@ -352,13 +361,14 @@ def main() -> None:
         for text in sys.argv[1:]:
             print('\n'.join(find(text)))
         return
-    print('System  partitions  terms  orbits  grows   closed    open  bridges')
+    sorts = ['closed', 'open'] + [f'{k}-bridge' for k in range(2, LAST // 2 + 1)]
+    print('System  partitions  terms  orbits  grows  ' + ''.join(f'{s:>9}' for s in sorts))
     for n in range(1, LAST + 1):
-        of = Counter()
-        for m in terms(n):
-            of[kind(m)] += weight(m)
-        print(f"{n:6}{len(partitions(n)):12}{len(terms(n)):7}{len(orbits(n)):8}{sum(len(grow(m)) for m in terms(n)) if n < LAST else '':>7}"
-              f"{float(of['closed']):9.3f}{float(of['open']):8.3f}{float(of['bridge']):9.3f}")
+        of: Counter = Counter()
+        for p, _ in partitions(n):
+            of[sort_of(p)] += share(p)
+        print(f"{n:6}{len(partitions(n)):12}{len(terms(n)):7}{len(orbits(n)):8}{sum(len(grow(m)) for m in terms(n)) if n < LAST else '':>7}  "
+              + ''.join(f'{float(of[s]):9.3f}' if of[s] else ' ' * 9 for s in sorts))
 
 
 if __name__ == '__main__':
