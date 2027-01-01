@@ -35,6 +35,29 @@ class TestAtlas(unittest.TestCase):
         for n in range(4, 11):                               # one line for each term, in the same order
             self.assertEqual(found[f'text/{n}.js'].count('\n[') , sum(t.system == n for t in self.terms))
 
+    def test_every_term_has_an_image_of_its_own(self):
+        images = {r['c']: r['e'] for r in self.rows}
+        self.assertEqual(len(set(images.values())), 3039)
+        self.assertEqual([images[c] for c in ('T9', '9T4-2-4-3-2-4', '10T1-3-3-3-3-3-1')], ['Ladder of Four', 'Three Crescents', 'Nine Seeds, on a Mountain'])
+
+    @unittest.skipUnless(shutil.which('node'), 'needs node')
+    def test_an_image_is_found_by_its_words(self):
+        """Runs the page's own match: as they were typed or in another order, with or without hyphens, and exact ones first."""
+        lines = [re.search(rf'const {f} = .*?\n(?=\S)', PAGE, re.S)[0] for f in ('plain', 'spoken', 'pictured')]
+        asked = ['three crescents', 'Crescent, a pillar', 'twice raised cross', 'pillar crescent mountain', 'rescent', 'emotion']
+        said = subprocess.run(['node', '-e', ''.join(lines) + """
+            const [asked, images] = JSON.parse(require('fs').readFileSync(0, 'utf8')), T = images.map(e => ({pic: spoken(e)}))
+            console.log(JSON.stringify(asked.map(q => T.map(t => pictured(t, q)))))"""],
+                              input=json.dumps([asked, [r['e'] for r in self.rows]]), capture_output=True, text=True, check=True).stdout
+        found = {q: {r['e']: level for r, level in zip(self.rows, levels) if level} for q, levels in zip(asked, json.loads(said))}
+        self.assertEqual([e for e, level in found['three crescents'].items() if level == 3], ['Three Crescents'])
+        self.assertEqual(found['three crescents']['Three Crescents and a Seed'], 2)
+        self.assertEqual(found['three crescents']['Two Crescents, on a Mountain of Three Steps'], 1)
+        self.assertIn('Crescent, a Pillar and a Seed, on a Mountain', found['Crescent, a pillar'])
+        self.assertTrue(found['twice raised cross'] and all('Twice-Raised' in e for e in found['twice raised cross']))
+        self.assertIn('Crescent and a Pillar, on a Mountain', found['pillar crescent mountain'])
+        self.assertEqual((found['rescent'], found['emotion']), ({}, {}))
+
     def test_steps_lead_back(self):
         """A flip can be undone, and every face is a term one centre smaller, one for each centre."""
         for i, r in enumerate(self.rows):

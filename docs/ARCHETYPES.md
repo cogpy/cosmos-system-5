@@ -1,6 +1,6 @@
 # Names from the myths for the terms of System 9
 
-A term is a rooted tree, and [the world axis](WORLD_AXIS.md) reads it as what stands on the ground: trees, pillars and ladders, with a light at every top. This page gives each of the 719 terms of System 9 a name in those images. The name says the whole shape, so a term can be drawn again from its name alone, and no two have the same one.
+A term is a rooted tree, and [the world axis](WORLD_AXIS.md) reads it as what stands on the ground: trees, pillars and ladders, with a light at every top. This page gives each of the 719 terms of System 9 a name in those images. The name says the whole shape, so a term can be drawn again from its name alone, and no two have the same one. The same rule names the terms of the other Systems, and the [atlas](atlas/index.html) finds any of Systems 4 to 10 by its image.
 
 ![The images, and some terms made of them](figures/archetypes.svg)
 

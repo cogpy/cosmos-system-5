@@ -228,7 +228,7 @@ Open [`docs/polygraph/index.html`](docs/polygraph/index.html) in a browser to se
 
 ### Looking a term up
 
-Open [`docs/atlas/index.html`](docs/atlas/index.html) from a checkout in a browser. It has every term of Systems 4 to 10 on one page, 3,039 in all, and needs no server. Find a term by its code, its Matula number, its partition (`4+4`), its orbit (`orbit 209`), words from its name or description, or its nesting, typed in any order and with or without numbers. From a term you can step to those one flip away, to the smaller ones on its faces, and to the larger ones it is a face of.
+Open [`docs/atlas/index.html`](docs/atlas/index.html) from a checkout in a browser. It has every term of Systems 4 to 10 on one page, 3,039 in all, and needs no server. Find a term by its code, its image from the myths, its Matula number, its partition (`4+4`), its orbit (`orbit 209`), words from its name or description, or its nesting, typed in any order and with or without numbers. From a term you can step to those one flip away, to the smaller ones on its faces, and to the larger ones it is a face of.
 
 `torch_nnn/atlas.py` writes the data the page reads. With `--site` it puts the page and its drawings in a folder, ready for a web server.
 
