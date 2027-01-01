@@ -331,21 +331,27 @@ Host Idea(1) and Archetypal Knowledge(2), as one, and Creative Knowledge(3) and 
 
 **9 + 1.** Routines(9) holds 8T1-1-3-2-2; Behavioral Form(10) stands alone. In orbit 752, a lobster, two flips from its lowest term, 10T5-2-1-3-3-3-3. 560 of 3,628,800 histories lead to it.
 
-Within Role Knowledge(5), Host Idea(1) is coalesced with Archetypal Knowledge(2), so the two share one inside and one outside. Within Role Knowledge(5), Creative Knowledge(3) is coalesced with Civic Knowledge(4), so the two share one inside and one outside. Within Routines(9), Role Knowledge(5) (holding Host Idea(1), Archetypal Knowledge(2), Creative Knowledge(3) and Civic Knowledge(4)) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8))). Routines(9) (holding Role Knowledge(5) (holding Host Idea(1), Archetypal Knowledge(2), Creative Knowledge(3) and Civic Knowledge(4)) and Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8)))) faces Behavioral Form(10). Archetypal Knowledge(2) lines up with Creative Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Civic Knowledge(4) on the objective side.
+Within Role Knowledge(5), Host Idea(1) is coalesced with Archetypal Knowledge(2), so the two share one inside and one outside. Within Role Knowledge(5), Creative Knowledge(3) is coalesced with Civic Knowledge(4), so the two share one inside and one outside. Within Routines(9), Role Knowledge(5) (holding Host Idea(1), Archetypal Knowledge(2), Creative Knowledge(3) and Civic Knowledge(4)) faces Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8))), and the two are partly coalesced. Routines(9) (holding Role Knowledge(5) (holding Host Idea(1), Archetypal Knowledge(2), Creative Knowledge(3) and Civic Knowledge(4)) and Conceptual Knowledge(6) (holding Somatic Knowledge(7) (holding Emotional Knowledge(8)))) faces Behavioral Form(10). Archetypal Knowledge(2) lines up with Creative Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Civic Knowledge(4) on the objective side.
 
-- **R1** 8 -> 7 -> 6 -> 5 -> 1: felt need, through the sense of the body, then concepts, then one's part, becomes the Host's idea.
-- **R2** 1 -> 5 -> 6 -> 7 -> 8: the Host person, through one's part, then concepts, then the sense of the body, is emotionally known.
-- **R3** 2 -> 5 -> 6 -> 7 -> 8: what every case is a case of, through one's part, then concepts, then the sense of the body, is emotionally known.
-- **R4** 3 -> 5 -> 6 -> 7 -> 8: what is being made, through one's part, then concepts, then the sense of the body, is emotionally known.
-- **R5** 4 -> 5 -> 6 -> 7 -> 8: the shared world, through one's part, then concepts, then the sense of the body, is emotionally known.
-- **R6** 10 -> 9 -> 5 -> 1: the body's physical capacity, through routines, then one's part, becomes the Host's idea.
-- **R7** 1 -> 5 -> 9 -> 10: the Host person, through one's part, then routines, is directed toward behaviour.
-- **R8** 2 -> 5 -> 9 -> 10: what every case is a case of, through one's part, then routines, is directed toward behaviour.
-- **R9** 3 -> 5 -> 9 -> 10: what is being made, through one's part, then routines, is directed toward behaviour.
-- **R10** 4 -> 5 -> 9 -> 10: the shared world, through one's part, then routines, is directed toward behaviour.
-- **R11** 8 -> 7 -> 6 -> 9 -> 10: felt need, through the sense of the body, then concepts, then routines, is directed toward behaviour.
+- **R1, R2** 6 <-> 5: Conceptual Knowledge(6) and Role Knowledge(5) balance each other where they join. No direction is drawn.
+- **R3** 5 -> 6 -> 7 -> 8: Role Knowledge(5) assimilates Emotional Knowledge(8) by way of Conceptual Knowledge(6).
+- **R4** 6 -> 5 -> 1: Conceptual Knowledge(6) assimilates Host Idea(1) by way of Role Knowledge(5).
+- **R5** 6 -> 5 -> 2: Conceptual Knowledge(6) assimilates Archetypal Knowledge(2) by way of Role Knowledge(5).
+- **R6** 6 -> 5 -> 3: Conceptual Knowledge(6) assimilates Creative Knowledge(3) by way of Role Knowledge(5).
+- **R7** 6 -> 5 -> 4: Conceptual Knowledge(6) assimilates Civic Knowledge(4) by way of Role Knowledge(5).
+- **R8** 4 -> 5 -> 6 -> 7 -> 8: the shared world, through one's part, then concepts, then the sense of the body, is emotionally known.
+- **R9** 3 -> 5 -> 6 -> 7 -> 8: what is being made, through one's part, then concepts, then the sense of the body, is emotionally known.
+- **R10** 2 -> 5 -> 6 -> 7 -> 8: what every case is a case of, through one's part, then concepts, then the sense of the body, is emotionally known.
+- **R11** 1 -> 5 -> 6 -> 7 -> 8: the Host person, through one's part, then concepts, then the sense of the body, is emotionally known.
+- **R12** 8 -> 7 -> 6 -> 5 -> 1: felt need, through the sense of the body, then concepts, then one's part, becomes the Host's idea.
+- **R13** 10 -> 9 -> 5 -> 1: the body's physical capacity, through routines, then one's part, becomes the Host's idea.
+- **R14** 1 -> 5 -> 9 -> 10: the Host person, through one's part, then routines, is directed toward behaviour.
+- **R15** 2 -> 5 -> 9 -> 10: what every case is a case of, through one's part, then routines, is directed toward behaviour.
+- **R16** 3 -> 5 -> 9 -> 10: what is being made, through one's part, then routines, is directed toward behaviour.
+- **R17** 4 -> 5 -> 9 -> 10: the shared world, through one's part, then routines, is directed toward behaviour.
+- **R18** 8 -> 7 -> 6 -> 9 -> 10: felt need, through the sense of the body, then concepts, then routines, is directed toward behaviour.
 
-In the regenerative mode (1) and (2) change places, so R1 and R6 complete in Archetypal Knowledge(2) instead.
+In the regenerative mode (1) and (2) change places, so R12 and R13 complete in Archetypal Knowledge(2) instead.
 
 ### 10T1-1-1-3-2-1-3 Perception of Need, Held in a Role and Thought, Facing the Senses Round Emotion, Held in Routines, Answered by Form
 
@@ -355,21 +361,27 @@ In the regenerative mode (1) and (2) change places, so R1 and R6 complete in Arc
 
 **9 + 1.** Routines(9) holds 8T1-1-1-3-2; Behavioral Form(10) stands alone. In orbit 1219, a lobster, two flips from its lowest term, 10T3-1-3-2-4-4-4. 280 of 3,628,800 histories lead to it.
 
-Within Role Knowledge(5), Host Idea(1) is coalesced with Archetypal Knowledge(2), so the two share one inside and one outside. Within Role Knowledge(5), Creative Knowledge(3) is coalesced with Civic Knowledge(4), so the two share one inside and one outside. Within Routines(9), Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Host Idea(1), Archetypal Knowledge(2), Creative Knowledge(3) and Civic Knowledge(4))) faces Somatic Knowledge(7) (holding Emotional Knowledge(8)). Routines(9) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Host Idea(1), Archetypal Knowledge(2), Creative Knowledge(3) and Civic Knowledge(4))) and Somatic Knowledge(7) (holding Emotional Knowledge(8))) faces Behavioral Form(10). Archetypal Knowledge(2) lines up with Creative Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Civic Knowledge(4) on the objective side.
+Within Role Knowledge(5), Host Idea(1) is coalesced with Archetypal Knowledge(2), so the two share one inside and one outside. Within Role Knowledge(5), Creative Knowledge(3) is coalesced with Civic Knowledge(4), so the two share one inside and one outside. Within Routines(9), Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Host Idea(1), Archetypal Knowledge(2), Creative Knowledge(3) and Civic Knowledge(4))) faces Somatic Knowledge(7) (holding Emotional Knowledge(8)), and the two are partly coalesced. Routines(9) (holding Conceptual Knowledge(6) (holding Role Knowledge(5) (holding Host Idea(1), Archetypal Knowledge(2), Creative Knowledge(3) and Civic Knowledge(4))) and Somatic Knowledge(7) (holding Emotional Knowledge(8))) faces Behavioral Form(10). Archetypal Knowledge(2) lines up with Creative Knowledge(3) on the subjective side of the Perceptual Axis, and Host Idea(1) with Civic Knowledge(4) on the objective side.
 
-- **R1** 8 -> 7 -> 6 -> 5 -> 1: felt need, through the sense of the body, then concepts, then one's part, becomes the Host's idea.
-- **R2** 1 -> 5 -> 6 -> 7 -> 8: the Host person, through one's part, then concepts, then the sense of the body, is emotionally known.
-- **R3** 2 -> 5 -> 6 -> 7 -> 8: what every case is a case of, through one's part, then concepts, then the sense of the body, is emotionally known.
-- **R4** 3 -> 5 -> 6 -> 7 -> 8: what is being made, through one's part, then concepts, then the sense of the body, is emotionally known.
-- **R5** 4 -> 5 -> 6 -> 7 -> 8: the shared world, through one's part, then concepts, then the sense of the body, is emotionally known.
-- **R6** 10 -> 9 -> 6 -> 5 -> 1: the body's physical capacity, through routines, then concepts, then one's part, becomes the Host's idea.
-- **R7** 1 -> 5 -> 6 -> 9 -> 10: the Host person, through one's part, then concepts, then routines, is directed toward behaviour.
-- **R8** 2 -> 5 -> 6 -> 9 -> 10: what every case is a case of, through one's part, then concepts, then routines, is directed toward behaviour.
-- **R9** 3 -> 5 -> 6 -> 9 -> 10: what is being made, through one's part, then concepts, then routines, is directed toward behaviour.
-- **R10** 4 -> 5 -> 6 -> 9 -> 10: the shared world, through one's part, then concepts, then routines, is directed toward behaviour.
-- **R11** 8 -> 7 -> 9 -> 10: felt need, through the sense of the body, then routines, is directed toward behaviour.
+- **R1, R2** 7 <-> 6: Somatic Knowledge(7) and Conceptual Knowledge(6) balance each other where they join. No direction is drawn.
+- **R3** 6 -> 7 -> 8: Conceptual Knowledge(6) assimilates Emotional Knowledge(8) by way of Somatic Knowledge(7).
+- **R4** 7 -> 6 -> 5 -> 1: Somatic Knowledge(7) assimilates Host Idea(1) by way of Conceptual Knowledge(6).
+- **R5** 7 -> 6 -> 5 -> 2: Somatic Knowledge(7) assimilates Archetypal Knowledge(2) by way of Conceptual Knowledge(6).
+- **R6** 7 -> 6 -> 5 -> 3: Somatic Knowledge(7) assimilates Creative Knowledge(3) by way of Conceptual Knowledge(6).
+- **R7** 7 -> 6 -> 5 -> 4: Somatic Knowledge(7) assimilates Civic Knowledge(4) by way of Conceptual Knowledge(6).
+- **R8** 4 -> 5 -> 6 -> 7 -> 8: the shared world, through one's part, then concepts, then the sense of the body, is emotionally known.
+- **R9** 3 -> 5 -> 6 -> 7 -> 8: what is being made, through one's part, then concepts, then the sense of the body, is emotionally known.
+- **R10** 2 -> 5 -> 6 -> 7 -> 8: what every case is a case of, through one's part, then concepts, then the sense of the body, is emotionally known.
+- **R11** 1 -> 5 -> 6 -> 7 -> 8: the Host person, through one's part, then concepts, then the sense of the body, is emotionally known.
+- **R12** 8 -> 7 -> 6 -> 5 -> 1: felt need, through the sense of the body, then concepts, then one's part, becomes the Host's idea.
+- **R13** 10 -> 9 -> 6 -> 5 -> 1: the body's physical capacity, through routines, then concepts, then one's part, becomes the Host's idea.
+- **R14** 1 -> 5 -> 6 -> 9 -> 10: the Host person, through one's part, then concepts, then routines, is directed toward behaviour.
+- **R15** 2 -> 5 -> 6 -> 9 -> 10: what every case is a case of, through one's part, then concepts, then routines, is directed toward behaviour.
+- **R16** 3 -> 5 -> 6 -> 9 -> 10: what is being made, through one's part, then concepts, then routines, is directed toward behaviour.
+- **R17** 4 -> 5 -> 6 -> 9 -> 10: the shared world, through one's part, then concepts, then routines, is directed toward behaviour.
+- **R18** 8 -> 7 -> 9 -> 10: felt need, through the sense of the body, then routines, is directed toward behaviour.
 
-In the regenerative mode (1) and (2) change places, so R1 and R6 complete in Archetypal Knowledge(2) instead.
+In the regenerative mode (1) and (2) change places, so R12 and R13 complete in Archetypal Knowledge(2) instead.
 
 ### 10T1-2-1-3-2-1-3 Perception of Need, Drawing on a Role, Held in Thought, Facing the Senses Round Emotion, Held in Routines, Answered by Form
 
@@ -379,24 +391,30 @@ In the regenerative mode (1) and (2) change places, so R1 and R6 complete in Arc
 
 **9 + 1.** Routines(9) holds 8T1-2-1-3-2; Behavioral Form(10) stands alone. In orbit 552, a lobster, two flips from its lowest term, 10T3-1-3-3-3-3-2. 2,800 of 3,628,800 histories lead to it.
 
-Within Conceptual Knowledge(6), Host Idea(1) is coalesced with Archetypal Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(6), Creative Knowledge(3) faces Civic Knowledge(4) (holding Role Knowledge(5)). Within Routines(9), Conceptual Knowledge(6) (holding Host Idea(1), Archetypal Knowledge(2), Creative Knowledge(3) and Civic Knowledge(4) (holding Role Knowledge(5))) faces Somatic Knowledge(7) (holding Emotional Knowledge(8)). Routines(9) (holding Conceptual Knowledge(6) (holding Host Idea(1), Archetypal Knowledge(2), Creative Knowledge(3) and Civic Knowledge(4) (holding Role Knowledge(5))) and Somatic Knowledge(7) (holding Emotional Knowledge(8))) faces Behavioral Form(10).
+Within Conceptual Knowledge(6), Host Idea(1) is coalesced with Archetypal Knowledge(2), so the two share one inside and one outside. Within Conceptual Knowledge(6), Creative Knowledge(3) faces Civic Knowledge(4) (holding Role Knowledge(5)). Within Routines(9), Conceptual Knowledge(6) (holding Host Idea(1), Archetypal Knowledge(2), Creative Knowledge(3) and Civic Knowledge(4) (holding Role Knowledge(5))) faces Somatic Knowledge(7) (holding Emotional Knowledge(8)), and the two are partly coalesced. Routines(9) (holding Conceptual Knowledge(6) (holding Host Idea(1), Archetypal Knowledge(2), Creative Knowledge(3) and Civic Knowledge(4) (holding Role Knowledge(5))) and Somatic Knowledge(7) (holding Emotional Knowledge(8))) faces Behavioral Form(10).
 
 - **R1** 5 -> 4 -> 3: the part one would play, through the shared world, enters into the making.
 - **R2** 3 -> 4 -> 5: what is being made, through the shared world, becomes one's part.
-- **R3** 8 -> 7 -> 6 -> 1: felt need, through the sense of the body, then concepts, becomes the Host's idea.
-- **R4** 1 -> 6 -> 7 -> 8: the Host person, through concepts, then the sense of the body, is emotionally known.
-- **R5** 2 -> 6 -> 7 -> 8: what every case is a case of, through concepts, then the sense of the body, is emotionally known.
-- **R6** 3 -> 6 -> 7 -> 8: what is being made, through concepts, then the sense of the body, is emotionally known.
-- **R7** 5 -> 4 -> 6 -> 7 -> 8: the part one would play, through the shared world, then concepts, then the sense of the body, is emotionally known.
-- **R8** 10 -> 9 -> 6 -> 1: the body's physical capacity, through routines, then concepts, becomes the Host's idea.
-- **R9** 1 -> 6 -> 9 -> 10: the Host person, through concepts, then routines, is directed toward behaviour.
-- **R10** 2 -> 6 -> 9 -> 10: what every case is a case of, through concepts, then routines, is directed toward behaviour.
-- **R11** 3 -> 6 -> 9 -> 10: what is being made, through concepts, then routines, is directed toward behaviour.
-- **R12** 5 -> 4 -> 6 -> 9 -> 10: the part one would play, through the shared world, then concepts, then routines, is directed toward behaviour.
-- **R13** 8 -> 7 -> 9 -> 10: felt need, through the sense of the body, then routines, is directed toward behaviour.
-- **R14** 5 <-> 4 <-> 3 <-> 2 <-> 1: Host Idea(1) and Archetypal Knowledge(2), coalesced as one, share the inside and outside of Role Knowledge(5) and Creative Knowledge(3), and so join those two across Civic Knowledge(4).
+- **R3, R4** 7 <-> 6: Somatic Knowledge(7) and Conceptual Knowledge(6) balance each other where they join. No direction is drawn.
+- **R5** 6 -> 7 -> 8: Conceptual Knowledge(6) assimilates Emotional Knowledge(8) by way of Somatic Knowledge(7).
+- **R6** 7 -> 6 -> 1: Somatic Knowledge(7) assimilates Host Idea(1) by way of Conceptual Knowledge(6).
+- **R7** 7 -> 6 -> 2: Somatic Knowledge(7) assimilates Archetypal Knowledge(2) by way of Conceptual Knowledge(6).
+- **R8** 7 -> 6 -> 3: Somatic Knowledge(7) assimilates Creative Knowledge(3) by way of Conceptual Knowledge(6).
+- **R9** 7 -> 6 -> 4 -> 5: Somatic Knowledge(7) assimilates Role Knowledge(5) by way of Conceptual Knowledge(6).
+- **R10** 5 -> 4 -> 6 -> 7 -> 8: the part one would play, through the shared world, then concepts, then the sense of the body, is emotionally known.
+- **R11** 3 -> 6 -> 7 -> 8: what is being made, through concepts, then the sense of the body, is emotionally known.
+- **R12** 2 -> 6 -> 7 -> 8: what every case is a case of, through concepts, then the sense of the body, is emotionally known.
+- **R13** 1 -> 6 -> 7 -> 8: the Host person, through concepts, then the sense of the body, is emotionally known.
+- **R14** 8 -> 7 -> 6 -> 1: felt need, through the sense of the body, then concepts, becomes the Host's idea.
+- **R15** 10 -> 9 -> 6 -> 1: the body's physical capacity, through routines, then concepts, becomes the Host's idea.
+- **R16** 1 -> 6 -> 9 -> 10: the Host person, through concepts, then routines, is directed toward behaviour.
+- **R17** 2 -> 6 -> 9 -> 10: what every case is a case of, through concepts, then routines, is directed toward behaviour.
+- **R18** 3 -> 6 -> 9 -> 10: what is being made, through concepts, then routines, is directed toward behaviour.
+- **R19** 5 -> 4 -> 6 -> 9 -> 10: the part one would play, through the shared world, then concepts, then routines, is directed toward behaviour.
+- **R20** 8 -> 7 -> 9 -> 10: felt need, through the sense of the body, then routines, is directed toward behaviour.
+- **R21** 5 <-> 4 <-> 3 <-> 2 <-> 1: Host Idea(1) and Archetypal Knowledge(2), coalesced as one, share the inside and outside of Role Knowledge(5) and Creative Knowledge(3), and so join those two across Civic Knowledge(4).
 
-A virtual image stands between Creative Knowledge(3) and Role Knowledge(5), beside Civic Knowledge(4). In the regenerative mode (1) and (2) change places, so R3 and R8 complete in Archetypal Knowledge(2) instead.
+A virtual image stands between Creative Knowledge(3) and Role Knowledge(5), beside Civic Knowledge(4). In the regenerative mode (1) and (2) change places, so R14 and R15 complete in Archetypal Knowledge(2) instead.
 
 ### 10T1-3-1-3-2-1-3 Perception of Need, Facing a Role, Held in Thought, Facing the Senses Round Emotion, Held in Routines, Answered by Form
 

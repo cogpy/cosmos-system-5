@@ -85,7 +85,8 @@ class TestTable(unittest.TestCase):
 
     def test_words(self):
         said = {label: text for label, _, text in Words(TERMS_7['7T4-2-2-1'].term, 1, 4).relations()}
-        self.assertEqual(said['R3'], 'what is willed, through concepts, then the sense of the body, then emotion, is directed to a routine')
+        self.assertEqual(said['R3'], 'Conceptual Knowledge(3) assimilates Routines(6) by way of Somatic Knowledge(4)')
+        self.assertEqual(said['R6'], 'what is willed, through concepts, then the sense of the body, then emotion, is directed to a routine')
         self.assertIn('as one, relate from within each', ' '.join(Words(TERMS_7['7T1-3-3-3'].term, 1, 1).notes()))
 
     def test_pages_are_current(self):

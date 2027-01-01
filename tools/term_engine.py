@@ -26,7 +26,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.join(HERE, '..')]
 from term_parts import INK, SOFT, H, W, Drawing, Point, bezier, catmull, n  # noqa: E402
 
-from torch_nnn.interfaces import Analysis, Centre, Term, analyse, groups  # noqa: E402
+from torch_nnn.interfaces import Analysis, Centre, Term, analyse, groups, partly_coalesced  # noqa: E402
 
 RING, LONG = 63.0, 107.0          # half the depth and half the length of a closed surface
 EYE = .49 * W                     # from the near edge of a plate to the middle of its opening
@@ -226,9 +226,8 @@ class Space:
                 if len(pairs) < 2:
                     self.groups.append(Group(g, 'coalesced'))
             else:
-                joined = all(c.inside for c in g) and g[0].height == g[1].height
                 g = tuple(sorted(g, key=deeper))                # the deeper side on the left, or above
-                self.groups.append(Group(g, 'joined' if joined else 'facing'))
+                self.groups.append(Group(g, 'joined' if partly_coalesced(g) else 'facing'))
         self.exits: Dict[Line, float] = {}
         self.frame = Frame(0, 0, 0)
         # What coalesces relates from within each ring, so it stands in the middle of a triad beside it.

@@ -28,7 +28,7 @@ from pathlib import Path
 from typing import Dict, Iterator, List, NamedTuple, Optional, Tuple
 
 from .flips import terms
-from .interfaces import Centre, Term, facings, matula
+from .interfaces import Centre, Term, facings, matula, partly_coalesced
 from .matula import nth_prime, prime_factorization, prime_index
 from .polygraph import LAST, called, inside, size
 
@@ -92,8 +92,7 @@ def pairs(term: Term) -> List[Pair]:
         if len(f.members) == 2:
             a, b = f.members
             free = [(x, y) for x, y in ((a, b), (b, a)) if not x.inside]
-            level = bool(a.inside and b.inside) and a.height == b.height
-            out.append(Pair((a.n, b.n), len(free), 'partly coalesced' if level else f.kind,
+            out.append(Pair((a.n, b.n), len(free), 'partly coalesced' if partly_coalesced(f.members) else f.kind,
                             tuple(sorted({matula(_moved(term, f.owner, x, y)) for x, y in free}))))
     return sorted(out)
 

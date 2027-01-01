@@ -68,6 +68,15 @@ class TestRule(unittest.TestCase):
             mapped = {(k, tuple(swap.get(n, n) for n in p)) for k, p in one}
             self.assertEqual({x for x in mapped if x[0] != 'bipolar'}, {x for x in two if x[0] != 'bipolar'}, e.code)
 
+    def test_two_that_both_hold_something_coalesce_partly(self):
+        """Term 3 is his only example. How deep each of them is makes no difference here."""
+        for text, joined in (('((4)3)((1)2)', True), ('(((1)2)3)((5)4)', True), ('((1)(2)3)((5)4)', True), ('((1)2)(3)', False), ('(1)(2)', False)):
+            found = [r for r in analyse(parse(text)).relations if r.kind == 'coalescence']
+            self.assertEqual(len(found), 2 if joined else 0, text)
+        deep = {r.label: (r.path, r.kind) for r in analyse(parse('(((1)2)3)((5)4)')).relations}
+        self.assertEqual(deep, {'R1': ((4, 3), 'coalescence'), 'R2': ((3, 4), 'coalescence'), 'R3': ((3, 4, 5), 'transfer'), 'R4': ((4, 3, 2, 1), 'transfer'),
+                                'R5': ((1, 2, 3, 4, 5), 'whole'), 'R6': ((5, 4, 3, 2, 1), 'whole')})
+
     def test_brackets(self):
         self.assertEqual(write(parse('(1)((4)3)(2)')), '((4)3)(1)(2)')
         for bad in ('((1)2', '(1)2', '(a)'):
@@ -118,7 +127,8 @@ class TestSystem5(unittest.TestCase):
         said = {label: text for label, _, text in Words(TERMS_5['5T1-2'].term, function=1).relations()}
         self.assertEqual(said['R2'], 'felt need, through routines, is directed toward behaviour')
         said = {label: text for label, _, text in Words(TERMS_5['5T5-2'].term, function=5).relations()}
-        self.assertTrue(said['R2'].endswith('takes form in behaviour'))
+        self.assertTrue(said['R5'].endswith('takes form in behaviour'))
+        self.assertEqual(said['R1, R2'], 'Routines(4) and Emotional Knowledge(3) balance each other where they join. No direction is drawn')
 
     def test_regenerative_mode_only_where_he_gives_one(self):
         for e in ENTRIES:

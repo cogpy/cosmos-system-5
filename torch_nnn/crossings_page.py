@@ -46,7 +46,7 @@ Two centres that share a space can face each other in three ways. Campbell names
 
 <<FROM>> of the nine doors start from such a pair. The other three start from a triad, three centres that face one another: <<TRIADS>>.
 
-His pairs are those of [the rule for how centres face each other](SYSTEM7_TERMS.md), and the counts go on past System 4. What he calls partly coalesced is less certain there. This project has said it only of two that hold something and are equally deep, because T3 is the only example he draws. By the doors, any two that both hold something belong together.
+His pairs are those of [the rule for how centres face each other](SYSTEM7_TERMS.md), and the three ways go with the three counts in every System. That is this project's choice: T3 is Campbell's only example of two that are partly coalesced, and both of its centres are equally deep. Here any two that both hold something count as such, because that is what leaves them no way in.
 
 ## How many ways there are to cross
 

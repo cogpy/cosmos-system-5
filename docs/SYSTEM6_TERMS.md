@@ -51,7 +51,7 @@ A name is the System 4 term, then where Routines(5) and Form(6) are.
 | [6T1-1-1](#6t1-1-1-perception-of-need-held-in-routines-and-the-body) | Perception of Need, Held in Routines and the Body | `(((1)(2)(3)(4)5)6)` | closed | 241 | 0 | 4 |
 | [6T1-2-1](#6t1-2-1-perception-of-need-drawing-on-routines-within-the-body) | Perception of Need, Drawing on Routines, Within the Body | `(((5)4)(1)(2)(3)6)` | closed | 89 | 3 | 4 |
 | [6T4-2-1](#6t4-2-1-organized-input-drawing-on-routines-within-the-body) | Organized Input, Drawing on Routines, Within the Body | `(((1)(2)3)((5)4)6)` | closed | 73 | 8 | 3 |
-| [6T5-2-1](#6t5-2-1-physical-action-drawing-on-routines-within-the-body) | Physical Action, Drawing on Routines, Within the Body | `((((1)2)3)((5)4)6)` | closed | 47 | 2 | 2 |
+| [6T5-2-1](#6t5-2-1-physical-action-drawing-on-routines-within-the-body) | Physical Action, Drawing on Routines, Within the Body | `((((1)2)3)((5)4)6)` | closed | 47 | 6 | 2 |
 | [6T1-3-1](#6t1-3-1-perception-of-need-facing-routines-within-the-body) | Perception of Need, Facing Routines, Within the Body | `((1)(2)(3)(4)(5)6)` | closed | 131 | 0 | 5 |
 | [6T3-3-1](#6t3-3-1-idea-transference-facing-routines-within-the-body) | Idea Transference, Facing Routines, Within the Body | `(((1)2)((4)3)(5)6)` | closed | 61 | 2 | 3 |
 | [6T4-3-1](#6t4-3-1-organized-input-facing-routines-within-the-body) | Organized Input, Facing Routines, Within the Body | `(((1)(2)3)(4)(5)6)` | closed | 107 | 2 | 4 |
@@ -60,16 +60,16 @@ A name is the System 4 term, then where Routines(5) and Form(6) are.
 | [6T7-3-1](#6t7-3-1-quantized-memory-facing-routines-within-the-body) | Quantized Memory, Facing Routines, Within the Body | `((((3)(4)2)1)(5)6)` | closed | 139 | 3 | 3 |
 | [6T8-3-1](#6t8-3-1-balanced-response-facing-routines-within-the-body) | Balanced Response, Facing Routines, Within the Body | `((((4)3)(1)2)(5)6)` | closed | 101 | 5 | 3 |
 | [6T9-3-1](#6t9-3-1-universal-hierarchy-facing-routines-within-the-body) | Universal Hierarchy, Facing Routines, Within the Body | `(((((1)2)3)4)(5)6)` | closed | 79 | 2 | 2 |
-| [6T4-2-2](#6t4-2-2-organized-input-drawing-on-routines-round-form) | Organized Input, Drawing on Routines Round Form | `(((6)5)4)((1)(2)3)` | bridge | 35 | 3 | 0 |
+| [6T4-2-2](#6t4-2-2-organized-input-drawing-on-routines-round-form) | Organized Input, Drawing on Routines Round Form | `(((6)5)4)((1)(2)3)` | bridge | 35 | 8 | 0 |
 | [6T5-2-2](#6t5-2-2-physical-action-drawing-on-routines-round-form) | Physical Action, Drawing on Routines Round Form | `(((1)2)3)(((6)5)4)` | bridge | 25 | 6 | 0 |
 | [6T1-3-2](#6t1-3-2-perception-of-need-facing-routines-round-form) | Perception of Need, Facing Routines Round Form | `((6)5)(1)(2)(3)(4)` | open | 48 | 1 | 0 |
 | [6T3-3-2](#6t3-3-2-idea-transference-facing-routines-round-form) | Idea Transference, Facing Routines Round Form | `((1)2)((4)3)((6)5)` | bridge | 27 | 6 | 0 |
 | [6T4-3-2](#6t4-3-2-organized-input-facing-routines-round-form) | Organized Input, Facing Routines Round Form | `((1)(2)3)((6)5)(4)` | open | 42 | 3 | 0 |
 | [6T5-3-2](#6t5-3-2-physical-action-facing-routines-round-form) | Physical Action, Facing Routines Round Form | `(((1)2)3)((6)5)(4)` | open | 30 | 2 | 0 |
 | [6T6-3-2](#6t6-3-2-corporeal-body-facing-routines-round-form) | Corporeal Body, Facing Routines Round Form | `((1)(2)(3)4)((6)5)` | bridge | 57 | 10 | 0 |
-| [6T7-3-2](#6t7-3-2-quantized-memory-facing-routines-round-form) | Quantized Memory, Facing Routines Round Form | `(((3)(4)2)1)((6)5)` | bridge | 51 | 3 | 0 |
-| [6T8-3-2](#6t8-3-2-balanced-response-facing-routines-round-form) | Balanced Response, Facing Routines Round Form | `(((4)3)(1)2)((6)5)` | bridge | 39 | 5 | 0 |
-| [6T9-3-2](#6t9-3-2-universal-hierarchy-facing-routines-round-form) | Universal Hierarchy, Facing Routines Round Form | `((((1)2)3)4)((6)5)` | bridge | 33 | 2 | 0 |
+| [6T7-3-2](#6t7-3-2-quantized-memory-facing-routines-round-form) | Quantized Memory, Facing Routines Round Form | `(((3)(4)2)1)((6)5)` | bridge | 51 | 8 | 0 |
+| [6T8-3-2](#6t8-3-2-balanced-response-facing-routines-round-form) | Balanced Response, Facing Routines Round Form | `(((4)3)(1)2)((6)5)` | bridge | 39 | 10 | 0 |
+| [6T9-3-2](#6t9-3-2-universal-hierarchy-facing-routines-round-form) | Universal Hierarchy, Facing Routines Round Form | `((((1)2)3)4)((6)5)` | bridge | 33 | 6 | 0 |
 | [6T9-1-3](#6t9-1-3-universal-hierarchy-held-in-routines-answered-by-form) | Universal Hierarchy, Held in Routines, Answered by Form | `(((((1)2)3)4)5)(6)` | open | 62 | 2 | 0 |
 | [6T8-1-3](#6t8-1-3-balanced-response-held-in-routines-answered-by-form) | Balanced Response, Held in Routines, Answered by Form | `((((4)3)(1)2)5)(6)` | open | 82 | 5 | 0 |
 | [6T7-1-3](#6t7-1-3-quantized-memory-held-in-routines-answered-by-form) | Quantized Memory, Held in Routines, Answered by Form | `((((3)(4)2)1)5)(6)` | open | 118 | 3 | 0 |
@@ -315,14 +315,17 @@ In the regenerative mode (1) and (2) change places, so R8 completes in Conceptua
 
 **6.** Behavioral Form(6) holds 5T5-2. In orbit 30, a spider with legs 3, 2, 1, one flip from its lowest term, 6T5-3-2. 10 of 720 histories lead to it.
 
-Within Behavioral Form(6), Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Emotional Knowledge(4) (holding Routines(5)).
+Within Behavioral Form(6), Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1))) faces Emotional Knowledge(4) (holding Routines(5)), and the two are partly coalesced.
 
-- **R1** 5 -> 4 -> 3 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, becomes the Host's idea.
-- **R2** 1 -> 2 -> 3 -> 4 -> 5: the Host person, through concepts, then the sense of the body, then emotion, is directed to a routine.
+- **R1, R2** 4 <-> 3: Emotional Knowledge(4) and Somatic Knowledge(3) balance each other where they join. No direction is drawn.
+- **R3** 3 -> 4 -> 5: Somatic Knowledge(3) assimilates Routines(5) by way of Emotional Knowledge(4).
+- **R4** 4 -> 3 -> 2 -> 1: Emotional Knowledge(4) assimilates Host Idea(1) by way of Somatic Knowledge(3).
+- **R5** 1 -> 2 -> 3 -> 4 -> 5: the Host person, through concepts, then the sense of the body, then emotion, is directed to a routine.
+- **R6** 5 -> 4 -> 3 -> 2 -> 1: the patterned routine, through emotion, then the sense of the body, then concepts, becomes the Host's idea.
 - **P1** 5 -> 4 -> 6 -> D: the patterned routine, through emotion, then the body's form, projects outward on its own.
 - **P2** 1 -> 2 -> 3 -> 6 -> D: the Host person, through concepts, then the sense of the body, then the body's form, projects outward on its own.
 
-In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
+In the regenerative mode (1) and (2) change places, so R6 completes in Conceptual Knowledge(2) instead.
 
 ### 6T1-3-1 Perception of Need, Facing Routines, Within the Body
 
@@ -482,13 +485,17 @@ Within Behavioral Form(6), Emotional Knowledge(4) (holding Somatic Knowledge(3) 
 
 **3 + 3.** Somatic Knowledge(3) holds two centres side by side; Emotional Knowledge(4) holds one centre inside another. In orbit 35, a spider with legs 4, 1, 1, of which it is the lowest term. 20 of 720 histories lead to it.
 
-Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4) (holding Routines(5) (holding Behavioral Form(6))).
+Within Somatic Knowledge(3), Host Idea(1) is coalesced with Conceptual Knowledge(2), so the two share one inside and one outside. Somatic Knowledge(3) (holding Host Idea(1) and Conceptual Knowledge(2)) faces Emotional Knowledge(4) (holding Routines(5) (holding Behavioral Form(6))), and the two are partly coalesced.
 
-- **R1** 6 -> 5 -> 4 -> 3 -> 1: the body's physical capacity, through routines, then emotion, then the sense of the body, becomes the Host's idea.
-- **R2** 1 -> 3 -> 4 -> 5 -> 6: the Host person, through the sense of the body, then emotion, then routines, is directed toward behaviour.
-- **R3** 2 -> 3 -> 4 -> 5 -> 6: what is conceived, through the sense of the body, then emotion, then routines, is directed toward behaviour.
+- **R1, R2** 4 <-> 3: Emotional Knowledge(4) and Somatic Knowledge(3) balance each other where they join. No direction is drawn.
+- **R3** 3 -> 4 -> 5 -> 6: Somatic Knowledge(3) assimilates Behavioral Form(6) by way of Emotional Knowledge(4).
+- **R4** 4 -> 3 -> 1: Emotional Knowledge(4) assimilates Host Idea(1) by way of Somatic Knowledge(3).
+- **R5** 4 -> 3 -> 2: Emotional Knowledge(4) assimilates Conceptual Knowledge(2) by way of Somatic Knowledge(3).
+- **R6** 2 -> 3 -> 4 -> 5 -> 6: what is conceived, through the sense of the body, then emotion, then routines, is directed toward behaviour.
+- **R7** 1 -> 3 -> 4 -> 5 -> 6: the Host person, through the sense of the body, then emotion, then routines, is directed toward behaviour.
+- **R8** 6 -> 5 -> 4 -> 3 -> 1: the body's physical capacity, through routines, then emotion, then the sense of the body, becomes the Host's idea.
 
-In the regenerative mode (1) and (2) change places, so R1 completes in Conceptual Knowledge(2) instead.
+In the regenerative mode (1) and (2) change places, so R8 completes in Conceptual Knowledge(2) instead.
 
 ### 6T5-2-2 Physical Action, Drawing on Routines Round Form
 
@@ -604,11 +611,15 @@ Within Emotional Knowledge(4), Host Idea(1), Conceptual Knowledge(2) and Somatic
 
 **4 + 2.** Host Idea(1) holds S3-3, Goal; Routines(5) holds one centre. In orbit 35, a spider with legs 4, 1, 1, one flip from its lowest term, 6T4-2-2. 15 of 720 histories lead to it.
 
-Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Host Idea(1) (holding Conceptual Knowledge(2) (holding Somatic Knowledge(3) and Emotional Knowledge(4))) faces Routines(5) (holding Behavioral Form(6)).
+Within Conceptual Knowledge(2), Somatic Knowledge(3) is coalesced with Emotional Knowledge(4), so the two share one inside and one outside. Host Idea(1) (holding Conceptual Knowledge(2) (holding Somatic Knowledge(3) and Emotional Knowledge(4))) faces Routines(5) (holding Behavioral Form(6)), and the two are partly coalesced.
 
-- **R1** 6 -> 5 -> 1 -> 2 -> 3: the body's physical capacity, through routines, then the Host's idea, then concepts, is bodily sensed.
-- **R2** 3 -> 2 -> 1 -> 5 -> 6: what the body senses, through concepts, then the Host's idea, then routines, is directed toward behaviour.
-- **R3** 4 -> 2 -> 1 -> 5 -> 6: felt need, through concepts, then the Host's idea, then routines, is directed toward behaviour.
+- **R1, R2** 5 <-> 1: Routines(5) and Host Idea(1) balance each other where they join. No direction is drawn.
+- **R3** 1 -> 5 -> 6: Host Idea(1) assimilates Behavioral Form(6) by way of Routines(5).
+- **R4** 5 -> 1 -> 2 -> 3: Routines(5) assimilates Somatic Knowledge(3) by way of Host Idea(1).
+- **R5** 5 -> 1 -> 2 -> 4: Routines(5) assimilates Emotional Knowledge(4) by way of Host Idea(1).
+- **R6** 4 -> 2 -> 1 -> 5 -> 6: felt need, through concepts, then the Host's idea, then routines, is directed toward behaviour.
+- **R7** 3 -> 2 -> 1 -> 5 -> 6: what the body senses, through concepts, then the Host's idea, then routines, is directed toward behaviour.
+- **R8** 6 -> 5 -> 1 -> 2 -> 3: the body's physical capacity, through routines, then the Host's idea, then concepts, is bodily sensed.
 
 In the regenerative mode (1) and (2) change places.
 
@@ -620,15 +631,19 @@ In the regenerative mode (1) and (2) change places.
 
 **4 + 2.** Conceptual Knowledge(2) holds S3-2, Means; Routines(5) holds one centre. In orbit 30, a spider with legs 3, 2, 1, one flip from its lowest term, 6T5-3-2. 45 of 720 histories lead to it.
 
-Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)). Conceptual Knowledge(2) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Host Idea(1)) faces Routines(5) (holding Behavioral Form(6)).
+Within Conceptual Knowledge(2), Host Idea(1) faces Somatic Knowledge(3) (holding Emotional Knowledge(4)). Conceptual Knowledge(2) (holding Somatic Knowledge(3) (holding Emotional Knowledge(4)) and Host Idea(1)) faces Routines(5) (holding Behavioral Form(6)), and the two are partly coalesced.
 
 - **R1** 4 -> 3 -> 1: felt need, through the sense of the body, becomes the Host's idea.
 - **R2** 1 -> 3 -> 4: the Host person, through the sense of the body, is emotionally known.
-- **R3** 6 -> 5 -> 2 -> 1: the body's physical capacity, through routines, then concepts, becomes the Host's idea.
-- **R4** 1 -> 2 -> 5 -> 6: the Host person, through concepts, then routines, is directed toward behaviour.
-- **R5** 4 -> 3 -> 2 -> 5 -> 6: felt need, through the sense of the body, then concepts, then routines, is directed toward behaviour.
+- **R3, R4** 5 <-> 2: Routines(5) and Conceptual Knowledge(2) balance each other where they join. No direction is drawn.
+- **R5** 2 -> 5 -> 6: Conceptual Knowledge(2) assimilates Behavioral Form(6) by way of Routines(5).
+- **R6** 5 -> 2 -> 3 -> 4: Routines(5) assimilates Emotional Knowledge(4) by way of Conceptual Knowledge(2).
+- **R7** 5 -> 2 -> 1: Routines(5) assimilates Host Idea(1) by way of Conceptual Knowledge(2).
+- **R8** 4 -> 3 -> 2 -> 5 -> 6: felt need, through the sense of the body, then concepts, then routines, is directed toward behaviour.
+- **R9** 1 -> 2 -> 5 -> 6: the Host person, through concepts, then routines, is directed toward behaviour.
+- **R10** 6 -> 5 -> 2 -> 1: the body's physical capacity, through routines, then concepts, becomes the Host's idea.
 
-In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Conceptual Knowledge(2) instead.
+In the regenerative mode (1) and (2) change places, so R1 and R10 complete in Conceptual Knowledge(2) instead.
 
 ### 6T9-3-2 Universal Hierarchy, Facing Routines Round Form
 
@@ -638,10 +653,13 @@ In the regenerative mode (1) and (2) change places, so R1 and R3 complete in Con
 
 **4 + 2.** Emotional Knowledge(4) holds S3-1, Discretion; Routines(5) holds one centre. In orbit 25, a chain of 7, one flip from its lowest term, 6T5-2-2. 15 of 720 histories lead to it.
 
-Emotional Knowledge(4) (holding Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1)))) faces Routines(5) (holding Behavioral Form(6)).
+Emotional Knowledge(4) (holding Somatic Knowledge(3) (holding Conceptual Knowledge(2) (holding Host Idea(1)))) faces Routines(5) (holding Behavioral Form(6)), and the two are partly coalesced.
 
-- **R1** 6 -> 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then the sense of the body, then concepts, becomes the Host's idea.
-- **R2** 1 -> 2 -> 3 -> 4 -> 5 -> 6: the Host person, through concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
+- **R1, R2** 5 <-> 4: Routines(5) and Emotional Knowledge(4) balance each other where they join. No direction is drawn.
+- **R3** 4 -> 5 -> 6: Emotional Knowledge(4) assimilates Behavioral Form(6) by way of Routines(5).
+- **R4** 5 -> 4 -> 3 -> 2 -> 1: Routines(5) assimilates Host Idea(1) by way of Emotional Knowledge(4).
+- **R5** 1 -> 2 -> 3 -> 4 -> 5 -> 6: the Host person, through concepts, then the sense of the body, then emotion, then routines, is directed toward behaviour.
+- **R6** 6 -> 5 -> 4 -> 3 -> 2 -> 1: the body's physical capacity, through routines, then emotion, then the sense of the body, then concepts, becomes the Host's idea.
 
 ### 6T9-1-3 Universal Hierarchy, Held in Routines, Answered by Form
 

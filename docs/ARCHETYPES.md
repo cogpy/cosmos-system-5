@@ -77,6 +77,30 @@ Rub out one centre of a term and a term of the System below is left. Most terms 
 - Three Ladders of Three, 9T5-2-2-3-2-2
 - Nine Seeds, 9T1-3-3-3-3-3
 
+## A city and a world
+
+The new centre of System 8 is Civic Knowledge, the shared world that people build. The new centre of System 9 is Creative Knowledge, the making that goes on. So the 286 terms can be read as the patterns of a city, as architecture, and the 719 as those of a world that is always being created. That is a reading of the names of the centres.
+
+The two numbers have a measure in common, 11 x 13 = 143:
+
+| | Terms | |
+|---|---:|---|
+| System 8 | 286 | 2 x 143 |
+| System 9 | 719 | 5 x 143 + 4 |
+| closed: a centre round a term of System 8 | 286 | 2 x 143 |
+| open: a centre beside a term of System 8 | 286 | 2 x 143 |
+| bridges | 147 | 1 x 143 + 4 |
+
+So the five of System 9 is two and two and one. Everything in System 8 is there twice, once with a centre round it and once with a centre beside it, and each time it brings its two. The bridges, which are new, bring the one and the 4 that are left over.
+
+719 is also 720 - 1, and 720 is 1 x 2 x 3 x 4 x 5 x 6. The 120-cell, the four-dimensional relative of the dodecahedron, has that many pentagons. A full shell with one place left open is a good image of what lets a thing move, as in a sliding puzzle. The [doors](CROSSINGS.md) do follow such a rule: only an empty circle can go through a wall, and two circles that cross are stuck when no region of them is empty.
+
+How far this goes:
+
+- **Two becomes five because of how fast the Systems grow.** System 8 has 2.49 times as many terms as System 7, and System 9 has 2.51 times as many as System 8. Two and a half lies between.
+- **143 measures no other System.** System 7 has 115 terms, and System 10 has 12 x 143 + 126.
+- **Nothing in the terms makes 720 and leaves one out,** as far as has been found. So the link with the 120-cell is a likeness of numbers, and the open place is an image, not a result.
+
 ## What this does not show
 
 - **It is not Campbell's division.** In System 4 he calls Terms 9, 6 and 3 universal. By shape, Terms 9, 8, 7 and 6 have a centre round everything and the other five do not. Carried through the families, his division would make 236 terms of System 9 universal and 483 particular.

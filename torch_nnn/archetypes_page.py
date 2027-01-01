@@ -1,10 +1,12 @@
 """Writes docs/ARCHETYPES.md and docs/archetypes/. Use python3 -m torch_nnn.archetypes --page."""
 
 from collections import Counter, defaultdict
+from math import factorial
 from typing import Dict, List
 
 from .algebra import kind
 from .archetypes import LAYERS, WORDS, head, name, patterns, steps
+from .flips import terms
 from .interfaces import matula, write
 from .polygraph import partition
 from .system7_page import fill
@@ -55,6 +57,24 @@ Going on like this always leads up, and it ends at the nine families, the codes 
 Rub out one centre of a term and a term of the System below is left. Most terms give several different ones. In each of Systems 3 to 10 the terms that always give the same one are **ladders of equal length, side by side**. So there are as many as the number of centres has divisors. Nine has three:
 
 <<EQUAL>>
+
+## A city and a world
+
+The new centre of System 8 is Civic Knowledge, the shared world that people build. The new centre of System 9 is Creative Knowledge, the making that goes on. So the 286 terms can be read as the patterns of a city, as architecture, and the 719 as those of a world that is always being created. That is a reading of the names of the centres.
+
+The two numbers have a measure in common, 11 x 13 = 143:
+
+<<MEASURE>>
+
+So the five of System 9 is two and two and one. Everything in System 8 is there twice, once with a centre round it and once with a centre beside it, and each time it brings its two. The bridges, which are new, bring the one and the 4 that are left over.
+
+719 is also 720 - 1, and 720 is 1 x 2 x 3 x 4 x 5 x 6. The 120-cell, the four-dimensional relative of the dodecahedron, has that many pentagons. A full shell with one place left open is a good image of what lets a thing move, as in a sliding puzzle. The [doors](CROSSINGS.md) do follow such a rule: only an empty circle can go through a wall, and two circles that cross are stuck when no region of them is empty.
+
+How far this goes:
+
+- **Two becomes five because of how fast the Systems grow.** System 8 has <<BEFORE>> times as many terms as System 7, and System 9 has <<AFTER>> times as many as System 8. Two and a half lies between.
+- **143 measures no other System.** System 7 has 115 terms, and System 10 has 12 x 143 + 126.
+- **Nothing in the terms makes 720 and leaves one out,** as far as has been found. So the link with the 120-cell is a likeness of numbers, and the open place is an image, not a result.
 
 ## What this does not show
 
@@ -126,6 +146,15 @@ def _chain(code: str) -> str:
     return '\n'.join(out)
 
 
+def _measure() -> str:
+    of = Counter(kind(m) for m in _nine().values())
+    parts = [('System 8', len(terms(8)), 2, 0), ('System 9', len(terms(9)), 5, 4), ('closed: a centre round a term of System 8', of['closed'], 2, 0),
+             ('open: a centre beside a term of System 8', of['open'], 2, 0), ('bridges', of['bridge'], 1, 4)]
+    assert all(many == times * 143 + more for _, many, times, more in parts) and sum(x[1] for x in parts[2:]) == parts[1][1] == factorial(6) - 1
+    assert len(terms(10)) == 12 * 143 + 126 and len(terms(7)) == 115
+    return '\n'.join(['| | Terms | |', '|---|---:|---|'] + [f"| {what} | {many} | {times} x 143{f' + {more}' if more else ''} |" for what, many, times, more in parts])
+
+
 def _equal() -> str:
     nine = _nine()
     return '\n'.join(f'- {name(nine[code])}, {code}' for code in ('9T9-1-1-1-1-1', '9T5-2-2-3-2-2', '9T1-3-3-3-3-3'))
@@ -171,7 +200,8 @@ def pages() -> Dict[str, str]:
     return {
         'ARCHETYPES.md': fill(INTRO, {
             'PARTICULAR': held[False], 'UNIVERSAL': held[True], 'NEW': bridges, 'SEED': held[False] - bridges, 'LAYERS': _layers(), 'WORDS': _words(), 'CHAIN': _chain('9T4-2-4-3-2-4'),
-            'HEADS': len(under), 'MOST': {4: 'four'}[max(map(len, under.values()))], 'IDLE': len(idle), 'EQUAL': _equal(),
+            'HEADS': len(under), 'MOST': {4: 'four'}[max(map(len, under.values()))], 'IDLE': len(idle), 'EQUAL': _equal(), 'MEASURE': _measure(),
+            'BEFORE': f'{len(terms(8)) / len(terms(7)):.2f}', 'AFTER': f'{len(terms(9)) / len(terms(8)):.2f}',
             'HIS': his, 'HISPART': len(nine) - his}),
         'archetypes/particular.md': _particular(),
         'archetypes/universal.md': _universal()}

@@ -89,6 +89,13 @@ class TestPairs(unittest.TestCase):
         said = {code: [p.called for p in pairs(TERMS[code][0])] for code in ('T1', 'T3', 'T4')}
         self.assertEqual(said, {'T1': ['coalesced', 'coalesced'], 'T3': ['partly coalesced'], 'T4': ['coalesced', 'facing']})
 
+    def test_the_words_go_with_the_ways_in_every_system(self):
+        words = {2: 'coalesced', 1: 'facing', 0: 'partly coalesced'}
+        for n in range(2, 11):
+            for m in terms(n):
+                for p in pairs(called(m).term):
+                    self.assertEqual(p.called, words[p.ways], called(m).code)
+
     def test_a_way_in_is_a_door(self):
         for n in range(2, 9):
             for m in terms(n):
