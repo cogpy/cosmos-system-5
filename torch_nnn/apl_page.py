@@ -56,6 +56,8 @@ Taking the nearest larger pattern puts 252 under pattern 1, itself included, and
 
 A pattern can also be read as the tree of everything below it. That cannot give each of the 253 a tree of its own: <<LEAVES>> of them hold nothing, so they would all be the same.
 
+[`APL_WORLD.md`](APL_WORLD.md) takes each single pattern with its nearest eight, and gives all 253 a term of System 9.
+
 ## In the AtomSpace
 
 [`atomspace/apl_terms.scm`](../atomspace/apl_terms.scm) joins the sequences to their terms, using the names that `cogpy/cog253` gives to Alexander's patterns and sequences, so the two can be loaded together. It keeps apart what the links settle (`helps-complete`, `top-of`, `has-kind`) and what is only the nearest reading (`nearest-holder`, `nearest-term`). [`atomspace/apl.scm`](../atomspace/apl.scm) answers questions about them:
