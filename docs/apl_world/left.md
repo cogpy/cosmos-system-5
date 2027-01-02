@@ -1,0 +1,478 @@
+# The 466 terms that are left
+
+The terms of System 9 that no pattern has when each of the 253 has one of its own. [How it is done](../APL_WORLD.md). The 17 marked * cannot be reached by any pattern.
+
+## Closed: 194
+
+- 9T1-1-1-1-1-1 Four Seeds, on a Mountain of Five Steps
+- 9T1-1-1-3-1-1 Raised Cross and a Seed, on a Mountain of Two Steps
+- 9T1-1-1-3-2-1 Raised Cross and a Pillar, on a Mountain
+- 9T1-1-1-3-3-1 Raised Cross and Two Seeds, on a Mountain
+- 9T1-1-3-1-3-1 Crescent Bearing a Cross, Beside a Seed, on a Mountain
+- 9T1-1-3-2-1-1 Cross and a Pillar, on a Mountain of Two Steps
+- 9T1-1-3-2-2-1 Cross and a Ladder of Three, on a Mountain
+- 9T1-1-3-2-4-1 Cross and a Crescent, on a Mountain
+- 9T1-1-3-3-1-1 Cross and Two Seeds, on a Mountain of Two Steps
+- 9T1-1-3-3-2-1 Cross, a Pillar and a Seed, on a Mountain
+- 9T1-1-3-3-3-1 Cross and Three Seeds, on a Mountain
+- 9T1-2-1-3-1-1 Cross Bearing a Pillar, Beside a Seed, on a Mountain of Two Steps
+- 9T1-3-1-1-3-1 Raised Hand and a Seed, on a Mountain
+- 9T1-3-1-3-1-1 Hand and a Seed, on a Mountain of Two Steps
+- 9T1-3-1-3-2-1 Hand and a Pillar, on a Mountain
+- 9T1-3-1-3-3-1 Hand and Two Seeds, on a Mountain
+- 9T1-3-2-1-1-1 Pillar and Four Seeds, on a Mountain of Three Steps
+- 9T1-3-2-1-3-1 Hand Bearing a Pillar, Beside a Seed, on a Mountain
+- 9T1-3-3-1-1-1 Six Seeds, on a Mountain of Three Steps
+- 9T1-3-3-1-3-1 Wheel and a Seed, on a Mountain
+- 9T1-3-3-2-1-1 Pillar and Five Seeds, on a Mountain of Two Steps
+- 9T1-3-3-3-1-1 Seven Seeds, on a Mountain of Two Steps
+- 9T1-3-3-3-2-1 Pillar and Six Seeds, on a Mountain
+- 9T1-3-3-3-3-1 Eight Seeds, on a Mountain *
+- 9T2-1-3-1-3-1 Crescent Bearing a Trident That Bears a Pillar, Beside a Seed, on a Mountain
+- 9T2-1-3-2-4-1 Trident Bearing a Pillar, Beside a Crescent, on a Mountain
+- 9T2-1-3-3-1-1 Trident Bearing a Pillar, Beside Two Seeds, on a Mountain of Two Steps
+- 9T2-1-3-3-3-1 Trident Bearing a Pillar, Beside Three Seeds, on a Mountain
+- 9T3-1-1-3-1-1 Raised Crescent Bearing Two Pillars, Beside a Seed, on a Mountain of Two Steps
+- 9T3-1-1-3-2-1 Raised Crescent Bearing Two Pillars, Beside a Pillar, on a Mountain
+- 9T3-1-1-3-3-1 Raised Crescent Bearing Two Pillars, Beside Two Seeds, on a Mountain
+- 9T3-1-3-1-1-1 Crescent Bearing Two Pillars, Beside a Seed, on a Mountain of Three Steps
+- 9T3-1-3-1-3-1 Crescent Bearing a Crescent That Bears Two Pillars, Beside a Seed, on a Mountain
+- 9T3-1-3-2-1-1 Crescent Bearing Two Pillars, Beside a Pillar, on a Mountain of Two Steps
+- 9T3-1-3-2-2-1 Crescent Bearing Two Pillars, Beside a Ladder of Three, on a Mountain
+- 9T3-1-3-2-4-1 Crescent Bearing Two Pillars, Beside a Crescent, on a Mountain
+- 9T3-1-3-3-1-1 Crescent Bearing Two Pillars, Beside Two Seeds, on a Mountain of Two Steps
+- 9T3-1-3-3-2-1 Crescent Bearing Two Pillars, Beside a Pillar and a Seed, on a Mountain
+- 9T3-1-3-3-3-1 Crescent Bearing Two Pillars, Beside Three Seeds, on a Mountain
+- 9T3-3-1-1-1-1 Two Pillars and a Seed, on a Mountain of Four Steps
+- 9T3-3-1-1-3-1 Raised Trident Bearing Two Pillars, Beside a Seed, on a Mountain
+- 9T3-3-1-3-2-1 Trident Bearing Two Pillars, Beside a Pillar, on a Mountain
+- 9T3-3-1-3-3-1 Trident Bearing Two Pillars, Beside Two Seeds, on a Mountain
+- 9T3-3-2-1-1-1 Three Pillars, on a Mountain of Three Steps
+- 9T3-3-2-1-3-1 Trident Bearing Three Pillars, Beside a Seed, on a Mountain
+- 9T3-3-2-2-1-1 Ladder of Three and Two Pillars, on a Mountain of Two Steps
+- 9T3-3-2-2-2-1 Ladder of Four and Two Pillars, on a Mountain
+- 9T3-3-2-2-3-1 Ladder of Three, Two Pillars and a Seed, on a Mountain
+- 9T3-3-2-4-1-1 Crescent and Two Pillars, on a Mountain of Two Steps
+- 9T3-3-2-4-2-1 Crescent Bearing a Pillar, Beside Two Pillars, on a Mountain
+- 9T3-3-2-4-3-1 Crescent, Two Pillars and a Seed, on a Mountain
+- 9T3-3-2-4-4-1 Trident and Two Pillars, on a Mountain
+- 9T3-3-3-1-3-1 Cross Bearing Two Pillars, Beside a Seed, on a Mountain
+- 9T3-3-3-2-1-1 Three Pillars and a Seed, on a Mountain of Two Steps
+- 9T3-3-3-2-5-1 Four Pillars, on a Mountain
+- 9T3-3-3-3-1-1 Two Pillars and Three Seeds, on a Mountain of Two Steps
+- 9T3-3-3-3-2-1 Three Pillars and Two Seeds, on a Mountain
+- 9T3-3-3-3-3-1 Two Pillars and Four Seeds, on a Mountain
+- 9T4-1-1-3-1-1 Raised Crescent Bearing a Crescent, Beside a Seed, on a Mountain of Two Steps
+- 9T4-1-1-3-2-1 Raised Crescent Bearing a Crescent, Beside a Pillar, on a Mountain
+- 9T4-1-1-3-3-1 Raised Crescent Bearing a Crescent, Beside Two Seeds, on a Mountain
+- 9T4-1-3-1-1-1 Crescent Bearing a Crescent, Beside a Seed, on a Mountain of Three Steps
+- 9T4-1-3-1-3-1 Crescent Bearing a Crescent That Bears a Crescent, Beside a Seed, on a Mountain
+- 9T4-1-3-2-1-1 Crescent Bearing a Crescent, Beside a Pillar, on a Mountain of Two Steps
+- 9T4-1-3-2-4-1 Crescent Bearing a Crescent, Beside a Crescent, on a Mountain
+- 9T4-1-3-3-1-1 Crescent Bearing a Crescent, Beside Two Seeds, on a Mountain of Two Steps
+- 9T4-1-3-3-2-1 Crescent Bearing a Crescent, Beside a Pillar and a Seed, on a Mountain
+- 9T4-1-3-3-3-1 Crescent Bearing a Crescent, Beside Three Seeds, on a Mountain
+- 9T4-2-1-1-1-1 Crescent and a Pillar, on a Mountain of Four Steps
+- 9T4-2-1-1-3-1 Raised Crescent Bearing a Crescent and a Pillar, Beside a Seed, on a Mountain
+- 9T4-2-1-3-1-1 Crescent Bearing a Crescent and a Pillar, Beside a Seed, on a Mountain of Two Steps
+- 9T4-2-1-3-2-1 Crescent Bearing a Crescent and a Pillar, Beside a Pillar, on a Mountain
+- 9T4-2-1-3-3-1 Crescent Bearing a Crescent and a Pillar, Beside Two Seeds, on a Mountain
+- 9T4-2-2-1-1-1 Ladder of Three and a Crescent, on a Mountain of Three Steps
+- 9T4-2-2-1-3-1 Crescent Bearing a Ladder of Three and a Crescent, Beside a Seed, on a Mountain
+- 9T4-2-2-2-1-1 Ladder of Four and a Crescent, on a Mountain of Two Steps
+- 9T4-2-2-3-3-1 Ladder of Three, a Crescent and Two Seeds, on a Mountain
+- 9T4-2-2-4-1-1 Raised Crescent and a Crescent, on a Mountain of Two Steps
+- 9T4-2-2-4-3-1 Raised Crescent, a Crescent and a Seed, on a Mountain
+- 9T4-2-4-1-1-1 Two Crescents, on a Mountain of Three Steps
+- 9T4-2-4-1-3-1 Crescent Bearing Two Crescents, Beside a Seed, on a Mountain
+- 9T4-2-4-3-1-1 Two Crescents and a Seed, on a Mountain of Two Steps
+- 9T4-2-4-3-2-1 Two Crescents and a Pillar, on a Mountain
+- 9T4-2-4-3-3-1 Two Crescents and Two Seeds, on a Mountain
+- 9T4-3-1-3-1-1 Trident Bearing a Crescent, Beside a Seed, on a Mountain of Two Steps
+- 9T4-3-1-3-3-1 Trident Bearing a Crescent, Beside Two Seeds, on a Mountain
+- 9T4-3-2-1-3-1 Trident Bearing a Crescent and a Pillar, Beside a Seed, on a Mountain
+- 9T4-3-3-1-3-1 Cross Bearing a Crescent, Beside a Seed, on a Mountain
+- 9T4-3-3-2-1-1 Crescent, a Pillar and Two Seeds, on a Mountain of Two Steps
+- 9T4-3-3-3-1-1 Crescent and Four Seeds, on a Mountain of Two Steps
+- 9T4-3-3-3-2-1 Crescent, a Pillar and Three Seeds, on a Mountain
+- 9T4-3-3-3-3-1 Crescent and Five Seeds, on a Mountain
+- 9T5-1-1-1-3-1 Twice-Raised Crescent Bearing a Ladder of Three, Beside a Seed, on a Mountain
+- 9T5-1-1-3-1-1 Raised Crescent Bearing a Ladder of Three, Beside a Seed, on a Mountain of Two Steps
+- 9T5-1-1-3-3-1 Raised Crescent Bearing a Ladder of Three, Beside Two Seeds, on a Mountain
+- 9T5-1-3-1-3-1 Crescent Bearing a Crescent That Bears a Ladder of Three, Beside a Seed, on a Mountain
+- 9T5-1-3-2-4-1 Crescent Bearing a Ladder of Three, Beside a Crescent, on a Mountain
+- 9T5-1-3-3-1-1 Crescent Bearing a Ladder of Three, Beside Two Seeds, on a Mountain of Two Steps
+- 9T5-1-3-3-2-1 Crescent Bearing a Ladder of Three, Beside a Pillar and a Seed, on a Mountain
+- 9T5-1-3-3-3-1 Crescent Bearing a Ladder of Three, Beside Three Seeds, on a Mountain
+- 9T5-2-1-1-3-1 Raised Crescent Bearing a Ladder of Three and a Pillar, Beside a Seed, on a Mountain
+- 9T5-2-1-3-1-1 Crescent Bearing a Ladder of Three and a Pillar, Beside a Seed, on a Mountain of Two Steps
+- 9T5-2-1-3-2-1 Crescent Bearing a Ladder of Three and a Pillar, Beside a Pillar, on a Mountain
+- 9T5-2-1-3-3-1 Crescent Bearing a Ladder of Three and a Pillar, Beside Two Seeds, on a Mountain
+- 9T5-2-2-1-1-1 Two Ladders of Three, on a Mountain of Three Steps
+- 9T5-2-2-1-3-1 Crescent Bearing Two Ladders of Three, Beside a Seed, on a Mountain
+- 9T5-2-2-2-1-1 Ladder of Four and a Ladder of Three, on a Mountain of Two Steps
+- 9T5-2-2-2-3-1 Ladder of Four, a Ladder of Three and a Seed, on a Mountain
+- 9T5-2-2-2-4-1 Twice-Raised Crescent and a Ladder of Three, on a Mountain
+- 9T5-2-2-3-1-1 Two Ladders of Three and a Seed, on a Mountain of Two Steps
+- 9T5-2-2-3-2-1 Two Ladders of Three and a Pillar, on a Mountain
+- 9T5-2-2-3-3-1 Two Ladders of Three and Two Seeds, on a Mountain
+- 9T5-2-2-4-6-1 Two Raised Crescents, on a Mountain
+- 9T5-3-1-3-1-1 Trident Bearing a Ladder of Three, Beside a Seed, on a Mountain of Two Steps
+- 9T5-3-1-3-3-1 Trident Bearing a Ladder of Three, Beside Two Seeds, on a Mountain
+- 9T5-3-3-3-1-1 Ladder of Three and Four Seeds, on a Mountain of Two Steps
+- 9T5-3-3-3-2-1 Ladder of Three, a Pillar and Three Seeds, on a Mountain
+- 9T5-3-3-3-3-1 Ladder of Three and Five Seeds, on a Mountain
+- 9T6-1-1-1-1-1 Three Seeds, on a Mountain of Six Steps
+- 9T6-1-1-3-2-1 Twice-Raised Trident and a Pillar, on a Mountain
+- 9T6-1-1-3-3-1 Twice-Raised Trident and Two Seeds, on a Mountain
+- 9T6-1-3-1-1-1 Raised Trident and a Seed, on a Mountain of Three Steps
+- 9T6-1-3-2-1-1 Raised Trident and a Pillar, on a Mountain of Two Steps
+- 9T6-1-3-2-4-1 Raised Trident and a Crescent, on a Mountain
+- 9T6-1-3-3-1-1 Raised Trident and Two Seeds, on a Mountain of Two Steps
+- 9T6-1-3-3-2-1 Raised Trident, a Pillar and a Seed, on a Mountain
+- 9T6-1-3-3-3-1 Raised Trident and Three Seeds, on a Mountain
+- 9T6-3-1-1-1-1 Trident and a Seed, on a Mountain of Four Steps
+- 9T6-3-1-1-3-1 Raised Crescent Bearing a Trident, Beside a Seed, on a Mountain
+- 9T6-3-1-3-1-1 Crescent Bearing a Trident, Beside a Seed, on a Mountain of Two Steps
+- 9T6-3-1-3-2-1 Crescent Bearing a Trident, Beside a Pillar, on a Mountain
+- 9T6-3-1-3-3-1 Crescent Bearing a Trident, Beside Two Seeds, on a Mountain
+- 9T6-3-2-1-1-1 Trident and a Pillar, on a Mountain of Three Steps
+- 9T6-3-2-1-3-1 Crescent Bearing a Trident and a Pillar, Beside a Seed, on a Mountain
+- 9T6-3-2-2-1-1 Trident and a Ladder of Three, on a Mountain of Two Steps
+- 9T6-3-2-2-2-1 Ladder of Four and a Trident, on a Mountain
+- 9T6-3-2-2-3-1 Trident, a Ladder of Three and a Seed, on a Mountain
+- 9T6-3-2-2-4-1 Raised Crescent and a Trident, on a Mountain
+- 9T6-3-2-4-1-1 Trident and a Crescent, on a Mountain of Two Steps
+- 9T6-3-2-4-2-1 Crescent Bearing a Pillar, Beside a Trident, on a Mountain
+- 9T6-3-2-4-3-1 Trident, a Crescent and a Seed, on a Mountain
+- 9T6-3-2-4-4-1 Two Tridents, on a Mountain
+- 9T6-3-3-1-1-1 Trident and Two Seeds, on a Mountain of Three Steps
+- 9T6-3-3-1-3-1 Trident Bearing a Trident, Beside a Seed, on a Mountain
+- 9T6-3-3-2-1-1 Trident, a Pillar and a Seed, on a Mountain of Two Steps
+- 9T6-3-3-3-2-1 Trident, a Pillar and Two Seeds, on a Mountain
+- 9T6-3-3-3-3-1 Trident and Four Seeds, on a Mountain
+- 9T7-1-1-3-1-1 Thrice-Raised Crescent and a Seed, on a Mountain of Two Steps
+- 9T7-1-1-3-2-1 Thrice-Raised Crescent and a Pillar, on a Mountain
+- 9T7-1-1-3-3-1 Thrice-Raised Crescent and Two Seeds, on a Mountain
+- 9T7-1-3-1-3-1 Crescent Bearing a Twice-Raised Crescent, Beside a Seed, on a Mountain
+- 9T7-1-3-3-1-1 Twice-Raised Crescent and Two Seeds, on a Mountain of Two Steps
+- 9T7-1-3-3-2-1 Twice-Raised Crescent, a Pillar and a Seed, on a Mountain
+- 9T7-1-3-3-3-1 Twice-Raised Crescent and Three Seeds, on a Mountain
+- 9T7-3-1-3-1-1 Crescent Bearing a Raised Crescent, Beside a Seed, on a Mountain of Two Steps
+- 9T7-3-1-3-3-1 Crescent Bearing a Raised Crescent, Beside Two Seeds, on a Mountain
+- 9T7-3-2-1-1-1 Raised Crescent and a Pillar, on a Mountain of Three Steps
+- 9T7-3-2-1-3-1 Crescent Bearing a Raised Crescent and a Pillar, Beside a Seed, on a Mountain
+- 9T7-3-3-1-3-1 Trident Bearing a Raised Crescent, Beside a Seed, on a Mountain
+- 9T7-3-3-3-1-1 Raised Crescent and Three Seeds, on a Mountain of Two Steps
+- 9T7-3-3-3-2-1 Raised Crescent, a Pillar and Two Seeds, on a Mountain
+- 9T7-3-3-3-3-1 Raised Crescent and Four Seeds, on a Mountain
+- 9T8-1-1-3-2-1 Twice-Raised Crescent Bearing a Pillar, Beside a Pillar, on a Mountain
+- 9T8-1-3-1-3-1 Crescent Bearing a Raised Crescent That Bears a Pillar, Beside a Seed, on a Mountain
+- 9T8-1-3-2-1-1 Raised Crescent Bearing a Pillar, Beside a Pillar, on a Mountain of Two Steps
+- 9T8-1-3-3-2-1 Raised Crescent Bearing a Pillar, Beside a Pillar and a Seed, on a Mountain
+- 9T8-1-3-3-3-1 Raised Crescent Bearing a Pillar, Beside Three Seeds, on a Mountain
+- 9T8-3-1-3-1-1 Crescent Bearing a Crescent That Bears a Pillar, Beside a Seed, on a Mountain of Two Steps
+- 9T8-3-2-1-1-1 Crescent Bearing a Pillar, Beside a Pillar, on a Mountain of Three Steps
+- 9T8-3-2-2-3-1 Crescent Bearing a Pillar, Beside a Ladder of Three and a Seed, on a Mountain
+- 9T8-3-2-2-4-1 Crescent Bearing a Pillar, Beside a Raised Crescent, on a Mountain
+- 9T8-3-2-4-3-1 Crescent Bearing a Pillar, Beside a Crescent and a Seed, on a Mountain
+- 9T8-3-3-1-1-1 Crescent Bearing a Pillar, Beside Two Seeds, on a Mountain of Three Steps
+- 9T8-3-3-1-3-1 Trident Bearing a Crescent That Bears a Pillar, Beside a Seed, on a Mountain
+- 9T8-3-3-3-1-1 Crescent Bearing a Pillar, Beside Three Seeds, on a Mountain of Two Steps
+- 9T8-3-3-3-2-1 Crescent Bearing a Pillar, Beside a Pillar and Two Seeds, on a Mountain
+- 9T8-3-3-3-3-1 Crescent Bearing a Pillar, Beside Four Seeds, on a Mountain
+- 9T9-1-1-1-1-1 Ladder of Nine *
+- 9T9-1-1-3-2-1 Ladder of Six and a Pillar, on a Mountain
+- 9T9-1-1-3-3-1 Ladder of Six and Two Seeds, on a Mountain
+- 9T9-1-3-1-3-1 Crescent Bearing a Ladder of Five, Beside a Seed, on a Mountain
+- 9T9-1-3-2-1-1 Ladder of Five and a Pillar, on a Mountain of Two Steps
+- 9T9-1-3-3-1-1 Ladder of Five and Two Seeds, on a Mountain of Two Steps
+- 9T9-1-3-3-2-1 Ladder of Five, a Pillar and a Seed, on a Mountain
+- 9T9-1-3-3-3-1 Ladder of Five and Three Seeds, on a Mountain
+- 9T9-3-1-1-1-1 Ladder of Four and a Seed, on a Mountain of Four Steps
+- 9T9-3-1-1-3-1 Raised Crescent Bearing a Ladder of Four, Beside a Seed, on a Mountain
+- 9T9-3-1-3-1-1 Crescent Bearing a Ladder of Four, Beside a Seed, on a Mountain of Two Steps
+- 9T9-3-1-3-3-1 Crescent Bearing a Ladder of Four, Beside Two Seeds, on a Mountain
+- 9T9-3-2-1-3-1 Crescent Bearing a Ladder of Four and a Pillar, Beside a Seed, on a Mountain
+- 9T9-3-3-1-1-1 Ladder of Four and Two Seeds, on a Mountain of Three Steps
+- 9T9-3-3-1-3-1 Trident Bearing a Ladder of Four, Beside a Seed, on a Mountain
+- 9T9-3-3-3-1-1 Ladder of Four and Three Seeds, on a Mountain of Two Steps
+- 9T9-3-3-3-3-1 Ladder of Four and Four Seeds, on a Mountain
+
+## Open: 164
+
+- 9T1-1-1-1-3-3 Twice-Raised Cross and Two Seeds
+- 9T1-1-1-3-1-3 Crescent Bearing a Raised Cross, Beside a Seed
+- 9T1-1-1-3-3-2 Raised Cross, a Pillar and a Seed
+- 9T1-1-1-3-3-3 Raised Cross and Three Seeds
+- 9T1-1-3-1-1-3 Raised Crescent Bearing a Cross, Beside a Seed
+- 9T1-1-3-1-3-3 Crescent Bearing a Cross, Beside Two Seeds
+- 9T1-1-3-2-1-3 Crescent Bearing a Cross and a Pillar, Beside a Seed
+- 9T1-1-3-2-2-3 Cross, a Ladder of Three and a Seed
+- 9T1-1-3-2-4-3 Cross, a Crescent and a Seed
+- 9T1-1-3-3-1-3 Trident Bearing a Cross, Beside a Seed
+- 9T1-1-3-3-3-2 Cross, a Pillar and Two Seeds
+- 9T1-1-3-3-3-3 Cross and Four Seeds *
+- 9T1-2-1-1-1-3 Twice-Raised Cross Bearing a Pillar, Beside a Seed
+- 9T1-2-1-3-1-3 Crescent Bearing a Cross That Bears a Pillar, Beside a Seed
+- 9T1-2-1-3-3-2 Cross Bearing a Pillar, Beside a Pillar and a Seed
+- 9T1-2-1-3-3-3 Cross Bearing a Pillar, Beside Three Seeds
+- 9T1-3-1-3-1-3 Crescent Bearing a Hand, Beside a Seed
+- 9T1-3-1-3-3-2 Hand, a Pillar and a Seed
+- 9T1-3-1-3-3-3 Hand and Three Seeds *
+- 9T1-3-2-1-3-3 Hand Bearing a Pillar, Beside Two Seeds
+- 9T1-3-3-1-3-3 Wheel and Two Seeds *
+- 9T1-3-3-2-1-3 Wheel Bearing a Pillar, Beside a Seed
+- 9T1-3-3-3-1-3 Lampstand and a Seed
+- 9T1-3-3-3-3-2 Pillar and Seven Seeds *
+- 9T1-3-3-3-3-3 Nine Seeds *
+- 9T2-1-3-2-2-3 Trident Bearing a Pillar, Beside a Ladder of Three and a Seed
+- 9T2-1-3-2-4-3 Trident Bearing a Pillar, Beside a Crescent and a Seed
+- 9T2-1-3-3-1-3 Trident Bearing a Trident That Bears a Pillar, Beside a Seed
+- 9T2-1-3-3-3-2 Trident Bearing a Pillar, Beside a Pillar and Two Seeds
+- 9T2-1-3-3-3-3 Trident Bearing a Pillar, Beside Four Seeds
+- 9T3-1-1-3-1-3 Crescent Bearing a Raised Crescent That Bears Two Pillars, Beside a Seed
+- 9T3-1-3-1-1-3 Raised Crescent Bearing a Crescent That Bears Two Pillars, Beside a Seed
+- 9T3-1-3-1-3-3 Crescent Bearing a Crescent That Bears Two Pillars, Beside Two Seeds
+- 9T3-1-3-2-1-3 Crescent Bearing a Pillar and a Crescent That Bears Two Pillars, Beside a Seed
+- 9T3-1-3-2-2-3 Crescent Bearing Two Pillars, Beside a Ladder of Three and a Seed
+- 9T3-1-3-2-4-3 Crescent Bearing Two Pillars, Beside a Crescent and a Seed
+- 9T3-1-3-3-1-3 Trident Bearing a Crescent That Bears Two Pillars, Beside a Seed
+- 9T3-1-3-3-3-3 Crescent Bearing Two Pillars, Beside Four Seeds
+- 9T3-3-1-1-3-3 Raised Trident Bearing Two Pillars, Beside Two Seeds
+- 9T3-3-1-3-3-2 Trident Bearing Two Pillars, Beside a Pillar and a Seed
+- 9T3-3-1-3-3-3 Trident Bearing Two Pillars, Beside Three Seeds
+- 9T3-3-2-1-1-3 Raised Trident Bearing Three Pillars, Beside a Seed
+- 9T3-3-2-1-3-3 Trident Bearing Three Pillars, Beside Two Seeds
+- 9T3-3-2-2-1-3 Trident Bearing a Ladder of Three and Two Pillars, Beside a Seed
+- 9T3-3-2-4-1-3 Trident Bearing a Crescent and Two Pillars, Beside a Seed
+- 9T3-3-2-4-2-3 Crescent Bearing a Pillar, Beside Two Pillars and a Seed
+- 9T3-3-2-4-3-3 Crescent, Two Pillars and Two Seeds
+- 9T3-3-2-4-4-3 Trident, Two Pillars and a Seed
+- 9T3-3-3-1-3-3 Cross Bearing Two Pillars, Beside Two Seeds
+- 9T3-3-3-2-5-3 Four Pillars and a Seed
+- 9T3-3-3-3-1-3 Hand Bearing Two Pillars, Beside a Seed
+- 9T3-3-3-3-3-2 Three Pillars and Three Seeds *
+- 9T3-3-3-3-3-3 Two Pillars and Five Seeds *
+- 9T4-1-1-3-1-3 Crescent Bearing a Raised Crescent That Bears a Crescent, Beside a Seed
+- 9T4-1-1-3-3-2 Raised Crescent Bearing a Crescent, Beside a Pillar and a Seed
+- 9T4-1-1-3-3-3 Raised Crescent Bearing a Crescent, Beside Three Seeds
+- 9T4-1-3-1-1-3 Raised Crescent Bearing a Crescent That Bears a Crescent, Beside a Seed
+- 9T4-1-3-1-3-3 Crescent Bearing a Crescent That Bears a Crescent, Beside Two Seeds
+- 9T4-1-3-2-1-3 Crescent Bearing a Pillar and a Crescent That Bears a Crescent, Beside a Seed
+- 9T4-1-3-2-2-3 Crescent Bearing a Crescent, Beside a Ladder of Three and a Seed
+- 9T4-1-3-2-4-3 Crescent Bearing a Crescent, Beside a Crescent and a Seed
+- 9T4-1-3-3-1-3 Trident Bearing a Crescent That Bears a Crescent, Beside a Seed
+- 9T4-1-3-3-3-3 Crescent Bearing a Crescent, Beside Four Seeds
+- 9T4-2-1-3-1-3 Crescent Bearing a Crescent That Bears a Crescent and a Pillar, Beside a Seed
+- 9T4-2-1-3-3-2 Crescent Bearing a Crescent and a Pillar, Beside a Pillar and a Seed
+- 9T4-2-1-3-3-3 Crescent Bearing a Crescent and a Pillar, Beside Three Seeds
+- 9T4-2-2-1-1-3 Raised Crescent Bearing a Ladder of Three and a Crescent, Beside a Seed
+- 9T4-2-2-1-3-3 Crescent Bearing a Ladder of Three and a Crescent, Beside Two Seeds
+- 9T4-2-2-2-4-3 Twice-Raised Crescent, a Crescent and a Seed
+- 9T4-2-2-3-1-3 Trident Bearing a Ladder of Three and a Crescent, Beside a Seed
+- 9T4-2-2-3-3-3 Ladder of Three, a Crescent and Three Seeds
+- 9T4-2-2-4-1-3 Crescent Bearing a Raised Crescent and a Crescent, Beside a Seed
+- 9T4-2-4-1-1-3 Raised Crescent Bearing Two Crescents, Beside a Seed
+- 9T4-2-4-1-3-3 Crescent Bearing Two Crescents, Beside Two Seeds
+- 9T4-2-4-3-1-3 Trident Bearing Two Crescents, Beside a Seed
+- 9T4-2-4-3-3-2 Two Crescents, a Pillar and a Seed
+- 9T4-2-4-3-3-3 Two Crescents and Three Seeds
+- 9T4-3-1-1-3-3 Raised Trident Bearing a Crescent, Beside Two Seeds
+- 9T4-3-1-3-1-3 Crescent Bearing a Trident That Bears a Crescent, Beside a Seed
+- 9T4-3-1-3-3-2 Trident Bearing a Crescent, Beside a Pillar and a Seed
+- 9T4-3-1-3-3-3 Trident Bearing a Crescent, Beside Three Seeds
+- 9T4-3-2-1-1-3 Raised Trident Bearing a Crescent and a Pillar, Beside a Seed
+- 9T4-3-2-1-3-3 Trident Bearing a Crescent and a Pillar, Beside Two Seeds
+- 9T4-3-3-1-3-3 Cross Bearing a Crescent, Beside Two Seeds
+- 9T4-3-3-2-1-3 Cross Bearing a Crescent and a Pillar, Beside a Seed
+- 9T4-3-3-3-1-3 Hand Bearing a Crescent, Beside a Seed
+- 9T4-3-3-3-3-2 Crescent, a Pillar and Four Seeds *
+- 9T4-3-3-3-3-3 Crescent and Six Seeds *
+- 9T5-1-1-3-1-3 Crescent Bearing a Raised Crescent That Bears a Ladder of Three, Beside a Seed
+- 9T5-1-3-1-1-3 Raised Crescent Bearing a Crescent That Bears a Ladder of Three, Beside a Seed
+- 9T5-1-3-1-3-3 Crescent Bearing a Crescent That Bears a Ladder of Three, Beside Two Seeds
+- 9T5-1-3-2-4-3 Crescent Bearing a Ladder of Three, Beside a Crescent and a Seed
+- 9T5-1-3-3-1-3 Trident Bearing a Crescent That Bears a Ladder of Three, Beside a Seed
+- 9T5-2-1-1-1-3 Twice-Raised Crescent Bearing a Ladder of Three and a Pillar, Beside a Seed
+- 9T5-2-1-3-1-3 Crescent Bearing a Crescent That Bears a Ladder of Three and a Pillar, Beside a Seed
+- 9T5-2-2-1-1-3 Raised Crescent Bearing Two Ladders of Three, Beside a Seed
+- 9T5-2-2-3-1-3 Trident Bearing Two Ladders of Three, Beside a Seed
+- 9T5-2-2-4-1-3 Crescent Bearing a Raised Crescent and a Ladder of Three, Beside a Seed
+- 9T5-2-2-4-6-3 Two Raised Crescents and a Seed
+- 9T5-3-1-1-1-3 Twice-Raised Trident Bearing a Ladder of Three, Beside a Seed
+- 9T5-3-1-3-1-3 Crescent Bearing a Trident That Bears a Ladder of Three, Beside a Seed
+- 9T5-3-1-3-3-2 Trident Bearing a Ladder of Three, Beside a Pillar and a Seed
+- 9T5-3-1-3-3-3 Trident Bearing a Ladder of Three, Beside Three Seeds
+- 9T5-3-3-1-1-3 Raised Cross Bearing a Ladder of Three, Beside a Seed
+- 9T5-3-3-1-3-3 Cross Bearing a Ladder of Three, Beside Two Seeds
+- 9T5-3-3-2-1-3 Cross Bearing a Ladder of Three and a Pillar, Beside a Seed
+- 9T5-3-3-3-1-3 Hand Bearing a Ladder of Three, Beside a Seed
+- 9T5-3-3-3-3-2 Ladder of Three, a Pillar and Four Seeds *
+- 9T5-3-3-3-3-3 Ladder of Three and Six Seeds *
+- 9T6-1-1-3-3-2 Twice-Raised Trident, a Pillar and a Seed
+- 9T6-1-3-2-2-3 Raised Trident, a Ladder of Three and a Seed
+- 9T6-1-3-2-4-3 Raised Trident, a Crescent and a Seed
+- 9T6-1-3-3-1-3 Trident Bearing a Raised Trident, Beside a Seed
+- 9T6-1-3-3-3-3 Raised Trident and Four Seeds
+- 9T6-3-1-1-3-3 Raised Crescent Bearing a Trident, Beside Two Seeds
+- 9T6-3-1-3-1-3 Crescent Bearing a Crescent That Bears a Trident, Beside a Seed
+- 9T6-3-2-1-1-3 Raised Crescent Bearing a Trident and a Pillar, Beside a Seed
+- 9T6-3-2-1-3-3 Crescent Bearing a Trident and a Pillar, Beside Two Seeds
+- 9T6-3-2-2-1-3 Crescent Bearing a Trident and a Ladder of Three, Beside a Seed
+- 9T6-3-2-2-2-3 Ladder of Four, a Trident and a Seed
+- 9T6-3-2-2-3-3 Trident, a Ladder of Three and Two Seeds
+- 9T6-3-2-2-4-3 Raised Crescent, a Trident and a Seed
+- 9T6-3-2-4-1-3 Crescent Bearing a Trident and a Crescent, Beside a Seed
+- 9T6-3-2-4-3-3 Trident, a Crescent and Two Seeds
+- 9T6-3-2-4-4-3 Two Tridents and a Seed
+- 9T6-3-3-1-1-3 Raised Trident Bearing a Trident, Beside a Seed
+- 9T6-3-3-1-3-3 Trident Bearing a Trident, Beside Two Seeds
+- 9T6-3-3-2-1-3 Trident Bearing a Trident and a Pillar, Beside a Seed
+- 9T6-3-3-3-1-3 Cross Bearing a Trident, Beside a Seed
+- 9T6-3-3-3-3-2 Trident, a Pillar and Three Seeds
+- 9T6-3-3-3-3-3 Trident and Five Seeds *
+- 9T7-1-1-3-1-3 Crescent Bearing a Thrice-Raised Crescent, Beside a Seed
+- 9T7-1-1-3-3-2 Thrice-Raised Crescent, a Pillar and a Seed
+- 9T7-1-3-3-1-3 Trident Bearing a Twice-Raised Crescent, Beside a Seed
+- 9T7-3-1-1-1-3 Twice-Raised Crescent Bearing a Raised Crescent, Beside a Seed
+- 9T7-3-1-3-1-3 Crescent Bearing a Crescent That Bears a Raised Crescent, Beside a Seed
+- 9T7-3-1-3-3-3 Crescent Bearing a Raised Crescent, Beside Three Seeds
+- 9T7-3-3-1-3-3 Trident Bearing a Raised Crescent, Beside Two Seeds
+- 9T7-3-3-2-1-3 Trident Bearing a Raised Crescent and a Pillar, Beside a Seed
+- 9T7-3-3-3-1-3 Cross Bearing a Raised Crescent, Beside a Seed
+- 9T7-3-3-3-3-3 Raised Crescent and Five Seeds *
+- 9T8-1-3-2-4-3 Raised Crescent Bearing a Pillar, Beside a Crescent and a Seed
+- 9T8-1-3-3-1-3 Trident Bearing a Raised Crescent That Bears a Pillar, Beside a Seed
+- 9T8-3-1-1-3-3 Raised Crescent Bearing a Crescent That Bears a Pillar, Beside Two Seeds
+- 9T8-3-1-3-1-3 Crescent Bearing a Crescent That Bears a Crescent That Bears a Pillar, Beside a Seed
+- 9T8-3-1-3-3-3 Crescent Bearing a Crescent That Bears a Pillar, Beside Three Seeds
+- 9T8-3-2-1-1-3 Raised Crescent Bearing a Pillar and a Crescent That Bears a Pillar, Beside a Seed
+- 9T8-3-2-1-3-3 Crescent Bearing a Pillar and a Crescent That Bears a Pillar, Beside Two Seeds
+- 9T8-3-2-4-1-3 Crescent Bearing a Crescent and a Crescent That Bears a Pillar, Beside a Seed
+- 9T8-3-2-4-2-3 Two Crescents Each Bearing a Pillar, Beside a Seed
+- 9T8-3-2-4-3-3 Crescent Bearing a Pillar, Beside a Crescent and Two Seeds
+- 9T8-3-3-1-3-3 Trident Bearing a Crescent That Bears a Pillar, Beside Two Seeds
+- 9T8-3-3-2-1-3 Trident Bearing a Pillar and a Crescent That Bears a Pillar, Beside a Seed
+- 9T8-3-3-3-1-3 Cross Bearing a Crescent That Bears a Pillar, Beside a Seed
+- 9T8-3-3-3-3-3 Crescent Bearing a Pillar, Beside Five Seeds *
+- 9T9-1-1-3-1-3 Crescent Bearing a Ladder of Six, Beside a Seed
+- 9T9-1-3-3-1-3 Trident Bearing a Ladder of Five, Beside a Seed
+- 9T9-1-3-3-3-3 Ladder of Five and Four Seeds
+- 9T9-3-1-1-1-3 Twice-Raised Crescent Bearing a Ladder of Four, Beside a Seed
+- 9T9-3-1-3-1-3 Crescent Bearing a Crescent That Bears a Ladder of Four, Beside a Seed
+- 9T9-3-3-1-3-3 Trident Bearing a Ladder of Four, Beside Two Seeds
+- 9T9-3-3-2-1-3 Trident Bearing a Ladder of Four and a Pillar, Beside a Seed
+- 9T9-3-3-3-1-3 Cross Bearing a Ladder of Four, Beside a Seed
+- 9T9-3-3-3-3-3 Ladder of Four and Five Seeds *
+
+## Bridges: 108
+
+- 9T1-1-1-1-3-2 Twice-Raised Cross and a Pillar
+- 9T1-1-1-3-2-2 Raised Cross and a Ladder of Three
+- 9T1-1-1-3-2-4 Raised Cross and a Crescent
+- 9T1-1-3-1-3-2 Crescent Bearing a Cross, Beside a Pillar
+- 9T1-1-3-2-2-2 Cross and a Ladder of Four
+- 9T1-1-3-2-2-4 Cross and a Raised Crescent
+- 9T1-1-3-2-4-2 Crescent Bearing a Pillar, Beside a Cross
+- 9T1-1-3-2-4-4 Cross and a Trident
+- 9T1-2-1-3-2-2 Cross Bearing a Pillar, Beside a Ladder of Three
+- 9T1-2-1-3-2-4 Cross Bearing a Pillar, Beside a Crescent
+- 9T1-3-1-1-3-2 Raised Hand and a Pillar
+- 9T1-3-1-3-2-2 Hand and a Ladder of Three
+- 9T1-3-1-3-2-4 Hand and a Crescent
+- 9T1-3-2-1-3-2 Hand Bearing a Pillar, Beside a Pillar
+- 9T1-3-3-1-3-2 Wheel and a Pillar
+- 9T2-1-1-3-2-4 Raised Trident Bearing a Pillar, Beside a Crescent
+- 9T2-1-3-1-3-2 Crescent Bearing a Trident That Bears a Pillar, Beside a Pillar
+- 9T2-1-3-2-2-2 Trident Bearing a Pillar, Beside a Ladder of Four
+- 9T2-1-3-2-2-4 Trident Bearing a Pillar, Beside a Raised Crescent
+- 9T2-1-3-2-4-2 Trident Bearing a Pillar, Beside a Crescent Bearing a Pillar
+- 9T2-1-3-2-4-4 Trident Bearing a Pillar, Beside a Trident
+- 9T3-1-1-1-3-2 Twice-Raised Crescent Bearing Two Pillars, Beside a Pillar
+- 9T3-1-1-3-2-2 Raised Crescent Bearing Two Pillars, Beside a Ladder of Three
+- 9T3-1-1-3-2-4 Raised Crescent Bearing Two Pillars, Beside a Crescent
+- 9T3-1-3-1-3-2 Crescent Bearing a Crescent That Bears Two Pillars, Beside a Pillar
+- 9T3-1-3-2-2-2 Crescent Bearing Two Pillars, Beside a Ladder of Four
+- 9T3-1-3-2-2-4 Crescent Bearing Two Pillars, Beside a Raised Crescent
+- 9T3-1-3-2-4-2 Crescent Bearing Two Pillars, Beside a Crescent Bearing a Pillar
+- 9T3-1-3-2-4-4 Crescent Bearing Two Pillars, Beside a Trident
+- 9T3-1-3-3-2-5 Crescent Bearing Two Pillars, Beside Two Pillars
+- 9T3-3-1-3-2-2 Trident Bearing Two Pillars, Beside a Ladder of Three
+- 9T3-3-1-3-2-4 Trident Bearing Two Pillars, Beside a Crescent
+- 9T3-3-2-1-3-2 Trident Bearing Three Pillars, Beside a Pillar
+- 9T3-3-2-2-2-4 Twice-Raised Crescent and Two Pillars
+- 9T3-3-2-2-3-2 Ladder of Three and Three Pillars
+- 9T3-3-2-2-4-4 Raised Trident and Two Pillars
+- 9T3-3-2-4-2-2 Crescent Bearing a Ladder of Three, Beside Two Pillars
+- 9T3-3-2-4-2-4 Crescent Bearing a Crescent, Beside Two Pillars
+- 9T3-3-2-4-3-2 Crescent and Three Pillars
+- 9T3-3-2-4-4-2 Trident Bearing a Pillar, Beside Two Pillars
+- 9T3-3-2-4-4-4 Cross and Two Pillars
+- 9T3-3-3-1-3-2 Cross Bearing Two Pillars, Beside a Pillar
+- 9T4-1-1-3-2-4 Raised Crescent Bearing a Crescent, Beside a Crescent
+- 9T4-1-3-1-3-2 Crescent Bearing a Crescent That Bears a Crescent, Beside a Pillar
+- 9T4-1-3-2-2-2 Crescent Bearing a Crescent, Beside a Ladder of Four
+- 9T4-1-3-2-2-4 Crescent Bearing a Crescent, Beside a Raised Crescent
+- 9T4-2-1-1-3-2 Raised Crescent Bearing a Crescent and a Pillar, Beside a Pillar
+- 9T4-2-1-3-2-2 Crescent Bearing a Crescent and a Pillar, Beside a Ladder of Three
+- 9T4-2-1-3-2-4 Crescent Bearing a Crescent and a Pillar, Beside a Crescent
+- 9T4-2-2-2-2-2 Ladder of Six and a Crescent
+- 9T4-2-2-2-3-2 Ladder of Four, a Crescent and a Pillar
+- 9T4-2-2-3-2-2 Two Ladders of Three and a Crescent
+- 9T4-2-2-3-2-4 Ladder of Three and Two Crescents
+- 9T4-2-2-4-3-2 Raised Crescent, a Crescent and a Pillar
+- 9T4-2-4-1-3-2 Crescent Bearing Two Crescents, Beside a Pillar
+- 9T4-2-4-3-2-4 Three Crescents
+- 9T4-3-1-1-3-2 Raised Trident Bearing a Crescent, Beside a Pillar
+- 9T4-3-1-3-2-2 Trident Bearing a Crescent, Beside a Ladder of Three
+- 9T4-3-1-3-2-4 Trident Bearing a Crescent, Beside a Crescent
+- 9T4-3-2-1-3-2 Trident Bearing a Crescent and a Pillar, Beside a Pillar
+- 9T4-3-3-1-3-2 Cross Bearing a Crescent, Beside a Pillar
+- 9T5-1-1-1-3-2 Twice-Raised Crescent Bearing a Ladder of Three, Beside a Pillar
+- 9T5-1-1-3-2-4 Raised Crescent Bearing a Ladder of Three, Beside a Crescent
+- 9T5-1-3-2-2-4 Crescent Bearing a Ladder of Three, Beside a Raised Crescent
+- 9T5-2-1-3-2-2 Crescent Bearing a Ladder of Three and a Pillar, Beside a Ladder of Three
+- 9T5-2-1-3-2-4 Crescent Bearing a Ladder of Three and a Pillar, Beside a Crescent
+- 9T5-2-2-2-2-2 Ladder of Six and a Ladder of Three
+- 9T5-2-2-4-3-2 Raised Crescent, a Ladder of Three and a Pillar
+- 9T5-3-1-1-3-2 Raised Trident Bearing a Ladder of Three, Beside a Pillar
+- 9T5-3-1-3-2-2 Trident Bearing a Ladder of Three, Beside a Ladder of Three
+- 9T5-3-1-3-2-4 Trident Bearing a Ladder of Three, Beside a Crescent
+- 9T5-3-2-1-3-2 Trident Bearing a Ladder of Three and a Pillar, Beside a Pillar
+- 9T5-3-3-1-3-2 Cross Bearing a Ladder of Three, Beside a Pillar
+- 9T6-1-1-3-2-2 Twice-Raised Trident and a Ladder of Three
+- 9T6-1-1-3-2-4 Twice-Raised Trident and a Crescent
+- 9T6-1-3-1-3-2 Crescent Bearing a Raised Trident, Beside a Pillar
+- 9T6-3-1-1-3-2 Raised Crescent Bearing a Trident, Beside a Pillar
+- 9T6-3-1-3-2-2 Crescent Bearing a Trident, Beside a Ladder of Three
+- 9T6-3-1-3-2-4 Crescent Bearing a Trident, Beside a Crescent
+- 9T6-3-2-2-2-2 Ladder of Five and a Trident
+- 9T6-3-2-2-2-4 Twice-Raised Crescent and a Trident
+- 9T6-3-2-2-3-2 Trident, a Ladder of Three and a Pillar
+- 9T6-3-2-2-4-2 Raised Crescent Bearing a Pillar, Beside a Trident
+- 9T6-3-2-2-4-4 Raised Trident and a Trident
+- 9T6-3-2-4-2-2 Crescent Bearing a Ladder of Three, Beside a Trident
+- 9T6-3-2-4-2-4 Crescent Bearing a Crescent, Beside a Trident
+- 9T6-3-2-4-3-2 Trident, a Crescent and a Pillar
+- 9T6-3-3-1-3-2 Trident Bearing a Trident, Beside a Pillar
+- 9T7-1-3-1-3-2 Crescent Bearing a Twice-Raised Crescent, Beside a Pillar
+- 9T7-3-1-1-3-2 Raised Crescent Bearing a Raised Crescent, Beside a Pillar
+- 9T7-3-1-3-2-2 Crescent Bearing a Raised Crescent, Beside a Ladder of Three
+- 9T7-3-1-3-2-4 Crescent Bearing a Raised Crescent, Beside a Crescent
+- 9T7-3-2-1-3-2 Crescent Bearing a Raised Crescent and a Pillar, Beside a Pillar
+- 9T7-3-3-1-3-2 Trident Bearing a Raised Crescent, Beside a Pillar
+- 9T8-1-1-3-2-4 Twice-Raised Crescent Bearing a Pillar, Beside a Crescent
+- 9T8-1-3-1-3-2 Crescent Bearing a Raised Crescent That Bears a Pillar, Beside a Pillar
+- 9T8-3-1-1-3-2 Raised Crescent Bearing a Crescent That Bears a Pillar, Beside a Pillar
+- 9T8-3-1-3-2-2 Crescent Bearing a Crescent That Bears a Pillar, Beside a Ladder of Three
+- 9T8-3-1-3-2-4 Crescent Bearing a Crescent That Bears a Pillar, Beside a Crescent
+- 9T8-3-2-2-2-4 Crescent Bearing a Pillar, Beside a Twice-Raised Crescent
+- 9T8-3-2-2-4-2 Raised Crescent Bearing a Pillar, Beside a Crescent Bearing a Pillar
+- 9T8-3-2-2-4-4 Crescent Bearing a Pillar, Beside a Raised Trident
+- 9T8-3-2-4-2-2 Crescent Bearing a Ladder of Three, Beside a Crescent Bearing a Pillar
+- 9T8-3-2-4-2-4 Crescent Bearing a Crescent, Beside a Crescent Bearing a Pillar
+- 9T8-3-2-4-3-2 Crescent Bearing a Pillar, Beside a Crescent and a Pillar
+- 9T8-3-3-1-3-2 Trident Bearing a Crescent That Bears a Pillar, Beside a Pillar
+- 9T9-1-3-1-3-2 Crescent Bearing a Ladder of Five, Beside a Pillar
+- 9T9-3-1-3-2-4 Crescent Bearing a Ladder of Four, Beside a Crescent

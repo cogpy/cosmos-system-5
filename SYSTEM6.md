@@ -214,7 +214,7 @@ The same code finds a term everywhere:
 
 [`docs/SYSTEM9_TERMS.md`](docs/SYSTEM9_TERMS.md) has them on nine pages, one for each family, and 27 more with the drawings and relations of every term. The rule of System 8 reaches them all. The new centre is Creative Knowledge, above Civic and Role.
 
-[`docs/WORLD_AXIS.md`](docs/WORLD_AXIS.md) reads the System 9 terms as forms of the world axis, by the numbered motifs of M. A. van der Sluijs, and says what that does not show. [`docs/ARCHETYPES.md`](docs/ARCHETYPES.md) gives each of the 719 a name in the same images: 433 particular ones, and 286 universal ones named after what they hold.
+[`docs/WORLD_AXIS.md`](docs/WORLD_AXIS.md) reads the System 9 terms as forms of the world axis, by the numbered motifs of M. A. van der Sluijs, and says what that does not show. [`docs/ARCHETYPES.md`](docs/ARCHETYPES.md) gives each of the 719 a name in the same images: 433 particular ones, and 286 universal ones named after what they hold. [`docs/APL_WORLD.md`](docs/APL_WORLD.md) gives each of Alexander's 253 patterns one of the 719 for its own, by its links, and compares that with chance.
 
 ### The 1,842 terms of System 10
 
@@ -286,7 +286,8 @@ python3 tools/axis_figure.py                    # redraw the world-axis forms
 python3 tools/crossings_figure.py               # redraw the doors of System 4
 python3 tools/archetypes_figure.py              # redraw the images in the names
 python3 tools/city_figure.py                    # redraw the city inside the world
-python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_system8_terms torch_nnn.test_system9_terms torch_nnn.test_system10_terms torch_nnn.test_world_axis torch_nnn.test_archetypes torch_nnn.test_term_diagrams torch_nnn.test_system8_diagrams torch_nnn.test_system9_diagrams torch_nnn.test_system10_diagrams torch_nnn.test_atlas torch_nnn.test_polygraph torch_nnn.test_crossings torch_nnn.test_city   # checks against direct enumeration
+python3 tools/apl_world_figure.py               # redraw Alexander's patterns in it
+python3 -m unittest torch_nnn.test_algebra torch_nnn.test_flips torch_nnn.test_faces torch_nnn.test_simplex torch_nnn.test_ngram torch_nnn.test_operations torch_nnn.test_pattern_fit torch_nnn.test_apl torch_nnn.test_atomese torch_nnn.test_proliferation torch_nnn.test_interfaces torch_nnn.test_system6_terms torch_nnn.test_system7_terms torch_nnn.test_system8_terms torch_nnn.test_system9_terms torch_nnn.test_system10_terms torch_nnn.test_world_axis torch_nnn.test_archetypes torch_nnn.test_term_diagrams torch_nnn.test_system8_diagrams torch_nnn.test_system9_diagrams torch_nnn.test_system10_diagrams torch_nnn.test_atlas torch_nnn.test_polygraph torch_nnn.test_crossings torch_nnn.test_city torch_nnn.test_apl_world   # checks against direct enumeration
 ```
 
 ## Running it
