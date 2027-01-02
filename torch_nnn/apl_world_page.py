@@ -4,11 +4,12 @@ from collections import Counter
 from typing import Dict, List, Tuple
 
 from .algebra import kind
-from .apl import CATEGORIES, CODES, LARGER, holders, nest, title
-from .apl_world import ORDERS, PATTERNS, choice, division, left, nearest, nestings, nine, reach, seats, settled
+from .apl import CATEGORIES, CODES, GROUPS, LARGER, holders, nest, term, title
+from .apl_world import LINKED, ORDERS, PATTERNS, by_orbit, choice, division, gather, left, nearest, nestings, nine, reach, seats, settled, together
 from .archetypes import name
 from .flips import terms
-from .interfaces import write
+from .interfaces import matula, write
+from .polygraph import lowest, orbits
 from .system7_page import fill
 from .world_axis import branches
 
@@ -25,6 +26,9 @@ CHANCE: Dict[str, Dict[str, Tuple[int, int, int]]] = {
 ORDER_CHANCE: Dict[str, Tuple[int, int, int]] = {     # seated, plain, closed
     'nearest number': (249, 152, 41), 'nearest number, later first': (251, 153, 40), 'larger patterns first': (202, 149, 29),
     'smaller patterns first': (212, 149, 129), 'most links in common': (253, 189, 76), 'farthest number': (208, 137, 69)}
+
+# The fewest and the most orbits of System 8 that 200 strict shuffles reached: python3 -m torch_nnn.apl_world --chance
+ORBIT_CHANCE = (33, 43)
 
 INTRO = '''# Alexander's 253 patterns among the 719 terms of System 9
 
@@ -47,7 +51,7 @@ It takes very little: <<KEEP>> patterns keep the plain reading, <<ONE>> have one
 |---|---:|---:|---:|---:|---:|---:|
 <<KINDS>>
 
-[All 253 patterns with their terms](apl_world/patterns.md), and [the 466 that are left](apl_world/left.md).
+[All 253 patterns with their terms](apl_world/patterns.md), and [the 466 that are left](apl_world/left.md). The [atlas](atlas/index.html) finds a term by the title of its pattern.
 
 ## Is it more than chance?
 
@@ -71,6 +75,14 @@ Each shuffle is given as its lowest, middle and highest.
 
 - **Nines that gather under one pattern are more than chance in all six.** That is the firm result.
 - **A seat for every pattern is less firm.** All 253 have one in three of the six, and at least <<WORST>> in the others. With the most links in common first, a shuffled language can seat everyone too.
+
+## In the city: 36 and 11 are 47
+
+System 8 has 286 terms in 47 orbits. Alexander has 253 patterns in 36 sequences. So 33 terms and 11 orbits remain, and 11 is how many orbits System 6 has. Both are uneven: a sequence has <<SEQSIZES>> patterns, and an orbit <<ORBSIZES>> terms.
+
+- **A sequence is not an orbit.** The 36 largest orbits have room for only <<ROOM>> patterns, and <<LONG>> sequences are longer than any orbit. Nor do sequences lean that way. Take each pattern with its nearest seven, which is a term of System 8. Then <<TOGETHER>> pairs of patterns share both a sequence and an orbit. Cutting the patterns into runs of the same lengths in another order gives 45 on average, so the real cuts do no better.
+- **His patterns do gather in part of the orbits, and unevenly.** In the plain reading they reach <<REACHED>> of the 47, close to 36. One orbit has <<MOST>> of them, and <<ONCE>> have only one. But that is what links like his give: shuffled, they reach <<ORBITCHANCE>> orbits.
+- **The city is a little too small for his language.** With the same freedom as above, <<CITYSEATED>> of the 253 can have a term of System 8 to themselves, and <<STANDING>> are left standing. In System 9, the world, there is a seat for everyone.
 
 ## The number 466
 
@@ -184,12 +196,19 @@ def pages() -> Dict[str, str]:
     assert [name(m) for m in out if _side_by_side(m) == side[0]] == ['Ladder of Nine'] and 719 == 11 * 65 + 4 and 253 == 11 * 23
     orders = {k: reach(LARGER, k) for k in ORDERS}
     assert sum(r.seated == 253 for r in orders.values()) == 3 and all(r.closed > ORDER_CHANCE[k][2] for k, r in orders.items())
+    city, lie = reach(LARGER, many=8), by_orbit(LARGER, 8)
+    sizes, runs = sorted((len(x.members) for x in orbits(8)), reverse=True), [len(g.patterns) for g in GROUPS]
+    assert (len(sizes), sum(sizes), len(runs), sum(runs)) == (47, 286, 36, 253) and len(orbits(6)) == 11
+    orbit = {p: lowest(matula(term(gather(p, LINKED, many=8)))) for p in PATTERNS}
     return {
         'APL_WORLD.md': fill(INTRO, {
             'FEW': 253 - direct, 'PLAIN': len({nearest(p) for p in PATTERNS}), 'KEEP': moved[0], 'ONE': moved[1], 'MORE': 'one', 'MOVED': real.moved,
             'KINDS': _kinds(), 'CHANCE': _chance(), 'SEATED': max(c['seated'][2] for c in CHANCE.values()), 'CLOSED': real.closed,
             'MOSTCLOSED': max(c['closed'][2] for c in CHANCE.values()), 'ANY': real.any_way, 'NEVER': len(out), 'SIDE': side[1], 'WORST': min(r.seated for r in orders.values()),
             'ORDERS': '\n'.join(f'| {k} | {r.seated} | {ORDER_CHANCE[k][0]} | {r.closed} | {ORDER_CHANCE[k][2]} |' for k, r in orders.items()),
+            'SEQSIZES': f'{min(runs)} to {max(runs)}', 'ORBSIZES': f'{sizes[-1]} to {sizes[0]}', 'ROOM': sum(sizes[:36]), 'LONG': {4: 'four'}[sum(r > sizes[0] for r in runs)],
+            'TOGETHER': together(orbit, [g.patterns for g in GROUPS]), 'REACHED': len(lie), 'MOST': max(lie.values()), 'ONCE': sum(v == 1 for v in lie.values()),
+            'ORBITCHANCE': '{} to {}'.format(*ORBIT_CHANCE), 'CITYSEATED': city.seated, 'STANDING': {4: 'four'}[253 - city.seated],
             'OUT': '\n'.join(f'- {CODES[m][0]} {name(m)}' for m in sorted(out, key=lambda m: CODES[m][0])),
             'ALWAYS': len(always), 'FREE': len(free), 'LOOSE': len(terms(9)) - len(always) - len(free), 'MAKING': making[True], 'PLACES': making[False]}),
         'apl_world/patterns.md': fill(EACH, {'TABLES': _tables()}),

@@ -70,6 +70,10 @@ code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
 .by b{display:block;font-size:15px}
 #more,.more{margin-top:18px;height:44px;padding:0 16px;border:1px solid #fff;background:none;color:#fff;cursor:pointer}
 #rest{padding-bottom:60px}
+#tree,#tree ul{list-style:none;margin:0;padding:0}
+#tree ul{margin-left:7px;padding-left:17px;border-left:1px solid var(--soft)}
+#tree a{display:inline-block;padding:5px 0}
+#tree a[aria-current]{color:var(--ink);font-weight:bold}
 
 @media(max-width:699px){
  html,body{height:auto}
@@ -91,8 +95,8 @@ code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
 <nav id="find" aria-label="Find a term">
  <header>
   <h1>Atlas of nested terms</h1>
-  <label class="hide" for="q">Find by code, Matula number, partition, orbit, image, words or brackets</label>
-  <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="8T3-3, 4+4, three crescents">
+  <label class="hide" for="q">Find by code, Matula number, partition, orbit, image, pattern, words or brackets</label>
+  <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="8T3-3, 4+4, intimacy gradient">
   <div class="pick" role="radiogroup" aria-label="System" id="systems"></div>
   <div class="two">
    <label><span class="hide">Family</span><select id="family"><option value="">All families</option></select></label>
@@ -131,18 +135,19 @@ code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
  <div class="in" id="rest">
   <h3>What each centre holds</h3>
   <p id="holds"></p>
-  <div id="apl"><h3>In A Pattern Language</h3><p id="sequence"></p></div>
+  <div id="apl"><h3>In A Pattern Language</h3><p id="sequence"></p><p id="pattern"></p><ul id="tree"></ul></div>
   <h3>About these terms</h3>
   <p>A term is a way of nesting centres, and there are 9, 20, 48, 115, 286, 719 and 1,842 of them for four to ten centres. Systems 4 and 5 are Robert Campbell's, who drew all of System 4 and four terms of System 5. The rest carry his rules on. The nestings are certain. The numbers, names, relations and drawings from System 6 up are this project's.</p>
   <p>A partition is the sizes of the outermost circles. An orbit is all the terms that flips turn into one another, called by its lowest Matula number. A history is an order of adding the circles one at a time. Type <code>4+4</code> or <code>orbit 209</code> to list one.</p>
   <p>Every term also has an image, as if it grew from the ground with the outermost circles at the bottom. A Seed is a centre with nothing in it. A Pillar has one in it, and a Ladder has more, each in the next. A Crescent, Trident, Cross, Hand and Wheel hold two to six. A Mountain is one centre round everything, or several, with a step for each. The images come from the myths of the world axis, as M. A. van der Sluijs has gathered them. Type <code>three crescents</code> to find one.</p>
+  <p>Each of the 253 patterns in Christopher Alexander's <i>A Pattern Language</i> has one of the 719 terms of System 9 to itself: the pattern and the eight nearest to it, nested by his own links. It is a match of shape only. Type a title, or <code>pattern 127</code>, or <code>patterns</code> for all of them.</p>
   <p>To look one up by its shape, type brackets in any order, with or without numbers: <code>((())())</code> and <code>((1)(3(2)))</code> are the same term.</p>
  </div>
 </main>
 <script src="terms.js"></script>
 <script>
 {
-const T = window.TERMS, $ = id => document.getElementById(id)
+const T = window.TERMS, PATTERNS = window.PATTERNS, $ = id => document.getElementById(id)
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';')
 const code = s => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>')
 const FAMILY = {9: 'Universal Hierarchy', 8: 'Balanced Response', 7: 'Quantized Memory', 6: 'Corporeal Body', 5: 'Physical Action', 4: 'Organized Input', 3: 'Idea Transference', 2: 'Idea Creation', 1: 'Perception of Need'}
@@ -171,12 +176,25 @@ const plain = s => ' ' + s.toLowerCase().replace(/[^a-z0-9-]+/g, ' ').trim()
 const spoken = s => plain(s).replace(/[ -]+/g, ' ')
 const pictured = (t, q) => t.pic === spoken(q) ? 3 : t.pic.includes(spoken(q)) ? 2
   : spoken(q).trim().split(' ').every(w => t.pic.includes(' ' + w)) ? 1 : 0
-const at = new Map(), byShape = new Map(), ups = T.map(() => [])
+// A pattern of Alexander's, by its number, the start of any words in its title, or all of them.
+const titled = (t, q) => !!t.v && (/^\s*patterns?\s*$/i.test(q) || t.v[0] === +(/^\s*pattern\s+(\d+)\s*$/i.exec(q) || [])[1] || t.own.includes(spoken(q)))
+// A nesting as a list in a list: each number with what is inside it.
+const branches = text => {
+  const open = [[]]
+  for (const c of text.match(/\(|\d+|\)/g)) {
+    if (c === '(') open.push([])
+    else if (c === ')') { const inside = open.pop(), n = inside.pop(); open.at(-1).push([n, inside]) }
+    else open.at(-1).push(+c)
+  }
+  return open[0]
+}
+const at = new Map(), byShape = new Map(), ups = T.map(() => []), seat = new Map()
 T.forEach((t, i) => {
   at.set(t.c, i)
   byShape.set(shape(t.t), i)
   for (const [j] of t.b) ups[j].push(i)
   t.pic = spoken(t.e)
+  if (t.v) { seat.set(t.v[0], i); t.own = spoken(PATTERNS[t.v[0] - 1]) }
   t.hay = plain(`${t.c} ${t.n} ${t.o} system ${t.s}`)
   t.deep = plain(`${t.p ? t.p[1] : ''} ${(t.q || []).map(q => q[1]).join(' ')}`)
 })
@@ -209,10 +227,11 @@ const disc = t => {
 
 // --- finding
 const want = {q: '', s: '', k: '', o: ''}
-let found = [], shown = 0, now = -1, pictures = new Set()       // those found by their image
+let found = [], shown = 0, now = -1, pictures = new Set(), patterns = new Set()       // those found by their image, and by their pattern
 const search = () => {
   const q = want.q.trim().toLowerCase()
   pictures = new Set()
+  patterns = new Set()
   const kept = T.map((_, i) => i).filter(i => (!want.s || T[i].s == want.s) && (!want.k || T[i].k == want.k) && (!want.o || T[i].o === want.o))
   const say = n => `${n.toLocaleString('en')} ${n === 1 ? 'term' : 'terms'}`
   if (!q) return [kept, say(kept.length)]
@@ -227,6 +246,11 @@ const search = () => {
     const hit = kept.filter(i => T[i].m == q)
     return [hit, hit.length ? 'The term with this Matula number' : `No term here has the Matula number ${q}.`]
   }
+  if (/^patterns?( \d+)?$/.test(q)) {
+    const hit = kept.filter(i => titled(T[i], q)).sort((a, b) => T[a].v[0] - T[b].v[0])
+    patterns = new Set(hit)
+    return [hit, hit.length ? `${say(hit.length)} with a pattern of Alexander's` : /\d/.test(q) ? 'No term here has that pattern. They go from 1 to 253.' : 'The patterns are in System 9, and the filters leave it out.']
+  }
   if (/^[\d\s]+\+[\d\s+]*\d$/.test(q)) {
     const p = q.split('+').map(Number).sort((a, b) => b - a).join(' + '), hit = kept.filter(i => T[i].i === p)
     return [hit, hit.length ? `${say(hit.length)} with the partition ${p}` : 'No term here has that partition.']
@@ -240,16 +264,17 @@ const search = () => {
     const first = hit.filter(i => T[i].c.toLowerCase() === q)
     return [[...first, ...hit.filter(i => !first.includes(i))], say(hit.length)]
   }
-  // First just this image, then the words as they were typed in the name, in the image and in the description, then all of them in the image, then anywhere.
+  // First just this image, then the words as they were typed in the title of a pattern, in the name, in the image and in the description, then all of them in the image, then anywhere.
   const typed = ' ' + plain(q).trim(), words = typed.trim().split(' ').map(w => ' ' + w)
-  const tiers = [[], [], [], [], [], []]
+  const tiers = [[], [], [], [], [], [], []]
   for (const i of kept) {
-    const {hay, deep} = T[i], p = pictured(T[i], q)
-    const k = p === 3 ? 0 : hay.includes(typed) ? 1 : p === 2 ? 2 : deep.includes(typed) ? 3 : p ? 4 : words.every(w => hay.includes(w) || deep.includes(w)) ? 5 : 6
-    if (k < 6) tiers[k].push(i)
+    const {hay, deep} = T[i], p = pictured(T[i], q), own = titled(T[i], q)
+    const k = p === 3 ? 0 : own ? 1 : hay.includes(typed) ? 2 : p === 2 ? 3 : deep.includes(typed) ? 4 : p ? 5 : words.every(w => hay.includes(w) || deep.includes(w)) ? 6 : 7
+    if (k < 7) tiers[k].push(i)
     if (p) pictures.add(i)
+    if (own) patterns.add(i)
   }
-  const where = ['with just this image', 'in the name', 'in the image', 'in the description', 'with the words apart in the image', 'with the words apart']
+  const where = ['with just this image', 'in the title of a pattern', 'in the name', 'in the image', 'in the description', 'with the words apart in the image', 'with the words apart']
   const told = tiers.map((t, k) => t.length ? `${t.length.toLocaleString('en')} ${where[k]}` : '').filter(Boolean).join(', then ')
   const unread = [4, 5, 6, 7, 8, 9, 10].filter(s => (!want.s || s == want.s) && T.find(t => t.s === s).a === undefined)
   if (unread.length) {
@@ -259,7 +284,7 @@ const search = () => {
   }
   return [tiers.flat(), told ? `Terms: ${told}` : 'Nothing has all of these words.']
 }
-const row = i => `<li><a href="#${T[i].c}"${i === now ? ' aria-current="true"' : ''}>${disc(T[i])}<span><b>${T[i].c}</b>${pictures.has(i) ? `<small>${esc(T[i].e)}</small>` : ''}<small>${esc(T[i].n)}</small></span></a></li>`
+const row = i => `<li><a href="#${T[i].c}"${i === now ? ' aria-current="true"' : ''}>${disc(T[i])}<span><b>${T[i].c}</b>${pictures.has(i) ? `<small>${esc(T[i].e)}</small>` : ''}${patterns.has(i) ? `<small>${T[i].v[0]} ${esc(PATTERNS[T[i].v[0] - 1])}</small>` : ''}<small>${esc(T[i].n)}</small></span></a></li>`
 const more = () => {
   $('list').insertAdjacentHTML('beforeend', found.slice(shown, shown + 80).map(row).join(''))
   shown = Math.min(shown + 80, found.length)
@@ -300,7 +325,7 @@ const show = async i => {
   document.title = `${x.c} · Atlas of nested terms`
   $('code').textContent = x.c
   $('name').textContent = x.n
-  $('image').innerHTML = `As an image: <b>${esc(x.e)}</b>`
+  $('image').innerHTML = `As an image: <b>${esc(x.e)}</b>${x.v ? `. Alexander's pattern: <b>${x.v[0]} ${esc(PATTERNS[x.v[0] - 1])}</b>` : ''}`
   $('facts').innerHTML = [
     `<b>${KIND[x.o][0]}</b>: ${KIND[x.o][1]}`,
     `Nesting <code>${esc(x.t)}</code>`,
@@ -318,8 +343,13 @@ const show = async i => {
   $('up').innerHTML = ups[i].slice(0, first).map(j => card(j)).join('')
   $('all').hidden = first === ups[i].length
   $('all').textContent = `Show all ${ups[i].length}`
-  $('apl').hidden = !x.q
+  $('apl').hidden = !x.q && !x.v
   $('sequence').textContent = x.q ? `Read by its own links, ${x.q.map(([n, s]) => `sequence ${n}, “${s}”,`).join(' and ')} nests this way.` : ''
+  $('sequence').hidden = !x.q
+  $('pattern').hidden = $('tree').hidden = !x.v
+  $('pattern').innerHTML = x.v ? `This term belongs to pattern ${x.v[0]}, <b>${esc(PATTERNS[x.v[0] - 1])}</b>. With the eight nearest to it, Alexander's links let it nest this way. Each leads to its own term.` : ''
+  const leaf = ([n, inside]) => `<li><a href="#${T[seat.get(n)].c}"${n === x.v[0] ? ' aria-current="true"' : ''}>${n} ${esc(PATTERNS[n - 1])}</a>${inside.length ? `<ul>${inside.map(leaf).join('')}</ul>` : ''}</li>`
+  $('tree').innerHTML = x.v ? branches(x.v[1]).map(leaf).join('') : ''
   for (const a of document.querySelectorAll('#list [aria-current]')) a.removeAttribute('aria-current')
   const mine = document.querySelector(`#list a[href="#${x.c}"]`)
   if (mine) { mine.setAttribute('aria-current', 'true'); if (innerWidth > 699) mine.scrollIntoView({block: 'nearest'}) }

@@ -9,11 +9,12 @@ from math import prod
 from pathlib import Path
 
 from .algebra import kind
-from .apl import LARGER, holders, nest, shapes, term
-from .apl_world import LINKED, ORDERS, PATTERNS, best, both_ways, chance, choice, left, nearest, nestings, nine, reach, seats, settled, shuffled, swapped
+from .apl import GROUPS, LARGER, holders, nest, shapes, term
+from .apl_world import LINKED, ORDERS, PATTERNS, best, both_ways, by_orbit, chance, choice, gather, left, nearest, nestings, nine, reach, seats, settled, shuffled, swapped, together
 from .apl_world_page import CHANCE, ORDER_CHANCE, pages
 from .flips import terms
 from .interfaces import matula
+from .polygraph import lowest, orbits
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -95,6 +96,32 @@ class TestSeats(unittest.TestCase):
     def test_matching_by_hand(self):
         self.assertEqual(best({1: {7: 0, 8: 2}, 2: {7: 0, 9: 1}})[0], {1: 7, 2: 9})
         self.assertIsNone(best({1: {7: 0}, 2: {7: 0}})[0])
+
+
+class TestCity(unittest.TestCase):
+    """The same in System 8, where there are 286 terms in 47 orbits for 253 patterns in 36 sequences."""
+    def test_the_sums(self):
+        self.assertEqual((sum(len(g.patterns) for g in GROUPS), len(GROUPS)), (253, 36))
+        self.assertEqual((sum(len(x.members) for x in orbits(8)), len(orbits(8))), (286, 47))
+
+    def test_no_36_orbits_have_room(self):
+        sizes = sorted((len(x.members) for x in orbits(8)), reverse=True)
+        self.assertEqual(sum(sizes[:36]), 245)
+        self.assertGreater(max(len(g.patterns) for g in GROUPS), sizes[0])
+
+    def test_four_are_left_standing(self):
+        city = reach(LARGER, many=8)
+        self.assertEqual((city.plain, city.any_way, city.seated, city.moved), (113, 280, 249, 199))
+        self.assertEqual(city.closed + city.open + city.bridge, 253)
+
+    def test_how_the_patterns_lie_in_the_orbits(self):
+        found = by_orbit(LARGER, 8)
+        self.assertEqual((len(found), max(found.values()), sum(found.values())), (37, 28, 253))
+
+    def test_sequences_are_not_orbits(self):
+        orbit = {p: lowest(matula(term(gather(p, LINKED, many=8)))) for p in PATTERNS}
+        self.assertEqual(together(orbit, [g.patterns for g in GROUPS]), 40)
+        self.assertEqual(together({1: 'a', 2: 'a', 3: 'b', 4: 'a'}, [(1, 2), (3, 4)]), 1)
 
 
 class TestChance(unittest.TestCase):
