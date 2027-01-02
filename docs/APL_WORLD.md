@@ -22,7 +22,7 @@ It takes very little: 165 patterns keep the plain reading, 87 have one of their 
 | Bridge: several, and each holds something | 10 | 21 | 8 | 39 | 108 | 147 |
 | All | 94 | 110 | 49 | 253 | 466 | 719 |
 
-[All 253 patterns with their terms](apl_world/patterns.md), and [the 466 that are left](apl_world/left.md).
+[All 253 patterns with their terms](apl_world/patterns.md), and [the 466 that are left](apl_world/left.md). The [atlas](atlas/index.html) finds a term by the title of its pattern.
 
 ## Is it more than chance?
 
@@ -56,6 +56,14 @@ Each shuffle is given as its lowest, middle and highest.
 
 - **Nines that gather under one pattern are more than chance in all six.** That is the firm result.
 - **A seat for every pattern is less firm.** All 253 have one in three of the six, and at least 246 in the others. With the most links in common first, a shuffled language can seat everyone too.
+
+## In the city: 36 and 11 are 47
+
+System 8 has 286 terms in 47 orbits. Alexander has 253 patterns in 36 sequences. So 33 terms and 11 orbits remain, and 11 is how many orbits System 6 has. Both are uneven: a sequence has 1 to 11 patterns, and an orbit 2 to 9 terms.
+
+- **A sequence is not an orbit.** The 36 largest orbits have room for only 245 patterns, and four sequences are longer than any orbit. Nor do sequences lean that way. Take each pattern with its nearest seven, which is a term of System 8. Then 40 pairs of patterns share both a sequence and an orbit. Cutting the patterns into runs of the same lengths in another order gives 45 on average, so the real cuts do no better.
+- **His patterns do gather in part of the orbits, and unevenly.** In the plain reading they reach 37 of the 47, close to 36. One orbit has 28 of them, and 8 have only one. But that is what links like his give: shuffled, they reach 33 to 43 orbits.
+- **The city is a little too small for his language.** With the same freedom as above, 249 of the 253 can have a term of System 8 to themselves, and four are left standing. In System 9, the world, there is a seat for everyone.
 
 ## The number 466
 

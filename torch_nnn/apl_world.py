@@ -22,14 +22,16 @@ import random
 import sys
 from collections import Counter, defaultdict
 from functools import lru_cache
+from itertools import accumulate
 from pathlib import Path
 from typing import Callable, Dict, Hashable, List, Mapping, NamedTuple, Optional, Sequence, Set, Tuple
 
 from .algebra import kind
-from .apl import CATEGORIES, LARGER, Choice, holders, nest, term, title
+from .apl import CATEGORIES, GROUPS, LARGER, Choice, holders, nest, term, title
 from .flips import terms
 from .interfaces import matula, write
 from .matula import nth_prime
+from .polygraph import lowest
 
 PATTERNS = range(1, 254)
 Links = Mapping[int, Sequence[int]]
@@ -219,13 +221,13 @@ class Reach(NamedTuple):
     moved: int                 # and how many are not inside their nearest for that
 
 
-def reach(larger: Links, order: str = 'nearest number') -> Reach:
+def reach(larger: Links, order: str = 'nearest number', many: int = 9) -> Reach:
     linked = both_ways(larger)
     cost, plain = {}, []
     for p in larger:
-        held = gather(p, linked, order)
+        held = gather(p, linked, order, many)
         inside = {q: [r for r in larger[q] if r in held] for q in held}
-        if len(held) < 9:
+        if len(held) < many:
             continue
         ways = _ways(held, inside)
         cost[p] = {m: moved for m, (moved, _) in ways.items()} | {-p: NOWHERE}
@@ -234,6 +236,21 @@ def reach(larger: Links, order: str = 'nearest number') -> Reach:
     found = {p: m for p, m in (best(cost)[0] or {}).items() if m > 0}
     return Reach(len(set(plain)), kinds['closed'], kinds['open'], kinds['bridge'], sum(m > 0 for m in set().union(*cost.values())),
                  len(found), sum(cost[p][m] for p, m in found.items()))
+
+
+def by_orbit(larger: Links, many: int) -> Counter:
+    """How many patterns have their plain reading in each orbit, by its lowest number, when each is taken with many - 1 others."""
+    linked, found = both_ways(larger), Counter()
+    for p in larger:
+        held = set(gather(p, linked, many=many))
+        if len(held) == many:
+            found[lowest(matula(nest({q: max((r for r in larger[q] if r in held), default=0) for q in sorted(held)})))] += 1
+    return found
+
+
+def together(of: Mapping[int, Hashable], groups: Sequence[Sequence[int]]) -> int:
+    """How many pairs in the same group have the same value."""
+    return sum(of[a] == of[b] for g in groups for i, a in enumerate(g) for b in g[i + 1:])
 
 
 def shuffled(rnd: random.Random) -> Dict[int, List[int]]:
@@ -303,6 +320,16 @@ def main() -> None:
             for i, what in enumerate(Reach._fields):
                 values = sorted(r[i] for r in found)
                 print(f'{how:7} {what:8} {values[0]} to {values[-1]}, middle {values[len(values) // 2]}')
+        rnd = random.Random(0)
+        values = sorted(len(by_orbit(swapped(rnd), 8)) for _ in range(200))
+        print(f'strict  orbits of System 8 {values[0]} to {values[-1]}, middle {values[len(values) // 2]}')
+        orbit, lengths, pairs = {p: lowest(matula(term(gather(p, LINKED, many=8)))) for p in PATTERNS}, [len(g.patterns) for g in GROUPS], 0
+        print(f'pairs in one sequence and one orbit {together(orbit, [g.patterns for g in GROUPS])}', end=', ')
+        for _ in range(1000):
+            rnd.shuffle(lengths)
+            ends = list(accumulate(lengths, initial=1))
+            pairs += together(orbit, [range(a, b) for a, b in zip(ends, ends[1:])])
+        print(f'with the same lengths in another order {pairs / 1000:.0f} on average')
         return
     from .apl import CODES
     for p in map(int, asked) if asked else PATTERNS:

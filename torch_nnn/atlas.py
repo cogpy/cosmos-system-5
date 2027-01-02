@@ -12,7 +12,7 @@ The page opens straight from a checkout and takes its drawings from docs/figures
 gets them in 121 files of up to 30, instead of 3,039.
 
 A term is found by its code, its Matula number, its partition, its orbit, its image from the myths (see
-archetypes), words, or a nesting written in any order and with or without numbers. From a term one can go to those a flip away, to the smaller ones on its faces,
+archetypes), the pattern of Alexander's it belongs to (see apl_world), words, or a nesting written in any order and with or without numbers. From a term one can go to those a flip away, to the smaller ones on its faces,
 and to the larger ones it is a face of.
 """
 
@@ -24,8 +24,10 @@ from pathlib import Path
 from typing import Dict, List, NamedTuple, Sequence
 
 from .algebra import kind
-from .apl import GROUPS
+from .apl import GROUPS, nest
 from .apl import term as apl_term
+from .apl import title as pattern
+from .apl_world import PATTERNS, choice, nine, seats
 from .archetypes import name as image
 from .faces import below, define
 from .flips import flips
@@ -111,6 +113,7 @@ def rows(terms: Sequence[Listed], site: bool = False) -> List[Dict[str, object]]
     sequences = defaultdict(list)
     for g in GROUPS:
         sequences[matula(apl_term(g.patterns))].append([g.number, g.heading])
+    patterns = {m: p for p, m in seats().items()}
     where = files(terms) if site else {}
     out = []
     for t in terms:
@@ -126,6 +129,8 @@ def rows(terms: Sequence[Listed], site: bool = False) -> List[Dict[str, object]]
             row['y'] = t.by
         if m in sequences:
             row['q'] = sequences[m]
+        if m in patterns:
+            row['v'] = [patterns[m], write(nest(choice(nine(patterns[m]), m)))]
         if site:
             row['g'] = where[t.code]
         out.append(row)
@@ -147,6 +152,7 @@ def data(site: bool = False) -> Dict[str, str]:
     """The files the page reads, by their path beside it."""
     terms = every()
     out = {'terms.js': '// Every term of Systems 4 to 10, one to a line. Written by python3 -m torch_nnn.atlas. What the letters stand for is in atlas.py.\n'
+                       f'window.PATTERNS = {json.dumps([pattern(p) for p in PATTERNS], ensure_ascii=False)}\n'
                        f'window.TERMS = [\n{_lines(rows(terms, site))}\n];\n'}
     for system in sorted({t.system for t in terms}):
         out[f'text/{system}.js'] = f'window.TEXT({system}, [\n{_lines([said(t) for t in terms if t.system == system])}\n]);\n'

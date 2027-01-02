@@ -9,8 +9,10 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
+from .apl import title
+from .apl_world import nine, seats
 from .atlas import DOCS, build, data, every, files, rows
-from .interfaces import matula
+from .interfaces import matula, parse
 
 PAGE = (DOCS / 'atlas' / 'index.html').read_text(encoding='utf-8')
 
@@ -57,6 +59,31 @@ class TestAtlas(unittest.TestCase):
         self.assertTrue(found['twice raised cross'] and all('Twice-Raised' in e for e in found['twice raised cross']))
         self.assertIn('Crescent and a Pillar, on a Mountain', found['pillar crescent mountain'])
         self.assertEqual((found['rescent'], found['emotion']), ({}, {}))
+
+    def test_every_pattern_of_alexander_is_at_its_term(self):
+        found = {r['v'][0]: r for r in self.rows if 'v' in r}
+        self.assertEqual(sorted(found), list(range(1, 254)))
+        for p, r in found.items():
+            self.assertEqual(r['m'], seats()[p])
+            self.assertEqual(matula(parse(r['v'][1])), r['m'], 'its nine nest as the term does')
+            self.assertEqual(sorted(map(int, re.findall(r'\d+', r['v'][1]))), list(nine(p)))
+        titles = json.loads(re.search(r'window\.PATTERNS = (\[.*?\])\n', data()['terms.js'], re.S)[1])
+        self.assertEqual((len(titles), titles[126]), (253, 'Intimacy gradient'))
+
+    @unittest.skipUnless(shutil.which('node'), 'needs node')
+    def test_a_pattern_is_found_by_title_or_number(self):
+        lines = [re.search(rf'const {f} = .*?\n(?=\S)', PAGE, re.S)[0] for f in ('plain', 'spoken', 'titled')]
+        lines.append(re.search(r'const branches = .*?\n\}\n', PAGE, re.S)[0])
+        asked = ['intimacy gradient', 'Gradient', 'pattern 127', 'patterns', 'pattern', 'light on two sides', 'adient', 'pattern 300', 'sides light']
+        said = subprocess.run(['node', '-e', ''.join(lines) + """
+            const [asked, titles] = JSON.parse(require('fs').readFileSync(0, 'utf8')), T = titles.map((s, i) => ({v: [i + 1], own: spoken(s)}))
+            console.log(JSON.stringify([asked.map(q => T.filter(t => titled(t, q)).map(t => t.v[0])), branches('((3)(20)1)(4)'), titled({}, 'pattern')]))"""],
+                              input=json.dumps([asked, [title(p) for p in range(1, 254)]]), capture_output=True, text=True, check=True).stdout
+        found, tree, none = json.loads(said)
+        everyone = list(range(1, 254))
+        self.assertEqual(found, [[127], [127], [127], everyone, everyone, [159], [], [], []])
+        self.assertEqual(tree, [[1, [[3, []], [20, []]]], [4, []]])
+        self.assertFalse(none)
 
     def test_steps_lead_back(self):
         """A flip can be undone, and every face is a term one centre smaller, one for each centre."""
